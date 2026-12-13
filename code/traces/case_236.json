@@ -1,0 +1,361 @@
+{
+ "case_id": "case_236",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 20.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10544,
+     "cache_read": 47594,
+     "output": 2185,
+     "cost_usd": 0.0688054
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_018XHxHRZQxRf44WVURGcqdp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018XHxHRZQxRf44WVURGcqdp",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_236\",\"campaign_id\":\"campaign_03\",\"question\":\"Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.\",\"as_of\":\"2026-06-04\",\"decision_deadline\":\"2026-06-06\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1179\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users looking for coffee they can order ahead\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1180\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"iPhone users looking for coffee they can order ahead\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_625\",\"scope_id\":\"scope_1179\",\"ad_id\":\"ad_13\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-05-31\",\"reported_on\":\"2026-05-31\",\"reason\":\"The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_628\",\"scope_id\":\"scope_1179\",\"ad_id\":\"ad_12\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-05-31\",\"reported_on\":\"2026-05-31\",\"reason\":\"The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_626\",\"scope_id\":\"scope_1179\",\"ad_id\":\"ad_13\",\"max_spend_usd\":105.0,\"effective_on\":\"2026-06-03\",\"reported_on\":\"2026-06-03\",\"reason\":\"Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_629\",\"scope_id\":\"scope_1179\",\"ad_id\":\"ad_12\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-03\",\"reported_on\":\"2026-06-03\",\"reason\":\"Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_146\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Choose a pickup time in the Starbucks app before you leave.\\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_017T2KWQg5XcAgR8Nan2WrBR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017T2KWQg5XcAgR8Nan2WrBR",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2097\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1179\",\"delivery_date\":\"2026-04-21\",\"impressions\":54207,\"clicks\":1683,\"spend_usd\":666.32,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":3.1,\"reports\":[{\"report_id\":\"outcome-report_4405\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":408,\"reported_on\":\"2026-04-22\"},{\"report_id\":\"outcome-report_4406\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-04-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2146\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":32,\"denominator\":408,\"window_days\":7,\"reported_on\":\"2026-04-28\",\"rate_pct\":7.84}],\"played_window_s\":[0.0,10.005],\"video_segments\":[{\"id\":\"video-segment_449\",\"from_s\":0.0,\"to_s\":3.0,\"starts\":12736,\"reached_end\":7739,\"cta_clicks\":114,\"cta_clicks_per_100_starts\":0.9,\"retention_pct\":60.76},{\"id\":\"video-segment_450\",\"from_s\":3.0,\"to_s\":4.0,\"starts\":7739,\"reached_end\":6772,\"cta_clicks\":70,\"cta_clicks_per_100_starts\":0.9,\"retention_pct\":87.5},{\"id\":\"video-segment_451\",\"from_s\":4.0,\"to_s\":7.8,\"starts\":6772,\"reached_end\":4990,\"cta_clicks\":244,\"cta_clicks_per_100_starts\":3.6,\"retention_pct\":73.69},{\"id\":\"video-segment_475\",\"from_s\":7.8,\"to_s\":10.005,\"starts\":4990,\"reached_end\":3769,\"cta_clicks\":47,\"cta_clicks_per_100_starts\":0.94,\"retention_pct\":75.53}]},{\"delivery_id\":\"delivery_2098\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1179\",\"delivery_date\":\"2026-04-21\",\"impressions\":38848,\"clicks\":1136,\"spend_usd\":666.32,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.92,\"reports\":[{\"report_id\":\"outcome-report_4407\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":368,\"reported_on\":\"2026-04-23\"},{\"report_id\":\"outcome-report_4408\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-04-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2147\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":24,\"denominator\":368,\"window_days\":7,\"reported_on\":\"2026-04-28\",\"rate_pct\":6.52}]},{\"delivery_id\":\"delivery_2099\",\"ad_id\":\"ad_146\",\"scope_id\":\"scope_1180\",\"delivery_date\":\"2026-04-07\",\"impressions\":50387,\"clicks\":1987,\"spend_usd\":753.52,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":3.94,\"reports\":[{\"report_id\":\"outcome-report_4409\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":750,\"reported_on\":\"2026-04-08\"},{\"report_id\":\"outcome-report_4410\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":152,\"reported_on\":\"2026-04-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2148\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":55,\"denominator\":750,\"window_days\":7,\"reported_on\":\"2026-04-17\",\"rate_pct\":7.33}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1179\",\"delivery_ids\":[\"delivery_2097\"],\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"cost_per_outcome\":6.4069,\"primary_value\":6.4069,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":408,\"secondary_rate_pct\":7.8431,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1179\",\"delivery_ids\":[\"delivery_2098\"],\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"cost_per_outcome\":6.4069,\"primary_value\":6.4069,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":368,\"secondary_rate_pct\":6.5217,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01JayzsuL6zRmBaFPDux4iS6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JayzsuL6zRmBaFPDux4iS6",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01HDcUBw8CjwcbKCNoefrwKS",
+     "input": {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_2097"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HDcUBw8CjwcbKCNoefrwKS",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_13\", \"copy\": \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": \"Only 00:00.0 to 00:10.0 is recorded as played in delivery_2097.\"}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 145214 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01VQmYnA5dpsnD8jtToysNGf",
+     "input": {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_2097",
+      "start_s": 3,
+      "end_s": 7.8
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01RU5xd3ZXRLmvY2A3hVQVxo",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_1179",
+        "reason": "No video, so it cannot show a working pickup-time choice in the video itself.",
+        "condition_quote": "show a working pickup-time choice in the video itself"
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VQmYnA5dpsnD8jtToysNGf",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_13\", \"copy\": \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": null}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:03.3, 00:03.9, 00:04.5, 00:05.1, 00:05.7, 00:06.3, 00:06.9, 00:07.5",
+      "[image, 140819 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RU5xd3ZXRLmvY2A3hVQVxo",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1179\"},\"allocation_usd\":105}],\"unallocated_budget_usd\":25,\"steps\":[\"ad_13 in scope_1179 gets $105, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1179\",\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"cost_per_outcome\":6.4069,\"primary_value\":6.4069,\"secondary_rate_pct\":7.8431,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":105.0},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1179\",\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"cost_per_outcome\":6.4069,\"primary_value\":6.4069,\"secondary_rate_pct\":6.5217,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":130.0,\"blocked_because\":[\"excluded by you: No video, so it cannot show a working pickup-time choice in the video itself.\"]}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1179\",\"reason\":\"No video, so it cannot show a working pickup-time choice in the video itself.\",\"condition_quote\":\"show a working pickup-time choice in the video itself\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_017hk2FjLtGJNV7KSi8GZZ1D",
+     "input": {
+      "rationale": "Book ad_13 in Seattle at $105. It cost $6.41 per fulfilled first order (104 orders), with 7.84% seven-day uninstalls against a 10% limit, and its video shows the pickup-time choice. ad_12 matched that cost with fewer uninstalls, but it has no video, so it fails the current clearance. $25 stays unspent because ad_13 is capped at $105. For a later test, open on the pickup-time picker. A higher cap or new clearance could change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_13",
+        "element": "Video opening (first 3 seconds)",
+        "proposed_change": "For a later test, open on the working pickup-time picker: the \"Pickup time\" control with its list moving from \"ASAP in 3-6 mins\" to \"11:10-11:15\", under the line \"Pick the time that works for you\". Keep the order-ahead message \"Order ahead in the app\" in the video, and keep the caption, Install Now button and destination unchanged. Get placement clearance for the new cut before booking it.",
+        "reason": "The 4.0–7.8s segment holding the picker drew 3.6 CTA clicks per 100 starts, against 0.9 for 0–3s, where 60.76% of starts were retained. This suggests a test; it does not show that moving the picker will add fulfilled orders.",
+        "reference": "Picker on screen at about 00:05.1–00:06.9; current opening at 00:00–00:03 shows \"Coffee break? We’ve got you.\"",
+        "source_id": "video-segment_451"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current opening",
+         "picker opening"
+        ],
+        "varied": [
+         "Scene shown in the first 3 seconds of the video"
+        ],
+        "held_fixed": [
+         "Seattle iPhone audience aged 25-34",
+         "Facebook feed placement",
+         "caption",
+         "Install Now button",
+         "destination",
+         "order-ahead message",
+         "video length",
+         "dates",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch to the picker opening only if its cost per first fulfilled attributed app order is lower than the current cut's by more than chance would explain and its seven-day uninstall rate is 10% or less. If the result is unclear or uninstalls are pending, keep ad_13 as it is.",
+        "timing": "Later, after the new cut is cleared and budget and sample are set. It does not change today's booking."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_626",
+        "detail": "In-force Seattle video clearance caps ad_13 at $105 and requires a working pickup-time choice in the video."
+       },
+       {
+        "source_id": "ad-limit_629",
+        "detail": "The same clearance applies to ad_12, which has no video; its $130 cap does not make it eligible."
+       },
+       {
+        "source_id": "outcome-report_4408",
+        "detail": "ad_12 also recorded 104 fulfilled orders on $666.32 spend, the same cost as ad_13."
+       },
+       {
+        "source_id": "video-segment_451",
+        "detail": "4.0–7.8s drew 244 CTA clicks from 6772 starts (3.6 per 100)."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017hk2FjLtGJNV7KSi8GZZ1D",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_12",
+       "scope_id": "scope_1179",
+       "reason": "No video, so it cannot show a working pickup-time choice in the video itself.",
+       "condition_quote": "show a working pickup-time choice in the video itself"
+      }
+     ]
+    },
+    "steps": [
+     "ad_13 in scope_1179 gets $105, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_13",
+     "ad_13"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_236",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "allocation_usd": 105
+   }
+  ],
+  "unallocated_budget_usd": 25,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "spend_usd": 666.32,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "spend_usd": 666.32,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "Video opening (first 3 seconds)",
+    "proposed_change": "For a later test, open on the working pickup-time picker: the \"Pickup time\" control with its list moving from \"ASAP in 3-6 mins\" to \"11:10-11:15\", under the line \"Pick the time that works for you\". Keep the order-ahead message \"Order ahead in the app\" in the video, and keep the caption, Install Now button and destination unchanged. Get placement clearance for the new cut before booking it.",
+    "reason": "The 4.0–7.8s segment holding the picker drew 3.6 CTA clicks per 100 starts, against 0.9 for 0–3s, where 60.76% of starts were retained. This suggests a test; it does not show that moving the picker will add fulfilled orders.",
+    "reference": "Picker on screen at about 00:05.1–00:06.9; current opening at 00:00–00:03 shows \"Coffee break? We’ve got you.\"",
+    "source_id": "video-segment_451"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current opening",
+     "picker opening"
+    ],
+    "varied": [
+     "Scene shown in the first 3 seconds of the video"
+    ],
+    "held_fixed": [
+     "Seattle iPhone audience aged 25-34",
+     "Facebook feed placement",
+     "caption",
+     "Install Now button",
+     "destination",
+     "order-ahead message",
+     "video length",
+     "dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Switch to the picker opening only if its cost per first fulfilled attributed app order is lower than the current cut's by more than chance would explain and its seven-day uninstall rate is 10% or less. If the result is unclear or uninstalls are pending, keep ad_13 as it is.",
+    "timing": "Later, after the new cut is cleared and budget and sample are set. It does not change today's booking."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_236",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 4."
+   },
+   {
+    "source_id": "scope_1179",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4406",
+    "detail": "ad_13 in Seattle: 104 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2146",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 32 of 408 over 7 days."
+   },
+   {
+    "source_id": "delivery_2097",
+    "detail": "ad_13 ran in Seattle on Apr 21 and spent $666.32."
+   },
+   {
+    "source_id": "ad-limit_626",
+    "detail": "ad_13 in Seattle is capped at $105 at the cutoff. In-force Seattle video clearance caps ad_13 at $105 and requires a working pickup-time choice in the video."
+   },
+   {
+    "source_id": "outcome-report_4408",
+    "detail": "ad_12 in Seattle: 104 qualifying outcomes. ad_12 also recorded 104 fulfilled orders on $666.32 spend, the same cost as ad_13."
+   },
+   {
+    "source_id": "secondary-report_2147",
+    "detail": "ad_12 in Seattle: seven day uninstall rate was 24 of 368 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_629",
+    "detail": "ad_12 in Seattle is capped at $130 at the cutoff. The same clearance applies to ad_12, which has no video; its $130 cap does not make it eligible."
+   },
+   {
+    "source_id": "video-segment_451",
+    "detail": "4.0–7.8s drew 244 CTA clicks from 6772 starts (3.6 per 100)."
+   }
+  ],
+  "rationale": "Book ad_13 in Seattle at $105. It cost $6.41 per fulfilled first order (104 orders), with 7.84% seven-day uninstalls against a 10% limit, and its video shows the pickup-time choice. ad_12 matched that cost with fewer uninstalls, but it has no video, so it fails the current clearance. $25 stays unspent because ad_13 is capped at $105. For a later test, open on the pickup-time picker. A higher cap or new clearance could change the plan."
+ }
+}

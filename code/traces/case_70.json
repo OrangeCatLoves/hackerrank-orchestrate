@@ -1,0 +1,231 @@
+{
+ "case_id": "case_70",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 13.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4868,
+     "cache_read": 29580,
+     "output": 1272,
+     "cost_usd": 0.035166
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01WzgGqb25rQAQqdHVp4rRk2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WzgGqb25rQAQqdHVp4rRk2",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_70\",\"campaign_id\":\"campaign_20\",\"question\":\"Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\",\"as_of\":\"2026-09-23\",\"decision_deadline\":\"2026-09-26\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_air_monarch_iv_order\",\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Nike · Sell the Air Monarch IV on and off the field\\n\\n- **Campaign ID** `campaign_20`\\n\\n## What the campaign is about\\n\\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Air Monarch IV order.\\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 540.\\n- **Testing allowance** Up to USD 270 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\\n\",\"scopes\":[{\"scope_id\":\"scope_351\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV visitors who opened the size guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_73\",\"scope_id\":\"scope_351\",\"ad_id\":\"ad_93\",\"max_spend_usd\":62.0,\"effective_on\":\"2026-09-22\",\"reported_on\":\"2026-09-22\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_92\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"cta\":\"Shop Now\",\"media\":[\"air-monarch-on-and-off-field-1362780035846833.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_93\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"Get the gear not afraid to put in the work. Nike Air Monarch IV\",\"cta\":\"See available sizes\",\"media\":[\"air-monarch-work-3422506447952881.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_95\",\"brand\":\"New Balance\",\"source\":\"peer\",\"copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media\":[\"holiday-footwear-in-store-29554070647538336.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01UHAR3FH7BteY3bYr2iysdM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UHAR3FH7BteY3bYr2iysdM",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_air_monarch_iv_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_846\",\"ad_id\":\"ad_92\",\"scope_id\":\"scope_351\",\"delivery_date\":\"2026-09-12\",\"impressions\":5725,\"clicks\":184,\"spend_usd\":79.45,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.21,\"reports\":[{\"report_id\":\"outcome-report_1699\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-09-14\"},{\"report_id\":\"outcome-report_1702\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-09-20\",\"settles_on\":\"2026-09-22\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_1703\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-09-23\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_915\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":3,\"denominator\":38,\"window_days\":7,\"reported_on\":\"2026-09-20\",\"rate_pct\":7.89}]},{\"delivery_id\":\"delivery_847\",\"ad_id\":\"ad_93\",\"scope_id\":\"scope_351\",\"delivery_date\":\"2026-09-12\",\"impressions\":7705,\"clicks\":216,\"spend_usd\":79.45,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.8,\"reports\":[{\"report_id\":\"outcome-report_1700\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-09-13\"},{\"report_id\":\"outcome-report_1701\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-09-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_916\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":3,\"denominator\":39,\"window_days\":7,\"reported_on\":\"2026-09-19\",\"rate_pct\":7.69}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_351\",\"delivery_ids\":[\"delivery_846\"],\"spend_usd\":79.45,\"qualifying_outcomes\":19,\"cost_per_outcome\":4.1816,\"primary_value\":4.1816,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":38,\"secondary_rate_pct\":7.8947,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_351\",\"delivery_ids\":[\"delivery_847\"],\"spend_usd\":79.45,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.945,\"primary_value\":7.945,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":39,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_011fv1F8mAPdFQ2WruKJ51rk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011fv1F8mAPdFQ2WruKJ51rk",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Rhm4Q1ShqxwF6JynuD1RTA",
+     "input": {
+      "governing_reports": {
+       "delivery_846": "outcome-report_1703"
+      },
+      "min_confirmed_outcomes": 8
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Rhm4Q1ShqxwF6JynuD1RTA",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_92 in scope_351 gets $125, bound by remaining budget\",\"ad_93 in scope_351 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_351\",\"spend_usd\":79.45,\"qualifying_outcomes\":19,\"cost_per_outcome\":4.1816,\"primary_value\":4.1816,\"secondary_rate_pct\":7.8947,\"meets_limit\":true},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_351\",\"spend_usd\":79.45,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.945,\"primary_value\":7.945,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"ad_cap_usd\":62.0}],\"rules\":{\"governing_reports\":{\"delivery_846\":\"outcome-report_1703\"},\"min_confirmed_outcomes\":8}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016vUCW5k3AKbTwf3nJHqFJW",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1703",
+        "detail": "Final reconciliation of 19 retained eligible orders for ad_92; it governs over the earlier snapshot taken while qualification review was open."
+       },
+       {
+        "source_id": "outcome-report_1701",
+        "detail": "ad_93 has 10 retained eligible orders at $7.95 each on $79.45 spend, so it qualifies but costs more than ad_92."
+       },
+       {
+        "source_id": "ad-limit_73",
+        "detail": "ad_93 is capped at $62. No cap applies to it in practice today, since it receives no money."
+       }
+      ],
+      "rationale": "Yes, commit all $125 to ad_92 in California. It delivered 19 retained eligible orders on $79.45, or $4.18 each, with a 7.89% return rate against the 10% limit. ad_93 also passes, with 10 orders, but costs $7.95 each. Both clear the 8-order minimum, and nothing is left over. This rests on one delivery per ad, not a controlled test. A change in ad_92's settled orders or returns, or a new spend limit, before booking would reopen the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016vUCW5k3AKbTwf3nJHqFJW",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_846": "outcome-report_1703"
+     },
+     "min_confirmed_outcomes": 8
+    },
+    "steps": [
+     "ad_92 in scope_351 gets $125, bound by remaining budget",
+     "ad_93 in scope_351 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_70",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_70",
+    "detail": "Lower cost per retained eligible air monarch iv order. The budget is $125, the eligible air monarch iv return rate must be <= 10% and the evidence cutoff is Sep 23."
+   },
+   {
+    "source_id": "scope_351",
+    "detail": "Eligible placement in California. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_1703",
+    "detail": "ad_92 in California: 19 qualifying outcomes. Final reconciliation of 19 retained eligible orders for ad_92; it governs over the earlier snapshot taken while qualification review was open."
+   },
+   {
+    "source_id": "secondary-report_915",
+    "detail": "ad_92 in California: eligible air monarch iv return rate was 3 of 38 over 7 days."
+   },
+   {
+    "source_id": "delivery_846",
+    "detail": "ad_92 ran in California on Sep 12 and spent $79.45."
+   },
+   {
+    "source_id": "outcome-report_1701",
+    "detail": "ad_93 in California: 10 qualifying outcomes. ad_93 has 10 retained eligible orders at $7.95 each on $79.45 spend, so it qualifies but costs more than ad_92."
+   },
+   {
+    "source_id": "secondary-report_916",
+    "detail": "ad_93 in California: eligible air monarch iv return rate was 3 of 39 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_73",
+    "detail": "ad_93 in California is capped at $62 at the cutoff. ad_93 is capped at $62. No cap applies to it in practice today, since it receives no money."
+   }
+  ],
+  "rationale": "Yes, commit all $125 to ad_92 in California. It delivered 19 retained eligible orders on $79.45, or $4.18 each, with a 7.89% return rate against the 10% limit. ad_93 also passes, with 10 orders, but costs $7.95 each. Both clear the 8-order minimum, and nothing is left over. This rests on one delivery per ad, not a controlled test. A change in ad_92's settled orders or returns, or a new spend limit, before booking would reopen the plan."
+ }
+}

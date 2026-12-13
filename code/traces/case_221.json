@@ -1,0 +1,371 @@
+{
+ "case_id": "case_221",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 9143,
+     "cache_read": 32929,
+     "output": 2448,
+     "cost_usd": 0.0643609
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01NUcP7pXgCeHKx2dxvothdv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NUcP7pXgCeHKx2dxvothdv",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_221\",\"campaign_id\":\"campaign_30\",\"question\":\"The client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $115. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.\",\"as_of\":\"2026-11-11\",\"decision_deadline\":\"2026-11-14\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_verified_assigned_workflow_after_install\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# GitHub · Get more teams to complete a first GitHub Copilot app workflow\\n\\n- **Campaign ID** `campaign_30`\\n\\n## What the campaign is about\\n\\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified completed workflow.\\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\\n\\n## Budget\\n\\n- **Total budget** USD 530.\\n- **Testing allowance** Up to USD 260 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1396\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":90.0},{\"scope_id\":\"scope_1397\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":75.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_517\",\"scope_id\":\"scope_1396\",\"ad_id\":\"ad_139\",\"max_spend_usd\":87.0,\"effective_on\":\"2026-11-04\",\"reported_on\":\"2026-11-04\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_518\",\"scope_id\":\"scope_1396\",\"ad_id\":\"ad_139\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-11-10\",\"reported_on\":\"2026-11-10\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_520\",\"scope_id\":\"scope_1396\",\"ad_id\":\"ad_139\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-11-15\",\"reported_on\":\"2026-11-11\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_519\",\"scope_id\":\"scope_1397\",\"ad_id\":\"ad_140\",\"max_spend_usd\":55.0,\"effective_on\":\"2026-11-10\",\"reported_on\":\"2026-11-10\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_139\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media\":[\"automate-release-notes-1123269653856922.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_140\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\",\"cta\":\"Download\",\"media\":[\"one-patch-every-repo-1029248403561261.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01ThTuytvGKKW6u8mWV21Us5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ThTuytvGKKW6u8mWV21Us5",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"workflow_verification_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_2395\",\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1396\",\"delivery_date\":\"2026-10-26\",\"impressions\":59339,\"clicks\":2177,\"spend_usd\":717.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.67,\"reports\":[{\"report_id\":\"outcome-report_5025\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":765,\"reported_on\":\"2026-10-27\"},{\"report_id\":\"outcome-report_5026\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-10-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2406\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":70,\"denominator\":765,\"window_days\":3,\"reported_on\":\"2026-10-30\",\"rate_pct\":9.15}]},{\"delivery_id\":\"delivery_2396\",\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1397\",\"delivery_date\":\"2026-10-26\",\"impressions\":55640,\"clicks\":1612,\"spend_usd\":717.0,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.9,\"reports\":[{\"report_id\":\"outcome-report_5027\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":280,\"reported_on\":\"2026-10-27\"},{\"report_id\":\"outcome-report_5028\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":90,\"reported_on\":\"2026-10-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2407\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":25,\"denominator\":280,\"window_days\":3,\"reported_on\":\"2026-10-30\",\"rate_pct\":8.93}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1396\",\"delivery_ids\":[\"delivery_2395\"],\"spend_usd\":717.0,\"qualifying_outcomes\":120,\"cost_per_outcome\":5.975,\"primary_value\":5.975,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":70,\"secondary_denominator\":765,\"secondary_rate_pct\":9.1503,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1397\",\"delivery_ids\":[\"delivery_2396\"],\"spend_usd\":717.0,\"qualifying_outcomes\":90,\"cost_per_outcome\":7.9667,\"primary_value\":7.9667,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":25,\"secondary_denominator\":280,\"secondary_rate_pct\":8.9286,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01ACuwWwztSkeMytaeGDzDTt",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ACuwWwztSkeMytaeGDzDTt",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01HGfoGrCKWSgRVVESKYL6Yj",
+     "input": {
+      "ad_id": "ad_139",
+      "delivery_id": "delivery_2395"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HGfoGrCKWSgRVVESKYL6Yj",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_139\", \"copy\": \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\", \"cta\": \"Download\", \"note\": null}",
+      "automate-release-notes-1123269653856922.mp4: 12.0s video, frames left to right then down at 00:00.7, 00:02.2, 00:03.7, 00:05.2, 00:06.7, 00:08.2, 00:09.7, 00:11.2",
+      "[image, 79058 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01SY9wsPNDQHitQ9NeJoSBga",
+     "input": {
+      "ad_id": "ad_140",
+      "delivery_id": "delivery_2396"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_0112hXwHZWptuH9on83w59KF",
+     "input": {
+      "shared_caps": [
+       {
+        "ad_ids": [
+         "ad_139",
+         "ad_140"
+        ],
+        "cap_usd": 115
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SY9wsPNDQHitQ9NeJoSBga",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_140\", \"copy\": \"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\", \"cta\": \"Download\", \"note\": null}",
+      "one-patch-every-repo-1029248403561261.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 143060 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0112hXwHZWptuH9on83w59KF",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1396\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1397\"},\"allocation_usd\":40}],\"unallocated_budget_usd\":15,\"steps\":[\"ad_139 in scope_1396 gets $75, bound by ad cap\",\"ad_140 in scope_1397 gets $40, bound by shared cap\"],\"candidates\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1396\",\"spend_usd\":717.0,\"qualifying_outcomes\":120,\"cost_per_outcome\":5.975,\"primary_value\":5.975,\"secondary_rate_pct\":9.1503,\"meets_limit\":true,\"scope_cap_usd\":90.0,\"ad_cap_usd\":75.0},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1397\",\"spend_usd\":717.0,\"qualifying_outcomes\":90,\"cost_per_outcome\":7.9667,\"primary_value\":7.9667,\"secondary_rate_pct\":8.9286,\"meets_limit\":true,\"scope_cap_usd\":75.0,\"ad_cap_usd\":55.0}],\"rules\":{\"shared_caps\":[{\"ad_ids\":[\"ad_139\",\"ad_140\"],\"cap_usd\":115}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01SE1ZvPknyLBWJPn491xGdo",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_140",
+        "element": "On-screen result verification cue in the closing seconds (test variant only; needs approval)",
+        "proposed_change": "Keep the video, headline \"A single change, scaled across the stack.\", post copy and Download button. Add one overlay over the final frames, about 00:12–00:15: \"Check your result against the expected output.\" Run it only as the test arm; the current ad_140 stays in next week's rollout.",
+        "reason": "The post copy asks viewers to verify the output, but the sampled video frames show repository selection, the prompt, sessions and code changes, with no expected-output check. Whether a cue helps is untested.",
+        "reference": "00:12.2 and 00:14.1 frames show the session list and code diff; copy says \"verify its output.\"",
+        "source_id": "ad_140"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_140 current",
+         "ad_140 with verification cue"
+        ],
+        "varied": [
+         "On-screen line \"Check your result against the expected output.\" at about 00:12–00:15"
+        ],
+        "held_fixed": [
+         "Video footage and length",
+         "Headline and post copy",
+         "Download button and destination",
+         "West Coast, scope_1397 audience (YouTube in-feed, Android, en-US, 18+)",
+         "Same run dates",
+         "Equal spend per arm",
+         "Outcome definition and measurement window"
+        ],
+        "timing": "Later, after the test is approved. Randomly assign non-overlapping viewers, run both arms at the same time, and read results after workflow verification closes.",
+        "decision_rule": "Set the sample size and the minimum worthwhile improvement before launch. Switch to the cue only if its cost per first verified assigned workflow after an attributed new install is lower by more than chance would explain, and its verification failure rate is 12% or less. If the result is unclear or the rate exceeds 12%, keep the current ad_140.",
+        "finding": "Not yet run. ad_139 versus ad_140 cannot answer the cue question because video, copy and region all differ."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_518",
+        "detail": "ad_139 is capped at $75 in force. The $130 cap (ad-limit_520) does not take effect until 2026-11-15."
+       },
+       {
+        "source_id": "ad-limit_519",
+        "detail": "ad_140 is capped at $55 in force; the $115 shared cap leaves it $40."
+       },
+       {
+        "source_id": "ad_139",
+        "detail": "The video shows an automation being created and run, ending on a release notes draft, with no expected-output check. It differs from ad_140 in footage, headline and copy."
+       }
+      ],
+      "rationale": "Put $115 into next week: $75 on ad_139 in the Northeast ($5.98 per verified workflow, 9.15% failure) and $40 on ad_140 in the West Coast ($7.97, 8.93%). The $115 shared cap leaves $15 unspent; the earlier $138 cap no longer applies. Later, once approved, test ad_140 with and without an on-screen verification cue, judging verified workflows rather than practice runs. A newly effective cap or new results could change the split."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SE1ZvPknyLBWJPn491xGdo",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "shared_caps": [
+      {
+       "ad_ids": [
+        "ad_139",
+        "ad_140"
+       ],
+       "cap_usd": 115
+      }
+     ]
+    },
+    "steps": [
+     "ad_139 in scope_1396 gets $75, bound by ad cap",
+     "ad_140 in scope_1397 gets $40, bound by shared cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_139",
+     "ad_140"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_221",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_1396"
+    },
+    "allocation_usd": 75
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_1397"
+    },
+    "allocation_usd": 40
+   }
+  ],
+  "unallocated_budget_usd": 15,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_1396"
+    },
+    "spend_usd": 717.0,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.97,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 9.15,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_1397"
+    },
+    "spend_usd": 717.0,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.97,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 8.93,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_140",
+    "element": "On-screen result verification cue in the closing seconds (test variant only; needs approval)",
+    "proposed_change": "Keep the video, headline \"A single change, scaled across the stack.\", post copy and Download button. Add one overlay over the final frames, about 00:12–00:15: \"Check your result against the expected output.\" Run it only as the test arm; the current ad_140 stays in next week's rollout.",
+    "reason": "The post copy asks viewers to verify the output, but the sampled video frames show repository selection, the prompt, sessions and code changes, with no expected-output check. Whether a cue helps is untested.",
+    "reference": "00:12.2 and 00:14.1 frames show the session list and code diff; copy says \"verify its output.\"",
+    "source_id": "ad_140"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_140 current",
+     "ad_140 with verification cue"
+    ],
+    "varied": [
+     "On-screen line \"Check your result against the expected output.\" at about 00:12–00:15"
+    ],
+    "held_fixed": [
+     "Video footage and length",
+     "Headline and post copy",
+     "Download button and destination",
+     "West Coast, scope_1397 audience (YouTube in-feed, Android, en-US, 18+)",
+     "Same run dates",
+     "Equal spend per arm",
+     "Outcome definition and measurement window"
+    ],
+    "timing": "Later, after the test is approved. Randomly assign non-overlapping viewers, run both arms at the same time, and read results after workflow verification closes.",
+    "decision_rule": "Set the sample size and the minimum worthwhile improvement before launch. Switch to the cue only if its cost per first verified assigned workflow after an attributed new install is lower by more than chance would explain, and its verification failure rate is 12% or less. If the result is unclear or the rate exceeds 12%, keep the current ad_140.",
+    "finding": "Not yet run. ad_139 versus ad_140 cannot answer the cue question because video, copy and region all differ."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_221",
+    "detail": "Lower cost per first verified assigned workflow after install. The budget is $130, the workflow verification failure rate must be <= 12% and the evidence cutoff is Nov 11."
+   },
+   {
+    "source_id": "scope_1396",
+    "detail": "Eligible placement in Northeast. Spend cap $90."
+   },
+   {
+    "source_id": "scope_1397",
+    "detail": "Eligible placement in West Coast. Spend cap $75."
+   },
+   {
+    "source_id": "outcome-report_5026",
+    "detail": "ad_139 in Northeast: 120 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2406",
+    "detail": "ad_139 in Northeast: workflow verification failure rate was 70 of 765 over 3 days."
+   },
+   {
+    "source_id": "delivery_2395",
+    "detail": "ad_139 ran in Northeast on Oct 26 and spent $717."
+   },
+   {
+    "source_id": "ad-limit_518",
+    "detail": "ad_139 in Northeast is capped at $75 at the cutoff. ad_139 is capped at $75 in force. The $130 cap (ad-limit_520) does not take effect until 2026-11-15."
+   },
+   {
+    "source_id": "outcome-report_5028",
+    "detail": "ad_140 in West Coast: 90 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2407",
+    "detail": "ad_140 in West Coast: workflow verification failure rate was 25 of 280 over 3 days."
+   },
+   {
+    "source_id": "delivery_2396",
+    "detail": "ad_140 ran in West Coast on Oct 26 and spent $717."
+   },
+   {
+    "source_id": "ad-limit_519",
+    "detail": "ad_140 in West Coast is capped at $55 at the cutoff. ad_140 is capped at $55 in force; the $115 shared cap leaves it $40."
+   },
+   {
+    "source_id": "ad_139",
+    "detail": "The video shows an automation being created and run, ending on a release notes draft, with no expected-output check. It differs from ad_140 in footage, headline and copy."
+   }
+  ],
+  "rationale": "Put $115 into next week: $75 on ad_139 in the Northeast ($5.98 per verified workflow, 9.15% failure) and $40 on ad_140 in the West Coast ($7.97, 8.93%). The $115 shared cap leaves $15 unspent; the earlier $138 cap no longer applies. Later, once approved, test ad_140 with and without an on-screen verification cue, judging verified workflows rather than practice runs. A newly effective cap or new results could change the split."
+ }
+}

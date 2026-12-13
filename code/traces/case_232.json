@@ -1,0 +1,224 @@
+{
+ "case_id": "case_232",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5080,
+     "cache_read": 30473,
+     "output": 979,
+     "cost_usd": 0.0331733
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01WXPa1rMF5kWY8As6wgLGC7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WXPa1rMF5kWY8As6wgLGC7",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_232\",\"campaign_id\":\"campaign_22\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-22\",\"decision_deadline\":\"2026-07-24\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_440\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_441\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_93\",\"scope_id\":\"scope_440\",\"ad_id\":\"ad_101\",\"max_spend_usd\":67.0,\"effective_on\":\"2026-07-21\",\"reported_on\":\"2026-07-21\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Hox3oEb7JAo7f9GcXjWExc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Hox3oEb7JAo7f9GcXjWExc",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_983\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_440\",\"delivery_date\":\"2026-07-11\",\"impressions\":33851,\"clicks\":585,\"spend_usd\":404.64,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":1.73,\"reports\":[{\"report_id\":\"outcome-report_2015\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":198,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_2018\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-07-19\",\"settles_on\":\"2026-07-25\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2022\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-07-22\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1052\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":11,\"denominator\":198,\"window_days\":3,\"reported_on\":\"2026-07-15\",\"rate_pct\":5.56}]},{\"delivery_id\":\"delivery_984\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_440\",\"delivery_date\":\"2026-07-11\",\"impressions\":46793,\"clicks\":636,\"spend_usd\":480.52,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":1.36,\"reports\":[{\"report_id\":\"outcome-report_2016\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":202,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_2017\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1053\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":12,\"denominator\":202,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"rate_pct\":5.94}]},{\"delivery_id\":\"delivery_985\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_441\",\"delivery_date\":\"2026-07-02\",\"impressions\":20891,\"clicks\":674,\"spend_usd\":202.32,\"region\":\"Orange County\",\"eligible_scope\":false,\"click_through_rate_pct\":3.23,\"reports\":[{\"report_id\":\"outcome-report_2020\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":230,\"reported_on\":\"2026-07-04\"},{\"report_id\":\"outcome-report_2021\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-07-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1054\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":10,\"denominator\":230,\"window_days\":3,\"reported_on\":\"2026-07-09\",\"rate_pct\":4.35}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_440\",\"delivery_ids\":[\"delivery_983\"],\"spend_usd\":404.64,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":11,\"secondary_denominator\":198,\"secondary_rate_pct\":5.5556,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-07-25\"},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_440\",\"delivery_ids\":[\"delivery_984\"],\"spend_usd\":480.52,\"qualifying_outcomes\":48,\"cost_per_outcome\":10.0108,\"primary_value\":10.0108,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":202,\"secondary_rate_pct\":5.9406,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01GkMgAgCChrG5zwXPBT2g6U",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GkMgAgCChrG5zwXPBT2g6U",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01CgJKsEFYabidt3N8PwXhFi",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CgJKsEFYabidt3N8PwXhFi",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_440\"},\"allocation_usd\":67}],\"unallocated_budget_usd\":68,\"steps\":[\"ad_101 in scope_440 gets $67, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_440\",\"spend_usd\":404.64,\"secondary_rate_pct\":5.5556,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-07-25\"]},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_440\",\"spend_usd\":480.52,\"qualifying_outcomes\":48,\"cost_per_outcome\":10.0108,\"primary_value\":10.0108,\"secondary_rate_pct\":5.9406,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":67.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016FGvE2fcaXk5uXuzvjxaKE",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2018",
+        "detail": "ad_102's fulfilled paid order count is still under qualification review and settles 2026-07-25, so it is pending, not zero."
+       },
+       {
+        "source_id": "outcome-report_2022",
+        "detail": "The dashboard zero is a placeholder, not a settled count, so it does not trigger the follow-up test."
+       },
+       {
+        "source_id": "ad-limit_93",
+        "detail": "The approved ceiling in force holds ad_101 to USD 67."
+       }
+      ],
+      "rationale": "Commit USD 67 to ad_101 in Los Angeles: 48 fulfilled orders at USD 10.01 each, with 5.94% cancellations against the 8% limit. Its approved cap leaves USD 68 unspent. Do not revise ad_102 or start its follow-up test yet. Its order count is pending until July 25, not zero; the dashboard zero is only a placeholder. That is after the July 24 decision deadline. A settled zero would support the test; a positive count would not."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016FGvE2fcaXk5uXuzvjxaKE",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_101 in scope_440 gets $67, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_232",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "spend_usd": 404.64,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "spend_usd": 480.52,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_232",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 22."
+   },
+   {
+    "source_id": "scope_440",
+    "detail": "Eligible placement in Los Angeles. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_2018",
+    "detail": "ad_102 in Los Angeles: qualifying outcomes pending, expected Jul 25. ad_102's fulfilled paid order count is still under qualification review and settles 2026-07-25, so it is pending, not zero."
+   },
+   {
+    "source_id": "secondary-report_1052",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 11 of 198 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2017",
+    "detail": "ad_101 in Los Angeles: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1053",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 12 of 202 over 3 days."
+   },
+   {
+    "source_id": "delivery_984",
+    "detail": "ad_101 ran in Los Angeles on Jul 11 and spent $480.52."
+   },
+   {
+    "source_id": "ad-limit_93",
+    "detail": "ad_101 in Los Angeles is capped at $67 at the cutoff. The approved ceiling in force holds ad_101 to USD 67."
+   },
+   {
+    "source_id": "outcome-report_2022",
+    "detail": "The dashboard zero is a placeholder, not a settled count, so it does not trigger the follow-up test."
+   }
+  ],
+  "rationale": "Commit USD 67 to ad_101 in Los Angeles: 48 fulfilled orders at USD 10.01 each, with 5.94% cancellations against the 8% limit. Its approved cap leaves USD 68 unspent. Do not revise ad_102 or start its follow-up test yet. Its order count is pending until July 25, not zero; the dashboard zero is only a placeholder. That is after the July 24 decision deadline. A settled zero would support the test; a positive count would not."
+ }
+}

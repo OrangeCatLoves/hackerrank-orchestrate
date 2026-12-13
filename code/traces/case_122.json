@@ -1,0 +1,396 @@
+{
+ "case_id": "case_122",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.8,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 8269,
+     "cache_read": 55338,
+     "output": 2493,
+     "cost_usd": 0.0635638
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_015dhdZa7WqXhJzzattaxnq9",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015dhdZa7WqXhJzzattaxnq9",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_122\",\"campaign_id\":\"campaign_22\",\"question\":\"CHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-22\",\"decision_deadline\":\"2026-07-24\",\"budget_usd\":176.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_325\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":86.0},{\"scope_id\":\"scope_326\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":71.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_66\",\"scope_id\":\"scope_325\",\"ad_id\":\"ad_102\",\"max_spend_usd\":78.0,\"effective_on\":\"2026-07-17\",\"reported_on\":\"2026-07-17\",\"reason\":\"Provisional clearance before the placement review.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_67\",\"scope_id\":\"scope_325\",\"ad_id\":\"ad_102\",\"max_spend_usd\":68.0,\"effective_on\":\"2026-07-21\",\"reported_on\":\"2026-07-21\",\"reason\":\"Signed placement clearance for the current rollout.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01M377hPrWmMj4LGhVKdB2sE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01M377hPrWmMj4LGhVKdB2sE",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_807\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_325\",\"delivery_date\":\"2026-07-11\",\"impressions\":9880,\"clicks\":258,\"spend_usd\":106.0,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":2.61,\"reports\":[{\"report_id\":\"outcome-report_1614\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-07-12\"},{\"report_id\":\"outcome-report_1613\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_876\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":2,\"denominator\":48,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_809\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_325\",\"delivery_date\":\"2026-07-11\",\"impressions\":10700,\"clicks\":336,\"spend_usd\":106.0,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":3.14,\"reports\":[{\"report_id\":\"outcome-report_1618\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":56,\"reported_on\":\"2026-07-12\"},{\"report_id\":\"outcome-report_1617\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_878\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":6,\"denominator\":56,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"rate_pct\":10.71}]},{\"delivery_id\":\"delivery_808\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_326\",\"delivery_date\":\"2026-07-11\",\"impressions\":10290,\"clicks\":297,\"spend_usd\":106.0,\"region\":\"Orange County\",\"eligible_scope\":true,\"click_through_rate_pct\":2.89,\"reports\":[{\"report_id\":\"outcome-report_1616\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-07-12\"},{\"report_id\":\"outcome-report_1615\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_877\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":3,\"denominator\":45,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"rate_pct\":6.67}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_325\",\"delivery_ids\":[\"delivery_807\"],\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"cost_per_outcome\":5.0476,\"primary_value\":5.0476,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":48,\"secondary_rate_pct\":4.1667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_325\",\"delivery_ids\":[\"delivery_809\"],\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"cost_per_outcome\":3.7857,\"primary_value\":3.7857,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":56,\"secondary_rate_pct\":10.7143,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_326\",\"delivery_ids\":[\"delivery_808\"],\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":7.0667,\"primary_value\":7.0667,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":45,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01FzQBsQ3xA93LGDRf5DJ7YF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FzQBsQ3xA93LGDRf5DJ7YF",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_011VHA6oSwpQU1xjojkNiu45",
+     "input": {
+      "ad_id": "ad_101"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011VHA6oSwpQU1xjojkNiu45",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_101\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-02.jpg: still image",
+      "[image, 34673 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01NFWAgZvAgbTHwiAAZqXsd4",
+     "input": {
+      "ad_id": "ad_102"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NFWAgZvAgbTHwiAAZqXsd4",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_102\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-01.jpg: still image",
+      "[image, 33947 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_019mVgqPspwcaRxuKEEx7aGo",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019mVgqPspwcaRxuKEEx7aGo",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_325\"},\"allocation_usd\":68},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_326\"},\"allocation_usd\":71}],\"unallocated_budget_usd\":37,\"steps\":[\"ad_102 in scope_325 gets $68, bound by ad cap\",\"ad_101 in scope_326 gets $71, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_325\",\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"cost_per_outcome\":5.0476,\"primary_value\":5.0476,\"secondary_rate_pct\":4.1667,\"meets_limit\":true,\"scope_cap_usd\":86.0,\"ad_cap_usd\":68.0},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_325\",\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"cost_per_outcome\":3.7857,\"primary_value\":3.7857,\"secondary_rate_pct\":10.7143,\"meets_limit\":false,\"scope_cap_usd\":86.0,\"blocked_because\":[\"paid_pickup_cancellation_rate 10.71% breaks <=8%\"]},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_326\",\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":7.0667,\"primary_value\":7.0667,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":71.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "check_test_feasibility",
+     "call_id": "toolu_01F9Wg5FQzNSss45DwzLDfeY",
+     "input": {
+      "media_per_arm_usd": 27
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01F9Wg5FQzNSss45DwzLDfeY",
+     "is_error": false,
+     "output": [
+      "{\"estimated_cost_usd\":54,\"available_for_test_usd\":37,\"fits_budget\":false,\"surplus_or_shortfall_usd\":-17,\"feasible\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JBxqzVD9csFNuudb5vbx5p",
+     "input": {
+      "rationale": "Fund ad_102 in Los Angeles with $68 ($5.05 per fulfilled order, 4.17% cancellation) and ad_101 in Orange County with $71 ($7.07, 6.67%). ad_101 was cheaper in Los Angeles at $3.79 but its 10.71% cancellation breaks the 8% limit. The $37 left cannot run the crop test, which needs $54 ($27 per arm), so it is $17 short. Keep the current crop until a funded test shows otherwise. No separate test review date is stated.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_102",
+        "element": "Product crop (test variant only)",
+        "proposed_change": "Make a variant that enlarges the Da Hong Pao tiramisu cup with cocoa-dusted cap so it fills more of the frame. Keep the logo, handwritten labels, drink name, swirl inset and caption as they are, repositioning only as needed to fit. Run it only in the test, not in today's rollout.",
+        "reason": "This isolates the client's question about a larger product crop. No completed comparison shows that it raises orders.",
+        "reference": "Still image: a single cup labelled \"tiramisu Base\" and \"Silky cap & cocoa dusting\" sits inside a tilted photo frame, with the \"Da Hong Pao tea\" swirl inset to its right.",
+        "source_id": "ad_102"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current crop",
+         "larger crop"
+        ],
+        "varied": [
+         "size of the oolong tiramisu cup in the ad_102 image"
+        ],
+        "held_fixed": [
+         "Los Angeles mobile iOS Facebook feed, adults in pickup areas, en-US",
+         "caption copy and no CTA button",
+         "offer, logo, labels and drink name",
+         "same flight dates",
+         "equal media of at least $27 per arm",
+         "randomly assigned, non-overlapping people"
+        ],
+        "decision_rule": "Switch only if the larger crop has a lower cost per fulfilled paid featured-drink order (each order ID counted once), its paid pickup cancellation rate is confirmed at 8% or lower, and the uncertainty interval on the difference excludes no effect. If the result is unclear or cancellation is pending, keep the current crop. Report oolong orders separately as a diagnostic.",
+        "estimated_cost_usd": 54,
+        "available_for_test_usd": 37,
+        "fits_budget": false,
+        "finding": "Not runnable now: $54 is needed and $37 is left after rollout, a $17 shortfall. At least $17 more would be needed. $27 per arm is a media floor and does not guarantee a conclusive result.",
+        "timing": "Plan for the next pickup flight once funded. No separate test review date is stated; the planning decision is due 2026-07-24."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_67",
+        "detail": "The signed $68 cap for ad_102 in Los Angeles is in force and replaces the superseded $78 provisional cap."
+       },
+       {
+        "source_id": "secondary-report_878",
+        "detail": "ad_101 in Los Angeles had 6 cancellations in 56 orders (10.71%), above the 8% limit."
+       },
+       {
+        "source_id": "ad_101",
+        "detail": "The image shows the two matcha tiramisu drinks and no oolong cup, so the oolong crop test is built on ad_102."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JBxqzVD9csFNuudb5vbx5p",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "The plan for case_122 has been submitted and accepted, so I'm wrapping up now.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_102 in scope_325 gets $68, bound by ad cap",
+     "ad_101 in scope_326 gets $71, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_101",
+     "ad_102"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_122",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_325"
+    },
+    "allocation_usd": 68
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_326"
+    },
+    "allocation_usd": 71
+   }
+  ],
+  "unallocated_budget_usd": 37,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_325"
+    },
+    "spend_usd": 106.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.05,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_325"
+    },
+    "spend_usd": 106.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 10.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_326"
+    },
+    "spend_usd": 106.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.07,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "element": "Product crop (test variant only)",
+    "proposed_change": "Make a variant that enlarges the Da Hong Pao tiramisu cup with cocoa-dusted cap so it fills more of the frame. Keep the logo, handwritten labels, drink name, swirl inset and caption as they are, repositioning only as needed to fit. Run it only in the test, not in today's rollout.",
+    "reason": "This isolates the client's question about a larger product crop. No completed comparison shows that it raises orders.",
+    "reference": "Still image: a single cup labelled \"tiramisu Base\" and \"Silky cap & cocoa dusting\" sits inside a tilted photo frame, with the \"Da Hong Pao tea\" swirl inset to its right.",
+    "source_id": "ad_102"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current crop",
+     "larger crop"
+    ],
+    "varied": [
+     "size of the oolong tiramisu cup in the ad_102 image"
+    ],
+    "held_fixed": [
+     "Los Angeles mobile iOS Facebook feed, adults in pickup areas, en-US",
+     "caption copy and no CTA button",
+     "offer, logo, labels and drink name",
+     "same flight dates",
+     "equal media of at least $27 per arm",
+     "randomly assigned, non-overlapping people"
+    ],
+    "decision_rule": "Switch only if the larger crop has a lower cost per fulfilled paid featured-drink order (each order ID counted once), its paid pickup cancellation rate is confirmed at 8% or lower, and the uncertainty interval on the difference excludes no effect. If the result is unclear or cancellation is pending, keep the current crop. Report oolong orders separately as a diagnostic.",
+    "estimated_cost_usd": 54,
+    "available_for_test_usd": 37,
+    "fits_budget": false,
+    "finding": "Not runnable now: $54 is needed and $37 is left after rollout, a $17 shortfall. At least $17 more would be needed. $27 per arm is a media floor and does not guarantee a conclusive result.",
+    "timing": "Plan for the next pickup flight once funded. No separate test review date is stated; the planning decision is due 2026-07-24."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_122",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $176, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 22."
+   },
+   {
+    "source_id": "scope_325",
+    "detail": "Eligible placement in Los Angeles. Spend cap $86."
+   },
+   {
+    "source_id": "scope_326",
+    "detail": "Eligible placement in Orange County. Spend cap $71."
+   },
+   {
+    "source_id": "outcome-report_1613",
+    "detail": "ad_102 in Los Angeles: 21 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_876",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 2 of 48 over 3 days."
+   },
+   {
+    "source_id": "delivery_807",
+    "detail": "ad_102 ran in Los Angeles on Jul 11 and spent $106."
+   },
+   {
+    "source_id": "ad-limit_67",
+    "detail": "ad_102 in Los Angeles is capped at $68 at the cutoff. The signed $68 cap for ad_102 in Los Angeles is in force and replaces the superseded $78 provisional cap."
+   },
+   {
+    "source_id": "outcome-report_1617",
+    "detail": "ad_101 in Los Angeles: 28 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_878",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 6 of 56 over 3 days. ad_101 in Los Angeles had 6 cancellations in 56 orders (10.71%), above the 8% limit."
+   },
+   {
+    "source_id": "outcome-report_1615",
+    "detail": "ad_101 in Orange County: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_877",
+    "detail": "ad_101 in Orange County: paid pickup cancellation rate was 3 of 45 over 3 days."
+   },
+   {
+    "source_id": "delivery_808",
+    "detail": "ad_101 ran in Orange County on Jul 11 and spent $106."
+   },
+   {
+    "source_id": "ad_101",
+    "detail": "The image shows the two matcha tiramisu drinks and no oolong cup, so the oolong crop test is built on ad_102."
+   }
+  ],
+  "rationale": "Fund ad_102 in Los Angeles with $68 ($5.05 per fulfilled order, 4.17% cancellation) and ad_101 in Orange County with $71 ($7.07, 6.67%). ad_101 was cheaper in Los Angeles at $3.79 but its 10.71% cancellation breaks the 8% limit. The $37 left cannot run the crop test, which needs $54 ($27 per arm), so it is $17 short. Keep the current crop until a funded test shows otherwise. No separate test review date is stated."
+ }
+}

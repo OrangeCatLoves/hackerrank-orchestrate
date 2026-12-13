@@ -1,0 +1,251 @@
+{
+ "case_id": "case_199",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5281,
+     "cache_read": 29934,
+     "output": 1440,
+     "cost_usd": 0.0385334
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01AguEgbTQAwyv5LPo6KqTFM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AguEgbTQAwyv5LPo6KqTFM",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_199\",\"campaign_id\":\"campaign_11\",\"question\":\"The client asks why playset carts and orders placed and the final result disagree. Where should the next $125 go? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\",\"as_of\":\"2026-12-18\",\"decision_deadline\":\"2026-12-21\",\"budget_usd\":125.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_playset_order\",\"outcome_value_usd\":26.0,\"secondary_metric\":\"late_gift_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\\n\\n- **Campaign ID** `campaign_11`\\n\\n## What the campaign is about\\n\\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 440.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\\n\",\"scopes\":[{\"scope_id\":\"scope_419\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Parents and relatives checking store stock for the holiday\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_420\",\"country\":\"CA\",\"region\":\"Toronto\",\"audience\":\"Parents and relatives checking store stock for the holiday\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_50\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media\":[\"calico-critters-cozy-cottage-1540755104503237.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_51\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01KokP1iKLAYkpVnUsBN2z6K",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KokP1iKLAYkpVnUsBN2z6K",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_952\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_419\",\"delivery_date\":\"2026-12-05\",\"impressions\":76888,\"clicks\":2322,\"spend_usd\":909.5,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.02,\"reports\":[{\"report_id\":\"outcome-report_1944\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":786,\"reported_on\":\"2026-12-07\"},{\"report_id\":\"outcome-report_1945\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":260,\"reported_on\":\"2026-12-12\"},{\"report_id\":\"outcome-report_1948\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":160,\"reported_on\":\"2026-12-15\",\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include playset returned or wrong SKU fulfilled.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1021\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":42,\"denominator\":786,\"window_days\":3,\"reported_on\":\"2026-12-09\",\"rate_pct\":5.34}]},{\"delivery_id\":\"delivery_953\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_419\",\"delivery_date\":\"2026-12-05\",\"impressions\":75221,\"clicks\":2032,\"spend_usd\":909.5,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.7,\"reports\":[{\"report_id\":\"outcome-report_1946\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":675,\"reported_on\":\"2026-12-07\"},{\"report_id\":\"outcome-report_1947\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":200,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1022\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":36,\"denominator\":675,\"window_days\":3,\"reported_on\":\"2026-12-09\",\"rate_pct\":5.33}]},{\"delivery_id\":\"delivery_954\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_420\",\"delivery_date\":\"2026-12-05\",\"impressions\":65239,\"clicks\":1765,\"spend_usd\":909.5,\"region\":\"Toronto\",\"eligible_scope\":false,\"click_through_rate_pct\":2.71,\"reports\":[{\"report_id\":\"outcome-report_1949\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":546,\"reported_on\":\"2026-12-07\"},{\"report_id\":\"outcome-report_1950\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":310,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1023\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":30,\"denominator\":546,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":5.49}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_419\",\"delivery_ids\":[\"delivery_952\"],\"spend_usd\":909.5,\"qualifying_outcomes\":160,\"cost_per_outcome\":5.6844,\"primary_value\":3250.5,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":42,\"secondary_denominator\":786,\"secondary_rate_pct\":5.3435,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_419\",\"delivery_ids\":[\"delivery_953\"],\"spend_usd\":909.5,\"qualifying_outcomes\":200,\"cost_per_outcome\":4.5475,\"primary_value\":4290.5,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":675,\"secondary_rate_pct\":5.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01VozsdFHjAiAmGEYtjaynn8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VozsdFHjAiAmGEYtjaynn8",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01WvrpoiaKp9Hf2oK248Yk9n",
+     "input": {
+      "governing_reports": {
+       "delivery_952": "outcome-report_1948",
+       "delivery_953": "outcome-report_1947"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WvrpoiaKp9Hf2oK248Yk9n",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_419\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_51 in scope_419 gets $125, bound by remaining budget\",\"ad_50 in scope_419 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_419\",\"spend_usd\":909.5,\"qualifying_outcomes\":160,\"cost_per_outcome\":5.6844,\"primary_value\":3250.5,\"secondary_rate_pct\":5.3435,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_419\",\"spend_usd\":909.5,\"qualifying_outcomes\":200,\"cost_per_outcome\":4.5475,\"primary_value\":4290.5,\"secondary_rate_pct\":5.3333,\"meets_limit\":true,\"scope_cap_usd\":125.0}],\"rules\":{\"governing_reports\":{\"delivery_952\":\"outcome-report_1948\",\"delivery_953\":\"outcome-report_1947\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01GrTbamtonkiNGUsmven6jJ",
+     "input": {
+      "rationale": "Put all $125 into ad_51 in Northeast: 200 retained orders, $4.55 each, $4,290.50 net, 5.33% late. ad_50 had more placed orders (786 against 675) but kept only 160 after signed review, not the earlier 260. Placed orders overstate results: 475 and 626 respectively did not count. ad_50's review excluded returns and wrong SKUs, without a split; no cart counts exist. Toronto's lower cost is ineligible. A signed revision putting ad_50 ahead would change this.",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1948",
+        "detail": "Signed review replaces ad_50's cumulative snapshot with 160 retained orders; exclusions include returned playsets and wrong SKU fulfilled."
+       },
+       {
+        "source_id": "outcome-report_1945",
+        "detail": "Superseded count of 260 retained orders for ad_50; not used."
+       },
+       {
+        "source_id": "outcome-report_1944",
+        "detail": "786 playset orders placed for ad_50, a funnel count rather than the qualifying outcome."
+       },
+       {
+        "source_id": "outcome-report_1946",
+        "detail": "675 playset orders placed for ad_51, a funnel count rather than the qualifying outcome."
+       },
+       {
+        "source_id": "outcome-report_1950",
+        "detail": "Toronto ad_50 shows 310 retained orders, but that scope is ineligible and cannot justify spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GrTbamtonkiNGUsmven6jJ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_952": "outcome-report_1948",
+      "delivery_953": "outcome-report_1947"
+     }
+    },
+    "steps": [
+     "ad_51 in scope_419 gets $125, bound by remaining budget",
+     "ad_50 in scope_419 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_199",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_419"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_419"
+    },
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "net_value",
+     "value": 3250.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.34,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_419"
+    },
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "name": "net_value",
+     "value": 4290.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_199",
+    "detail": "Maximize net value from retained eligible playset order. The budget is $125, the late gift delivery rate must be <= 8% and the evidence cutoff is Dec 18."
+   },
+   {
+    "source_id": "scope_419",
+    "detail": "Eligible placement in Northeast. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_1948",
+    "detail": "ad_50 in Northeast: 160 qualifying outcomes. Signed review replaces ad_50's cumulative snapshot with 160 retained orders; exclusions include returned playsets and wrong SKU fulfilled."
+   },
+   {
+    "source_id": "secondary-report_1021",
+    "detail": "ad_50 in Northeast: late gift delivery rate was 42 of 786 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1947",
+    "detail": "ad_51 in Northeast: 200 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1022",
+    "detail": "ad_51 in Northeast: late gift delivery rate was 36 of 675 over 3 days."
+   },
+   {
+    "source_id": "delivery_953",
+    "detail": "ad_51 ran in Northeast on Dec 5 and spent $909.50."
+   },
+   {
+    "source_id": "outcome-report_1945",
+    "detail": "Superseded count of 260 retained orders for ad_50; not used."
+   },
+   {
+    "source_id": "outcome-report_1944",
+    "detail": "786 playset orders placed for ad_50, a funnel count rather than the qualifying outcome."
+   },
+   {
+    "source_id": "outcome-report_1946",
+    "detail": "675 playset orders placed for ad_51, a funnel count rather than the qualifying outcome."
+   },
+   {
+    "source_id": "outcome-report_1950",
+    "detail": "Toronto ad_50 shows 310 retained orders, but that scope is ineligible and cannot justify spend."
+   }
+  ],
+  "rationale": "Put all $125 into ad_51 in Northeast: 200 retained orders, $4.55 each, $4,290.50 net, 5.33% late. ad_50 had more placed orders (786 against 675) but kept only 160 after signed review, not the earlier 260. Placed orders overstate results: 475 and 626 respectively did not count. ad_50's review excluded returns and wrong SKUs, without a split; no cart counts exist. Toronto's lower cost is ineligible. A signed revision putting ad_50 ahead would change this."
+ }
+}

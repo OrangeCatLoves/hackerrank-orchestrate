@@ -1,0 +1,369 @@
+{
+ "case_id": "case_392",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 20.0,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7722,
+     "cache_read": 31742,
+     "output": 2309,
+     "cost_usd": 0.0571682
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01M5bstBfW2hd67Zt1ytFsMy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01M5bstBfW2hd67Zt1ytFsMy",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_392\",\"campaign_id\":\"campaign_05\",\"question\":\"The client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $125. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\",\"as_of\":\"2026-02-18\",\"decision_deadline\":\"2026-02-21\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_intended_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Postman · Get more platform engineering guide downloads\\n\\n- **Campaign ID** `campaign_05`\\n\\n## What the campaign is about\\n\\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1421\",\"country\":\"US\",\"region\":\"United States\",\"audience\":\"API owners who visited the governance guide page\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":115.0},{\"scope_id\":\"scope_1422\",\"country\":\"CA\",\"region\":\"Canada\",\"audience\":\"API owners who visited the governance guide page\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-CA\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_565\",\"scope_id\":\"scope_1421\",\"ad_id\":\"ad_24\",\"max_spend_usd\":92.0,\"effective_on\":\"2026-02-11\",\"reported_on\":\"2026-02-11\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_566\",\"scope_id\":\"scope_1421\",\"ad_id\":\"ad_24\",\"max_spend_usd\":80.0,\"effective_on\":\"2026-02-17\",\"reported_on\":\"2026-02-17\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_568\",\"scope_id\":\"scope_1421\",\"ad_id\":\"ad_24\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-02-22\",\"reported_on\":\"2026-02-18\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_567\",\"scope_id\":\"scope_1422\",\"ad_id\":\"ad_25\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-02-17\",\"reported_on\":\"2026-02-17\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_24\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"cta\":\"Download\",\"media\":[\"api-platform-guide-908447204974668.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_25\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\",\"cta\":\"Download\",\"media\":[\"api-platform-finserv-guide-4126846444292440.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Jk7hVfQ11JD581mZBuhaQ1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Jk7hVfQ11JD581mZBuhaQ1",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2426\",\"ad_id\":\"ad_24\",\"scope_id\":\"scope_1421\",\"delivery_date\":\"2025-09-27\",\"impressions\":44559,\"clicks\":1045,\"spend_usd\":797.3,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":2.35,\"reports\":[{\"report_id\":\"outcome-report_5087\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":348,\"reported_on\":\"2025-09-28\"},{\"report_id\":\"outcome-report_5088\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2025-09-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2437\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":16,\"denominator\":348,\"window_days\":3,\"reported_on\":\"2025-10-02\",\"rate_pct\":4.6}]},{\"delivery_id\":\"delivery_2427\",\"ad_id\":\"ad_25\",\"scope_id\":\"scope_1422\",\"delivery_date\":\"2025-09-27\",\"impressions\":55435,\"clicks\":1627,\"spend_usd\":797.3,\"region\":\"Canada\",\"eligible_scope\":true,\"click_through_rate_pct\":2.93,\"reports\":[{\"report_id\":\"outcome-report_5089\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":528,\"reported_on\":\"2025-09-28\"},{\"report_id\":\"outcome-report_5090\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":98,\"reported_on\":\"2025-09-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2438\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":30,\"denominator\":528,\"window_days\":3,\"reported_on\":\"2025-10-01\",\"rate_pct\":5.68}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_1421\",\"delivery_ids\":[\"delivery_2426\"],\"spend_usd\":797.3,\"qualifying_outcomes\":140,\"cost_per_outcome\":5.695,\"primary_value\":5.695,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":348,\"secondary_rate_pct\":4.5977,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_25\",\"scope_id\":\"scope_1422\",\"delivery_ids\":[\"delivery_2427\"],\"spend_usd\":797.3,\"qualifying_outcomes\":98,\"cost_per_outcome\":8.1357,\"primary_value\":8.1357,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":528,\"secondary_rate_pct\":5.6818,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01RLTad4hjhmokPW2YzPWoKP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RLTad4hjhmokPW2YzPWoKP",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01A2v3VxtosmZSJ3RBLntxVi",
+     "input": {
+      "shared_caps": [
+       {
+        "ad_ids": [
+         "ad_24",
+         "ad_25"
+        ],
+        "cap_usd": 125
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01A2v3VxtosmZSJ3RBLntxVi",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1421\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1422\"},\"allocation_usd\":45}],\"unallocated_budget_usd\":15,\"steps\":[\"ad_24 in scope_1421 gets $80, bound by ad cap\",\"ad_25 in scope_1422 gets $45, bound by shared cap\"],\"candidates\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_1421\",\"spend_usd\":797.3,\"qualifying_outcomes\":140,\"cost_per_outcome\":5.695,\"primary_value\":5.695,\"secondary_rate_pct\":4.5977,\"meets_limit\":true,\"scope_cap_usd\":115.0,\"ad_cap_usd\":80.0},{\"ad_id\":\"ad_25\",\"scope_id\":\"scope_1422\",\"spend_usd\":797.3,\"qualifying_outcomes\":98,\"cost_per_outcome\":8.1357,\"primary_value\":8.1357,\"secondary_rate_pct\":5.6818,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"ad_cap_usd\":60.0}],\"rules\":{\"shared_caps\":[{\"ad_ids\":[\"ad_24\",\"ad_25\"],\"cap_usd\":125}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01CJEUiLWVUqmanFMaG1qTk9",
+     "input": {
+      "ad_id": "ad_24"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CJEUiLWVUqmanFMaG1qTk9",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_24\", \"copy\": \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\", \"cta\": \"Download\", \"note\": null}",
+      "api-platform-guide-908447204974668.jpg: still image",
+      "[image, 42026 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01NuB3ob8E7UrgNoaK1u7zzM",
+     "input": {
+      "ad_id": "ad_25"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NuB3ob8E7UrgNoaK1u7zzM",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_25\", \"copy\": \"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\", \"cta\": \"Download\", \"note\": null}",
+      "api-platform-finserv-guide-4126846444292440.jpg: still image",
+      "[image, 42803 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011md5eXuAXTXYESojURpDvx",
+     "input": {
+      "rationale": "Put $125 into next week: $80 on ad_24 (United States) and $45 on ad_25 (Canada). Past cost per confirmed download was $5.70 for ad_24 and $8.14 for ad_25; both passed the 8% failure limit. ad_24 is held at $80 by its cap, and the $125 shared cap leaves $15 unspent. Later, after approval, test ad_25 against a finance-specific wording change within one Canadian audience. A higher signed cap could change the split.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_25",
+        "element": "Image subheadline (test version only)",
+        "proposed_change": "In a second version, replace the subheadline with \"Platform engineering tips for financial-services APIs.\" Keep the headline, guide cover, button, caption and Download CTA unchanged. Use a named finance example only if the client confirms it appears in the FinServ guide.",
+        "reason": "The current image headline and subheadline are generic and match ad_24; the finance cue in the image sits mainly in the cover title. This is a hypothesis to test, not a proven gain.",
+        "reference": "Image subheadline \"Platform engineering tips for a growing API footprint.\"; cover title \"Platform Engineering for Financial Services\"",
+        "source_id": "ad_25"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_25",
+         "finance subheadline"
+        ],
+        "varied": [
+         "image subheadline wording"
+        ],
+        "held_fixed": [
+         "Canada LinkedIn feed audience (scope_1422)",
+         "FinServ guide offered and delivered",
+         "caption",
+         "headline and guide cover",
+         "Download CTA",
+         "dates",
+         "spend per arm",
+         "48-hour download window"
+        ],
+        "decision_rule": "Randomly assign eligible people to one arm with no overlap. Switch only if the new version has a lower cost per unique confirmed FinServ guide download, the difference is unlikely to be chance, and its failed delivery rate is 8% or less. Otherwise keep current ad_25.",
+        "timing": "Later, only after the test is approved; it does not change this allocation. Price, sample size and dates still need to be set."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_566",
+        "detail": "The in-force $80 cap on ad_24 applies; the $140 cap dated 2026-02-22 is not yet effective."
+       },
+       {
+        "source_id": "ad-limit_567",
+        "detail": "ad_25 has an in-force $60 cap; the $125 shared cap limits it to $45."
+       },
+       {
+        "source_id": "ad_24",
+        "detail": "ad_24 and ad_25 differ in caption, guide cover and market, so their past cost gap does not show the effect of finance wording."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011md5eXuAXTXYESojURpDvx",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "shared_caps": [
+      {
+       "ad_ids": [
+        "ad_24",
+        "ad_25"
+       ],
+       "cap_usd": 125
+      }
+     ]
+    },
+    "steps": [
+     "ad_24 in scope_1421 gets $80, bound by ad cap",
+     "ad_25 in scope_1422 gets $45, bound by shared cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_24",
+     "ad_25"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_392",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_1421"
+    },
+    "allocation_usd": 80
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_1422"
+    },
+    "allocation_usd": 45
+   }
+  ],
+  "unallocated_budget_usd": 15,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_1421"
+    },
+    "spend_usd": 797.3,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 4.6,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_1422"
+    },
+    "spend_usd": 797.3,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.68,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_25",
+    "element": "Image subheadline (test version only)",
+    "proposed_change": "In a second version, replace the subheadline with \"Platform engineering tips for financial-services APIs.\" Keep the headline, guide cover, button, caption and Download CTA unchanged. Use a named finance example only if the client confirms it appears in the FinServ guide.",
+    "reason": "The current image headline and subheadline are generic and match ad_24; the finance cue in the image sits mainly in the cover title. This is a hypothesis to test, not a proven gain.",
+    "reference": "Image subheadline \"Platform engineering tips for a growing API footprint.\"; cover title \"Platform Engineering for Financial Services\"",
+    "source_id": "ad_25"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_25",
+     "finance subheadline"
+    ],
+    "varied": [
+     "image subheadline wording"
+    ],
+    "held_fixed": [
+     "Canada LinkedIn feed audience (scope_1422)",
+     "FinServ guide offered and delivered",
+     "caption",
+     "headline and guide cover",
+     "Download CTA",
+     "dates",
+     "spend per arm",
+     "48-hour download window"
+    ],
+    "decision_rule": "Randomly assign eligible people to one arm with no overlap. Switch only if the new version has a lower cost per unique confirmed FinServ guide download, the difference is unlikely to be chance, and its failed delivery rate is 8% or less. Otherwise keep current ad_25.",
+    "timing": "Later, only after the test is approved; it does not change this allocation. Price, sample size and dates still need to be set."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_392",
+    "detail": "Lower cost per unique confirmed intended guide download. The budget is $140, the failed guide delivery rate must be <= 8% and the evidence cutoff is Feb 18."
+   },
+   {
+    "source_id": "scope_1421",
+    "detail": "Eligible placement in United States. Spend cap $115."
+   },
+   {
+    "source_id": "scope_1422",
+    "detail": "Eligible placement in Canada. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_5088",
+    "detail": "ad_24 in United States: 140 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2437",
+    "detail": "ad_24 in United States: failed guide delivery rate was 16 of 348 over 3 days."
+   },
+   {
+    "source_id": "delivery_2426",
+    "detail": "ad_24 ran in United States on Sep 27 and spent $797.30."
+   },
+   {
+    "source_id": "ad-limit_566",
+    "detail": "ad_24 in United States is capped at $80 at the cutoff. The in-force $80 cap on ad_24 applies; the $140 cap dated 2026-02-22 is not yet effective."
+   },
+   {
+    "source_id": "outcome-report_5090",
+    "detail": "ad_25 in Canada: 98 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2438",
+    "detail": "ad_25 in Canada: failed guide delivery rate was 30 of 528 over 3 days."
+   },
+   {
+    "source_id": "delivery_2427",
+    "detail": "ad_25 ran in Canada on Sep 27 and spent $797.30."
+   },
+   {
+    "source_id": "ad-limit_567",
+    "detail": "ad_25 in Canada is capped at $60 at the cutoff. ad_25 has an in-force $60 cap; the $125 shared cap limits it to $45."
+   },
+   {
+    "source_id": "ad_24",
+    "detail": "ad_24 and ad_25 differ in caption, guide cover and market, so their past cost gap does not show the effect of finance wording."
+   }
+  ],
+  "rationale": "Put $125 into next week: $80 on ad_24 (United States) and $45 on ad_25 (Canada). Past cost per confirmed download was $5.70 for ad_24 and $8.14 for ad_25; both passed the 8% failure limit. ad_24 is held at $80 by its cap, and the $125 shared cap leaves $15 unspent. Later, after approval, test ad_25 against a finance-specific wording change within one Canadian audience. A higher signed cap could change the split."
+ }
+}

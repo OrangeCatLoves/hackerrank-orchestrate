@@ -1,0 +1,265 @@
+{
+ "case_id": "case_49",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.4,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 6116,
+     "cache_read": 41297,
+     "output": 1871,
+     "cost_usd": 0.047323699999999996
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01HidQmdk2KJNUisLaDquEFu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HidQmdk2KJNUisLaDquEFu",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_49\",\"campaign_id\":\"campaign_16\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\",\"as_of\":\"2026-05-22\",\"decision_deadline\":\"2026-05-24\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_eligible_in_store_purchase\",\"secondary_metric\":\"invalid_campaign_code_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amul · Bring people to a new Amul parlour\\n\\n- **Campaign ID** `campaign_16`\\n\\n## What the campaign is about\\n\\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified in-store purchase.\\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\\n\\n## Budget\\n\\n- **Total budget** USD 450.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_666\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_667\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_668\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_669\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_71\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"cta\":\"Learn more\",\"media\":[\"nashik-scooping-parlour-1931441694681199.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_72\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\",\"cta\":\"Learn more\",\"media\":[\"parbhani-parlour-1705825387657865.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01785RYHYMug63YncRefb5CC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01785RYHYMug63YncRefb5CC",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"invalid_campaign_code_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1335\",\"ad_id\":\"ad_72\",\"scope_id\":\"scope_666\",\"delivery_date\":\"2026-03-13\",\"impressions\":58029,\"clicks\":2052,\"spend_usd\":382.88,\"region\":\"Parbhani\",\"eligible_scope\":true,\"click_through_rate_pct\":3.54,\"reports\":[{\"report_id\":\"outcome-report_2810\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":316,\"reported_on\":\"2026-03-14\"},{\"report_id\":\"outcome-report_2811\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1404\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":24,\"denominator\":316,\"window_days\":3,\"reported_on\":\"2026-03-18\",\"rate_pct\":7.59}]},{\"delivery_id\":\"delivery_1336\",\"ad_id\":\"ad_72\",\"scope_id\":\"scope_667\",\"delivery_date\":\"2026-03-13\",\"impressions\":59004,\"clicks\":1606,\"spend_usd\":382.88,\"region\":\"Parbhani\",\"eligible_scope\":false,\"click_through_rate_pct\":2.72,\"reports\":[{\"report_id\":\"outcome-report_2812\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":344,\"reported_on\":\"2026-03-15\"},{\"report_id\":\"outcome-report_2813\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1405\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":28,\"denominator\":344,\"window_days\":3,\"reported_on\":\"2026-03-17\",\"rate_pct\":8.14}]},{\"delivery_id\":\"delivery_1337\",\"ad_id\":\"ad_71\",\"scope_id\":\"scope_668\",\"delivery_date\":\"2026-03-13\",\"impressions\":57507,\"clicks\":1164,\"spend_usd\":382.88,\"region\":\"Nashik\",\"eligible_scope\":true,\"click_through_rate_pct\":2.02,\"reports\":[{\"report_id\":\"outcome-report_2814\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":296,\"reported_on\":\"2026-03-15\"},{\"report_id\":\"outcome-report_2815\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1406\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":20,\"denominator\":296,\"window_days\":3,\"reported_on\":\"2026-03-18\",\"rate_pct\":6.76}]},{\"delivery_id\":\"delivery_1338\",\"ad_id\":\"ad_71\",\"scope_id\":\"scope_669\",\"delivery_date\":\"2026-03-13\",\"impressions\":71756,\"clicks\":2336,\"spend_usd\":382.88,\"region\":\"Nashik\",\"eligible_scope\":false,\"click_through_rate_pct\":3.26,\"reports\":[{\"report_id\":\"outcome-report_2816\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":612,\"reported_on\":\"2026-03-14\"},{\"report_id\":\"outcome-report_2817\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":56,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1407\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":48,\"denominator\":612,\"window_days\":3,\"reported_on\":\"2026-03-17\",\"rate_pct\":7.84}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_72\",\"scope_id\":\"scope_666\",\"delivery_ids\":[\"delivery_1335\"],\"spend_usd\":382.88,\"qualifying_outcomes\":64,\"cost_per_outcome\":5.9825,\"primary_value\":5.9825,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":316,\"secondary_rate_pct\":7.5949,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_668\",\"delivery_ids\":[\"delivery_1337\"],\"spend_usd\":382.88,\"qualifying_outcomes\":44,\"cost_per_outcome\":8.7018,\"primary_value\":8.7018,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":20,\"secondary_denominator\":296,\"secondary_rate_pct\":6.7568,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LZTxghqV76VFygxGL8yhSA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LZTxghqV76VFygxGL8yhSA",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01N4oLxEAAzwioY1xm2LaSyS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01N4oLxEAAzwioY1xm2LaSyS",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_72 in scope_666 gets $150, bound by remaining budget\",\"ad_71 in scope_668 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_72\",\"scope_id\":\"scope_666\",\"spend_usd\":382.88,\"qualifying_outcomes\":64,\"cost_per_outcome\":5.9825,\"primary_value\":5.9825,\"secondary_rate_pct\":7.5949,\"meets_limit\":true,\"scope_cap_usd\":150.0},{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_668\",\"spend_usd\":382.88,\"qualifying_outcomes\":44,\"cost_per_outcome\":8.7018,\"primary_value\":8.7018,\"secondary_rate_pct\":6.7568,\"meets_limit\":true,\"scope_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01RxA47yHEQgwt9pqitZJwUm",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1337",
+        "detail": "Nashik mobile, eligible: USD 382.88 for 44 verified purchases, USD 8.70 each; invalid code rate 6.76%."
+       },
+       {
+        "source_id": "delivery_1336",
+        "detail": "Parbhani desktop, ineligible: 32 verified purchases on USD 382.88. Pooled with mobile, Parbhani costs USD 7.98 per purchase."
+       },
+       {
+        "source_id": "delivery_1338",
+        "detail": "Nashik desktop, ineligible: 56 verified purchases on USD 382.88. Pooled with mobile, Nashik costs USD 7.66 per purchase and would wrongly appear cheaper than Parbhani."
+       }
+      ],
+      "rationale": "Put all USD 150 into ad_72 on Parbhani mobile: USD 5.98 per verified purchase, 7.59% invalid codes, within 10%. Nashik mobile (ad_71) cost USD 8.70. Break results down by region and device: pooling devices makes Nashik look cheaper (USD 7.66 against 7.98), but desktop is ineligible. These are one-day results from 13 March, and the regions differ in ad and phone system. Newer Parbhani results costing more than Nashik or breaching 10% would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RxA47yHEQgwt9pqitZJwUm",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['7.66', '7.98']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01LR5w1D6qmsumnarDGV397R",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1337",
+        "detail": "Nashik mobile, eligible: USD 382.88 for 44 verified purchases, USD 8.70 each; invalid code rate 6.76%."
+       },
+       {
+        "source_id": "delivery_1336",
+        "detail": "Parbhani desktop, ineligible: 32 verified purchases on USD 382.88. Pooled with mobile, Parbhani costs USD 7.98 per purchase."
+       },
+       {
+        "source_id": "delivery_1338",
+        "detail": "Nashik desktop, ineligible: 56 verified purchases on USD 382.88. Pooled with mobile, Nashik costs USD 7.66 per purchase and would wrongly appear cheaper than Parbhani."
+       }
+      ],
+      "rationale": "Put all USD 150 into ad_72 on Parbhani mobile: USD 5.98 per verified purchase, 7.59% invalid codes, within 10%. Nashik mobile (ad_71) cost USD 8.70. Break results down by region and device: pooling devices makes Nashik look cheaper (USD 7.66 against 7.98), but desktop is ineligible. These are one-day results from 13 March, and the regions differ in ad and phone system. Newer Parbhani results costing more than Nashik or breaching 10% would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LR5w1D6qmsumnarDGV397R",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_72 in scope_666 gets $150, bound by remaining budget",
+     "ad_71 in scope_668 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_49",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_666"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_666"
+    },
+    "spend_usd": 382.88,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.98,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_668"
+    },
+    "spend_usd": 382.88,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 6.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_49",
+    "detail": "Lower cost per verified eligible in store purchase. The budget is $150, the invalid campaign code rate must be <= 10% and the evidence cutoff is May 22."
+   },
+   {
+    "source_id": "scope_666",
+    "detail": "Eligible placement in Parbhani. Spend cap $150."
+   },
+   {
+    "source_id": "scope_668",
+    "detail": "Eligible placement in Nashik. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_2811",
+    "detail": "ad_72 in Parbhani: 64 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1404",
+    "detail": "ad_72 in Parbhani: invalid campaign code rate was 24 of 316 over 3 days."
+   },
+   {
+    "source_id": "delivery_1335",
+    "detail": "ad_72 ran in Parbhani on Mar 13 and spent $382.88."
+   },
+   {
+    "source_id": "outcome-report_2815",
+    "detail": "ad_71 in Nashik: 44 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1406",
+    "detail": "ad_71 in Nashik: invalid campaign code rate was 20 of 296 over 3 days."
+   },
+   {
+    "source_id": "delivery_1337",
+    "detail": "Nashik mobile, eligible: USD 382.88 for 44 verified purchases, USD 8.70 each; invalid code rate 6.76%."
+   },
+   {
+    "source_id": "delivery_1336",
+    "detail": "Parbhani desktop, ineligible: 32 verified purchases on USD 382.88. Pooled with mobile, Parbhani costs USD 7.98 per purchase."
+   },
+   {
+    "source_id": "delivery_1338",
+    "detail": "Nashik desktop, ineligible: 56 verified purchases on USD 382.88. Pooled with mobile, Nashik costs USD 7.66 per purchase and would wrongly appear cheaper than Parbhani."
+   }
+  ],
+  "rationale": "Put all USD 150 into ad_72 on Parbhani mobile: USD 5.98 per verified purchase, 7.59% invalid codes, within 10%. Nashik mobile (ad_71) cost USD 8.70. Break results down by region and device: pooling devices makes Nashik look cheaper (USD 7.66 against 7.98), but desktop is ineligible. These are one-day results from 13 March, and the regions differ in ad and phone system. Newer Parbhani results costing more than Nashik or breaching 10% would change the plan."
+ }
+}

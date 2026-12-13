@@ -1,0 +1,334 @@
+{
+ "case_id": "case_378",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 16.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8429,
+     "cache_read": 33960,
+     "output": 1998,
+     "cost_usd": 0.057108
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_016NhDoV7Ltutgbid3p6ehSr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016NhDoV7Ltutgbid3p6ehSr",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_378\",\"campaign_id\":\"campaign_22\",\"question\":\"The account team credits a single creative edit for the improvement in fulfilled paid featured-drink orders. What can we claim and where could we repeat it? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-25\",\"decision_deadline\":\"2026-07-27\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_215\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers near participating shops browsing tiramisu tea\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_216\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Customers near participating shops browsing tiramisu tea\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_175\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Picking up one tiramisu tea? Check which drinks your shop has available.\\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01YVkUmvsYpB2itEXVWn6v9q",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YVkUmvsYpB2itEXVWn6v9q",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_657\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_215\",\"delivery_date\":\"2026-07-12\",\"impressions\":32753,\"clicks\":1532,\"spend_usd\":637.14,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":4.68,\"reports\":[{\"report_id\":\"outcome-report_1369\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":566,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_1370\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_752\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":35,\"denominator\":530,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"rate_pct\":6.6}]},{\"delivery_id\":\"delivery_658\",\"ad_id\":\"ad_175\",\"scope_id\":\"scope_215\",\"delivery_date\":\"2026-07-12\",\"impressions\":32753,\"clicks\":1654,\"spend_usd\":637.14,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":5.05,\"reports\":[{\"report_id\":\"outcome-report_1371\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":550,\"reported_on\":\"2026-07-14\"},{\"report_id\":\"outcome-report_1372\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_753\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":40,\"denominator\":540,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"rate_pct\":7.41}]},{\"delivery_id\":\"delivery_659\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_216\",\"delivery_date\":\"2026-07-12\",\"impressions\":43792,\"clicks\":2502,\"spend_usd\":541.56,\"region\":\"Orange County\",\"eligible_scope\":false,\"click_through_rate_pct\":5.71,\"reports\":[{\"report_id\":\"outcome-report_1373\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":966,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_1374\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":192,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_754\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":42,\"denominator\":606,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"rate_pct\":6.93}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_215\",\"delivery_ids\":[\"delivery_657\"],\"spend_usd\":637.14,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1685,\"primary_value\":8.1685,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":530,\"secondary_rate_pct\":6.6038,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_175\",\"scope_id\":\"scope_215\",\"delivery_ids\":[\"delivery_658\"],\"spend_usd\":637.14,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.933,\"primary_value\":3.933,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":540,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_011WxbdaXeHJYGKrYcMFdYzG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011WxbdaXeHJYGKrYcMFdYzG",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_378\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_215\",\"delivery_ids\":[\"delivery_657\"],\"spend_usd\":637.14,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1685,\"primary_value\":8.1685,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":530,\"secondary_rate_pct\":6.6038,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1370\"],\"secondary_report_ids\":[\"secondary-report_752\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_657\",\"scope_id\":\"scope_215\",\"eligible_scope\":1,\"assignment_method\":\"CHAGEE ran this ad in Los Angeles on 2026-07-12. Arm A drew its control group at random from “Customers near participating shops browsing tiramisu tea”.\",\"changed_element\":\"This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.\",\"reported_on\":\"2026-07-21\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_175\",\"scope_id\":\"scope_215\",\"delivery_ids\":[\"delivery_658\"],\"spend_usd\":637.14,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.933,\"primary_value\":3.933,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":540,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1372\"],\"secondary_report_ids\":[\"secondary-report_753\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_658\",\"scope_id\":\"scope_215\",\"eligible_scope\":1,\"assignment_method\":\"CHAGEE ran this ad in Los Angeles on 2026-07-12. Arm B received a randomized share of “Customers near participating shops browsing tiramisu tea”.\",\"changed_element\":\"This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The ad has no CTA label. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-12.\",\"reported_on\":\"2026-07-21\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.077,\"low\":1.585,\"high\":2.721,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_018xYpPX8o6acdZWDbwfdG2U",
+     "input": {
+      "ad_id": "ad_102",
+      "delivery_id": "delivery_657"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018xYpPX8o6acdZWDbwfdG2U",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_102\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-01.jpg: still image",
+      "[image, 33947 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012QtqzhKfDChdm7PP3gRPXC",
+     "input": {
+      "ad_id": "ad_175",
+      "delivery_id": "delivery_658"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012QtqzhKfDChdm7PP3gRPXC",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_175\", \"copy\": \"Picking up one tiramisu tea? Check which drinks your shop has available.\\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-01.jpg: still image",
+      "[image, 33947 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_011igHHzEofMMmovDykn12hU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011igHHzEofMMmovDykn12hU",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_175 in scope_215 gets $135, bound by remaining budget\",\"ad_102 in scope_215 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_215\",\"spend_usd\":637.14,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1685,\"primary_value\":8.1685,\"secondary_rate_pct\":6.6038,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_175\",\"scope_id\":\"scope_215\",\"spend_usd\":637.14,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.933,\"primary_value\":3.933,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":135.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01QxqUJuS5Z8FQxpzjoj7FMX",
+     "input": {
+      "rationale": "Put all $135 into ad_175 in Los Angeles. Its added opening line was the only change: 162 fulfilled paid orders at $3.93 each, versus 78 at $8.17 for ad_102 (2.08 times per dollar; interval 1.59–2.72). Cancellations were 7.41% versus 6.60%, both within 8%. Claim this for Los Angeles iOS Instagram-feed users aged 25–34 on July 12. Repeating it there is best supported; Orange County is untested, ineligible, and needs its own randomized test.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_378",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line: \"Picking up one tiramisu tea? Check which drinks your shop has available.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Instagram feed placement in Los Angeles",
+         "Delivery date 2026-07-12",
+         "Image",
+         "Offer",
+         "Original body copy",
+         "No CTA label",
+         "Spend of $637.14 per arm"
+        ],
+        "finding": "arm_01 (ad_102): $637.14, 78 fulfilled paid orders, $8.17 each, cancellation 6.60% (35/530), meets the 8% limit. arm_02 (ad_175): $637.14, 162 orders, $3.93 each, cancellation 7.41% (40/540), meets the limit. Orders per dollar ratio 2.08, interval 1.59 to 2.72, which excludes no difference. The gain can be credited to the added line for this audience and market."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_175",
+        "element": "Caption opening line",
+        "proposed_change": "Keep \"Picking up one tiramisu tea? Check which drinks your shop has available.\" as the first line, with the same image, original body copy and no CTA label. To check it in another market, test the caption with and without this line and change nothing else.",
+        "reason": "It was the only change between the randomized arms, and fulfilled paid orders rose from 78 to 162 on equal spend. Outside the tested audience this is a hypothesis.",
+        "reference": "\"Picking up one tiramisu tea? Check which drinks your shop has available.\"",
+        "source_id": "ad_175"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_378",
+        "detail": "Randomized comparison where the added opening line was the only change; orders-per-dollar ratio 2.08, interval 1.59 to 2.72."
+       },
+       {
+        "source_id": "delivery_657",
+        "detail": "Control ad_102 in Los Angeles: 78 fulfilled paid orders on $637.14, cancellation 6.60%."
+       },
+       {
+        "source_id": "delivery_659",
+        "detail": "Orange County ran only ad_101 on an ineligible Android scope, so it gives no evidence that the added line works there."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QxqUJuS5Z8FQxpzjoj7FMX",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_175 in scope_215 gets $135, bound by remaining budget",
+     "ad_102 in scope_215 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_102",
+     "ad_175"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_378",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_175",
+    "scope": {
+     "scope_id": "scope_215"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_215"
+    },
+    "spend_usd": 637.14,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.6,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_175",
+    "scope": {
+     "scope_id": "scope_215"
+    },
+    "spend_usd": 637.14,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_175",
+    "element": "Caption opening line",
+    "proposed_change": "Keep \"Picking up one tiramisu tea? Check which drinks your shop has available.\" as the first line, with the same image, original body copy and no CTA label. To check it in another market, test the caption with and without this line and change nothing else.",
+    "reason": "It was the only change between the randomized arms, and fulfilled paid orders rose from 78 to 162 on equal spend. Outside the tested audience this is a hypothesis.",
+    "reference": "\"Picking up one tiramisu tea? Check which drinks your shop has available.\"",
+    "source_id": "ad_175"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_378",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line: \"Picking up one tiramisu tea? Check which drinks your shop has available.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Instagram feed placement in Los Angeles",
+     "Delivery date 2026-07-12",
+     "Image",
+     "Offer",
+     "Original body copy",
+     "No CTA label",
+     "Spend of $637.14 per arm"
+    ],
+    "finding": "arm_01 (ad_102): $637.14, 78 fulfilled paid orders, $8.17 each, cancellation 6.60% (35/530), meets the 8% limit. arm_02 (ad_175): $637.14, 162 orders, $3.93 each, cancellation 7.41% (40/540), meets the limit. Orders per dollar ratio 2.08, interval 1.59 to 2.72, which excludes no difference. The gain can be credited to the added line for this audience and market."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_378",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 25."
+   },
+   {
+    "source_id": "scope_215",
+    "detail": "Eligible placement in Los Angeles. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_1370",
+    "detail": "ad_102 in Los Angeles: 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_752",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 35 of 530 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1372",
+    "detail": "ad_175 in Los Angeles: 162 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_753",
+    "detail": "ad_175 in Los Angeles: paid pickup cancellation rate was 40 of 540 over 3 days."
+   },
+   {
+    "source_id": "delivery_658",
+    "detail": "ad_175 ran in Los Angeles on Jul 12 and spent $637.14."
+   },
+   {
+    "source_id": "ab-test_378",
+    "detail": "Randomized comparison where the added opening line was the only change; orders-per-dollar ratio 2.08, interval 1.59 to 2.72."
+   },
+   {
+    "source_id": "delivery_657",
+    "detail": "Control ad_102 in Los Angeles: 78 fulfilled paid orders on $637.14, cancellation 6.60%."
+   },
+   {
+    "source_id": "delivery_659",
+    "detail": "Orange County ran only ad_101 on an ineligible Android scope, so it gives no evidence that the added line works there."
+   }
+  ],
+  "rationale": "Put all $135 into ad_175 in Los Angeles. Its added opening line was the only change: 162 fulfilled paid orders at $3.93 each, versus 78 at $8.17 for ad_102 (2.08 times per dollar; interval 1.59–2.72). Cancellations were 7.41% versus 6.60%, both within 8%. Claim this for Los Angeles iOS Instagram-feed users aged 25–34 on July 12. Repeating it there is best supported; Orange County is untested, ineligible, and needs its own randomized test."
+ }
+}

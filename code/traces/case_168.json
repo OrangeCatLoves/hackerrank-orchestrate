@@ -1,0 +1,355 @@
+{
+ "case_id": "case_168",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 24.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8218,
+     "cache_read": 32182,
+     "output": 2561,
+     "cost_usd": 0.0617162
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_0129ooSQEpF1vz4xk6XV3ik2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0129ooSQEpF1vz4xk6XV3ik2",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_168\",\"campaign_id\":\"campaign_06\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\",\"as_of\":\"2026-03-11\",\"decision_deadline\":\"2026-03-15\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"four_distinct_lines_active_and_ports_complete\",\"secondary_metric\":\"number_transfer_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# AT&T · Switch the whole household\\n\\n- **Campaign ID** `campaign_06`\\n\\n## What the campaign is about\\n\\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\\n\\n## Budget\\n\\n- **Total budget** USD 700.\\n- **Testing allowance** Up to USD 350 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_404\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Households that priced four lines on the plan calculator\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_405\",\"country\":\"US\",\"region\":\"Houston\",\"audience\":\"Households that priced four lines on the plan calculator\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_87\",\"scope_id\":\"scope_404\",\"ad_id\":\"ad_29\",\"max_spend_usd\":72.0,\"effective_on\":\"2026-03-10\",\"reported_on\":\"2026-03-10\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_28\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"cta\":\"Shop Now\",\"media\":[\"bring-your-phone-still-1448495016928983.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_29\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\",\"cta\":\"Learn More\",\"media\":[\"bring-your-phone-video-1001434886017838.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01RZdFvcEz3H9m4X9Frzn3be",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RZdFvcEz3H9m4X9Frzn3be",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"number_transfer_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_929\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_404\",\"delivery_date\":\"2026-02-25\",\"impressions\":30023,\"clicks\":1047,\"spend_usd\":470.7,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":3.49,\"reports\":[{\"report_id\":\"outcome-report_1891\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":254,\"reported_on\":\"2026-03-01\"},{\"report_id\":\"outcome-report_1894\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"reported_on\":\"2026-03-08\",\"settles_on\":\"2026-03-10\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_1895\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":0,\"reported_on\":\"2026-03-10\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"},{\"report_id\":\"outcome-report_1898\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-03-11\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_998\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":20,\"denominator\":254,\"window_days\":3,\"reported_on\":\"2026-03-03\",\"rate_pct\":7.87}]},{\"delivery_id\":\"delivery_930\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_404\",\"delivery_date\":\"2026-02-25\",\"impressions\":38631,\"clicks\":1601,\"spend_usd\":558.95,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":4.14,\"reports\":[{\"report_id\":\"outcome-report_1892\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":318,\"reported_on\":\"2026-03-01\"},{\"report_id\":\"outcome-report_1893\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-03-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_999\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":24,\"denominator\":318,\"window_days\":3,\"reported_on\":\"2026-03-03\",\"rate_pct\":7.55}]},{\"delivery_id\":\"delivery_931\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_405\",\"delivery_date\":\"2026-02-16\",\"impressions\":17652,\"clicks\":622,\"spend_usd\":235.35,\"region\":\"Houston\",\"eligible_scope\":false,\"click_through_rate_pct\":3.52,\"reports\":[{\"report_id\":\"outcome-report_1896\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":146,\"reported_on\":\"2026-02-20\"},{\"report_id\":\"outcome-report_1897\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-02-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1000\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":12,\"denominator\":146,\"window_days\":3,\"reported_on\":\"2026-02-22\",\"rate_pct\":8.22}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_404\",\"delivery_ids\":[\"delivery_929\"],\"spend_usd\":470.7,\"qualifying_outcomes\":0,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":20,\"secondary_denominator\":254,\"secondary_rate_pct\":7.874,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_404\",\"delivery_ids\":[\"delivery_930\"],\"spend_usd\":558.95,\"qualifying_outcomes\":60,\"cost_per_outcome\":9.3158,\"primary_value\":9.3158,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":318,\"secondary_rate_pct\":7.5472,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_011YrG6Se2ZDE3xiWaVCg6Ey",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011YrG6Se2ZDE3xiWaVCg6Ey",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Asq9iCZRueH744N9LJBhyA",
+     "input": {
+      "ad_id": "ad_28",
+      "delivery_id": "delivery_929"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Erh5HZSztHk18DNc1hwwXY",
+     "input": {
+      "ad_id": "ad_29",
+      "delivery_id": "delivery_930"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01HR18PrhNRUiC7BiScRpZYi",
+     "input": {
+      "governing_reports": {
+       "delivery_929": "outcome-report_1895"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Asq9iCZRueH744N9LJBhyA",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_28\", \"copy\": \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "bring-your-phone-still-1448495016928983.jpg: still image",
+      "[image, 30548 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Erh5HZSztHk18DNc1hwwXY",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_29\", \"copy\": \"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\", \"cta\": \"Learn More\", \"note\": null}",
+      "bring-your-phone-video-1001434886017838.mp4: 12.0s video, frames left to right then down at 00:00.8, 00:02.3, 00:03.8, 00:05.3, 00:06.8, 00:08.3, 00:09.8, 00:11.3",
+      "[image, 67712 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HR18PrhNRUiC7BiScRpZYi",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"allocation_usd\":72}],\"unallocated_budget_usd\":73,\"steps\":[\"ad_29 in scope_404 gets $72, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_404\",\"spend_usd\":470.7,\"qualifying_outcomes\":0,\"secondary_rate_pct\":7.874,\"meets_limit\":true,\"blocked_because\":[\"zero settled qualifying outcomes, so no supported cost per outcome\"]},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_404\",\"spend_usd\":558.95,\"qualifying_outcomes\":60,\"cost_per_outcome\":9.3158,\"primary_value\":9.3158,\"secondary_rate_pct\":7.5472,\"meets_limit\":true,\"ad_cap_usd\":72.0}],\"rules\":{\"governing_reports\":{\"delivery_929\":\"outcome-report_1895\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01CSr5WkJ6KfW1nJLamxFo7R",
+     "input": {
+      "rationale": "Commit $72 to ad_29 in Dallas–Fort Worth: 60 qualifying households at $9.32 each, with 7.55% transfer failures. Hold $73; ad_29 is capped. ad_28 settled at zero on $470.70 despite 254 switch starts, so it gets no funding. Its Houston results are outside the eligible audience. Test a new headline next; it cannot read out by March 15. A higher ad_29 cap or a qualifying test result could change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_28",
+        "element": "Image headline lead-in",
+        "proposed_change": "Test a version of the still that replaces the small line \"Learn how to get\" with a prominent \"Same phones. New plan.\" Keep the AT&T logo, price block, disclaimers, phones-in-hands image, post copy and \"Shop Now\" button unchanged. This is a test hypothesis, not a proven fix.",
+        "reason": "ad_28 settled at zero qualifying households. Its image leads with price and does not say viewers can keep their phones, which is the campaign's promise. ad_29's video does say it, but ad_29 differs in other ways too, so the line's effect is unproven.",
+        "reference": "ad_28 still: \"Learn how to get\" above \"AT&T unlimited starting at $25/mo\"; ad_29 video at 00:02.3: \"Same phones. New plan.\"",
+        "source_id": "ad_29"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_28 current",
+         "ad_28 new headline"
+        ],
+        "varied": [
+         "Image headline lead-in: \"Learn how to get\" vs \"Same phones. New plan.\""
+        ],
+        "held_fixed": [
+         "Dallas–Fort Worth, scope_404 audience and placement",
+         "Price, offer terms and disclaimers",
+         "Phone image",
+         "Post copy",
+         "Shop Now button and destination",
+         "Same dates",
+         "Equal spend per arm",
+         "Random, non-overlapping assignment"
+        ],
+        "decision_rule": "Switch to the new headline only if it has a lower cost per qualifying household than the current ad_28, on closed seven-day cohorts, and its number-transfer failure rate is 10% or lower. If the difference could be chance, both arms record zero, or the failure rate is pending, do not switch and keep funding on ad_29.",
+        "timing": "Draft only. No test price or sample size is on record, so cost and feasibility need a quote first. The seven-day activation window means no result can arrive by the March 15 deadline."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1895",
+        "detail": "Final reconciled count for ad_28 in Dallas–Fort Worth is a settled zero, which meets the account note's condition for a follow-up test."
+       },
+       {
+        "source_id": "outcome-report_1898",
+        "detail": "The later dashboard placeholder is not a qualifying outcome report and does not govern."
+       },
+       {
+        "source_id": "outcome-report_1891",
+        "detail": "ad_28 had 254 household switch starts. These are not qualifying outcomes, and the records do not show why none completed."
+       },
+       {
+        "source_id": "delivery_931",
+        "detail": "ad_28's 10 qualifying households in Houston came from an ineligible Android scope and cannot justify spend."
+       },
+       {
+        "source_id": "ad-limit_87",
+        "detail": "The $72 ceiling on ad_29 in Dallas–Fort Worth is in force."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CSr5WkJ6KfW1nJLamxFo7R",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_929": "outcome-report_1895"
+     }
+    },
+    "steps": [
+     "ad_29 in scope_404 gets $72, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_28",
+     "ad_29"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_168",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "allocation_usd": 72
+   }
+  ],
+  "unallocated_budget_usd": 73,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "spend_usd": 470.7,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.87,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "spend_usd": 558.95,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_28",
+    "element": "Image headline lead-in",
+    "proposed_change": "Test a version of the still that replaces the small line \"Learn how to get\" with a prominent \"Same phones. New plan.\" Keep the AT&T logo, price block, disclaimers, phones-in-hands image, post copy and \"Shop Now\" button unchanged. This is a test hypothesis, not a proven fix.",
+    "reason": "ad_28 settled at zero qualifying households. Its image leads with price and does not say viewers can keep their phones, which is the campaign's promise. ad_29's video does say it, but ad_29 differs in other ways too, so the line's effect is unproven.",
+    "reference": "ad_28 still: \"Learn how to get\" above \"AT&T unlimited starting at $25/mo\"; ad_29 video at 00:02.3: \"Same phones. New plan.\"",
+    "source_id": "ad_29"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_28 current",
+     "ad_28 new headline"
+    ],
+    "varied": [
+     "Image headline lead-in: \"Learn how to get\" vs \"Same phones. New plan.\""
+    ],
+    "held_fixed": [
+     "Dallas–Fort Worth, scope_404 audience and placement",
+     "Price, offer terms and disclaimers",
+     "Phone image",
+     "Post copy",
+     "Shop Now button and destination",
+     "Same dates",
+     "Equal spend per arm",
+     "Random, non-overlapping assignment"
+    ],
+    "decision_rule": "Switch to the new headline only if it has a lower cost per qualifying household than the current ad_28, on closed seven-day cohorts, and its number-transfer failure rate is 10% or lower. If the difference could be chance, both arms record zero, or the failure rate is pending, do not switch and keep funding on ad_29.",
+    "timing": "Draft only. No test price or sample size is on record, so cost and feasibility need a quote first. The seven-day activation window means no result can arrive by the March 15 deadline."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_168",
+    "detail": "Lower cost per four distinct lines active and ports complete. The budget is $145, the number transfer failure rate must be <= 10% and the evidence cutoff is Mar 11."
+   },
+   {
+    "source_id": "scope_404",
+    "detail": "Eligible placement in Dallas–Fort Worth. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_1895",
+    "detail": "ad_28 in Dallas–Fort Worth: 0 qualifying outcomes. Final reconciled count for ad_28 in Dallas–Fort Worth is a settled zero, which meets the account note's condition for a follow-up test."
+   },
+   {
+    "source_id": "secondary-report_998",
+    "detail": "ad_28 in Dallas–Fort Worth: number transfer failure rate was 20 of 254 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1893",
+    "detail": "ad_29 in Dallas–Fort Worth: 60 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_999",
+    "detail": "ad_29 in Dallas–Fort Worth: number transfer failure rate was 24 of 318 over 3 days."
+   },
+   {
+    "source_id": "delivery_930",
+    "detail": "ad_29 ran in Dallas–Fort Worth on Feb 25 and spent $558.95."
+   },
+   {
+    "source_id": "ad-limit_87",
+    "detail": "ad_29 in Dallas–Fort Worth is capped at $72 at the cutoff. The $72 ceiling on ad_29 in Dallas–Fort Worth is in force."
+   },
+   {
+    "source_id": "outcome-report_1898",
+    "detail": "The later dashboard placeholder is not a qualifying outcome report and does not govern."
+   },
+   {
+    "source_id": "outcome-report_1891",
+    "detail": "ad_28 had 254 household switch starts. These are not qualifying outcomes, and the records do not show why none completed."
+   },
+   {
+    "source_id": "delivery_931",
+    "detail": "ad_28's 10 qualifying households in Houston came from an ineligible Android scope and cannot justify spend."
+   }
+  ],
+  "rationale": "Commit $72 to ad_29 in Dallas–Fort Worth: 60 qualifying households at $9.32 each, with 7.55% transfer failures. Hold $73; ad_29 is capped. ad_28 settled at zero on $470.70 despite 254 switch starts, so it gets no funding. Its Houston results are outside the eligible audience. Test a new headline next; it cannot read out by March 15. A higher ad_29 cap or a qualifying test result could change the plan."
+ }
+}

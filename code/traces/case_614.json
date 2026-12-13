@@ -1,0 +1,379 @@
+{
+ "case_id": "case_614",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 23.1,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 14348,
+     "cache_read": 53918,
+     "output": 2336,
+     "cost_usd": 0.0861638
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014BCKV7jL7cYakvaooRkZP5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014BCKV7jL7cYakvaooRkZP5",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_614\",\"campaign_id\":\"campaign_04\",\"question\":\"A Secret Santa placement has opened in Greater London. Use the live production sign-off and the actual footage to decide which current cut can run. Explain what you would keep in a shorter version. Count only eligible gift claims confirmed for dispatch.\",\"as_of\":\"2026-12-11\",\"decision_deadline\":\"2026-12-13\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"secondary_metric\":\"rejected_eligible_area_claim_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\",\"scopes\":[{\"scope_id\":\"scope_1373\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"People looking for a participating Secret Santa poster\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1374\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"People looking for a participating Secret Santa poster\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_679\",\"scope_id\":\"scope_1373\",\"ad_id\":\"ad_21\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-07\",\"reported_on\":\"2026-12-07\",\"reason\":\"The initial order called for a graphic-only creative for mute autoplay.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_682\",\"scope_id\":\"scope_1373\",\"ad_id\":\"ad_23\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-07\",\"reported_on\":\"2026-12-07\",\"reason\":\"The initial order called for a graphic-only creative for mute autoplay.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_680\",\"scope_id\":\"scope_1373\",\"ad_id\":\"ad_21\",\"max_spend_usd\":116.0,\"effective_on\":\"2026-12-10\",\"reported_on\":\"2026-12-10\",\"reason\":\"Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_683\",\"scope_id\":\"scope_1373\",\"ad_id\":\"ad_23\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-10\",\"reported_on\":\"2026-12-10\",\"reason\":\"Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_18\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_20\",\"brand\":\"Lindt\",\"source\":\"peer\",\"copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\",\"cta\":\"Shop Now\",\"media\":[\"christmas-gifts-delivered-1155160400293009.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_21\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_23\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-shushing-santa-10s-4489686971290814.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XABsvacrp8asJ83juby6To",
+     "input": {}
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01G9rzPdgjrohG56GWyNyNW6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XABsvacrp8asJ83juby6To",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"rejected_eligible_area_claim_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2363\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1373\",\"delivery_date\":\"2026-11-23\",\"impressions\":63289,\"clicks\":1673,\"spend_usd\":770.24,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.64,\"reports\":[{\"report_id\":\"outcome-report_4961\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-11-25\"},{\"report_id\":\"outcome-report_4962\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":144,\"reported_on\":\"2026-11-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2374\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":24,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-11-28\",\"rate_pct\":5.0}],\"played_window_s\":[0.0,6.059],\"video_segments\":[{\"id\":\"video-segment_463\",\"from_s\":0.0,\"to_s\":1.5,\"starts\":18648,\"reached_end\":16305,\"cta_clicks\":91,\"cta_clicks_per_100_starts\":0.49,\"retention_pct\":87.44},{\"id\":\"video-segment_464\",\"from_s\":1.5,\"to_s\":3.3,\"starts\":16305,\"reached_end\":14948,\"cta_clicks\":69,\"cta_clicks_per_100_starts\":0.42,\"retention_pct\":91.68},{\"id\":\"video-segment_465\",\"from_s\":3.3,\"to_s\":4.8,\"starts\":14948,\"reached_end\":13698,\"cta_clicks\":220,\"cta_clicks_per_100_starts\":1.47,\"retention_pct\":91.64},{\"id\":\"video-segment_500\",\"from_s\":4.8,\"to_s\":6.059,\"starts\":13698,\"reached_end\":12508,\"cta_clicks\":121,\"cta_clicks_per_100_starts\":0.88,\"retention_pct\":91.31}]},{\"delivery_id\":\"delivery_2364\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1373\",\"delivery_date\":\"2026-11-23\",\"impressions\":67849,\"clicks\":1883,\"spend_usd\":770.24,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.78,\"reports\":[{\"report_id\":\"outcome-report_4963\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":352,\"reported_on\":\"2026-11-24\"},{\"report_id\":\"outcome-report_4964\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":144,\"reported_on\":\"2026-11-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2375\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":16,\"denominator\":352,\"window_days\":3,\"reported_on\":\"2026-11-29\",\"rate_pct\":4.55}],\"played_window_s\":[0.0,10.005],\"video_segments\":[{\"id\":\"video-segment_466\",\"from_s\":0.0,\"to_s\":1.2,\"starts\":12248,\"reached_end\":10404,\"cta_clicks\":128,\"cta_clicks_per_100_starts\":1.05,\"retention_pct\":84.94},{\"id\":\"video-segment_467\",\"from_s\":1.2,\"to_s\":4.0,\"starts\":10404,\"reached_end\":8477,\"cta_clicks\":152,\"cta_clicks_per_100_starts\":1.46,\"retention_pct\":81.48},{\"id\":\"video-segment_501\",\"from_s\":4.0,\"to_s\":10.005,\"starts\":8477,\"reached_end\":5341,\"cta_clicks\":288,\"cta_clicks_per_100_starts\":3.4,\"retention_pct\":63.01}]},{\"delivery_id\":\"delivery_2365\",\"ad_id\":\"ad_18\",\"scope_id\":\"scope_1374\",\"delivery_date\":\"2026-11-09\",\"impressions\":70995,\"clicks\":4193,\"spend_usd\":850.88,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":5.91,\"reports\":[{\"report_id\":\"outcome-report_4965\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":1088,\"reported_on\":\"2026-11-10\"},{\"report_id\":\"outcome-report_4966\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":192,\"reported_on\":\"2026-11-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2376\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":64,\"denominator\":1088,\"window_days\":3,\"reported_on\":\"2026-11-13\",\"rate_pct\":5.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1373\",\"delivery_ids\":[\"delivery_2363\"],\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"cost_per_outcome\":5.3489,\"primary_value\":5.3489,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":480,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1373\",\"delivery_ids\":[\"delivery_2364\"],\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"cost_per_outcome\":5.3489,\"primary_value\":5.3489,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":352,\"secondary_rate_pct\":4.5455,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G9rzPdgjrohG56GWyNyNW6",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012rjCqNyfqjnVCD7yWubEH5",
+     "input": {
+      "ad_id": "ad_21",
+      "delivery_id": "delivery_2363"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012rjCqNyfqjnVCD7yWubEH5",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_21\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": \"Only 00:00.0 to 00:06.1 is recorded as played in delivery_2363.\"}",
+      "secret-santa-jeff-6s-1654608049659933.mp4: 6.1s video, frames left to right then down at 00:00.4, 00:01.1, 00:01.9, 00:02.7, 00:03.4, 00:04.2, 00:04.9, 00:05.7",
+      "[image, 165794 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01H3JiXhRB7WEc1KCcPeTDdg",
+     "input": {
+      "ad_id": "ad_23",
+      "delivery_id": "delivery_2364"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H3JiXhRB7WEc1KCcPeTDdg",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_23\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": \"Only 00:00.0 to 00:10.0 is recorded as played in delivery_2364.\"}",
+      "secret-santa-shushing-santa-10s-4489686971290814.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 192347 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01AkkaxkS8Xv3GjrYfhqSQQ8",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_1373",
+        "reason": "Animated card only: no physical Postal Service sign, no presenter or purple message board.",
+        "condition_quote": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AkkaxkS8Xv3GjrYfhqSQQ8",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":116}],\"unallocated_budget_usd\":19,\"steps\":[\"ad_21 in scope_1373 gets $116, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1373\",\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"cost_per_outcome\":5.3489,\"primary_value\":5.3489,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":116.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1373\",\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"cost_per_outcome\":5.3489,\"primary_value\":5.3489,\"secondary_rate_pct\":4.5455,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":135.0,\"blocked_because\":[\"excluded by you: Animated card only: no physical Postal Service sign, no presenter or purple message board.\"]}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1373\",\"reason\":\"Animated card only: no physical Postal Service sign, no presenter or purple message board.\",\"condition_quote\":\"Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Fwjxuv8zQGjEjy9ASaTdib",
+     "input": {
+      "ad_id": "ad_21",
+      "start_s": 0,
+      "end_s": 1.5
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Fwjxuv8zQGjEjy9ASaTdib",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_21\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": null}",
+      "secret-santa-jeff-6s-1654608049659933.mp4: 6.1s video, frames left to right then down at 00:00.1, 00:00.3, 00:00.5, 00:00.7, 00:00.8, 00:01.0, 00:01.2, 00:01.4",
+      "[image, 148970 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01BsWsiUEM8m1KJSUztqhBjn",
+     "input": {
+      "ad_id": "ad_21",
+      "start_s": 4.2,
+      "end_s": 6.06
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BsWsiUEM8m1KJSUztqhBjn",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_21\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": null}",
+      "secret-santa-jeff-6s-1654608049659933.mp4: 6.1s video, frames left to right then down at 00:04.3, 00:04.5, 00:04.8, 00:05.0, 00:05.2, 00:05.5, 00:05.7, 00:05.9",
+      "[image, 164270 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016aGJ1AQLduTrNae86VyDy7",
+     "input": {
+      "rationale": "Put $116 into ad_21 in Greater London and hold $19, because ad_21's sign-off cap is $116. It earned 144 confirmed claims on $770.24 ($5.35 each), with 5.00% rejected against the 8% limit. ad_23 matched that cost and had fewer rejections (4.55%), but its animated card lacks the required booth sign and presenter's board. A shorter version should keep both. A revised sign-off or cleared new cut could change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_21",
+        "element": "Shorter cut: booth sign and message board",
+        "proposed_change": "Trim to about 00:01.2–00:04.8. Open with the blind already up, keep the \"Cadbury Secret Santa Postal Service\" sign in frame throughout, and keep the presenter holding the purple \"Send a free gift secretly\" board, readable. Keep the terms footer and the \"Learn More\" button. Treat it as a new edit: get it signed off before it runs, and run the current 6-second cut until then.",
+        "reason": "Both elements required by the in-force sign-off are on screen in this window. The 00:03.3–00:04.8 segment had the most clicks per 100 starts (1.47), which supports keeping it but does not show a shorter cut will earn more claims.",
+        "reference": "00:01.2–00:04.8: sign above the booth and presenter holding the board \"Send a free gift secretly\"",
+        "source_id": "ad_21"
+       },
+       {
+        "ad_variant_id": "ad_21",
+        "element": "Blind opening and closing card",
+        "proposed_change": "Cut the blind-raising opening (00:00.0–00:01.0) and the blind-down logo hold (about 00:05.0–00:06.1). The sign already carries the brand.",
+        "reason": "The board is not readable in the opening, and it is hidden once the blind comes down.",
+        "reference": "00:00.0–00:01.0 blind rising; 00:05.0–00:06.1 blind down with logo only",
+        "source_id": "ad_21"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_680",
+        "detail": "In-force sign-off for ad_21: $116 cap; the physical Postal Service sign and the presenter's purple message board must stay visible. It replaces the graphic-only order."
+       },
+       {
+        "source_id": "ad-limit_683",
+        "detail": "The same conditions are in force for ad_23, and the animated-only card is not in the booking."
+       },
+       {
+        "source_id": "ad_23",
+        "detail": "The played 10 seconds are an animated Santa card with no booth sign, presenter or board."
+       },
+       {
+        "source_id": "delivery_2364",
+        "detail": "ad_23: 144 confirmed claims on $770.24 ($5.35 each), 16 of 352 rejected (4.55%). Excluded on creative clearance, not performance."
+       },
+       {
+        "source_id": "delivery_2365",
+        "detail": "ad_18's results are from West Midlands, which is not an eligible scope, so they do not support Greater London spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016aGJ1AQLduTrNae86VyDy7",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_23",
+       "scope_id": "scope_1373",
+       "reason": "Animated card only: no physical Postal Service sign, no presenter or purple message board.",
+       "condition_quote": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut."
+      }
+     ]
+    },
+    "steps": [
+     "ad_21 in scope_1373 gets $116, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_21",
+     "ad_23",
+     "ad_21",
+     "ad_21"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_614",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1373"
+    },
+    "allocation_usd": 116
+   }
+  ],
+  "unallocated_budget_usd": 19,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1373"
+    },
+    "spend_usd": 770.24,
+    "qualifying_outcomes": 144,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.35,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_1373"
+    },
+    "spend_usd": 770.24,
+    "qualifying_outcomes": 144,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.35,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 4.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "element": "Shorter cut: booth sign and message board",
+    "proposed_change": "Trim to about 00:01.2–00:04.8. Open with the blind already up, keep the \"Cadbury Secret Santa Postal Service\" sign in frame throughout, and keep the presenter holding the purple \"Send a free gift secretly\" board, readable. Keep the terms footer and the \"Learn More\" button. Treat it as a new edit: get it signed off before it runs, and run the current 6-second cut until then.",
+    "reason": "Both elements required by the in-force sign-off are on screen in this window. The 00:03.3–00:04.8 segment had the most clicks per 100 starts (1.47), which supports keeping it but does not show a shorter cut will earn more claims.",
+    "reference": "00:01.2–00:04.8: sign above the booth and presenter holding the board \"Send a free gift secretly\"",
+    "source_id": "ad_21"
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "element": "Blind opening and closing card",
+    "proposed_change": "Cut the blind-raising opening (00:00.0–00:01.0) and the blind-down logo hold (about 00:05.0–00:06.1). The sign already carries the brand.",
+    "reason": "The board is not readable in the opening, and it is hidden once the blind comes down.",
+    "reference": "00:00.0–00:01.0 blind rising; 00:05.0–00:06.1 blind down with logo only",
+    "source_id": "ad_21"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_614",
+    "detail": "Lower cost per confirmed eligible gift claim. The budget is $135, the rejected eligible area claim rate must be <= 8% and the evidence cutoff is Dec 11."
+   },
+   {
+    "source_id": "scope_1373",
+    "detail": "Eligible placement in Greater London. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_4962",
+    "detail": "ad_21 in Greater London: 144 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2374",
+    "detail": "ad_21 in Greater London: rejected eligible area claim rate was 24 of 480 over 3 days."
+   },
+   {
+    "source_id": "delivery_2363",
+    "detail": "ad_21 ran in Greater London on Nov 23 and spent $770.24."
+   },
+   {
+    "source_id": "ad-limit_680",
+    "detail": "ad_21 in Greater London is capped at $116 at the cutoff. In-force sign-off for ad_21: $116 cap; the physical Postal Service sign and the presenter's purple message board must stay visible. It replaces the graphic-only order."
+   },
+   {
+    "source_id": "outcome-report_4964",
+    "detail": "ad_23 in Greater London: 144 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2375",
+    "detail": "ad_23 in Greater London: rejected eligible area claim rate was 16 of 352 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_683",
+    "detail": "ad_23 in Greater London is capped at $135 at the cutoff. The same conditions are in force for ad_23, and the animated-only card is not in the booking."
+   },
+   {
+    "source_id": "ad_23",
+    "detail": "The played 10 seconds are an animated Santa card with no booth sign, presenter or board."
+   },
+   {
+    "source_id": "delivery_2364",
+    "detail": "ad_23: 144 confirmed claims on $770.24 ($5.35 each), 16 of 352 rejected (4.55%). Excluded on creative clearance, not performance."
+   },
+   {
+    "source_id": "delivery_2365",
+    "detail": "ad_18's results are from West Midlands, which is not an eligible scope, so they do not support Greater London spend."
+   }
+  ],
+  "rationale": "Put $116 into ad_21 in Greater London and hold $19, because ad_21's sign-off cap is $116. It earned 144 confirmed claims on $770.24 ($5.35 each), with 5.00% rejected against the 8% limit. ad_23 matched that cost and had fewer rejections (4.55%), but its animated card lacks the required booth sign and presenter's board. A shorter version should keep both. A revised sign-off or cleared new cut could change the plan."
+ }
+}

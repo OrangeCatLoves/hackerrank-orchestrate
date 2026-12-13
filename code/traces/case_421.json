@@ -1,0 +1,231 @@
+{
+ "case_id": "case_421",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4511,
+     "cache_read": 29411,
+     "output": 907,
+     "cost_usd": 0.030071100000000003
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01ERtuSq1pauu8h2b5oRjuo1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ERtuSq1pauu8h2b5oRjuo1",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_421\",\"campaign_id\":\"campaign_05\",\"question\":\"Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\",\"as_of\":\"2026-02-18\",\"decision_deadline\":\"2026-02-21\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_intended_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Postman · Get more platform engineering guide downloads\\n\\n- **Campaign ID** `campaign_05`\\n\\n## What the campaign is about\\n\\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_546\",\"country\":\"US\",\"region\":\"United States\",\"audience\":\"Platform leads building a shortlist for their API catalog\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_110\",\"scope_id\":\"scope_546\",\"ad_id\":\"ad_25\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-02-17\",\"reported_on\":\"2026-02-17\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_24\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"cta\":\"Download\",\"media\":[\"api-platform-guide-908447204974668.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_25\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\",\"cta\":\"Download\",\"media\":[\"api-platform-finserv-guide-4126846444292440.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01UABuXx6dYe72sVShcBbTYU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UABuXx6dYe72sVShcBbTYU",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1144\",\"ad_id\":\"ad_24\",\"scope_id\":\"scope_546\",\"delivery_date\":\"2026-02-07\",\"impressions\":9596,\"clicks\":181,\"spend_usd\":107.67,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":1.89,\"reports\":[{\"report_id\":\"outcome-report_2384\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":120,\"reported_on\":\"2026-02-08\"},{\"report_id\":\"outcome-report_2387\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"reported_on\":\"2026-02-15\",\"settles_on\":\"2026-02-17\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2388\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-02-17\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1213\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":7,\"denominator\":120,\"window_days\":3,\"reported_on\":\"2026-02-10\",\"rate_pct\":5.83}]},{\"delivery_id\":\"delivery_1145\",\"ad_id\":\"ad_25\",\"scope_id\":\"scope_546\",\"delivery_date\":\"2026-02-07\",\"impressions\":9183,\"clicks\":310,\"spend_usd\":107.67,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":3.38,\"reports\":[{\"report_id\":\"outcome-report_2385\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":103,\"reported_on\":\"2026-02-10\"},{\"report_id\":\"outcome-report_2386\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-02-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1214\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":6,\"denominator\":103,\"window_days\":3,\"reported_on\":\"2026-02-11\",\"rate_pct\":5.83}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_546\",\"delivery_ids\":[\"delivery_1144\"],\"spend_usd\":107.67,\"qualifying_outcomes\":20,\"cost_per_outcome\":5.3835,\"primary_value\":5.3835,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":7,\"secondary_denominator\":120,\"secondary_rate_pct\":5.8333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_25\",\"scope_id\":\"scope_546\",\"delivery_ids\":[\"delivery_1145\"],\"spend_usd\":107.67,\"qualifying_outcomes\":11,\"cost_per_outcome\":9.7882,\"primary_value\":9.7882,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":103,\"secondary_rate_pct\":5.8252,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01VPt5M1FBZXusgsXMFCgJtc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VPt5M1FBZXusgsXMFCgJtc",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01GY8vVWcBKnp7Gso8hQdKju",
+     "input": {
+      "governing_reports": {
+       "delivery_1144": "outcome-report_2388"
+      },
+      "min_confirmed_outcomes": 9
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GY8vVWcBKnp7Gso8hQdKju",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_546\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_24 in scope_546 gets $140, bound by remaining budget\",\"ad_25 in scope_546 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_546\",\"spend_usd\":107.67,\"qualifying_outcomes\":20,\"cost_per_outcome\":5.3835,\"primary_value\":5.3835,\"secondary_rate_pct\":5.8333,\"meets_limit\":true,\"scope_cap_usd\":140.0},{\"ad_id\":\"ad_25\",\"scope_id\":\"scope_546\",\"spend_usd\":107.67,\"qualifying_outcomes\":11,\"cost_per_outcome\":9.7882,\"primary_value\":9.7882,\"secondary_rate_pct\":5.8252,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"ad_cap_usd\":70.0}],\"rules\":{\"governing_reports\":{\"delivery_1144\":\"outcome-report_2388\"},\"min_confirmed_outcomes\":9}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01VMo1LTh6WvPhWk5NP6r4KY",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2388",
+        "detail": "Final reconciled count of 20 unique confirmed downloads for ad_24; it governs over the earlier open qualification review."
+       },
+       {
+        "source_id": "outcome-report_2386",
+        "detail": "ad_25 has 11 unique confirmed downloads, above the minimum of 9, but costs more per download."
+       },
+       {
+        "source_id": "ad-limit_110",
+        "detail": "ad_25 is capped at $70; it receives nothing because ad_24 takes the full budget."
+       }
+      ],
+      "rationale": "Yes, commit the full $140 today to ad_24 in the United States. It delivered 20 confirmed downloads on $107.67, or $5.38 each, with 5.83% failed delivery against the 8% limit. ad_25 also qualifies, with 11 downloads, but costs $9.79 each. Nothing is left over. A change in ad_24's confirmed results or spending limits would reopen the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VMo1LTh6WvPhWk5NP6r4KY",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1144": "outcome-report_2388"
+     },
+     "min_confirmed_outcomes": 9
+    },
+    "steps": [
+     "ad_24 in scope_546 gets $140, bound by remaining budget",
+     "ad_25 in scope_546 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_421",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_546"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_546"
+    },
+    "spend_usd": 107.67,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_546"
+    },
+    "spend_usd": 107.67,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_421",
+    "detail": "Lower cost per unique confirmed intended guide download. The budget is $140, the failed guide delivery rate must be <= 8% and the evidence cutoff is Feb 18."
+   },
+   {
+    "source_id": "scope_546",
+    "detail": "Eligible placement in United States. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_2388",
+    "detail": "ad_24 in United States: 20 qualifying outcomes. Final reconciled count of 20 unique confirmed downloads for ad_24; it governs over the earlier open qualification review."
+   },
+   {
+    "source_id": "secondary-report_1213",
+    "detail": "ad_24 in United States: failed guide delivery rate was 7 of 120 over 3 days."
+   },
+   {
+    "source_id": "delivery_1144",
+    "detail": "ad_24 ran in United States on Feb 7 and spent $107.67."
+   },
+   {
+    "source_id": "outcome-report_2386",
+    "detail": "ad_25 in United States: 11 qualifying outcomes. ad_25 has 11 unique confirmed downloads, above the minimum of 9, but costs more per download."
+   },
+   {
+    "source_id": "secondary-report_1214",
+    "detail": "ad_25 in United States: failed guide delivery rate was 6 of 103 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_110",
+    "detail": "ad_25 in United States is capped at $70 at the cutoff. ad_25 is capped at $70; it receives nothing because ad_24 takes the full budget."
+   }
+  ],
+  "rationale": "Yes, commit the full $140 today to ad_24 in the United States. It delivered 20 confirmed downloads on $107.67, or $5.38 each, with 5.83% failed delivery against the 8% limit. ad_25 also qualifies, with 11 downloads, but costs $9.79 each. Nothing is left over. A change in ad_24's confirmed results or spending limits would reopen the plan."
+ }
+}

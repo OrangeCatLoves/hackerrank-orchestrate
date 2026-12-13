@@ -1,0 +1,313 @@
+{
+ "case_id": "case_112",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7244,
+     "cache_read": 32921,
+     "output": 1928,
+     "cost_usd": 0.0515641
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01NDJEnv25jxCvb4EtnQ2Pug",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NDJEnv25jxCvb4EtnQ2Pug",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_112\",\"campaign_id\":\"campaign_19\",\"question\":\"The account team credits a single creative edit for the improvement in first paid delivered eligible app orders. What can we claim and where could we repeat it? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\",\"as_of\":\"2026-11-20\",\"decision_deadline\":\"2026-11-23\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_204\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"New Flipkart app shoppers checking PIN-code delivery\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_205\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"New Flipkart app shoppers checking PIN-code delivery\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_172\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"Check delivery for your PIN code before browsing the first-order offer.\\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Learn More\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_85\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_86\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\",\"cta\":\"Shop Now\",\"media\":[\"pet-accessory-first-order-4829636330599991.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"returning-shopper-offer-1452758810354364.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"first-order-offer-953573607005202.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01StE6NzzobnB15zNEnZx1fC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01StE6NzzobnB15zNEnZx1fC",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_order_delivery_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_640\",\"ad_id\":\"ad_85\",\"scope_id\":\"scope_204\",\"delivery_date\":\"2026-07-25\",\"impressions\":135908,\"clicks\":3267,\"spend_usd\":863.12,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":2.4,\"reports\":[{\"report_id\":\"outcome-report_1335\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":613,\"reported_on\":\"2026-07-27\"},{\"report_id\":\"outcome-report_1336\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-07-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_734\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":55,\"denominator\":605,\"window_days\":3,\"reported_on\":\"2026-08-04\",\"rate_pct\":9.09}]},{\"delivery_id\":\"delivery_641\",\"ad_id\":\"ad_172\",\"scope_id\":\"scope_204\",\"delivery_date\":\"2026-07-25\",\"impressions\":135908,\"clicks\":3629,\"spend_usd\":863.12,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":2.67,\"reports\":[{\"report_id\":\"outcome-report_1337\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1031,\"reported_on\":\"2026-07-27\"},{\"report_id\":\"outcome-report_1338\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":224,\"reported_on\":\"2026-07-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_735\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":80,\"denominator\":904,\"window_days\":3,\"reported_on\":\"2026-08-04\",\"rate_pct\":8.85}]},{\"delivery_id\":\"delivery_642\",\"ad_id\":\"ad_86\",\"scope_id\":\"scope_205\",\"delivery_date\":\"2026-07-25\",\"impressions\":157678,\"clicks\":4072,\"spend_usd\":733.6,\"region\":\"Pune\",\"eligible_scope\":false,\"click_through_rate_pct\":2.58,\"reports\":[{\"report_id\":\"outcome-report_1339\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1104,\"reported_on\":\"2026-07-26\"},{\"report_id\":\"outcome-report_1340\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":264,\"reported_on\":\"2026-07-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_736\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":72,\"denominator\":776,\"window_days\":3,\"reported_on\":\"2026-08-04\",\"rate_pct\":9.28}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_204\",\"delivery_ids\":[\"delivery_640\"],\"spend_usd\":863.12,\"qualifying_outcomes\":112,\"cost_per_outcome\":7.7064,\"primary_value\":7.7064,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":605,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_172\",\"scope_id\":\"scope_204\",\"delivery_ids\":[\"delivery_641\"],\"spend_usd\":863.12,\"qualifying_outcomes\":224,\"cost_per_outcome\":3.8532,\"primary_value\":3.8532,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":80,\"secondary_denominator\":904,\"secondary_rate_pct\":8.8496,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01GYf2vNqkhxt7NN8zSZ8h49",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GYf2vNqkhxt7NN8zSZ8h49",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_112\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_204\",\"delivery_ids\":[\"delivery_640\"],\"spend_usd\":863.12,\"qualifying_outcomes\":112,\"cost_per_outcome\":7.7064,\"primary_value\":7.7064,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":605,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1336\"],\"secondary_report_ids\":[\"secondary-report_734\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_640\",\"scope_id\":\"scope_204\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-25.\",\"changed_element\":\"This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart control ran on Google display in Hyderabad on 2026-07-25.\",\"reported_on\":\"2026-08-03\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_172\",\"scope_id\":\"scope_204\",\"delivery_ids\":[\"delivery_641\"],\"spend_usd\":863.12,\"qualifying_outcomes\":224,\"cost_per_outcome\":3.8532,\"primary_value\":3.8532,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":80,\"secondary_denominator\":904,\"secondary_rate_pct\":8.8496,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1338\"],\"secondary_report_ids\":[\"secondary-report_735\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_641\",\"scope_id\":\"scope_204\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery”. Flipkart ran this ad in Hyderabad on 2026-07-25.\",\"changed_element\":\"This is the Flipkart treatment in Hyderabad. The caption opens with “Check delivery for your PIN code before browsing the first-order offer.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart treatment ran on Google display in Hyderabad on 2026-07-25.\",\"reported_on\":\"2026-08-03\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.0,\"low\":1.594,\"high\":2.509,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01FiiKkVwKC4AiDVJKxdnXSZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FiiKkVwKC4AiDVJKxdnXSZ",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_172\",\"scope\":{\"scope_id\":\"scope_204\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_172 in scope_204 gets $120, bound by remaining budget\",\"ad_85 in scope_204 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_204\",\"spend_usd\":863.12,\"qualifying_outcomes\":112,\"cost_per_outcome\":7.7064,\"primary_value\":7.7064,\"secondary_rate_pct\":9.0909,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_172\",\"scope_id\":\"scope_204\",\"spend_usd\":863.12,\"qualifying_outcomes\":224,\"cost_per_outcome\":3.8532,\"primary_value\":3.8532,\"secondary_rate_pct\":8.8496,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BSV5BDNwZgxCubTG8GXoDd",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_112",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line in the caption",
+         "CTA changed from Shop Now to Learn More"
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Platform and placement",
+         "Delivery date",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "Total arm spend"
+        ],
+        "finding": "arm_01 (ad_85): USD 863.12, 112 orders, USD 7.71 each, 9.09% delivery failure. arm_02 (ad_172): USD 863.12, 224 orders, USD 3.85 each, 8.85% failure. Both meet the 10% limit. ad_172 delivered 2.0 times the orders per dollar (interval 1.59 to 2.51), so chance is unlikely to explain it. The opening line and CTA changed together, so the gain belongs to the combined edit and neither part alone."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Learn More",
+         "Shop Now"
+        ],
+        "varied": [
+         "CTA button"
+        ],
+        "held_fixed": [
+         "ad_172 caption including the new opening line",
+         "Media asset",
+         "Offer",
+         "Hyderabad iOS new-shopper audience (scope_204)",
+         "Google display placement",
+         "Same dates",
+         "Equal spend per arm",
+         "Random, non-overlapping assignment"
+        ],
+        "decision_rule": "Switch to Shop Now only if it lowers cost per first paid, delivered, eligible app order, the interval excludes no difference, and delivery failure is at or below 10%. If unclear, keep ad_172 as it is. This isolates the CTA only; the opening line's own effect would need a separate test.",
+        "timing": "A later round with separately approved funds. Today's USD 120 is fully allocated to ad_172, and no test price or sample size is given."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_112",
+        "detail": "Randomized comparison in Hyderabad: opening line and CTA both changed; outcomes-per-dollar ratio 2.0, interval 1.59 to 2.51."
+       },
+       {
+        "source_id": "delivery_642",
+        "detail": "Pune Android is an ineligible scope and ran a different ad (ad_86), so it neither supports spend nor shows the edit would repeat there."
+       }
+      ],
+      "rationale": "Put the full USD 120 on ad_172 in Hyderabad. It won first orders at USD 3.85 against USD 7.71 for ad_85, with 8.85% delivery failure. Claim the combined edit, new opening line plus Learn More, not either one alone. Repeat it for the same Hyderabad iOS new-shopper audience. Pune is ineligible and untested for this edit, so treat it as a hypothesis. A CTA-only test would show what the button contributes."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BSV5BDNwZgxCubTG8GXoDd",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_172 in scope_204 gets $120, bound by remaining budget",
+     "ad_85 in scope_204 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_112",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_172",
+    "scope": {
+     "scope_id": "scope_204"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_204"
+    },
+    "spend_usd": 863.12,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_172",
+    "scope": {
+     "scope_id": "scope_204"
+    },
+    "spend_usd": 863.12,
+    "qualifying_outcomes": 224,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.85,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_112",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line in the caption",
+     "CTA changed from Shop Now to Learn More"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement",
+     "Delivery date",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend"
+    ],
+    "finding": "arm_01 (ad_85): USD 863.12, 112 orders, USD 7.71 each, 9.09% delivery failure. arm_02 (ad_172): USD 863.12, 224 orders, USD 3.85 each, 8.85% failure. Both meet the 10% limit. ad_172 delivered 2.0 times the orders per dollar (interval 1.59 to 2.51), so chance is unlikely to explain it. The opening line and CTA changed together, so the gain belongs to the combined edit and neither part alone."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Learn More",
+     "Shop Now"
+    ],
+    "varied": [
+     "CTA button"
+    ],
+    "held_fixed": [
+     "ad_172 caption including the new opening line",
+     "Media asset",
+     "Offer",
+     "Hyderabad iOS new-shopper audience (scope_204)",
+     "Google display placement",
+     "Same dates",
+     "Equal spend per arm",
+     "Random, non-overlapping assignment"
+    ],
+    "decision_rule": "Switch to Shop Now only if it lowers cost per first paid, delivered, eligible app order, the interval excludes no difference, and delivery failure is at or below 10%. If unclear, keep ad_172 as it is. This isolates the CTA only; the opening line's own effect would need a separate test.",
+    "timing": "A later round with separately approved funds. Today's USD 120 is fully allocated to ad_172, and no test price or sample size is given."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_112",
+    "detail": "Lower cost per first paid delivered eligible app order. The budget is $120, the first order delivery failure rate must be <= 10% and the evidence cutoff is Nov 20."
+   },
+   {
+    "source_id": "scope_204",
+    "detail": "Eligible placement in Hyderabad. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_1336",
+    "detail": "ad_85 in Hyderabad: 112 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_734",
+    "detail": "ad_85 in Hyderabad: first order delivery failure rate was 55 of 605 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1338",
+    "detail": "ad_172 in Hyderabad: 224 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_735",
+    "detail": "ad_172 in Hyderabad: first order delivery failure rate was 80 of 904 over 3 days."
+   },
+   {
+    "source_id": "delivery_641",
+    "detail": "ad_172 ran in Hyderabad on Jul 25 and spent $863.12."
+   },
+   {
+    "source_id": "ab-test_112",
+    "detail": "Randomized comparison in Hyderabad: opening line and CTA both changed; outcomes-per-dollar ratio 2.0, interval 1.59 to 2.51."
+   },
+   {
+    "source_id": "delivery_642",
+    "detail": "Pune Android is an ineligible scope and ran a different ad (ad_86), so it neither supports spend nor shows the edit would repeat there."
+   }
+  ],
+  "rationale": "Put the full USD 120 on ad_172 in Hyderabad. It won first orders at USD 3.85 against USD 7.71 for ad_85, with 8.85% delivery failure. Claim the combined edit, new opening line plus Learn More, not either one alone. Repeat it for the same Hyderabad iOS new-shopper audience. Pune is ineligible and untested for this edit, so treat it as a hypothesis. A CTA-only test would show what the button contributes."
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "case_id": "case_380",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5470,
+     "cache_read": 31033,
+     "output": 1042,
+     "cost_usd": 0.035419299999999994
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01W8GHD6siAGc9Rz3gGEUfyu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W8GHD6siAGc9Rz3gGEUfyu",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_380\",\"campaign_id\":\"campaign_04\",\"question\":\"One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters. Use the current source audit and pick the lowest-cost eligible cut, or leave the budget open if neither qualifies. Count an eligible gift claim once it is confirmed for dispatch. The audited rate must be at least 85%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.\",\"as_of\":\"2026-12-11\",\"decision_deadline\":\"2026-12-13\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"secondary_metric\":\"approved_poster_share_of_qr_entries\",\"secondary_operator\":\">=\",\"secondary_limit_pct\":85.0},\"campaign_brief\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\",\"scopes\":[{\"scope_id\":\"scope_521\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Adults near a participating poster who viewed the claim instructions\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_522\",\"country\":\"IE\",\"region\":\"Dublin\",\"audience\":\"Adults near a participating poster who viewed the claim instructions\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_20\",\"brand\":\"Lindt\",\"source\":\"peer\",\"copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\",\"cta\":\"Shop Now\",\"media\":[\"christmas-gifts-delivered-1155160400293009.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_21\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_23\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-shushing-santa-10s-4489686971290814.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XJjesGyHdqypWZsnp6awZP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XJjesGyHdqypWZsnp6awZP",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"approved_poster_share_of_qr_entries >= 85%\",\"deliveries\":[{\"delivery_id\":\"delivery_1107\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_521\",\"delivery_date\":\"2026-11-25\",\"impressions\":52718,\"clicks\":1710,\"spend_usd\":538.79,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":3.24,\"reports\":[{\"report_id\":\"outcome-report_2302\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":700,\"reported_on\":\"2026-11-26\"},{\"report_id\":\"outcome-report_2303\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":126,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_2306\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":56,\"reported_on\":\"2026-12-05\",\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include duplicate claim ID or a claim submitted after the local cutoff.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1176\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":42,\"denominator\":700,\"window_days\":3,\"reported_on\":\"2026-12-01\",\"rate_pct\":6.0},{\"report_id\":\"secondary-report_2513\",\"metric\":\"approved_poster_share_of_qr_entries\",\"numerator\":106,\"denominator\":120,\"window_days\":7,\"reported_on\":\"2026-12-10\",\"rate_pct\":88.33}]},{\"delivery_id\":\"delivery_1108\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_521\",\"delivery_date\":\"2026-11-25\",\"impressions\":63383,\"clicks\":2027,\"spend_usd\":538.79,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":3.2,\"reports\":[{\"report_id\":\"outcome-report_2304\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":721,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_2305\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1177\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":42,\"denominator\":721,\"window_days\":3,\"reported_on\":\"2026-11-29\",\"rate_pct\":5.83},{\"report_id\":\"secondary-report_2515\",\"metric\":\"approved_poster_share_of_qr_entries\",\"numerator\":107,\"denominator\":120,\"window_days\":7,\"reported_on\":\"2026-12-07\",\"rate_pct\":89.17},{\"report_id\":\"secondary-report_2514\",\"metric\":\"approved_poster_share_of_qr_entries\",\"numerator\":98,\"denominator\":120,\"window_days\":7,\"reported_on\":\"2026-12-10\",\"rate_pct\":81.67}]},{\"delivery_id\":\"delivery_1109\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_522\",\"delivery_date\":\"2026-11-25\",\"impressions\":75725,\"clicks\":2179,\"spend_usd\":538.79,\"region\":\"Dublin\",\"eligible_scope\":false,\"click_through_rate_pct\":2.88,\"reports\":[{\"report_id\":\"outcome-report_2308\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":161,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_2307\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":861,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1178\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":49,\"denominator\":861,\"window_days\":3,\"reported_on\":\"2026-11-30\",\"rate_pct\":5.69}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_521\",\"delivery_ids\":[\"delivery_1107\"],\"spend_usd\":538.79,\"qualifying_outcomes\":56,\"cost_per_outcome\":9.6212,\"primary_value\":9.6212,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":106,\"secondary_denominator\":120,\"secondary_rate_pct\":88.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_521\",\"delivery_ids\":[\"delivery_1108\"],\"spend_usd\":538.79,\"qualifying_outcomes\":84,\"cost_per_outcome\":6.4142,\"primary_value\":6.4142,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":98,\"secondary_denominator\":120,\"secondary_rate_pct\":81.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LFgrkmqndzWrjSJ1HbUinA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LFgrkmqndzWrjSJ1HbUinA",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_011U2JjAZt2oAnnWNbmyjyXz",
+     "input": {
+      "governing_reports": {
+       "delivery_1107": "outcome-report_2306"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011U2JjAZt2oAnnWNbmyjyXz",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_21 in scope_521 gets $135, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_521\",\"spend_usd\":538.79,\"qualifying_outcomes\":56,\"cost_per_outcome\":9.6212,\"primary_value\":9.6212,\"secondary_rate_pct\":88.3333,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_521\",\"spend_usd\":538.79,\"qualifying_outcomes\":84,\"cost_per_outcome\":6.4142,\"primary_value\":6.4142,\"secondary_rate_pct\":81.6667,\"meets_limit\":false,\"scope_cap_usd\":135.0,\"blocked_because\":[\"approved_poster_share_of_qr_entries 81.67% breaks >=85%\"]}],\"rules\":{\"governing_reports\":{\"delivery_1107\":\"outcome-report_2306\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011xfRryj7KUeKKBDzu2bb1i",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_2514",
+        "detail": "Latest audit for ad_23: 98 of 120 sessions from approved posters (81.67%), below the 85% minimum."
+       },
+       {
+        "source_id": "secondary-report_2515",
+        "detail": "Earlier ad_23 audit showed 107 of 120 (89.17%); the later audit replaces it."
+       },
+       {
+        "source_id": "outcome-report_2305",
+        "detail": "ad_23 had 84 confirmed claims, or $6.41 each, cheaper than ad_21 but ineligible on the poster share."
+       },
+       {
+        "source_id": "outcome-report_2306",
+        "detail": "Signed review sets ad_21 at 56 confirmed claims, replacing the earlier 126."
+       }
+      ],
+      "rationale": "Put the full $135 into ad_21 in Greater London. It had 56 confirmed claims at $9.62 each, and 88.33% of its audited QR sessions came from approved posters. ad_23 was cheaper, with 84 claims at $6.41 each, but its current audit shows 81.67%, below the 85% minimum. Its earlier 89.17% reading no longer applies. No money is left over. A newer audit putting ad_23 at 85% or higher before spend is committed would change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011xfRryj7KUeKKBDzu2bb1i",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1107": "outcome-report_2306"
+     }
+    },
+    "steps": [
+     "ad_21 in scope_521 gets $135, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_380",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "value": 88.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 85.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "value": 81.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 85.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_380",
+    "detail": "Lower cost per confirmed eligible gift claim. The budget is $135, the approved poster share of qr entries must be >= 85% and the evidence cutoff is Dec 11."
+   },
+   {
+    "source_id": "scope_521",
+    "detail": "Eligible placement in Greater London. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_2306",
+    "detail": "ad_21 in Greater London: 56 qualifying outcomes. Signed review sets ad_21 at 56 confirmed claims, replacing the earlier 126."
+   },
+   {
+    "source_id": "secondary-report_2513",
+    "detail": "ad_21 in Greater London: approved poster share of qr entries was 106 of 120 over 7 days."
+   },
+   {
+    "source_id": "delivery_1107",
+    "detail": "ad_21 ran in Greater London on Nov 25 and spent $538.79."
+   },
+   {
+    "source_id": "outcome-report_2305",
+    "detail": "ad_23 in Greater London: 84 qualifying outcomes. ad_23 had 84 confirmed claims, or $6.41 each, cheaper than ad_21 but ineligible on the poster share."
+   },
+   {
+    "source_id": "secondary-report_2514",
+    "detail": "ad_23 in Greater London: approved poster share of qr entries was 98 of 120 over 7 days. Latest audit for ad_23: 98 of 120 sessions from approved posters (81.67%), below the 85% minimum."
+   },
+   {
+    "source_id": "secondary-report_2515",
+    "detail": "Earlier ad_23 audit showed 107 of 120 (89.17%); the later audit replaces it."
+   }
+  ],
+  "rationale": "Put the full $135 into ad_21 in Greater London. It had 56 confirmed claims at $9.62 each, and 88.33% of its audited QR sessions came from approved posters. ad_23 was cheaper, with 84 claims at $6.41 each, but its current audit shows 81.67%, below the 85% minimum. Its earlier 89.17% reading no longer applies. No money is left over. A newer audit putting ad_23 at 85% or higher before spend is committed would change the choice."
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "case_id": "case_450",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6549,
+     "cache_read": 32713,
+     "output": 1133,
+     "cost_usd": 0.0408133
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014aUaBKcsnWa38WJxzVj3aa",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014aUaBKcsnWa38WJxzVj3aa",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_450\",\"campaign_id\":\"campaign_27\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"as_of\":\"2026-05-08\",\"decision_deadline\":\"2026-05-12\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_932\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers who used the Creme Bars store finder\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_933\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers who used the Creme Bars store finder\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_934\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Chocolate shoppers who used the Creme Bars store finder\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_127\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_128\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01MLbwWV8vfC2hyTLGU2PFoE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MLbwWV8vfC2hyTLGU2PFoE",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"featured_bar_substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1739\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_932\",\"delivery_date\":\"2026-04-23\",\"impressions\":44667,\"clicks\":1922,\"spend_usd\":523.8,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.3,\"reports\":[{\"report_id\":\"outcome-report_3655\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":536,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_3656\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":85,\"reported_on\":\"2026-04-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1808\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":44,\"denominator\":536,\"window_days\":3,\"reported_on\":\"2026-04-27\",\"rate_pct\":8.21}]},{\"delivery_id\":\"delivery_1740\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_932\",\"delivery_date\":\"2026-04-23\",\"impressions\":46768,\"clicks\":1493,\"spend_usd\":523.8,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.19,\"reports\":[{\"report_id\":\"outcome-report_3657\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":420,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_3658\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":45,\"reported_on\":\"2026-04-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1809\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":30,\"denominator\":420,\"window_days\":3,\"reported_on\":\"2026-04-28\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_1741\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_933\",\"delivery_date\":\"2026-04-23\",\"impressions\":45479,\"clicks\":1222,\"spend_usd\":523.8,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.69,\"reports\":[{\"report_id\":\"outcome-report_3659\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":360,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_3660\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":40,\"reported_on\":\"2026-04-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1810\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":25,\"denominator\":360,\"window_days\":3,\"reported_on\":\"2026-04-28\",\"rate_pct\":6.94}]},{\"delivery_id\":\"delivery_1742\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_933\",\"delivery_date\":\"2026-04-23\",\"impressions\":41084,\"clicks\":1640,\"spend_usd\":523.8,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.99,\"reports\":[{\"report_id\":\"outcome-report_3661\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":420,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_3662\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-04-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1811\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":35,\"denominator\":420,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"rate_pct\":8.33}]},{\"delivery_id\":\"delivery_1743\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_934\",\"delivery_date\":\"2026-04-23\",\"impressions\":121952,\"clicks\":2545,\"spend_usd\":1396.8,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":2.09,\"reports\":[{\"report_id\":\"outcome-report_3663\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":470,\"reported_on\":\"2026-04-24\"},{\"report_id\":\"outcome-report_3664\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-04-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1812\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":35,\"denominator\":470,\"window_days\":3,\"reported_on\":\"2026-04-30\",\"rate_pct\":7.45}]},{\"delivery_id\":\"delivery_1744\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_934\",\"delivery_date\":\"2026-04-23\",\"impressions\":62377,\"clicks\":1311,\"spend_usd\":989.4,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":2.1,\"reports\":[{\"report_id\":\"outcome-report_3665\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":185,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_3666\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":145,\"reported_on\":\"2026-04-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1813\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":10,\"denominator\":185,\"window_days\":3,\"reported_on\":\"2026-04-30\",\"rate_pct\":5.41}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_932\",\"delivery_ids\":[\"delivery_1739\"],\"spend_usd\":523.8,\"qualifying_outcomes\":85,\"cost_per_outcome\":6.1624,\"primary_value\":6.1624,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":44,\"secondary_denominator\":536,\"secondary_rate_pct\":8.209,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_932\",\"delivery_ids\":[\"delivery_1740\"],\"spend_usd\":523.8,\"qualifying_outcomes\":45,\"cost_per_outcome\":11.64,\"primary_value\":11.64,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":420,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_933\",\"delivery_ids\":[\"delivery_1741\"],\"spend_usd\":523.8,\"qualifying_outcomes\":40,\"cost_per_outcome\":13.095,\"primary_value\":13.095,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":25,\"secondary_denominator\":360,\"secondary_rate_pct\":6.9444,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_933\",\"delivery_ids\":[\"delivery_1742\"],\"spend_usd\":523.8,\"qualifying_outcomes\":105,\"cost_per_outcome\":4.9886,\"primary_value\":4.9886,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":420,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_011g9SqAs73dbaEFkxyvR8SL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011g9SqAs73dbaEFkxyvR8SL",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01RMe3T8sKvA2AbQWCtsGmfh",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RMe3T8sKvA2AbQWCtsGmfh",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_128 in scope_933 gets $160, bound by remaining budget\",\"ad_127 in scope_933 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_932\",\"spend_usd\":523.8,\"qualifying_outcomes\":85,\"cost_per_outcome\":6.1624,\"primary_value\":6.1624,\"secondary_rate_pct\":8.209,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_932\",\"spend_usd\":523.8,\"qualifying_outcomes\":45,\"cost_per_outcome\":11.64,\"primary_value\":11.64,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_933\",\"spend_usd\":523.8,\"qualifying_outcomes\":40,\"cost_per_outcome\":13.095,\"primary_value\":13.095,\"secondary_rate_pct\":6.9444,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_933\",\"spend_usd\":523.8,\"qualifying_outcomes\":105,\"cost_per_outcome\":4.9886,\"primary_value\":4.9886,\"secondary_rate_pct\":8.3333,\"meets_limit\":true,\"scope_cap_usd\":160.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01GPHuW2gaRmJ3FhTpn8h3Fq",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3658",
+        "detail": "Northeast iOS mobile: ad_128 had 45 retained orders on USD 523.80 (USD 11.64 each), the reverse of its desktop lead. That placement has a USD 0 spend cap."
+       },
+       {
+        "source_id": "outcome-report_3656",
+        "detail": "Northeast iOS mobile: ad_127 had 85 retained orders (USD 6.16 each) but cannot be funded under the USD 0 cap."
+       },
+       {
+        "source_id": "outcome-report_3660",
+        "detail": "Northeast desktop: ad_127 had 40 retained orders (USD 13.10 each)."
+       },
+       {
+        "source_id": "outcome-report_3666",
+        "detail": "Midwest Android: ad_128 had 145 retained orders on USD 989.40 (about USD 6.82 each). The placement is ineligible."
+       }
+      ],
+      "rationale": "Put all USD 160 into ad_128 on Northeast desktop Facebook feed. It cost USD 4.99 per retained order (105 orders), with 8.33% substitution against a 10% limit; ad_127 there cost USD 13.10. The breakdown that matters is ad by device: on iOS mobile, ad_127 led at USD 6.16, but that placement's cap is USD 0. Midwest is ineligible. Nothing is left over. A reopened mobile cap or new desktop results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GPHuW2gaRmJ3FhTpn8h3Fq",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_128 in scope_933 gets $160, bound by remaining budget",
+     "ad_127 in scope_933 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_450",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_933"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_932"
+    },
+    "spend_usd": 523.8,
+    "qualifying_outcomes": 85,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.21,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_932"
+    },
+    "spend_usd": 523.8,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_933"
+    },
+    "spend_usd": 523.8,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 13.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 6.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_933"
+    },
+    "spend_usd": 523.8,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_450",
+    "detail": "Lower cost per retained order with featured creme bar. The budget is $160, the featured bar substitution rate must be <= 10% and the evidence cutoff is May 8."
+   },
+   {
+    "source_id": "scope_932",
+    "detail": "Eligible placement in Northeast. Spend cap $0."
+   },
+   {
+    "source_id": "scope_933",
+    "detail": "Eligible placement in Northeast. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_3656",
+    "detail": "ad_127 in Northeast: 85 qualifying outcomes. Northeast iOS mobile: ad_127 had 85 retained orders (USD 6.16 each) but cannot be funded under the USD 0 cap."
+   },
+   {
+    "source_id": "secondary-report_1808",
+    "detail": "ad_127 in Northeast: featured bar substitution rate was 44 of 536 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3658",
+    "detail": "ad_128 in Northeast: 45 qualifying outcomes. Northeast iOS mobile: ad_128 had 45 retained orders on USD 523.80 (USD 11.64 each), the reverse of its desktop lead. That placement has a USD 0 spend cap."
+   },
+   {
+    "source_id": "secondary-report_1809",
+    "detail": "ad_128 in Northeast: featured bar substitution rate was 30 of 420 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3660",
+    "detail": "ad_127 in Northeast: 40 qualifying outcomes. Northeast desktop: ad_127 had 40 retained orders (USD 13.10 each)."
+   },
+   {
+    "source_id": "secondary-report_1810",
+    "detail": "ad_127 in Northeast: featured bar substitution rate was 25 of 360 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3662",
+    "detail": "ad_128 in Northeast: 105 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1811",
+    "detail": "ad_128 in Northeast: featured bar substitution rate was 35 of 420 over 3 days."
+   },
+   {
+    "source_id": "delivery_1742",
+    "detail": "ad_128 ran in Northeast on Apr 23 and spent $523.80."
+   },
+   {
+    "source_id": "outcome-report_3666",
+    "detail": "Midwest Android: ad_128 had 145 retained orders on USD 989.40 (about USD 6.82 each). The placement is ineligible."
+   }
+  ],
+  "rationale": "Put all USD 160 into ad_128 on Northeast desktop Facebook feed. It cost USD 4.99 per retained order (105 orders), with 8.33% substitution against a 10% limit; ad_127 there cost USD 13.10. The breakdown that matters is ad by device: on iOS mobile, ad_127 led at USD 6.16, but that placement's cap is USD 0. Midwest is ineligible. Nothing is left over. A reopened mobile cap or new desktop results could change this."
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "case_id": "case_290",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4737,
+     "cache_read": 29838,
+     "output": 872,
+     "cost_usd": 0.030667800000000002
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01KUdHKbNQ431B875Y8CHm6L",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KUdHKbNQ431B875Y8CHm6L",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_290\",\"campaign_id\":\"campaign_27\",\"question\":\"Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"as_of\":\"2026-05-06\",\"decision_deadline\":\"2026-05-10\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_824\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_825\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_252\",\"scope_id\":\"scope_824\",\"ad_id\":\"ad_127\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-04-30\",\"reported_on\":\"2026-04-30\",\"reason\":\"Provisional allocation before review of participating retailer stock for featured flavors.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_253\",\"scope_id\":\"scope_824\",\"ad_id\":\"ad_127\",\"max_spend_usd\":0.0,\"remaining_capacity\":0,\"effective_on\":\"2026-05-05\",\"reported_on\":\"2026-05-05\",\"reason\":\"Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_254\",\"scope_id\":\"scope_824\",\"ad_id\":\"ad_127\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-11\",\"reported_on\":\"2026-05-06\",\"reason\":\"Next release for participating retailer stock for featured flavors.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_255\",\"scope_id\":\"scope_825\",\"ad_id\":\"ad_128\",\"max_spend_usd\":80.0,\"effective_on\":\"2026-05-05\",\"reported_on\":\"2026-05-05\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_127\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_128\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01KiWkdyee4nLyTusiH26ELw",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KiWkdyee4nLyTusiH26ELw",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"featured_bar_substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1582\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_824\",\"delivery_date\":\"2026-04-20\",\"impressions\":77409,\"clicks\":1627,\"spend_usd\":1167.48,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.1,\"reports\":[{\"report_id\":\"outcome-report_3328\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":423,\"reported_on\":\"2026-04-22\"},{\"report_id\":\"outcome-report_3329\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":216,\"reported_on\":\"2026-04-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1651\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":27,\"denominator\":423,\"window_days\":3,\"reported_on\":\"2026-04-23\",\"rate_pct\":6.38}]},{\"delivery_id\":\"delivery_1583\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_825\",\"delivery_date\":\"2026-04-20\",\"impressions\":92634,\"clicks\":2629,\"spend_usd\":1167.48,\"region\":\"Midwest\",\"eligible_scope\":true,\"click_through_rate_pct\":2.84,\"reports\":[{\"report_id\":\"outcome-report_3330\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":1160,\"reported_on\":\"2026-04-21\"},{\"report_id\":\"outcome-report_3331\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-04-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1652\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":88,\"denominator\":1160,\"window_days\":3,\"reported_on\":\"2026-04-24\",\"rate_pct\":7.59}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_824\",\"delivery_ids\":[\"delivery_1582\"],\"spend_usd\":1167.48,\"qualifying_outcomes\":216,\"cost_per_outcome\":5.405,\"primary_value\":5.405,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":27,\"secondary_denominator\":423,\"secondary_rate_pct\":6.383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_825\",\"delivery_ids\":[\"delivery_1583\"],\"spend_usd\":1167.48,\"qualifying_outcomes\":162,\"cost_per_outcome\":7.2067,\"primary_value\":7.2067,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":88,\"secondary_denominator\":1160,\"secondary_rate_pct\":7.5862,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LQ65VTEL9noo6iDKJL5FH7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LQ65VTEL9noo6iDKJL5FH7",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01TorUp5BoN4C9uePE9BLrTn",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TorUp5BoN4C9uePE9BLrTn",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"allocation_usd\":80}],\"unallocated_budget_usd\":80,\"steps\":[\"ad_128 in scope_825 gets $80, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_824\",\"spend_usd\":1167.48,\"qualifying_outcomes\":216,\"cost_per_outcome\":5.405,\"primary_value\":5.405,\"secondary_rate_pct\":6.383,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":0.0,\"blocked_because\":[\"ad cap is $0 (ad-limit_253)\"]},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_825\",\"spend_usd\":1167.48,\"qualifying_outcomes\":162,\"cost_per_outcome\":7.2067,\"primary_value\":7.2067,\"secondary_rate_pct\":7.5862,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":80.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016yeaiDJsXQZAqJH2EwAuJ5",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_253",
+        "detail": "In force from 2026-05-05: ad_127 in Northeast is approved for $0 of participating retailer stock, and availability cannot be transferred."
+       },
+       {
+        "source_id": "ad-limit_254",
+        "detail": "The $160 next release for ad_127 takes effect 2026-05-11, after the 2026-05-10 decision deadline, so it does not apply today."
+       },
+       {
+        "source_id": "ad-limit_255",
+        "detail": "In force from 2026-05-05: ad_128 in Midwest has $80 of approved local backup capacity."
+       }
+      ],
+      "rationale": "Spend $80 on ad_128 in the Midwest and hold the other $80. It cost $7.21 per retained order (162 orders) with 7.59% substitutions, within the 10% limit. ad_127 in the Northeast was cheaper at $5.41 with 6.38% substitutions, but its current stock approval is $0. ad_128 is capped at $80. The Northeast release starts May 11, after the May 10 deadline; an earlier stock approval would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016yeaiDJsXQZAqJH2EwAuJ5",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_128 in scope_825 gets $80, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_290",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_825"
+    },
+    "allocation_usd": 80
+   }
+  ],
+  "unallocated_budget_usd": 80,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_824"
+    },
+    "spend_usd": 1167.48,
+    "qualifying_outcomes": 216,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_825"
+    },
+    "spend_usd": 1167.48,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_290",
+    "detail": "Lower cost per retained order with featured creme bar. The budget is $160, the featured bar substitution rate must be <= 10% and the evidence cutoff is May 6."
+   },
+   {
+    "source_id": "scope_824",
+    "detail": "Eligible placement in Northeast. Spend cap $160."
+   },
+   {
+    "source_id": "scope_825",
+    "detail": "Eligible placement in Midwest. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_3329",
+    "detail": "ad_127 in Northeast: 216 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1651",
+    "detail": "ad_127 in Northeast: featured bar substitution rate was 27 of 423 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_253",
+    "detail": "ad_127 in Northeast is capped at $0 at the cutoff. In force from 2026-05-05: ad_127 in Northeast is approved for $0 of participating retailer stock, and availability cannot be transferred."
+   },
+   {
+    "source_id": "outcome-report_3331",
+    "detail": "ad_128 in Midwest: 162 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1652",
+    "detail": "ad_128 in Midwest: featured bar substitution rate was 88 of 1160 over 3 days."
+   },
+   {
+    "source_id": "delivery_1583",
+    "detail": "ad_128 ran in Midwest on Apr 20 and spent $1,167.48."
+   },
+   {
+    "source_id": "ad-limit_255",
+    "detail": "ad_128 in Midwest is capped at $80 at the cutoff. In force from 2026-05-05: ad_128 in Midwest has $80 of approved local backup capacity."
+   },
+   {
+    "source_id": "ad-limit_254",
+    "detail": "The $160 next release for ad_127 takes effect 2026-05-11, after the 2026-05-10 decision deadline, so it does not apply today."
+   }
+  ],
+  "rationale": "Spend $80 on ad_128 in the Midwest and hold the other $80. It cost $7.21 per retained order (162 orders) with 7.59% substitutions, within the 10% limit. ad_127 in the Northeast was cheaper at $5.41 with 6.38% substitutions, but its current stock approval is $0. ad_128 is capped at $80. The Northeast release starts May 11, after the May 10 deadline; an earlier stock approval would change the plan."
+ }
+}

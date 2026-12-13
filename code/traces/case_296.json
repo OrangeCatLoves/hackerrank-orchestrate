@@ -1,0 +1,223 @@
+{
+ "case_id": "case_296",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4399,
+     "cache_read": 28887,
+     "output": 1071,
+     "cost_usd": 0.0312107
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01MqLfDbxNejSJYBfPEU7BhT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MqLfDbxNejSJYBfPEU7BhT",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_296\",\"campaign_id\":\"campaign_26\",\"question\":\"We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\",\"as_of\":\"2026-06-17\",\"decision_deadline\":\"2026-06-20\",\"budget_usd\":155.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_coastal_collection_order\",\"secondary_metric\":\"coastal_collection_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Bose · Sell the Bose Coastal Collection before it sells out\\n\\n- **Campaign ID** `campaign_26`\\n\\n## What the campaign is about\\n\\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\\n\\n## Budget\\n\\n- **Total budget** USD 690.\\n- **Testing allowance** Up to USD 340 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\\n\",\"scopes\":[{\"scope_id\":\"scope_1402\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Audio shoppers checking whether the Coastal finish can ship locally\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":155.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_123\",\"brand\":\"Bose\",\"source\":\"campaign\",\"copy\":\"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"cta\":\"Shop Now\",\"media\":[\"coastal-sport-open-earbuds-2400310990780695.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_124\",\"brand\":\"Bose\",\"source\":\"campaign\",\"copy\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"cta\":\"Check availability\",\"media\":[\"coastal-quietcomfort-headphones-4530401040552792.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01LWoSDRWmdamPyqzEWWJKUy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LWoSDRWmdamPyqzEWWJKUy",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"coastal_collection_return_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2402\",\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1402\",\"delivery_date\":\"2026-06-05\",\"impressions\":96056,\"clicks\":2967,\"spend_usd\":1090.08,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":3.09,\"reports\":[{\"report_id\":\"outcome-report_5039\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":936,\"reported_on\":\"2026-06-06\"},{\"report_id\":\"outcome-report_5040\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":240,\"reported_on\":\"2026-06-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2413\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":48,\"denominator\":936,\"window_days\":7,\"reported_on\":\"2026-06-14\",\"rate_pct\":5.13}]},{\"delivery_id\":\"delivery_2403\",\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1402\",\"delivery_date\":\"2026-06-05\",\"impressions\":71044,\"clicks\":2003,\"spend_usd\":1090.08,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":2.82,\"reports\":[{\"report_id\":\"outcome-report_5041\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":672,\"reported_on\":\"2026-06-06\"},{\"report_id\":\"outcome-report_5042\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":192,\"reported_on\":\"2026-06-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2414\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":28,\"denominator\":672,\"window_days\":7,\"reported_on\":\"2026-06-13\",\"rate_pct\":4.17}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1402\",\"delivery_ids\":[\"delivery_2402\"],\"spend_usd\":1090.08,\"qualifying_outcomes\":240,\"cost_per_outcome\":4.542,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":48,\"secondary_denominator\":936,\"secondary_rate_pct\":5.1282,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1402\",\"delivery_ids\":[\"delivery_2403\"],\"spend_usd\":1090.08,\"qualifying_outcomes\":192,\"cost_per_outcome\":5.6775,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":28,\"secondary_denominator\":672,\"secondary_rate_pct\":4.1667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01KqSuPfHCKivYCC98jbBaQW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KqSuPfHCKivYCC98jbBaQW",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01FeJCdLkuwtdmCrnR6uWStm",
+     "input": {
+      "value_per_outcome_by_ad": {
+       "ad_123": 18,
+       "ad_124": 25
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FeJCdLkuwtdmCrnR6uWStm",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1402\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_124 in scope_1402 gets $155, bound by remaining budget\",\"ad_123 in scope_1402 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1402\",\"spend_usd\":1090.08,\"qualifying_outcomes\":240,\"cost_per_outcome\":4.542,\"primary_value\":3229.92,\"secondary_rate_pct\":5.1282,\"meets_limit\":true,\"scope_cap_usd\":155.0},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1402\",\"spend_usd\":1090.08,\"qualifying_outcomes\":192,\"cost_per_outcome\":5.6775,\"primary_value\":3709.92,\"secondary_rate_pct\":4.1667,\"meets_limit\":true,\"scope_cap_usd\":155.0}],\"rules\":{\"value_per_outcome_by_ad\":{\"ad_123\":18,\"ad_124\":25}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011ffHANFU26gkvnbJ9odKLj",
+     "input": {
+      "rationale": "Lead with ad_124, the QuietComfort Headphones, and put the full $155 into it in New York. Its past delivery retained 192 eligible orders at $25, or $3,709.92 after $1,090.08 ad spend. ad_123 earned $3,229.92 on equal spend: it had more orders (240) and a lower cost per order, but only $18 each. Both meet the 8% return limit (ad_124 4.17%, ad_123 5.13%). Nothing is left over. Changed contribution terms or return results could alter the choice.",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_5040",
+        "detail": "ad_123 retained 240 eligible orders in New York; at $18 each, less $1,090.08 spend, this is $3,229.92."
+       },
+       {
+        "source_id": "secondary-report_2413",
+        "detail": "ad_123 return rate was 48 of 936, or 5.13%, within the 8% limit."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011ffHANFU26gkvnbJ9odKLj",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "value_per_outcome_by_ad": {
+      "ad_123": 18,
+      "ad_124": 25
+     }
+    },
+    "steps": [
+     "ad_124 in scope_1402 gets $155, bound by remaining budget",
+     "ad_123 in scope_1402 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_296",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1402"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1402"
+    },
+    "spend_usd": 1090.08,
+    "qualifying_outcomes": 240,
+    "primary": {
+     "name": "net_value",
+     "value": 3229.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.13,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1402"
+    },
+    "spend_usd": 1090.08,
+    "qualifying_outcomes": 192,
+    "primary": {
+     "name": "net_value",
+     "value": 3709.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_296",
+    "detail": "Maximize net value from retained eligible coastal collection order. The budget is $155, the coastal collection return rate must be <= 8% and the evidence cutoff is Jun 17."
+   },
+   {
+    "source_id": "scope_1402",
+    "detail": "Eligible placement in New York. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_5040",
+    "detail": "ad_123 in New York: 240 qualifying outcomes. ad_123 retained 240 eligible orders in New York; at $18 each, less $1,090.08 spend, this is $3,229.92."
+   },
+   {
+    "source_id": "secondary-report_2413",
+    "detail": "ad_123 in New York: coastal collection return rate was 48 of 936 over 7 days. ad_123 return rate was 48 of 936, or 5.13%, within the 8% limit."
+   },
+   {
+    "source_id": "outcome-report_5042",
+    "detail": "ad_124 in New York: 192 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2414",
+    "detail": "ad_124 in New York: coastal collection return rate was 28 of 672 over 7 days."
+   },
+   {
+    "source_id": "delivery_2403",
+    "detail": "ad_124 ran in New York on Jun 5 and spent $1,090.08."
+   }
+  ],
+  "rationale": "Lead with ad_124, the QuietComfort Headphones, and put the full $155 into it in New York. Its past delivery retained 192 eligible orders at $25, or $3,709.92 after $1,090.08 ad spend. ad_123 earned $3,229.92 on equal spend: it had more orders (240) and a lower cost per order, but only $18 each. Both meet the 8% return limit (ad_124 4.17%, ad_123 5.13%). Nothing is left over. Changed contribution terms or return results could alter the choice."
+ }
+}

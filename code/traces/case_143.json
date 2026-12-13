@@ -1,0 +1,398 @@
+{
+ "case_id": "case_143",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 25.0,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10276,
+     "cache_read": 46295,
+     "output": 2666,
+     "cost_usd": 0.0724135
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01FqEdU2SbBkTwwJCNz7cUrp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FqEdU2SbBkTwwJCNz7cUrp",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_143\",\"campaign_id\":\"campaign_24\",\"question\":\"The client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $145. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-04\",\"decision_deadline\":\"2026-02-07\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1385\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New Lovable users with a draft they have yet to publish\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":110.0},{\"scope_id\":\"scope_1386\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New Lovable users with a draft they have yet to publish\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":90.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_497\",\"scope_id\":\"scope_1385\",\"ad_id\":\"ad_113\",\"max_spend_usd\":94.0,\"effective_on\":\"2026-01-28\",\"reported_on\":\"2026-01-28\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_498\",\"scope_id\":\"scope_1385\",\"ad_id\":\"ad_113\",\"max_spend_usd\":82.0,\"effective_on\":\"2026-02-03\",\"reported_on\":\"2026-02-03\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_500\",\"scope_id\":\"scope_1385\",\"ad_id\":\"ad_113\",\"max_spend_usd\":145.0,\"effective_on\":\"2026-02-08\",\"reported_on\":\"2026-02-04\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_499\",\"scope_id\":\"scope_1386\",\"ad_id\":\"ad_114\",\"max_spend_usd\":63.0,\"effective_on\":\"2026-02-03\",\"reported_on\":\"2026-02-03\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_012kTKscFTe53YnYHMwyUPif",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012kTKscFTe53YnYHMwyUPif",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"post_publish_verification_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2381\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_1385\",\"delivery_date\":\"2025-09-28\",\"impressions\":43970,\"clicks\":990,\"spend_usd\":516.95,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.25,\"reports\":[{\"report_id\":\"outcome-report_4997\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":442,\"reported_on\":\"2025-10-01\"},{\"report_id\":\"outcome-report_4998\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":85,\"reported_on\":\"2025-10-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2392\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":34,\"denominator\":442,\"window_days\":3,\"reported_on\":\"2025-10-01\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_2382\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_1386\",\"delivery_date\":\"2025-09-28\",\"impressions\":45110,\"clicks\":1996,\"spend_usd\":516.95,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.42,\"reports\":[{\"report_id\":\"outcome-report_4999\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":470,\"reported_on\":\"2025-10-01\"},{\"report_id\":\"outcome-report_5000\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2025-10-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2393\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":35,\"denominator\":470,\"window_days\":3,\"reported_on\":\"2025-10-01\",\"rate_pct\":7.45}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_1385\",\"delivery_ids\":[\"delivery_2381\"],\"spend_usd\":516.95,\"qualifying_outcomes\":85,\"cost_per_outcome\":6.0818,\"primary_value\":6.0818,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":34,\"secondary_denominator\":442,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_1386\",\"delivery_ids\":[\"delivery_2382\"],\"spend_usd\":516.95,\"qualifying_outcomes\":55,\"cost_per_outcome\":9.3991,\"primary_value\":9.3991,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":470,\"secondary_rate_pct\":7.4468,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01X7iQg5WRcJKjDtqZ6tgwtm",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01X7iQg5WRcJKjDtqZ6tgwtm",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012M4QHUVPGijzE8wSAmUdme",
+     "input": {
+      "ad_id": "ad_113",
+      "delivery_id": "delivery_2381"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012M4QHUVPGijzE8wSAmUdme",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_113\", \"copy\": \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\", \"cta\": null, \"note\": null}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 83510 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_014DezSzqQCJhGqudM7f65XY",
+     "input": {
+      "ad_id": "ad_114",
+      "delivery_id": "delivery_2382"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014DezSzqQCJhGqudM7f65XY",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_114\", \"copy\": \"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\", \"cta\": null, \"note\": null}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 83510 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Q2qTzHFhezixPVqL1niJ7m",
+     "input": {
+      "shared_caps": [
+       {
+        "ad_ids": [
+         "ad_113",
+         "ad_114"
+        ],
+        "cap_usd": 145
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Q2qTzHFhezixPVqL1niJ7m",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"allocation_usd\":63}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_113 in scope_1385 gets $82, bound by ad cap\",\"ad_114 in scope_1386 gets $63, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_1385\",\"spend_usd\":516.95,\"qualifying_outcomes\":85,\"cost_per_outcome\":6.0818,\"primary_value\":6.0818,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"scope_cap_usd\":110.0,\"ad_cap_usd\":82.0},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_1386\",\"spend_usd\":516.95,\"qualifying_outcomes\":55,\"cost_per_outcome\":9.3991,\"primary_value\":9.3991,\"secondary_rate_pct\":7.4468,\"meets_limit\":true,\"scope_cap_usd\":90.0,\"ad_cap_usd\":63.0}],\"rules\":{\"shared_caps\":[{\"ad_ids\":[\"ad_113\",\"ad_114\"],\"cap_usd\":145}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01PFDdM6awhfNtbToYtKVomk",
+     "input": {
+      "ad_id": "ad_113",
+      "start_s": 5,
+      "end_s": 13
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PFDdM6awhfNtbToYtKVomk",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_113\", \"copy\": \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\", \"cta\": null, \"note\": null}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:05.5, 00:06.5, 00:07.5, 00:08.5, 00:09.5, 00:10.5, 00:11.5, 00:12.5",
+      "[image, 95894 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01STP51eb4VT5LJMqJ3MbDy2",
+     "input": {
+      "rationale": "Put all $145 into next week: $82 to ad_113 in the Northeast and $63 to ad_114 on the West Coast. Both pass the 10% failure limit (7.69% and 7.45%). ad_113 costs $6.08 per verified project against $9.40, but its current limit stops at $82; the $145 limit starts 2026-02-08. Nothing is left over. After approval and separate test funding, compare early and later workflow-check captions. No completed test yet shows which timing works better.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_113",
+        "element": "Workflow-check caption timing (draft test, not for this week's rollout)",
+        "proposed_change": "Make two otherwise identical cuts that add the line \"Check the workflow before you publish.\" in the empty band at the bottom of the frame for 2 seconds. Cut A shows it at 00:00–00:02. Cut B shows it at 00:08–00:10, while the schedule app's check-in and time-off approval actions are on screen. Keep the headlines, footage, length and ad copy unchanged.",
+        "reason": "The current video never shows or mentions a workflow check on screen; only the ad copy does. Testing the timing answers the draft creative question; it is not yet evidence that either timing performs better.",
+        "reference": "00:00.9–00:04.7 opening headline \"Still sorting shifts in the group chat?\"; app visible from about 00:06.5; check-in and approval actions about 00:07.5–00:10.5",
+        "source_id": "ad_113"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "check_early",
+         "check_after_build"
+        ],
+        "varied": [
+         "Timing of the on-screen workflow-check caption: 00:00–00:02 versus 00:08–00:10"
+        ],
+        "held_fixed": [
+         "ad_113 video, headlines and copy",
+         "Caption wording, size, position and 2-second duration",
+         "Northeast placement scope_1385: YouTube in-feed, mobile iOS, en-US, 18+, new users with an unpublished draft",
+         "No CTA button in either arm",
+         "Same dates and equal spend per arm",
+         "Randomly assigned, non-overlapping builders",
+         "One verified first published project per builder, and the 3-day failure-rate window"
+        ],
+        "decision_rule": "Switch to the timing with the lower cost per verified first published project only if its post-publish verification failure rate is 10% or less and the uncertainty interval for the difference excludes zero. If the result is unclear, or the cheaper arm fails or has a pending failure rate, keep the current ad_113 video.",
+        "timing": "Later, after the test is approved and funded separately from this $145. Sample size and cost are not yet priced."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_498",
+        "detail": "The in-force limit for ad_113 is $82. It replaces the superseded $94 limit (ad-limit_497)."
+       },
+       {
+        "source_id": "ad-limit_500",
+        "detail": "The $145 limit for ad_113 is not effective until 2026-02-08, so it does not apply to this allocation."
+       },
+       {
+        "source_id": "ad-limit_499",
+        "detail": "The in-force limit for ad_114 is $63."
+       },
+       {
+        "source_id": "ad_114",
+        "detail": "ad_114 uses the same video as ad_113, with different copy, and has run only on the West Coast. The regional cost gap is therefore not a controlled creative comparison."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01STP51eb4VT5LJMqJ3MbDy2",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "shared_caps": [
+      {
+       "ad_ids": [
+        "ad_113",
+        "ad_114"
+       ],
+       "cap_usd": 145
+      }
+     ]
+    },
+    "steps": [
+     "ad_113 in scope_1385 gets $82, bound by ad cap",
+     "ad_114 in scope_1386 gets $63, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_113",
+     "ad_114",
+     "ad_113"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_143",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_1385"
+    },
+    "allocation_usd": 82
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_1386"
+    },
+    "allocation_usd": 63
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_1385"
+    },
+    "spend_usd": 516.95,
+    "qualifying_outcomes": 85,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_1386"
+    },
+    "spend_usd": 516.95,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "element": "Workflow-check caption timing (draft test, not for this week's rollout)",
+    "proposed_change": "Make two otherwise identical cuts that add the line \"Check the workflow before you publish.\" in the empty band at the bottom of the frame for 2 seconds. Cut A shows it at 00:00–00:02. Cut B shows it at 00:08–00:10, while the schedule app's check-in and time-off approval actions are on screen. Keep the headlines, footage, length and ad copy unchanged.",
+    "reason": "The current video never shows or mentions a workflow check on screen; only the ad copy does. Testing the timing answers the draft creative question; it is not yet evidence that either timing performs better.",
+    "reference": "00:00.9–00:04.7 opening headline \"Still sorting shifts in the group chat?\"; app visible from about 00:06.5; check-in and approval actions about 00:07.5–00:10.5",
+    "source_id": "ad_113"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "check_early",
+     "check_after_build"
+    ],
+    "varied": [
+     "Timing of the on-screen workflow-check caption: 00:00–00:02 versus 00:08–00:10"
+    ],
+    "held_fixed": [
+     "ad_113 video, headlines and copy",
+     "Caption wording, size, position and 2-second duration",
+     "Northeast placement scope_1385: YouTube in-feed, mobile iOS, en-US, 18+, new users with an unpublished draft",
+     "No CTA button in either arm",
+     "Same dates and equal spend per arm",
+     "Randomly assigned, non-overlapping builders",
+     "One verified first published project per builder, and the 3-day failure-rate window"
+    ],
+    "decision_rule": "Switch to the timing with the lower cost per verified first published project only if its post-publish verification failure rate is 10% or less and the uncertainty interval for the difference excludes zero. If the result is unclear, or the cheaper arm fails or has a pending failure rate, keep the current ad_113 video.",
+    "timing": "Later, after the test is approved and funded separately from this $145. Sample size and cost are not yet priced."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_143",
+    "detail": "Lower cost per verified first published working project. The budget is $145, the post publish verification failure rate must be <= 10% and the evidence cutoff is Feb 4."
+   },
+   {
+    "source_id": "scope_1385",
+    "detail": "Eligible placement in Northeast. Spend cap $110."
+   },
+   {
+    "source_id": "scope_1386",
+    "detail": "Eligible placement in West Coast. Spend cap $90."
+   },
+   {
+    "source_id": "outcome-report_4998",
+    "detail": "ad_113 in Northeast: 85 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2392",
+    "detail": "ad_113 in Northeast: post publish verification failure rate was 34 of 442 over 3 days."
+   },
+   {
+    "source_id": "delivery_2381",
+    "detail": "ad_113 ran in Northeast on Sep 28 and spent $516.95."
+   },
+   {
+    "source_id": "ad-limit_498",
+    "detail": "ad_113 in Northeast is capped at $82 at the cutoff. The in-force limit for ad_113 is $82. It replaces the superseded $94 limit (ad-limit_497)."
+   },
+   {
+    "source_id": "outcome-report_5000",
+    "detail": "ad_114 in West Coast: 55 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2393",
+    "detail": "ad_114 in West Coast: post publish verification failure rate was 35 of 470 over 3 days."
+   },
+   {
+    "source_id": "delivery_2382",
+    "detail": "ad_114 ran in West Coast on Sep 28 and spent $516.95."
+   },
+   {
+    "source_id": "ad-limit_499",
+    "detail": "ad_114 in West Coast is capped at $63 at the cutoff. The in-force limit for ad_114 is $63."
+   },
+   {
+    "source_id": "ad-limit_500",
+    "detail": "The $145 limit for ad_113 is not effective until 2026-02-08, so it does not apply to this allocation."
+   },
+   {
+    "source_id": "ad_114",
+    "detail": "ad_114 uses the same video as ad_113, with different copy, and has run only on the West Coast. The regional cost gap is therefore not a controlled creative comparison."
+   }
+  ],
+  "rationale": "Put all $145 into next week: $82 to ad_113 in the Northeast and $63 to ad_114 on the West Coast. Both pass the 10% failure limit (7.69% and 7.45%). ad_113 costs $6.08 per verified project against $9.40, but its current limit stops at $82; the $145 limit starts 2026-02-08. Nothing is left over. After approval and separate test funding, compare early and later workflow-check captions. No completed test yet shows which timing works better."
+ }
+}

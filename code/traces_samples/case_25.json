@@ -1,0 +1,402 @@
+{
+ "case_id": "case_25",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 14181,
+     "cache_read": 47364,
+     "output": 1162,
+     "cost_usd": 0.07309639999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_013GS1ZDw7EJvM6eUwf7ybYe",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013GS1ZDw7EJvM6eUwf7ybYe",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_25\",\"campaign_id\":\"campaign_24\",\"question\":\"Lovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection. Apply the operator in the request and reserve the supported spend. Then calculate the rate if one of the currently verified projects failed review with the cohort size held fixed. Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-15\",\"decision_deadline\":\"2026-02-18\",\"budget_usd\":171.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"published_workflow_verification_rate\",\"secondary_operator\":\">=\",\"secondary_limit_pct\":94.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_15\",\"country\":\"SE\",\"region\":\"Gothenburg\",\"audience\":\"designers at small agencies prototyping customer portals\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en\",\"age_band\":\"25–44\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_53\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"eligible first-time builders\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_85\",\"country\":\"AU\",\"region\":\"Melbourne\",\"audience\":\"first-time founders building a prototype\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-AU\",\"age_band\":\"21–44\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_94\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"eligible first-time builders\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":65.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_115\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":null,\"cta\":null,\"media\":[\"tools-that-fit-35s-1553684446562893.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_116\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":null,\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01VGZyrQSQCBkzMjFspZS8BC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VGZyrQSQCBkzMjFspZS8BC",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"published_workflow_verification_rate >= 94%\",\"deliveries\":[{\"delivery_id\":\"delivery_409\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_15\",\"delivery_date\":\"2026-02-04\",\"impressions\":8722,\"clicks\":143,\"spend_usd\":75.0,\"region\":\"Gothenburg\",\"eligible_scope\":false,\"click_through_rate_pct\":1.64,\"reports\":[{\"report_id\":\"outcome-report_817\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-02-08\"},{\"report_id\":\"outcome-report_818\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-02-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_457\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":28,\"denominator\":35,\"window_days\":3,\"reported_on\":\"2026-02-12\",\"rate_pct\":80.0}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_275\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":968,\"reached_end\":805,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.1,\"retention_pct\":83.16},{\"id\":\"video-segment_276\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":805,\"reached_end\":378,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.62,\"retention_pct\":46.96}]},{\"delivery_id\":\"delivery_410\",\"ad_id\":\"ad_116\",\"scope_id\":\"scope_15\",\"delivery_date\":\"2026-02-03\",\"impressions\":5534,\"clicks\":164,\"spend_usd\":71.0,\"region\":\"Gothenburg\",\"eligible_scope\":false,\"click_through_rate_pct\":2.96,\"reports\":[{\"report_id\":\"outcome-report_819\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-02-07\"},{\"report_id\":\"outcome-report_820\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-02-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_458\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":25,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-02-11\",\"rate_pct\":96.15}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_277\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":845,\"reached_end\":758,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.12,\"retention_pct\":89.7},{\"id\":\"video-segment_278\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":758,\"reached_end\":432,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":1.19,\"retention_pct\":56.99}]},{\"delivery_id\":\"delivery_411\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_15\",\"delivery_date\":\"2026-02-02\",\"impressions\":6063,\"clicks\":162,\"spend_usd\":50.0,\"region\":\"Gothenburg\",\"eligible_scope\":false,\"click_through_rate_pct\":2.67,\"reports\":[{\"report_id\":\"outcome-report_821\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-02-06\"},{\"report_id\":\"outcome-report_822\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-02-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_459\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":22,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-02-10\",\"rate_pct\":95.65}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_279\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":1144,\"reached_end\":1020,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.26,\"retention_pct\":89.16},{\"id\":\"video-segment_280\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":1020,\"reached_end\":545,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.59,\"retention_pct\":53.43}]},{\"delivery_id\":\"delivery_412\",\"ad_id\":\"ad_115\",\"scope_id\":\"scope_15\",\"delivery_date\":\"2026-02-02\",\"impressions\":5736,\"clicks\":164,\"spend_usd\":81.0,\"region\":\"Gothenburg\",\"eligible_scope\":false,\"click_through_rate_pct\":2.86,\"reports\":[{\"report_id\":\"outcome-report_823\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-02-06\"},{\"report_id\":\"outcome-report_824\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-02-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_460\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":18,\"denominator\":19,\"window_days\":3,\"reported_on\":\"2026-02-10\",\"rate_pct\":94.74}],\"played_window_s\":[0.0,8.667],\"video_segments\":[{\"id\":\"video-segment_281\",\"from_s\":0.0,\"to_s\":6.867,\"starts\":918,\"reached_end\":489,\"cta_clicks\":22,\"cta_clicks_per_100_starts\":2.4,\"retention_pct\":53.27},{\"id\":\"video-segment_282\",\"from_s\":6.867,\"to_s\":8.667,\"starts\":489,\"reached_end\":438,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.23,\"retention_pct\":89.57}]},{\"delivery_id\":\"delivery_405\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_53\",\"delivery_date\":\"2026-02-04\",\"impressions\":6963,\"clicks\":86,\"spend_usd\":64.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.24,\"reports\":[{\"report_id\":\"outcome-report_809\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-02-08\"},{\"report_id\":\"outcome-report_810\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-02-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_452\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":19,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-02-12\",\"rate_pct\":82.61}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_267\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":1068,\"reached_end\":949,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.19,\"retention_pct\":88.86},{\"id\":\"video-segment_268\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":949,\"reached_end\":618,\"cta_clicks\":10,\"cta_clicks_per_100_starts\":1.05,\"retention_pct\":65.12}]},{\"delivery_id\":\"delivery_406\",\"ad_id\":\"ad_115\",\"scope_id\":\"scope_53\",\"delivery_date\":\"2026-02-04\",\"impressions\":6159,\"clicks\":109,\"spend_usd\":60.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.77,\"reports\":[{\"report_id\":\"outcome-report_811\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-02-08\"},{\"report_id\":\"outcome-report_812\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-02-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_453\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":15,\"denominator\":16,\"window_days\":3,\"reported_on\":\"2026-02-12\",\"rate_pct\":93.75}],\"played_window_s\":[0.0,8.667],\"video_segments\":[{\"id\":\"video-segment_269\",\"from_s\":0.0,\"to_s\":6.867,\"starts\":756,\"reached_end\":545,\"cta_clicks\":13,\"cta_clicks_per_100_starts\":1.72,\"retention_pct\":72.09},{\"id\":\"video-segment_270\",\"from_s\":6.867,\"to_s\":8.667,\"starts\":545,\"reached_end\":505,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.92,\"retention_pct\":92.66}]},{\"delivery_id\":\"delivery_407\",\"ad_id\":\"ad_116\",\"scope_id\":\"scope_53\",\"delivery_date\":\"2026-02-02\",\"impressions\":6534,\"clicks\":127,\"spend_usd\":54.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.94,\"reports\":[{\"report_id\":\"outcome-report_813\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-02-06\"},{\"report_id\":\"outcome-report_814\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-02-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_454\",\"metric\":\"published_workflow_verification_rate\",\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-02-15\",\"settles_on\":\"2026-02-16\",\"rate_pct\":null}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_271\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":657,\"reached_end\":601,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.46,\"retention_pct\":91.48},{\"id\":\"video-segment_272\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":601,\"reached_end\":419,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":1.33,\"retention_pct\":69.72}]},{\"delivery_id\":\"delivery_408\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_53\",\"delivery_date\":\"2026-02-03\",\"impressions\":8033,\"clicks\":68,\"spend_usd\":76.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":0.85,\"reports\":[{\"report_id\":\"outcome-report_815\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-02-07\"},{\"report_id\":\"outcome-report_816\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-02-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_456\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":10,\"denominator\":11,\"window_days\":3,\"reported_on\":\"2026-02-11\",\"rate_pct\":90.91}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_273\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":1015,\"reached_end\":944,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.3,\"retention_pct\":93.0},{\"id\":\"video-segment_274\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":944,\"reached_end\":625,\"cta_clicks\":10,\"cta_clicks_per_100_starts\":1.06,\"retention_pct\":66.21}]},{\"delivery_id\":\"delivery_417\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_85\",\"delivery_date\":\"2026-02-04\",\"impressions\":3979,\"clicks\":115,\"spend_usd\":70.0,\"region\":\"Melbourne\",\"eligible_scope\":false,\"click_through_rate_pct\":2.89,\"reports\":[{\"report_id\":\"outcome-report_833\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-02-08\"},{\"report_id\":\"outcome-report_834\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-02-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_466\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":27,\"denominator\":33,\"window_days\":3,\"reported_on\":\"2026-02-12\",\"rate_pct\":81.82}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_291\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":593,\"reached_end\":532,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":89.71},{\"id\":\"video-segment_292\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":532,\"reached_end\":316,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.94,\"retention_pct\":59.4}]},{\"delivery_id\":\"delivery_418\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_85\",\"delivery_date\":\"2026-02-02\",\"impressions\":4191,\"clicks\":116,\"spend_usd\":52.0,\"region\":\"Melbourne\",\"eligible_scope\":false,\"click_through_rate_pct\":2.77,\"reports\":[{\"report_id\":\"outcome-report_835\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-02-06\"},{\"report_id\":\"outcome-report_836\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-02-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_467\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":24,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-02-10\",\"rate_pct\":96.0}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_293\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":563,\"reached_end\":514,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":91.3},{\"id\":\"video-segment_294\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":514,\"reached_end\":354,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.39,\"retention_pct\":68.87}]},{\"delivery_id\":\"delivery_419\",\"ad_id\":\"ad_115\",\"scope_id\":\"scope_85\",\"delivery_date\":\"2026-02-04\",\"impressions\":3955,\"clicks\":129,\"spend_usd\":59.0,\"region\":\"Melbourne\",\"eligible_scope\":false,\"click_through_rate_pct\":3.26,\"reports\":[{\"report_id\":\"outcome-report_837\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-02-08\"},{\"report_id\":\"outcome-report_838\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-02-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_468\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":23,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-02-12\",\"rate_pct\":95.83}],\"played_window_s\":[0.0,8.667],\"video_segments\":[{\"id\":\"video-segment_295\",\"from_s\":0.0,\"to_s\":6.867,\"starts\":774,\"reached_end\":485,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":1.94,\"retention_pct\":62.66},{\"id\":\"video-segment_296\",\"from_s\":6.867,\"to_s\":8.667,\"starts\":485,\"reached_end\":429,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.41,\"retention_pct\":88.45}]},{\"delivery_id\":\"delivery_420\",\"ad_id\":\"ad_116\",\"scope_id\":\"scope_85\",\"delivery_date\":\"2026-02-03\",\"impressions\":3496,\"clicks\":149,\"spend_usd\":53.0,\"region\":\"Melbourne\",\"eligible_scope\":false,\"click_through_rate_pct\":4.26,\"reports\":[{\"report_id\":\"outcome-report_839\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-02-07\"},{\"report_id\":\"outcome-report_840\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-02-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_469\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":19,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-02-11\",\"rate_pct\":95.0}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_297\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":740,\"reached_end\":648,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.68,\"retention_pct\":87.57},{\"id\":\"video-segment_298\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":648,\"reached_end\":353,\"cta_clicks\":50,\"cta_clicks_per_100_starts\":7.72,\"retention_pct\":54.48}]},{\"delivery_id\":\"delivery_413\",\"ad_id\":\"ad_115\",\"scope_id\":\"scope_94\",\"delivery_date\":\"2026-02-02\",\"impressions\":7272,\"clicks\":153,\"spend_usd\":70.0,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.1,\"reports\":[{\"report_id\":\"outcome-report_825\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-02-06\"},{\"report_id\":\"outcome-report_826\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-02-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_461\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":17,\"denominator\":21,\"window_days\":3,\"reported_on\":\"2026-02-10\",\"rate_pct\":80.95}],\"played_window_s\":[0.0,8.667],\"video_segments\":[{\"id\":\"video-segment_283\",\"from_s\":0.0,\"to_s\":6.867,\"starts\":1057,\"reached_end\":707,\"cta_clicks\":17,\"cta_clicks_per_100_starts\":1.61,\"retention_pct\":66.89},{\"id\":\"video-segment_284\",\"from_s\":6.867,\"to_s\":8.667,\"starts\":707,\"reached_end\":635,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.85,\"retention_pct\":89.82}]},{\"delivery_id\":\"delivery_414\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_94\",\"delivery_date\":\"2026-02-02\",\"impressions\":6403,\"clicks\":81,\"spend_usd\":50.0,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.27,\"reports\":[{\"report_id\":\"outcome-report_827\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-02-06\"},{\"report_id\":\"outcome-report_828\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-02-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_462\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":47,\"denominator\":50,\"window_days\":3,\"reported_on\":\"2026-02-10\",\"rate_pct\":94.0}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_285\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":642,\"reached_end\":589,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.16,\"retention_pct\":91.74},{\"id\":\"video-segment_286\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":589,\"reached_end\":369,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.68,\"retention_pct\":62.65}]},{\"delivery_id\":\"delivery_415\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_94\",\"delivery_date\":\"2026-02-03\",\"impressions\":6321,\"clicks\":90,\"spend_usd\":57.0,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.42,\"reports\":[{\"report_id\":\"outcome-report_829\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-02-07\"},{\"report_id\":\"outcome-report_830\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-02-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_463\",\"metric\":\"published_workflow_verification_rate\",\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-02-15\",\"settles_on\":\"2026-02-16\",\"rate_pct\":null}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_287\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":862,\"reached_end\":753,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.35,\"retention_pct\":87.35},{\"id\":\"video-segment_288\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":753,\"reached_end\":477,\"cta_clicks\":23,\"cta_clicks_per_100_starts\":3.05,\"retention_pct\":63.35}]},{\"delivery_id\":\"delivery_416\",\"ad_id\":\"ad_116\",\"scope_id\":\"scope_94\",\"delivery_date\":\"2026-02-03\",\"impressions\":6254,\"clicks\":140,\"spend_usd\":53.0,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.24,\"reports\":[{\"report_id\":\"outcome-report_831\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-02-07\"},{\"report_id\":\"outcome-report_832\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":9,\"reported_on\":\"2026-02-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_465\",\"metric\":\"published_workflow_verification_rate\",\"numerator\":9,\"denominator\":10,\"window_days\":3,\"reported_on\":\"2026-02-11\",\"rate_pct\":90.0}],\"played_window_s\":[0.0,5.733],\"video_segments\":[{\"id\":\"video-segment_289\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":902,\"reached_end\":750,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.11,\"retention_pct\":83.15},{\"id\":\"video-segment_290\",\"from_s\":1.0,\"to_s\":5.733,\"starts\":750,\"reached_end\":422,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.27,\"retention_pct\":56.27}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_53\",\"delivery_ids\":[\"delivery_405\"],\"spend_usd\":64.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.3684,\"primary_value\":3.3684,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":19,\"secondary_denominator\":23,\"secondary_rate_pct\":82.6087,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_115\",\"scope_id\":\"scope_53\",\"delivery_ids\":[\"delivery_406\"],\"spend_usd\":60.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":15,\"secondary_denominator\":16,\"secondary_rate_pct\":93.75,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_116\",\"scope_id\":\"scope_53\",\"delivery_ids\":[\"delivery_407\"],\"spend_usd\":54.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.1538,\"primary_value\":4.1538,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":14,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-02-16\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_53\",\"delivery_ids\":[\"delivery_408\"],\"spend_usd\":76.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.6,\"primary_value\":7.6,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":10,\"secondary_denominator\":11,\"secondary_rate_pct\":90.9091,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_115\",\"scope_id\":\"scope_94\",\"delivery_ids\":[\"delivery_413\"],\"spend_usd\":70.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.1176,\"primary_value\":4.1176,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":17,\"secondary_denominator\":21,\"secondary_rate_pct\":80.9524,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_94\",\"delivery_ids\":[\"delivery_414\"],\"spend_usd\":50.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.3333,\"primary_value\":3.3333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":47,\"secondary_denominator\":50,\"secondary_rate_pct\":94.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_94\",\"delivery_ids\":[\"delivery_415\"],\"spend_usd\":57.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.3846,\"primary_value\":4.3846,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":14,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-02-16\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_116\",\"scope_id\":\"scope_94\",\"delivery_ids\":[\"delivery_416\"],\"spend_usd\":53.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":5.8889,\"primary_value\":5.8889,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":9,\"secondary_denominator\":10,\"secondary_rate_pct\":90.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01BeQ3wkscmjbSBPvhXoNCau",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BeQ3wkscmjbSBPvhXoNCau",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01WQVKzK5uYNQaNq1GRGaD8Q",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WQVKzK5uYNQaNq1GRGaD8Q",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_94\"},\"allocation_usd\":65}],\"unallocated_budget_usd\":106,\"steps\":[\"ad_113 in scope_94 gets $65, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_53\",\"spend_usd\":64.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.3684,\"primary_value\":3.3684,\"secondary_rate_pct\":82.6087,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"published_workflow_verification_rate 82.61% breaks >=94%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_115\",\"scope_id\":\"scope_53\",\"spend_usd\":60.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"secondary_rate_pct\":93.75,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"published_workflow_verification_rate 93.75% breaks >=94%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_116\",\"scope_id\":\"scope_53\",\"spend_usd\":54.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.1538,\"primary_value\":4.1538,\"scope_cap_usd\":0.0,\"blocked_because\":[\"published_workflow_verification_rate pending, settles 2026-02-16\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_53\",\"spend_usd\":76.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.6,\"primary_value\":7.6,\"secondary_rate_pct\":90.9091,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"published_workflow_verification_rate 90.91% breaks >=94%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_115\",\"scope_id\":\"scope_94\",\"spend_usd\":70.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.1176,\"primary_value\":4.1176,\"secondary_rate_pct\":80.9524,\"meets_limit\":false,\"scope_cap_usd\":65.0,\"blocked_because\":[\"published_workflow_verification_rate 80.95% breaks >=94%\"]},{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_94\",\"spend_usd\":50.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.3333,\"primary_value\":3.3333,\"secondary_rate_pct\":94.0,\"meets_limit\":true,\"scope_cap_usd\":65.0},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_94\",\"spend_usd\":57.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.3846,\"primary_value\":4.3846,\"scope_cap_usd\":65.0,\"blocked_because\":[\"published_workflow_verification_rate pending, settles 2026-02-16\"]},{\"ad_id\":\"ad_116\",\"scope_id\":\"scope_94\",\"spend_usd\":53.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":5.8889,\"primary_value\":5.8889,\"secondary_rate_pct\":90.0,\"meets_limit\":false,\"scope_cap_usd\":65.0,\"blocked_because\":[\"published_workflow_verification_rate 90.00% breaks >=94%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01SGkDaA2Er2pBoGyNwSqfZn",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_462",
+        "detail": "West Coast ad_113 verification is 47 of 50, exactly 94%, which passes >=94%. One failed review with 50 held fixed gives 46 of 50, or 92%, which fails."
+       },
+       {
+        "source_id": "secondary-report_463",
+        "detail": "ad_114 West Coast verification is pending until 2026-02-16. It cannot support spend today, and its $4.38 cost is above ad_113's."
+       }
+      ],
+      "rationale": "Reserve $65 for ad_113 on the West Coast. Its 47 of 50 verification rate is exactly 94%, which passes the \"at least 94%\" rule, at $3.33 per verified project. If one verified project failed, 46 of 50 would be 92%, ad_113 would fail and this spend would lose its support. $106 stays unspent: West Coast is capped at $65 and Northeast at $0. A higher cap or new qualifying results would be needed to spend more."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SGkDaA2Er2pBoGyNwSqfZn",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_113 in scope_94 gets $65, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_25",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_94"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 106,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_53"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.37,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": 82.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_115",
+    "scope": {
+     "scope_id": "scope_53"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_116",
+    "scope": {
+     "scope_id": "scope_53"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_53"
+    },
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": 90.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_115",
+    "scope": {
+     "scope_id": "scope_94"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": 80.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_94"
+    },
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": 94.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_94"
+    },
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_116",
+    "scope": {
+     "scope_id": "scope_94"
+    },
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.89,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "published_workflow_verification_rate",
+     "value": 90.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 94.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_25",
+    "detail": "Lower cost per verified first published working project. The budget is $171, the published workflow verification rate must be >= 94% and the evidence cutoff is Feb 15."
+   },
+   {
+    "source_id": "scope_53",
+    "detail": "Eligible placement in Northeast. Spend cap $0."
+   },
+   {
+    "source_id": "scope_94",
+    "detail": "Eligible placement in West Coast. Spend cap $65."
+   },
+   {
+    "source_id": "outcome-report_810",
+    "detail": "ad_113 in Northeast: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_452",
+    "detail": "ad_113 in Northeast: published workflow verification rate was 19 of 23 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_812",
+    "detail": "ad_115 in Northeast: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_453",
+    "detail": "ad_115 in Northeast: published workflow verification rate was 15 of 16 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_814",
+    "detail": "ad_116 in Northeast: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_454",
+    "detail": "ad_116 in Northeast: published workflow verification rate is pending, expected Feb 16."
+   },
+   {
+    "source_id": "outcome-report_816",
+    "detail": "ad_114 in Northeast: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_456",
+    "detail": "ad_114 in Northeast: published workflow verification rate was 10 of 11 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_826",
+    "detail": "ad_115 in West Coast: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_461",
+    "detail": "ad_115 in West Coast: published workflow verification rate was 17 of 21 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_828",
+    "detail": "ad_113 in West Coast: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_462",
+    "detail": "ad_113 in West Coast: published workflow verification rate was 47 of 50 over 3 days. West Coast ad_113 verification is 47 of 50, exactly 94%, which passes >=94%. One failed review with 50 held fixed gives 46 of 50, or 92%, which fails."
+   },
+   {
+    "source_id": "delivery_414",
+    "detail": "ad_113 ran in West Coast on Feb 2 and spent $50."
+   },
+   {
+    "source_id": "outcome-report_830",
+    "detail": "ad_114 in West Coast: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_463",
+    "detail": "ad_114 in West Coast: published workflow verification rate is pending, expected Feb 16. ad_114 West Coast verification is pending until 2026-02-16. It cannot support spend today, and its $4.38 cost is above ad_113's."
+   },
+   {
+    "source_id": "outcome-report_832",
+    "detail": "ad_116 in West Coast: 9 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_465",
+    "detail": "ad_116 in West Coast: published workflow verification rate was 9 of 10 over 3 days."
+   }
+  ],
+  "rationale": "Reserve $65 for ad_113 on the West Coast. Its 47 of 50 verification rate is exactly 94%, which passes the \"at least 94%\" rule, at $3.33 per verified project. If one verified project failed, 46 of 50 would be 92%, ad_113 would fail and this spend would lose its support. $106 stays unspent: West Coast is capped at $65 and Northeast at $0. A higher cap or new qualifying results would be needed to spend more."
+ }
+}

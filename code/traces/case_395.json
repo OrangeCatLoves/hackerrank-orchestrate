@@ -1,0 +1,216 @@
+{
+ "case_id": "case_395",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 8.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4616,
+     "cache_read": 29954,
+     "output": 701,
+     "cost_usd": 0.0284854
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Fgi55UJh9PorQNYabNFoEF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Fgi55UJh9PorQNYabNFoEF",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_395\",\"campaign_id\":\"campaign_19\",\"question\":\"Which creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\",\"as_of\":\"2026-11-21\",\"decision_deadline\":\"2026-11-24\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_530\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time Flipkart customers checking the offer against their postcode\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_531\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"First-time Flipkart customers checking the offer against their postcode\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_85\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_86\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\",\"cta\":\"Shop Now\",\"media\":[\"pet-accessory-first-order-4829636330599991.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"returning-shopper-offer-1452758810354364.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"first-order-offer-953573607005202.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01DpCDtk8nFtEnQW1z7S5NcC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DpCDtk8nFtEnQW1z7S5NcC",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_order_delivery_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1121\",\"ad_id\":\"ad_85\",\"scope_id\":\"scope_530\",\"delivery_date\":\"2026-09-29\",\"impressions\":149621,\"clicks\":4062,\"spend_usd\":826.54,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":2.71,\"reports\":[{\"report_id\":\"outcome-report_2335\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1599,\"reported_on\":\"2026-09-30\"},{\"report_id\":\"outcome-report_2336\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":221,\"reported_on\":\"2026-10-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1190\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":143,\"denominator\":1300,\"window_days\":3,\"reported_on\":\"2026-10-03\",\"rate_pct\":11.0}]},{\"delivery_id\":\"delivery_1122\",\"ad_id\":\"ad_86\",\"scope_id\":\"scope_530\",\"delivery_date\":\"2026-09-29\",\"impressions\":231499,\"clicks\":7386,\"spend_usd\":826.54,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":3.19,\"reports\":[{\"report_id\":\"outcome-report_2337\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1300,\"reported_on\":\"2026-10-02\"},{\"report_id\":\"outcome-report_2338\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":156,\"reported_on\":\"2026-10-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1191\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":104,\"denominator\":1300,\"window_days\":3,\"reported_on\":\"2026-10-02\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_1123\",\"ad_id\":\"ad_85\",\"scope_id\":\"scope_531\",\"delivery_date\":\"2026-09-17\",\"impressions\":191994,\"clicks\":4715,\"spend_usd\":1033.24,\"region\":\"Pune\",\"eligible_scope\":false,\"click_through_rate_pct\":2.46,\"reports\":[{\"report_id\":\"outcome-report_2339\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1599,\"reported_on\":\"2026-09-20\"},{\"report_id\":\"outcome-report_2340\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":299,\"reported_on\":\"2026-09-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1192\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":117,\"denominator\":1300,\"window_days\":3,\"reported_on\":\"2026-09-23\",\"rate_pct\":9.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_530\",\"delivery_ids\":[\"delivery_1121\"],\"spend_usd\":826.54,\"qualifying_outcomes\":221,\"cost_per_outcome\":3.74,\"primary_value\":3.74,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":143,\"secondary_denominator\":1300,\"secondary_rate_pct\":11.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_86\",\"scope_id\":\"scope_530\",\"delivery_ids\":[\"delivery_1122\"],\"spend_usd\":826.54,\"qualifying_outcomes\":156,\"cost_per_outcome\":5.2983,\"primary_value\":5.2983,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":104,\"secondary_denominator\":1300,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_019izYm8r9AjiRyaVtmD7wQR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019izYm8r9AjiRyaVtmD7wQR",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01E38BWHNCsjC2Bym6VNZWb6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01E38BWHNCsjC2Bym6VNZWb6",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_530\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_86 in scope_530 gets $120, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_530\",\"spend_usd\":826.54,\"qualifying_outcomes\":221,\"cost_per_outcome\":3.74,\"primary_value\":3.74,\"secondary_rate_pct\":11.0,\"meets_limit\":false,\"scope_cap_usd\":120.0,\"blocked_because\":[\"first_order_delivery_failure_rate 11.00% breaks <=10%\"]},{\"ad_id\":\"ad_86\",\"scope_id\":\"scope_530\",\"spend_usd\":826.54,\"qualifying_outcomes\":156,\"cost_per_outcome\":5.2983,\"primary_value\":5.2983,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01S8auMwgoB9BT2HvdRahWDS",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_1190",
+        "detail": "ad_85 in Hyderabad had 143 of 1300 first orders fail delivery (11%), above the 10% cap, despite a lower cost of $3.74 per order."
+       },
+       {
+        "source_id": "outcome-report_2340",
+        "detail": "ad_85's Pune result comes from an ineligible placement, so it does not support spend."
+       }
+      ],
+      "rationale": "Put the full $120 on ad_86 in Hyderabad. It delivered 156 paid, delivered first orders at $5.30 each, with 8% delivery failure. ad_85 was cheaper at $3.74 per order, but its 11% failure rate breaks your 10% cap. Its Pune results don't count because that placement isn't eligible. No money is left over. This would change if newer Hyderabad results showed ad_85 at 10% or below, or ad_86 above it."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01S8auMwgoB9BT2HvdRahWDS",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_86 in scope_530 gets $120, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_395",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "spend_usd": 826.54,
+    "qualifying_outcomes": 221,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 11.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "spend_usd": 826.54,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_395",
+    "detail": "Lower cost per first paid delivered eligible app order. The budget is $120, the first order delivery failure rate must be <= 10% and the evidence cutoff is Nov 21."
+   },
+   {
+    "source_id": "scope_530",
+    "detail": "Eligible placement in Hyderabad. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_2336",
+    "detail": "ad_85 in Hyderabad: 221 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1190",
+    "detail": "ad_85 in Hyderabad: first order delivery failure rate was 143 of 1300 over 3 days. ad_85 in Hyderabad had 143 of 1300 first orders fail delivery (11%), above the 10% cap, despite a lower cost of $3.74 per order."
+   },
+   {
+    "source_id": "outcome-report_2338",
+    "detail": "ad_86 in Hyderabad: 156 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1191",
+    "detail": "ad_86 in Hyderabad: first order delivery failure rate was 104 of 1300 over 3 days."
+   },
+   {
+    "source_id": "delivery_1122",
+    "detail": "ad_86 ran in Hyderabad on Sep 29 and spent $826.54."
+   },
+   {
+    "source_id": "outcome-report_2340",
+    "detail": "ad_85's Pune result comes from an ineligible placement, so it does not support spend."
+   }
+  ],
+  "rationale": "Put the full $120 on ad_86 in Hyderabad. It delivered 156 paid, delivered first orders at $5.30 each, with 8% delivery failure. ad_85 was cheaper at $3.74 per order, but its 11% failure rate breaks your 10% cap. Its Pune results don't count because that placement isn't eligible. No money is left over. This would change if newer Hyderabad results showed ad_85 at 10% or below, or ad_86 above it."
+ }
+}

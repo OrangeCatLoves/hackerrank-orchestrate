@@ -1,0 +1,216 @@
+{
+ "case_id": "case_309",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4524,
+     "cache_read": 29448,
+     "output": 911,
+     "cost_usd": 0.0301668
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01QVLEYjAuJLKxFcRAcmoxdW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QVLEYjAuJLKxFcRAcmoxdW",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_309\",\"campaign_id\":\"campaign_08\",\"question\":\"Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.\",\"as_of\":\"2026-11-08\",\"decision_deadline\":\"2026-11-12\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_eligible_trade_in_estimate\",\"secondary_metric\":\"invalid_estimate_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Apple · Get more shoppers to price a phone trade-in\\n\\n- **Campaign ID** `campaign_08`\\n\\n## What the campaign is about\\n\\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed eligible trade-in estimate.\\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\\n\\n## Budget\\n\\n- **Total budget** USD 780.\\n- **Testing allowance** Up to USD 390 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\\n\",\"scopes\":[{\"scope_id\":\"scope_484\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Phone owners comparing the upgrade price after trade-in\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_485\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Phone owners comparing the upgrade price after trade-in\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_37\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media\":[\"android-trade-in-1059952120380116.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_38\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\",\"cta\":\"Shop Now\",\"media\":[\"iphone-trade-in-1446205074020714.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XF1DcwnRzPCWhx9CiAoztL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XF1DcwnRzPCWhx9CiAoztL",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"invalid_estimate_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1051\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_484\",\"delivery_date\":\"2026-10-19\",\"impressions\":115001,\"clicks\":5943,\"spend_usd\":1450.96,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":5.17,\"reports\":[{\"report_id\":\"outcome-report_2174\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":1932,\"reported_on\":\"2026-10-21\"},{\"report_id\":\"outcome-report_2175\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":266,\"reported_on\":\"2026-10-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1120\",\"metric\":\"invalid_estimate_rate\",\"numerator\":126,\"denominator\":1400,\"window_days\":3,\"reported_on\":\"2026-10-25\",\"rate_pct\":9.0}]},{\"delivery_id\":\"delivery_1052\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_484\",\"delivery_date\":\"2026-10-19\",\"impressions\":102876,\"clicks\":4266,\"spend_usd\":1450.96,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":4.15,\"reports\":[{\"report_id\":\"outcome-report_2176\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":1750,\"reported_on\":\"2026-10-21\"},{\"report_id\":\"outcome-report_2177\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-10-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1121\",\"metric\":\"invalid_estimate_rate\",\"numerator\":84,\"denominator\":1400,\"window_days\":3,\"reported_on\":\"2026-10-24\",\"rate_pct\":6.0}]},{\"delivery_id\":\"delivery_1053\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_485\",\"delivery_date\":\"2026-10-07\",\"impressions\":91328,\"clicks\":2817,\"spend_usd\":1813.7,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":3.08,\"reports\":[{\"report_id\":\"outcome-report_2178\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":1370,\"reported_on\":\"2026-10-08\"},{\"report_id\":\"outcome-report_2179\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":350,\"reported_on\":\"2026-10-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1122\",\"metric\":\"invalid_estimate_rate\",\"numerator\":91,\"denominator\":1300,\"window_days\":3,\"reported_on\":\"2026-10-12\",\"rate_pct\":7.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_484\",\"delivery_ids\":[\"delivery_1051\"],\"spend_usd\":1450.96,\"qualifying_outcomes\":266,\"cost_per_outcome\":5.4547,\"primary_value\":5.4547,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":126,\"secondary_denominator\":1400,\"secondary_rate_pct\":9.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_484\",\"delivery_ids\":[\"delivery_1052\"],\"spend_usd\":1450.96,\"qualifying_outcomes\":196,\"cost_per_outcome\":7.4029,\"primary_value\":7.4029,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":84,\"secondary_denominator\":1400,\"secondary_rate_pct\":6.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01TdgFPMcJu516n5zYztA4Ka",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TdgFPMcJu516n5zYztA4Ka",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015cRZePTX6a4X17FTL6pDye",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015cRZePTX6a4X17FTL6pDye",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_38 in scope_484 gets $155, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_484\",\"spend_usd\":1450.96,\"qualifying_outcomes\":266,\"cost_per_outcome\":5.4547,\"primary_value\":5.4547,\"secondary_rate_pct\":9.0,\"meets_limit\":false,\"scope_cap_usd\":155.0,\"blocked_because\":[\"invalid_estimate_rate 9.00% breaks <=8%\"]},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_484\",\"spend_usd\":1450.96,\"qualifying_outcomes\":196,\"cost_per_outcome\":7.4029,\"primary_value\":7.4029,\"secondary_rate_pct\":6.0,\"meets_limit\":true,\"scope_cap_usd\":155.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01GK17tAvjm4j2c8mHTUNr54",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_1120",
+        "detail": "ad_37 in California had an invalid estimate rate of 9% (126 of 1400), above the 8% cap, despite its lower cost per completed estimate."
+       },
+       {
+        "source_id": "outcome-report_2179",
+        "detail": "ad_37's New York results (350 completed estimates, 7% invalid) come from an ineligible placement and do not justify spend."
+       }
+      ],
+      "rationale": "Put the full $155 on ad_38 in California. It cost $7.40 per completed eligible estimate, with a 6% invalid rate, inside your 8% cap. ad_37 was cheaper at $5.45 but its 9% invalid rate breaks the cap. Its New York results do not count because that placement is ineligible. No money is left over. Reconsider ad_37 if new California results show its invalid rate at 8% or lower."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GK17tAvjm4j2c8mHTUNr54",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_38 in scope_484 gets $155, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_309",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_484"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_484"
+    },
+    "spend_usd": 1450.96,
+    "qualifying_outcomes": 266,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.45,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 9.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_484"
+    },
+    "spend_usd": 1450.96,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_309",
+    "detail": "Lower cost per first completed eligible trade in estimate. The budget is $155, the invalid estimate rate must be <= 8% and the evidence cutoff is Nov 8."
+   },
+   {
+    "source_id": "scope_484",
+    "detail": "Eligible placement in California. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_2175",
+    "detail": "ad_37 in California: 266 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1120",
+    "detail": "ad_37 in California: invalid estimate rate was 126 of 1400 over 3 days. ad_37 in California had an invalid estimate rate of 9% (126 of 1400), above the 8% cap, despite its lower cost per completed estimate."
+   },
+   {
+    "source_id": "outcome-report_2177",
+    "detail": "ad_38 in California: 196 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1121",
+    "detail": "ad_38 in California: invalid estimate rate was 84 of 1400 over 3 days."
+   },
+   {
+    "source_id": "delivery_1052",
+    "detail": "ad_38 ran in California on Oct 19 and spent $1,450.96."
+   },
+   {
+    "source_id": "outcome-report_2179",
+    "detail": "ad_37's New York results (350 completed estimates, 7% invalid) come from an ineligible placement and do not justify spend."
+   }
+  ],
+  "rationale": "Put the full $155 on ad_38 in California. It cost $7.40 per completed eligible estimate, with a 6% invalid rate, inside your 8% cap. ad_37 was cheaper at $5.45 but its 9% invalid rate breaks the cap. Its New York results do not count because that placement is ineligible. No money is left over. Reconsider ad_37 if new California results show its invalid rate at 8% or lower."
+ }
+}

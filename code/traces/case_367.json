@@ -1,0 +1,236 @@
+{
+ "case_id": "case_367",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4968,
+     "cache_read": 30111,
+     "output": 954,
+     "cost_usd": 0.0324391
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01A87UUc8biwjGW5Hf5CboDN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01A87UUc8biwjGW5Hf5CboDN",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_367\",\"campaign_id\":\"campaign_03\",\"question\":\"Which additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\",\"as_of\":\"2026-06-03\",\"decision_deadline\":\"2026-06-05\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_879\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"Nearby iPhone users who checked store hours before their commute\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_880\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"Nearby iPhone users who checked store hours before their commute\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":130.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_300\",\"scope_id\":\"scope_879\",\"ad_id\":\"ad_13\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-05-28\",\"reported_on\":\"2026-05-28\",\"reason\":\"Provisional allocation before review of participating store pickup slots.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_301\",\"scope_id\":\"scope_879\",\"ad_id\":\"ad_13\",\"max_spend_usd\":0.0,\"remaining_capacity\":0,\"effective_on\":\"2026-06-02\",\"reported_on\":\"2026-06-02\",\"reason\":\"Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_302\",\"scope_id\":\"scope_879\",\"ad_id\":\"ad_13\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-06\",\"reported_on\":\"2026-06-03\",\"reason\":\"Next release for participating store pickup slots.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_303\",\"scope_id\":\"scope_880\",\"ad_id\":\"ad_12\",\"max_spend_usd\":65.0,\"effective_on\":\"2026-06-02\",\"reported_on\":\"2026-06-02\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01YGVrZQv9hgTs5em1cXpBtA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YGVrZQv9hgTs5em1cXpBtA",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1664\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_879\",\"delivery_date\":\"2026-05-15\",\"impressions\":62703,\"clicks\":1646,\"spend_usd\":742.91,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.63,\"reports\":[{\"report_id\":\"outcome-report_3498\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":567,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_3499\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":133,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1733\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":42,\"denominator\":567,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":7.41}]},{\"delivery_id\":\"delivery_1665\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_880\",\"delivery_date\":\"2026-05-15\",\"impressions\":59982,\"clicks\":1490,\"spend_usd\":742.91,\"region\":\"Boston\",\"eligible_scope\":true,\"click_through_rate_pct\":2.48,\"reports\":[{\"report_id\":\"outcome-report_3500\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":217,\"reported_on\":\"2026-05-18\"},{\"report_id\":\"outcome-report_3501\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1734\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":14,\"denominator\":217,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":6.45}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_879\",\"delivery_ids\":[\"delivery_1664\"],\"spend_usd\":742.91,\"qualifying_outcomes\":133,\"cost_per_outcome\":5.5858,\"primary_value\":5.5858,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":42,\"secondary_denominator\":567,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_880\",\"delivery_ids\":[\"delivery_1665\"],\"spend_usd\":742.91,\"qualifying_outcomes\":91,\"cost_per_outcome\":8.1638,\"primary_value\":8.1638,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":14,\"secondary_denominator\":217,\"secondary_rate_pct\":6.4516,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01T9Et3TY1L2YGUQtRApT5e3",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01T9Et3TY1L2YGUQtRApT5e3",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01KzQhtKhGP5gHKhQZWkZ6b7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KzQhtKhGP5gHKhQZWkZ6b7",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_880\"},\"allocation_usd\":65}],\"unallocated_budget_usd\":65,\"steps\":[\"ad_12 in scope_880 gets $65, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_879\",\"spend_usd\":742.91,\"qualifying_outcomes\":133,\"cost_per_outcome\":5.5858,\"primary_value\":5.5858,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":0.0,\"blocked_because\":[\"ad cap is $0 (ad-limit_301)\"]},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_880\",\"spend_usd\":742.91,\"qualifying_outcomes\":91,\"cost_per_outcome\":8.1638,\"primary_value\":8.1638,\"secondary_rate_pct\":6.4516,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":65.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01KqL3JTjibHaBvHqfb4TDWL",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_301",
+        "detail": "In force: Seattle ad_13 has $0 and no remaining pickup-slot capacity, and availability cannot be transferred."
+       },
+       {
+        "source_id": "ad-limit_303",
+        "detail": "In force: ad_12 in Boston is capped at $65 of approved local backup capacity."
+       },
+       {
+        "source_id": "ad-limit_302",
+        "detail": "Seattle's $130 release is not effective until 2026-06-06, so it cannot be used now."
+       },
+       {
+        "source_id": "outcome-report_3499",
+        "detail": "ad_13 in Seattle had 133 fulfilled orders on $742.91, about $5.59 each, but is blocked by capacity."
+       }
+      ],
+      "rationale": "Spend $65 now on ad_12 in Boston and hold $65. It delivered 91 first fulfilled orders on $742.91, or $8.16 each, with 6.45% seven-day uninstalls against a 10% limit. ad_13 in Seattle was cheaper at $5.59, but Seattle currently has no pickup-slot capacity. Boston is capped at $65. Seattle's $130 release takes effect June 6, after the June 5 decision deadline; revisit the plan then if it is confirmed."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KqL3JTjibHaBvHqfb4TDWL",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_12 in scope_880 gets $65, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_367",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_880"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_879"
+    },
+    "spend_usd": 742.91,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_880"
+    },
+    "spend_usd": 742.91,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_367",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 3."
+   },
+   {
+    "source_id": "scope_879",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "scope_880",
+    "detail": "Eligible placement in Boston. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_3499",
+    "detail": "ad_13 in Seattle: 133 qualifying outcomes. ad_13 in Seattle had 133 fulfilled orders on $742.91, about $5.59 each, but is blocked by capacity."
+   },
+   {
+    "source_id": "secondary-report_1733",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 42 of 567 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_301",
+    "detail": "ad_13 in Seattle is capped at $0 at the cutoff. In force: Seattle ad_13 has $0 and no remaining pickup-slot capacity, and availability cannot be transferred."
+   },
+   {
+    "source_id": "outcome-report_3501",
+    "detail": "ad_12 in Boston: 91 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1734",
+    "detail": "ad_12 in Boston: seven day uninstall rate was 14 of 217 over 7 days."
+   },
+   {
+    "source_id": "delivery_1665",
+    "detail": "ad_12 ran in Boston on May 15 and spent $742.91."
+   },
+   {
+    "source_id": "ad-limit_303",
+    "detail": "ad_12 in Boston is capped at $65 at the cutoff. In force: ad_12 in Boston is capped at $65 of approved local backup capacity."
+   },
+   {
+    "source_id": "ad-limit_302",
+    "detail": "Seattle's $130 release is not effective until 2026-06-06, so it cannot be used now."
+   }
+  ],
+  "rationale": "Spend $65 now on ad_12 in Boston and hold $65. It delivered 91 first fulfilled orders on $742.91, or $8.16 each, with 6.45% seven-day uninstalls against a 10% limit. ad_13 in Seattle was cheaper at $5.59, but Seattle currently has no pickup-slot capacity. Boston is capped at $65. Seattle's $130 release takes effect June 6, after the June 5 decision deadline; revisit the plan then if it is confirmed."
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "case_id": "case_103",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.0,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 7359,
+     "cache_read": 43496,
+     "output": 1678,
+     "cost_usd": 0.050585599999999994
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01DHg1BXH3ujemUAb5UyLJCF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DHg1BXH3ujemUAb5UyLJCF",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_103\",\"campaign_id\":\"campaign_12\",\"question\":\"Finance wants to reserve the Northeast Ramp follow-up before the review closes. Which supplied ad is actually eligible for that slot and what should remain in the artwork? Check the current sign-off against both the artwork and CTA. Count an attended Token Spend Management demo once per qualifying company.\",\"as_of\":\"2026-01-15\",\"decision_deadline\":\"2026-01-19\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_qualified_token_spend_demo\",\"secondary_metric\":\"qualified_demo_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":20.0},\"campaign_brief\":\"# Ramp · Get finance teams to attend a Ramp AI-spend demo\\n\\n- **Campaign ID** `campaign_12`\\n\\n## What the campaign is about\\n\\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended qualified demo.\\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\\n\\n## Budget\\n\\n- **Total budget** USD 770.\\n- **Testing allowance** Up to USD 380 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\\n\",\"scopes\":[{\"scope_id\":\"scope_1115\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Finance teams looking for a demo before their next spend review\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"ChromeOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1116\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Finance teams looking for a demo before their next spend review\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"ChromeOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_643\",\"scope_id\":\"scope_1115\",\"ad_id\":\"ad_55\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-01-11\",\"reported_on\":\"2026-01-11\",\"reason\":\"The working draft still describes the ownership-awareness Learn More placement.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_646\",\"scope_id\":\"scope_1115\",\"ad_id\":\"ad_54\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-01-11\",\"reported_on\":\"2026-01-11\",\"reason\":\"The working draft still describes the ownership-awareness Learn More placement.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_644\",\"scope_id\":\"scope_1115\",\"ad_id\":\"ad_55\",\"max_spend_usd\":108.0,\"effective_on\":\"2026-01-14\",\"reported_on\":\"2026-01-14\",\"reason\":\"Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_647\",\"scope_id\":\"scope_1115\",\"ad_id\":\"ad_54\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-01-14\",\"reported_on\":\"2026-01-14\",\"reason\":\"Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_161\",\"brand\":\"Ramp\",\"source\":\"campaign\",\"copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"See Details\",\"media\":[\"ai-cost-ownership-2699190287187759.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_54\",\"brand\":\"Ramp\",\"source\":\"campaign\",\"copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media\":[\"ai-cost-ownership-2699190287187759.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_55\",\"brand\":\"Ramp\",\"source\":\"campaign\",\"copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media\":[\"ai-spend-visibility-29895819873336825.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Gk2zWxdX8R6CaTs9MBoHhD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Gk2zWxdX8R6CaTs9MBoHhD",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"qualified_demo_no_show_rate <= 20%\",\"deliveries\":[{\"delivery_id\":\"delivery_2008\",\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1115\",\"delivery_date\":\"2025-07-22\",\"impressions\":19118,\"clicks\":399,\"spend_usd\":315.6,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.09,\"reports\":[{\"report_id\":\"outcome-report_4218\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":62,\"reported_on\":\"2025-07-24\"},{\"report_id\":\"outcome-report_4219\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2025-07-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2071\",\"metric\":\"qualified_demo_no_show_rate\",\"numerator\":11,\"denominator\":62,\"window_days\":3,\"reported_on\":\"2025-07-25\",\"rate_pct\":17.74}]},{\"delivery_id\":\"delivery_2009\",\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1115\",\"delivery_date\":\"2025-07-22\",\"impressions\":19078,\"clicks\":500,\"spend_usd\":315.6,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.62,\"reports\":[{\"report_id\":\"outcome-report_4220\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":106,\"reported_on\":\"2025-07-23\"},{\"report_id\":\"outcome-report_4221\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2025-07-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2072\",\"metric\":\"qualified_demo_no_show_rate\",\"numerator\":18,\"denominator\":106,\"window_days\":3,\"reported_on\":\"2025-07-27\",\"rate_pct\":16.98}]},{\"delivery_id\":\"delivery_2010\",\"ad_id\":\"ad_161\",\"scope_id\":\"scope_1116\",\"delivery_date\":\"2025-07-08\",\"impressions\":18580,\"clicks\":656,\"spend_usd\":340.74,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":3.53,\"reports\":[{\"report_id\":\"outcome-report_4222\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":98,\"reported_on\":\"2025-07-11\"},{\"report_id\":\"outcome-report_4223\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":42,\"reported_on\":\"2025-07-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2073\",\"metric\":\"qualified_demo_no_show_rate\",\"numerator\":17,\"denominator\":98,\"window_days\":3,\"reported_on\":\"2025-07-14\",\"rate_pct\":17.35}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1115\",\"delivery_ids\":[\"delivery_2008\"],\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"cost_per_outcome\":13.15,\"primary_value\":13.15,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":11,\"secondary_denominator\":62,\"secondary_rate_pct\":17.7419,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1115\",\"delivery_ids\":[\"delivery_2009\"],\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"cost_per_outcome\":13.15,\"primary_value\":13.15,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":18,\"secondary_denominator\":106,\"secondary_rate_pct\":16.9811,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_012FsG2xD7VohaBfirqUALkD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012FsG2xD7VohaBfirqUALkD",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Hy7FQ1LLebgo77uTRRR7nj",
+     "input": {
+      "ad_id": "ad_54",
+      "delivery_id": "delivery_2008"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Hy7FQ1LLebgo77uTRRR7nj",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_54\", \"copy\": \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\", \"cta\": \"Learn More\", \"note\": null}",
+      "ai-cost-ownership-2699190287187759.jpg: still image",
+      "[image, 22304 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01UnDcsjSFoZ3Y1fyfZKonvA",
+     "input": {
+      "ad_id": "ad_55",
+      "delivery_id": "delivery_2009"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UnDcsjSFoZ3Y1fyfZKonvA",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_55\", \"copy\": \"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\", \"cta\": \"Request a demo\", \"note\": null}",
+      "ai-spend-visibility-29895819873336825.jpg: still image",
+      "[image, 23186 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01GqtWChk7D8anUPWbAE934Z",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_1115",
+        "reason": "Artwork traces by team, project or key, not provider and model; button is Learn More, not Request a demo.",
+        "condition_quote": "The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GqtWChk7D8anUPWbAE934Z",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":108}],\"unallocated_budget_usd\":22,\"steps\":[\"ad_55 in scope_1115 gets $108, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1115\",\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"cost_per_outcome\":13.15,\"primary_value\":13.15,\"secondary_rate_pct\":17.7419,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":130.0,\"blocked_because\":[\"excluded by you: Artwork traces by team, project or key, not provider and model; button is Learn More, not Request a demo.\"]},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1115\",\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"cost_per_outcome\":13.15,\"primary_value\":13.15,\"secondary_rate_pct\":16.9811,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":108.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1115\",\"reason\":\"Artwork traces by team, project or key, not provider and model; button is Learn More, not Request a demo.\",\"condition_quote\":\"The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01WMkhatUV4fg3yUR2JNMCGW",
+     "input": {
+      "rationale": "Reserve $108 for ad_55 in the Northeast. Keep \"Trace changes by provider and model.\" in the artwork and the Request a demo button. It cost $13.15 per attended qualified demo (24 demos), with 16.98% no-shows against a 20% limit. ad_54 matched that cost, but its artwork shows team, project or key and its button says Learn More. The remaining $22 stays unallocated because ad_55 is capped at $108. A new sign-off could change this.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_55",
+        "element": "Artwork subheadline",
+        "proposed_change": "Keep the line \"Trace changes by provider and model.\" under the headline \"AI spend changed. Know why.\" and ship it unaltered.",
+        "reason": "The in-force sign-off requires provider and model as the dimensions for tracing AI spend.",
+        "reference": "Image subheadline: \"Trace changes by provider and model.\"",
+        "source_id": "ad-limit_644"
+       },
+       {
+        "ad_variant_id": "ad_55",
+        "element": "CTA button",
+        "proposed_change": "Keep the button as \"Request a demo\".",
+        "reason": "The reserved destination requires it.",
+        "reference": "CTA: \"Request a demo\"",
+        "source_id": "ad-limit_644"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_647",
+        "detail": "ad_54 carries the same sign-off conditions. Its image says \"See spend by team, project or key where available.\" and its button is Learn More, so it fails despite its $130 cap."
+       },
+       {
+        "source_id": "ad-limit_643",
+        "detail": "The earlier $130 draft for ad_55 is superseded; the in-force cap is $108."
+       },
+       {
+        "source_id": "delivery_2010",
+        "detail": "ad_161 ran only on the West Coast, which is not an eligible scope, so it cannot support Northeast spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WMkhatUV4fg3yUR2JNMCGW",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_54",
+       "scope_id": "scope_1115",
+       "reason": "Artwork traces by team, project or key, not provider and model; button is Learn More, not Request a demo.",
+       "condition_quote": "The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      }
+     ]
+    },
+    "steps": [
+     "ad_55 in scope_1115 gets $108, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_54",
+     "ad_55"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_103",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_1115"
+    },
+    "allocation_usd": 108
+   }
+  ],
+  "unallocated_budget_usd": 22,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_1115"
+    },
+    "spend_usd": 315.6,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 13.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 17.74,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_1115"
+    },
+    "spend_usd": 315.6,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 13.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 16.98,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_55",
+    "element": "Artwork subheadline",
+    "proposed_change": "Keep the line \"Trace changes by provider and model.\" under the headline \"AI spend changed. Know why.\" and ship it unaltered.",
+    "reason": "The in-force sign-off requires provider and model as the dimensions for tracing AI spend.",
+    "reference": "Image subheadline: \"Trace changes by provider and model.\"",
+    "source_id": "ad-limit_644"
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "element": "CTA button",
+    "proposed_change": "Keep the button as \"Request a demo\".",
+    "reason": "The reserved destination requires it.",
+    "reference": "CTA: \"Request a demo\"",
+    "source_id": "ad-limit_644"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_103",
+    "detail": "Lower cost per attended qualified token spend demo. The budget is $130, the qualified demo no show rate must be <= 20% and the evidence cutoff is Jan 15."
+   },
+   {
+    "source_id": "scope_1115",
+    "detail": "Eligible placement in Northeast. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4219",
+    "detail": "ad_54 in Northeast: 24 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2071",
+    "detail": "ad_54 in Northeast: qualified demo no show rate was 11 of 62 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_647",
+    "detail": "ad_54 in Northeast is capped at $130 at the cutoff. ad_54 carries the same sign-off conditions. Its image says \"See spend by team, project or key where available.\" and its button is Learn More, so it fails despite its $130 cap."
+   },
+   {
+    "source_id": "outcome-report_4221",
+    "detail": "ad_55 in Northeast: 24 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2072",
+    "detail": "ad_55 in Northeast: qualified demo no show rate was 18 of 106 over 3 days."
+   },
+   {
+    "source_id": "delivery_2009",
+    "detail": "ad_55 ran in Northeast on Jul 22 and spent $315.60."
+   },
+   {
+    "source_id": "ad-limit_644",
+    "detail": "ad_55 in Northeast is capped at $108 at the cutoff."
+   },
+   {
+    "source_id": "ad-limit_643",
+    "detail": "The earlier $130 draft for ad_55 is superseded; the in-force cap is $108."
+   },
+   {
+    "source_id": "delivery_2010",
+    "detail": "ad_161 ran only on the West Coast, which is not an eligible scope, so it cannot support Northeast spend."
+   }
+  ],
+  "rationale": "Reserve $108 for ad_55 in the Northeast. Keep \"Trace changes by provider and model.\" in the artwork and the Request a demo button. It cost $13.15 per attended qualified demo (24 demos), with 16.98% no-shows against a 20% limit. ad_54 matched that cost, but its artwork shows team, project or key and its button says Learn More. The remaining $22 stays unallocated because ad_55 is capped at $108. A new sign-off could change this."
+ }
+}

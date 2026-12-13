@@ -1,0 +1,303 @@
+{
+ "case_id": "case_547",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6928,
+     "cache_read": 32848,
+     "output": 1521,
+     "cost_usd": 0.046222799999999994
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Mtu4bQB2JJXB3JCRQQHBvz",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Mtu4bQB2JJXB3JCRQQHBvz",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_547\",\"campaign_id\":\"campaign_26\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders? Explain which breakdown matters. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\",\"as_of\":\"2026-06-20\",\"decision_deadline\":\"2026-06-23\",\"budget_usd\":155.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_coastal_collection_order\",\"outcome_value_usd\":42.0,\"secondary_metric\":\"coastal_collection_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Bose · Sell the Bose Coastal Collection before it sells out\\n\\n- **Campaign ID** `campaign_26`\\n\\n## What the campaign is about\\n\\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\\n\\n## Budget\\n\\n- **Total budget** USD 690.\\n- **Testing allowance** Up to USD 340 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\\n\",\"scopes\":[{\"scope_id\":\"scope_1010\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Bose shoppers who saved a Coastal Collection color\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_1011\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Bose shoppers who saved a Coastal Collection color\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_1012\",\"country\":\"US\",\"region\":\"Massachusetts\",\"audience\":\"Bose shoppers who saved a Coastal Collection color\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_123\",\"brand\":\"Bose\",\"source\":\"campaign\",\"copy\":\"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"cta\":\"Shop Now\",\"media\":[\"coastal-sport-open-earbuds-2400310990780695.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_124\",\"brand\":\"Bose\",\"source\":\"campaign\",\"copy\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"cta\":\"Check availability\",\"media\":[\"coastal-quietcomfort-headphones-4530401040552792.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01CBL2DGb1EQKmq1jBy8tb7X",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CBL2DGb1EQKmq1jBy8tb7X",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"coastal_collection_return_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1852\",\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1010\",\"delivery_date\":\"2026-06-02\",\"impressions\":58981,\"clicks\":3252,\"spend_usd\":673.28,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":5.51,\"reports\":[{\"report_id\":\"outcome-report_3892\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":884,\"reported_on\":\"2026-06-03\"},{\"report_id\":\"outcome-report_3893\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":176,\"reported_on\":\"2026-06-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1921\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":51,\"denominator\":884,\"window_days\":7,\"reported_on\":\"2026-06-10\",\"rate_pct\":5.77}]},{\"delivery_id\":\"delivery_1853\",\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1010\",\"delivery_date\":\"2026-06-02\",\"impressions\":53500,\"clicks\":2510,\"spend_usd\":673.28,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":4.69,\"reports\":[{\"report_id\":\"outcome-report_3894\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":544,\"reported_on\":\"2026-06-05\"},{\"report_id\":\"outcome-report_3895\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-06-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1922\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":24,\"denominator\":544,\"window_days\":7,\"reported_on\":\"2026-06-09\",\"rate_pct\":4.41}]},{\"delivery_id\":\"delivery_1854\",\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1011\",\"delivery_date\":\"2026-06-02\",\"impressions\":56946,\"clicks\":2866,\"spend_usd\":673.28,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":5.03,\"reports\":[{\"report_id\":\"outcome-report_3896\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":695,\"reported_on\":\"2026-06-04\"},{\"report_id\":\"outcome-report_3897\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-06-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1923\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":40,\"denominator\":695,\"window_days\":7,\"reported_on\":\"2026-06-10\",\"rate_pct\":5.76}]},{\"delivery_id\":\"delivery_1855\",\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1011\",\"delivery_date\":\"2026-06-02\",\"impressions\":50209,\"clicks\":1402,\"spend_usd\":673.28,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":2.79,\"reports\":[{\"report_id\":\"outcome-report_3898\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":320,\"reported_on\":\"2026-06-04\"},{\"report_id\":\"outcome-report_3899\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":208,\"reported_on\":\"2026-06-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1924\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":16,\"denominator\":320,\"window_days\":7,\"reported_on\":\"2026-06-09\",\"rate_pct\":5.0}]},{\"delivery_id\":\"delivery_1856\",\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1012\",\"delivery_date\":\"2026-06-02\",\"impressions\":119928,\"clicks\":3425,\"spend_usd\":1795.52,\"region\":\"Massachusetts\",\"eligible_scope\":false,\"click_through_rate_pct\":2.86,\"reports\":[{\"report_id\":\"outcome-report_3900\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":800,\"reported_on\":\"2026-06-03\"},{\"report_id\":\"outcome-report_3901\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":200,\"reported_on\":\"2026-06-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1925\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":48,\"denominator\":800,\"window_days\":7,\"reported_on\":\"2026-06-09\",\"rate_pct\":6.0}]},{\"delivery_id\":\"delivery_1857\",\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1012\",\"delivery_date\":\"2026-06-02\",\"impressions\":90629,\"clicks\":1813,\"spend_usd\":1271.76,\"region\":\"Massachusetts\",\"eligible_scope\":false,\"click_through_rate_pct\":2.0,\"reports\":[{\"report_id\":\"outcome-report_3902\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":416,\"reported_on\":\"2026-06-04\"},{\"report_id\":\"outcome-report_3903\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":272,\"reported_on\":\"2026-06-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1926\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":24,\"denominator\":416,\"window_days\":7,\"reported_on\":\"2026-06-12\",\"rate_pct\":5.77}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1010\",\"delivery_ids\":[\"delivery_1852\"],\"spend_usd\":673.28,\"qualifying_outcomes\":176,\"cost_per_outcome\":3.8255,\"primary_value\":6718.72,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":51,\"secondary_denominator\":884,\"secondary_rate_pct\":5.7692,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1010\",\"delivery_ids\":[\"delivery_1853\"],\"spend_usd\":673.28,\"qualifying_outcomes\":112,\"cost_per_outcome\":6.0114,\"primary_value\":4030.72,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":544,\"secondary_rate_pct\":4.4118,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1011\",\"delivery_ids\":[\"delivery_1854\"],\"spend_usd\":673.28,\"qualifying_outcomes\":104,\"cost_per_outcome\":6.4738,\"primary_value\":3694.72,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":695,\"secondary_rate_pct\":5.7554,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1011\",\"delivery_ids\":[\"delivery_1855\"],\"spend_usd\":673.28,\"qualifying_outcomes\":208,\"cost_per_outcome\":3.2369,\"primary_value\":8062.72,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":320,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01AN3v9urNbGhTk5TZFrEbfL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AN3v9urNbGhTk5TZFrEbfL",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01DBuLkvfoUptTrBYc6LAEpZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DBuLkvfoUptTrBYc6LAEpZ",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1011\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_124 in scope_1011 gets $155, bound by remaining budget\",\"ad_123 in scope_1011 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1010\",\"spend_usd\":673.28,\"qualifying_outcomes\":176,\"cost_per_outcome\":3.8255,\"primary_value\":6718.72,\"secondary_rate_pct\":5.7692,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1010\",\"spend_usd\":673.28,\"qualifying_outcomes\":112,\"cost_per_outcome\":6.0114,\"primary_value\":4030.72,\"secondary_rate_pct\":4.4118,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_1011\",\"spend_usd\":673.28,\"qualifying_outcomes\":104,\"cost_per_outcome\":6.4738,\"primary_value\":3694.72,\"secondary_rate_pct\":5.7554,\"meets_limit\":true,\"scope_cap_usd\":155.0},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_1011\",\"spend_usd\":673.28,\"qualifying_outcomes\":208,\"cost_per_outcome\":3.2369,\"primary_value\":8062.72,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":155.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01UPdQ4eDZ9R1XFZ2MeDVZh3",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1852",
+        "detail": "New York mobile: ad_123 returned 176 retained orders on $673.28 ($3.83 each), but this placement's spend cap is $0."
+       },
+       {
+        "source_id": "delivery_1853",
+        "detail": "New York mobile: ad_124 returned 112 retained orders on $673.28 ($6.01 each), so the ad ranking reverses between mobile and desktop."
+       },
+       {
+        "source_id": "delivery_1854",
+        "detail": "New York desktop: ad_123 had more placed orders (695) than ad_124 (320) but fewer retained orders (104 against 208), at $6.47 each."
+       },
+       {
+        "source_id": "delivery_1857",
+        "detail": "Massachusetts Android mobile is not an eligible placement, so its results do not support spend."
+       }
+      ],
+      "rationale": "Put all $155 into ad_124 on New York desktop Facebook feed. It delivered 208 retained orders on $673.28, or $3.24 each, with 5% returns and $8,062.72 net contribution. The breakdown that matters is device within New York: ad_123 wins on mobile but loses on desktop ($6.47), and mobile is capped at $0. Massachusetts is ineligible. No money is left over. A reopened mobile cap or newer desktop results could change this. Past results do not guarantee the same return, and stock should be confirmed."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UPdQ4eDZ9R1XFZ2MeDVZh3",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_124 in scope_1011 gets $155, bound by remaining budget",
+     "ad_123 in scope_1011 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_547",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1011"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1010"
+    },
+    "spend_usd": 673.28,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "name": "net_value",
+     "value": 6718.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1010"
+    },
+    "spend_usd": 673.28,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "net_value",
+     "value": 4030.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 4.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1011"
+    },
+    "spend_usd": 673.28,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "net_value",
+     "value": 3694.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1011"
+    },
+    "spend_usd": 673.28,
+    "qualifying_outcomes": 208,
+    "primary": {
+     "name": "net_value",
+     "value": 8062.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_547",
+    "detail": "Maximize net value from retained eligible coastal collection order. The budget is $155, the coastal collection return rate must be <= 8% and the evidence cutoff is Jun 20."
+   },
+   {
+    "source_id": "scope_1010",
+    "detail": "Eligible placement in New York. Spend cap $0."
+   },
+   {
+    "source_id": "scope_1011",
+    "detail": "Eligible placement in New York. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_3893",
+    "detail": "ad_123 in New York: 176 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1921",
+    "detail": "ad_123 in New York: coastal collection return rate was 51 of 884 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_3895",
+    "detail": "ad_124 in New York: 112 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1922",
+    "detail": "ad_124 in New York: coastal collection return rate was 24 of 544 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_3897",
+    "detail": "ad_123 in New York: 104 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1923",
+    "detail": "ad_123 in New York: coastal collection return rate was 40 of 695 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_3899",
+    "detail": "ad_124 in New York: 208 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1924",
+    "detail": "ad_124 in New York: coastal collection return rate was 16 of 320 over 7 days."
+   },
+   {
+    "source_id": "delivery_1855",
+    "detail": "ad_124 ran in New York on Jun 2 and spent $673.28."
+   },
+   {
+    "source_id": "delivery_1852",
+    "detail": "New York mobile: ad_123 returned 176 retained orders on $673.28 ($3.83 each), but this placement's spend cap is $0."
+   },
+   {
+    "source_id": "delivery_1853",
+    "detail": "New York mobile: ad_124 returned 112 retained orders on $673.28 ($6.01 each), so the ad ranking reverses between mobile and desktop."
+   },
+   {
+    "source_id": "delivery_1854",
+    "detail": "New York desktop: ad_123 had more placed orders (695) than ad_124 (320) but fewer retained orders (104 against 208), at $6.47 each."
+   },
+   {
+    "source_id": "delivery_1857",
+    "detail": "Massachusetts Android mobile is not an eligible placement, so its results do not support spend."
+   }
+  ],
+  "rationale": "Put all $155 into ad_124 on New York desktop Facebook feed. It delivered 208 retained orders on $673.28, or $3.24 each, with 5% returns and $8,062.72 net contribution. The breakdown that matters is device within New York: ad_123 wins on mobile but loses on desktop ($6.47), and mobile is capped at $0. Massachusetts is ineligible. No money is left over. A reopened mobile cap or newer desktop results could change this. Past results do not guarantee the same return, and stock should be confirmed."
+ }
+}

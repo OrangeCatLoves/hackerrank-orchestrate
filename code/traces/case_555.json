@@ -1,0 +1,224 @@
+{
+ "case_id": "case_555",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4174,
+     "cache_read": 28706,
+     "output": 902,
+     "cost_usd": 0.0286026
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_015wy57XfhsDCPFRCuiwsxGm",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015wy57XfhsDCPFRCuiwsxGm",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_555\",\"campaign_id\":\"campaign_14\",\"question\":\"Can we commit the last $140 today? The client needs eligible attributed first app opens and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one eligible first app open following a new install attributed to the ad.\",\"as_of\":\"2026-09-15\",\"decision_deadline\":\"2026-09-17\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"eligible_attributed_first_app_open\",\"secondary_metric\":\"install_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":5.0},\"campaign_brief\":\"# DraftKings · Get football fans through their first app session\\n\\n- **Campaign ID** `campaign_14`\\n\\n## What the campaign is about\\n\\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per eligible first app open.\\n- **Qualifying outcome** One attributed first app open after an eligible new install.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\\n\",\"scopes\":[{\"scope_id\":\"scope_619\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Eligible first-time app users following football\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_120\",\"scope_id\":\"scope_619\",\"ad_id\":\"ad_64\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-09-14\",\"reported_on\":\"2026-09-14\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_63\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_64\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01RLCRkcM5cZWYkeGmSicQra",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RLCRkcM5cZWYkeGmSicQra",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"install_eligibility_rejection_rate <= 5%\",\"deliveries\":[{\"delivery_id\":\"delivery_1257\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_619\",\"delivery_date\":\"2026-09-04\",\"impressions\":7081,\"clicks\":226,\"spend_usd\":110.92,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":3.19,\"reports\":[{\"report_id\":\"outcome-report_2636\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":130,\"reported_on\":\"2026-09-06\"},{\"report_id\":\"outcome-report_2639\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"reported_on\":\"2026-09-12\",\"settles_on\":\"2026-09-18\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1326\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":3,\"denominator\":130,\"window_days\":3,\"reported_on\":\"2026-09-08\",\"rate_pct\":2.31}]},{\"delivery_id\":\"delivery_1258\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_619\",\"delivery_date\":\"2026-09-04\",\"impressions\":8355,\"clicks\":310,\"spend_usd\":110.92,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":3.71,\"reports\":[{\"report_id\":\"outcome-report_2637\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":100,\"reported_on\":\"2026-09-05\"},{\"report_id\":\"outcome-report_2638\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-09-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1327\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":2,\"denominator\":100,\"window_days\":3,\"reported_on\":\"2026-09-08\",\"rate_pct\":2.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_619\",\"delivery_ids\":[\"delivery_1257\"],\"spend_usd\":110.92,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":3,\"secondary_denominator\":130,\"secondary_rate_pct\":2.3077,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-09-18\"},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_619\",\"delivery_ids\":[\"delivery_1258\"],\"spend_usd\":110.92,\"qualifying_outcomes\":12,\"cost_per_outcome\":9.2433,\"primary_value\":9.2433,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":100,\"secondary_rate_pct\":2.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01NrTjhVH5SgtGHmuBh9h94Z",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NrTjhVH5SgtGHmuBh9h94Z",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01UrEzDCyKuTcQ5gHK6T8aVS",
+     "input": {
+      "min_confirmed_outcomes": 10
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UrEzDCyKuTcQ5gHK6T8aVS",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_619\"},\"allocation_usd\":70}],\"unallocated_budget_usd\":70,\"steps\":[\"ad_64 in scope_619 gets $70, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_619\",\"spend_usd\":110.92,\"secondary_rate_pct\":2.3077,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-09-18\"]},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_619\",\"spend_usd\":110.92,\"qualifying_outcomes\":12,\"cost_per_outcome\":9.2433,\"primary_value\":9.2433,\"secondary_rate_pct\":2.0,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"ad_cap_usd\":70.0}],\"rules\":{\"min_confirmed_outcomes\":10}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_013SddKZTQi7bM53hvDVSWcm",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_120",
+        "detail": "The in-force ceiling holds ad_64 to $70, below the $140 scope cap."
+       },
+       {
+        "source_id": "outcome-report_2639",
+        "detail": "ad_63's first app opens are still under qualification review and settle on 2026-09-18, after the 2026-09-17 decision deadline."
+       },
+       {
+        "source_id": "secondary-report_1326",
+        "detail": "ad_63 passes the rejection limit at 2.31%, but that does not replace a confirmed first app open count."
+       }
+      ],
+      "rationale": "Commit $70, not the full $140, to ad_64 in designated area A. It has 12 confirmed first app opens at $9.24 each and a 2% rejection rate, within the 5% limit. Its approved ceiling is $70, so $70 stays unspent. ad_63 has no confirmed opens yet; its results settle September 18, after your September 17 deadline. A raised ad_64 ceiling or a confirmed ad_63 result could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013SddKZTQi7bM53hvDVSWcm",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "min_confirmed_outcomes": 10
+    },
+    "steps": [
+     "ad_64 in scope_619 gets $70, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_555",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_619"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 70,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_619"
+    },
+    "spend_usd": 110.92,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.31,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_619"
+    },
+    "spend_usd": 110.92,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.24,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_555",
+    "detail": "Lower cost per eligible attributed first app open. The budget is $140, the install eligibility rejection rate must be <= 5% and the evidence cutoff is Sep 15."
+   },
+   {
+    "source_id": "scope_619",
+    "detail": "Eligible placement in designated area A. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_2639",
+    "detail": "ad_63 in designated area A: qualifying outcomes pending, expected Sep 18. ad_63's first app opens are still under qualification review and settle on 2026-09-18, after the 2026-09-17 decision deadline."
+   },
+   {
+    "source_id": "secondary-report_1326",
+    "detail": "ad_63 in designated area A: install eligibility rejection rate was 3 of 130 over 3 days. ad_63 passes the rejection limit at 2.31%, but that does not replace a confirmed first app open count."
+   },
+   {
+    "source_id": "outcome-report_2638",
+    "detail": "ad_64 in designated area A: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1327",
+    "detail": "ad_64 in designated area A: install eligibility rejection rate was 2 of 100 over 3 days."
+   },
+   {
+    "source_id": "delivery_1258",
+    "detail": "ad_64 ran in designated area A on Sep 4 and spent $110.92."
+   },
+   {
+    "source_id": "ad-limit_120",
+    "detail": "ad_64 in designated area A is capped at $70 at the cutoff. The in-force ceiling holds ad_64 to $70, below the $140 scope cap."
+   }
+  ],
+  "rationale": "Commit $70, not the full $140, to ad_64 in designated area A. It has 12 confirmed first app opens at $9.24 each and a 2% rejection rate, within the 5% limit. Its approved ceiling is $70, so $70 stays unspent. ad_63 has no confirmed opens yet; its results settle September 18, after your September 17 deadline. A raised ad_64 ceiling or a confirmed ad_63 result could change the plan."
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "case_id": "case_180",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4582,
+     "cache_read": 29509,
+     "output": 906,
+     "cost_usd": 0.030354900000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01KAfoteVL1iMRuDbUv3TjCs",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KAfoteVL1iMRuDbUv3TjCs",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_180\",\"campaign_id\":\"campaign_11\",\"question\":\"Which creative earns the next $125 when the client is optimizing for net contribution from retained eligible playsets and caps the late gift delivery rate at 8%? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\",\"as_of\":\"2026-12-20\",\"decision_deadline\":\"2026-12-23\",\"budget_usd\":125.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_playset_order\",\"outcome_value_usd\":26.0,\"secondary_metric\":\"late_gift_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\\n\\n- **Campaign ID** `campaign_11`\\n\\n## What the campaign is about\\n\\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 440.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\\n\",\"scopes\":[{\"scope_id\":\"scope_411\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Parents and relatives checking store stock for the holiday\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_412\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Parents and relatives checking store stock for the holiday\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_50\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media\":[\"calico-critters-cozy-cottage-1540755104503237.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_51\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015syy3eTBvDPhEyzuWP9FRv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015syy3eTBvDPhEyzuWP9FRv",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_940\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_411\",\"delivery_date\":\"2026-11-22\",\"impressions\":55464,\"clicks\":1517,\"spend_usd\":1048.08,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.74,\"reports\":[{\"report_id\":\"outcome-report_1918\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":664,\"reported_on\":\"2026-11-23\"},{\"report_id\":\"outcome-report_1919\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":209,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1009\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":52,\"denominator\":650,\"window_days\":3,\"reported_on\":\"2026-11-28\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_941\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_411\",\"delivery_date\":\"2026-11-22\",\"impressions\":59680,\"clicks\":2652,\"spend_usd\":1048.08,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.44,\"reports\":[{\"report_id\":\"outcome-report_1920\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":1162,\"reported_on\":\"2026-11-23\"},{\"report_id\":\"outcome-report_1921\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1010\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":66,\"denominator\":1100,\"window_days\":3,\"reported_on\":\"2026-11-25\",\"rate_pct\":6.0}]},{\"delivery_id\":\"delivery_942\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_412\",\"delivery_date\":\"2026-11-10\",\"impressions\":78472,\"clicks\":2036,\"spend_usd\":1310.1,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":2.59,\"reports\":[{\"report_id\":\"outcome-report_1922\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":878,\"reported_on\":\"2026-11-11\"},{\"report_id\":\"outcome-report_1923\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":275,\"reported_on\":\"2026-11-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1011\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":56,\"denominator\":800,\"window_days\":3,\"reported_on\":\"2026-11-14\",\"rate_pct\":7.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_411\",\"delivery_ids\":[\"delivery_940\"],\"spend_usd\":1048.08,\"qualifying_outcomes\":209,\"cost_per_outcome\":5.0147,\"primary_value\":4385.92,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":52,\"secondary_denominator\":650,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_411\",\"delivery_ids\":[\"delivery_941\"],\"spend_usd\":1048.08,\"qualifying_outcomes\":154,\"cost_per_outcome\":6.8057,\"primary_value\":2955.92,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":66,\"secondary_denominator\":1100,\"secondary_rate_pct\":6.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_018xjgx95juiBuHF5fVQ5H7V",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018xjgx95juiBuHF5fVQ5H7V",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01JpVYPt2Vx5RpuMJMMi1UhU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JpVYPt2Vx5RpuMJMMi1UhU",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_50 in scope_411 gets $125, bound by remaining budget\",\"ad_51 in scope_411 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_411\",\"spend_usd\":1048.08,\"qualifying_outcomes\":209,\"cost_per_outcome\":5.0147,\"primary_value\":4385.92,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_411\",\"spend_usd\":1048.08,\"qualifying_outcomes\":154,\"cost_per_outcome\":6.8057,\"primary_value\":2955.92,\"secondary_rate_pct\":6.0,\"meets_limit\":true,\"scope_cap_usd\":125.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01G6tKyVvYJtY18am3ZJfMzk",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1920",
+        "detail": "ad_51 had 1,162 orders placed against 664 for ad_50, but placed orders are not retained eligible orders, where ad_50 leads 209 to 154."
+       },
+       {
+        "source_id": "delivery_942",
+        "detail": "ad_50's Midwest delivery is outside the eligible scope and was not used to justify spend."
+       }
+      ],
+      "rationale": "Put the full $125 into ad_50 in the Northeast. It earned 209 retained orders on $1,048.08 ($5.01 each, $4,385.92 net contribution), against ad_51's 154 ($6.81 each, $2,955.92). ad_51 drew more clicks and placed orders, but fewer customers kept eligible playsets. ad_50's late gift delivery rate is exactly 8.00%, which passes the cap with no margin. Revisit if it rises. Nothing is left over. No controlled A/B test supports crediting any single creative element."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G6tKyVvYJtY18am3ZJfMzk",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_50 in scope_411 gets $125, bound by remaining budget",
+     "ad_51 in scope_411 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_180",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_411"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_411"
+    },
+    "spend_usd": 1048.08,
+    "qualifying_outcomes": 209,
+    "primary": {
+     "name": "net_value",
+     "value": 4385.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_411"
+    },
+    "spend_usd": 1048.08,
+    "qualifying_outcomes": 154,
+    "primary": {
+     "name": "net_value",
+     "value": 2955.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_180",
+    "detail": "Maximize net value from retained eligible playset order. The budget is $125, the late gift delivery rate must be <= 8% and the evidence cutoff is Dec 20."
+   },
+   {
+    "source_id": "scope_411",
+    "detail": "Eligible placement in Northeast. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_1919",
+    "detail": "ad_50 in Northeast: 209 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1009",
+    "detail": "ad_50 in Northeast: late gift delivery rate was 52 of 650 over 3 days."
+   },
+   {
+    "source_id": "delivery_940",
+    "detail": "ad_50 ran in Northeast on Nov 22 and spent $1,048.08."
+   },
+   {
+    "source_id": "outcome-report_1921",
+    "detail": "ad_51 in Northeast: 154 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1010",
+    "detail": "ad_51 in Northeast: late gift delivery rate was 66 of 1100 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1920",
+    "detail": "ad_51 had 1,162 orders placed against 664 for ad_50, but placed orders are not retained eligible orders, where ad_50 leads 209 to 154."
+   },
+   {
+    "source_id": "delivery_942",
+    "detail": "ad_50's Midwest delivery is outside the eligible scope and was not used to justify spend."
+   }
+  ],
+  "rationale": "Put the full $125 into ad_50 in the Northeast. It earned 209 retained orders on $1,048.08 ($5.01 each, $4,385.92 net contribution), against ad_51's 154 ($6.81 each, $2,955.92). ad_51 drew more clicks and placed orders, but fewer customers kept eligible playsets. ad_50's late gift delivery rate is exactly 8.00%, which passes the cap with no margin. Revisit if it rises. Nothing is left over. No controlled A/B test supports crediting any single creative element."
+ }
+}

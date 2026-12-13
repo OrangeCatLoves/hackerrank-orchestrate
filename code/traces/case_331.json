@@ -1,0 +1,364 @@
+{
+ "case_id": "case_331",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.4,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 8682,
+     "cache_read": 45018,
+     "output": 2164,
+     "cost_usd": 0.0608898
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_015R95vqD51BZTj5fF1X845H",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015R95vqD51BZTj5fF1X845H",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_331\",\"campaign_id\":\"campaign_19\",\"question\":\"Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_2187 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\",\"as_of\":\"2026-11-21\",\"decision_deadline\":\"2026-11-24\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1243\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1244\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_85\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_86\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\",\"cta\":\"Shop Now\",\"media\":[\"pet-accessory-first-order-4829636330599991.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"returning-shopper-offer-1452758810354364.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"first-order-offer-953573607005202.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_0124CPjheCFxrRb4NGgkHRUD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0124CPjheCFxrRb4NGgkHRUD",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_order_delivery_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2184\",\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1243\",\"delivery_date\":\"2026-11-10\",\"impressions\":111020,\"clicks\":2191,\"spend_usd\":778.61,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":1.97,\"reports\":[{\"report_id\":\"outcome-report_4587\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":224,\"reported_on\":\"2026-11-11\"},{\"report_id\":\"outcome-report_4593\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2191,\"reported_on\":\"2026-11-11\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10.\"},{\"report_id\":\"outcome-report_4588\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":147,\"reported_on\":\"2026-11-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2221\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":14,\"denominator\":224,\"window_days\":3,\"reported_on\":\"2026-11-15\",\"rate_pct\":6.25}]},{\"delivery_id\":\"delivery_2185\",\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1243\",\"delivery_date\":\"2026-11-10\",\"impressions\":98899,\"clicks\":1855,\"spend_usd\":778.61,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":1.88,\"reports\":[{\"report_id\":\"outcome-report_4589\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":406,\"reported_on\":\"2026-11-13\"},{\"report_id\":\"outcome-report_4590\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-11-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2222\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":28,\"denominator\":406,\"window_days\":3,\"reported_on\":\"2026-11-13\",\"rate_pct\":6.9}]},{\"delivery_id\":\"delivery_2186\",\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1244\",\"delivery_date\":\"2026-10-13\",\"impressions\":159549,\"clicks\":3132,\"spend_usd\":917.0,\"region\":\"Pune\",\"eligible_scope\":false,\"click_through_rate_pct\":1.96,\"reports\":[{\"report_id\":\"outcome-report_4591\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":819,\"reported_on\":\"2026-10-15\"},{\"report_id\":\"outcome-report_4592\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":217,\"reported_on\":\"2026-10-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2223\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":63,\"denominator\":819,\"window_days\":3,\"reported_on\":\"2026-10-18\",\"rate_pct\":7.69}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1243\",\"delivery_ids\":[\"delivery_2184\"],\"spend_usd\":778.61,\"qualifying_outcomes\":147,\"cost_per_outcome\":5.2967,\"primary_value\":5.2967,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":14,\"secondary_denominator\":224,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1243\",\"delivery_ids\":[\"delivery_2185\"],\"spend_usd\":778.61,\"qualifying_outcomes\":119,\"cost_per_outcome\":6.5429,\"primary_value\":6.5429,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":406,\"secondary_rate_pct\":6.8966,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_016f9fP3MooXDjDtZbPNbZHv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016f9fP3MooXDjDtZbPNbZHv",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01CQNFP2abrYYy876DKRYq83",
+     "input": {
+      "delivery_id": "delivery_2187"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CQNFP2abrYYy876DKRYq83",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2187\",\"ad_id\":\"ad_91\",\"delivery_date\":\"2026-11-10\",\"impressions\":84552,\"clicks\":2248,\"interactions\":2696,\"spend_usd\":438.52,\"source\":\"peer\",\"brand\":\"Meesho\",\"click_through_rate_pct\":2.66,\"interaction_rate_pct\":3.19,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4594\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2248,\"reported_on\":\"2026-11-11\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10.\"},{\"report_id\":\"outcome-report_4595\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-11-13\",\"measurement_definition\":\"Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2184\",\"ad_id\":\"ad_85\",\"delivery_date\":\"2026-11-10\",\"impressions\":111020,\"clicks\":2191,\"interactions\":3262,\"spend_usd\":778.61,\"source\":\"campaign\",\"brand\":\"Flipkart\",\"click_through_rate_pct\":1.97,\"interaction_rate_pct\":2.94,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4587\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":224,\"reported_on\":\"2026-11-11\"},{\"report_id\":\"outcome-report_4593\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2191,\"reported_on\":\"2026-11-11\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10.\"},{\"report_id\":\"outcome-report_4588\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":147,\"reported_on\":\"2026-11-15\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2185\",\"ad_id\":\"ad_86\",\"delivery_date\":\"2026-11-10\",\"impressions\":98899,\"clicks\":1855,\"interactions\":2689,\"spend_usd\":778.61,\"source\":\"campaign\",\"brand\":\"Flipkart\",\"click_through_rate_pct\":1.88,\"interaction_rate_pct\":2.72,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4589\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":406,\"reported_on\":\"2026-11-13\"},{\"report_id\":\"outcome-report_4590\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-11-15\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2184\":[],\"delivery_2185\":[]},\"reference_has_client_success_event\":true}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01NgTuqxUmVPiWNPGQriJvk6",
+     "input": {
+      "ad_id": "ad_91"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NgTuqxUmVPiWNPGQriJvk6",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_91\", \"copy\": \"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\", \"cta\": \"Shop Now\", \"note\": null}",
+      "first-order-offer-953573607005202.jpg: still image",
+      "[image, 22178 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01FWkpD3WgR4iehEgvcnLqCe",
+     "input": {
+      "ad_id": "ad_85"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FWkpD3WgR4iehEgvcnLqCe",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_85\", \"copy\": \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apparel-first-order-2747340085716616.jpg: still image",
+      "[image, 14696 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Ju3xTPYpgd8t6VkQA3E9wQ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Ju3xTPYpgd8t6VkQA3E9wQ",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_85 in scope_1243 gets $120, bound by remaining budget\",\"ad_86 in scope_1243 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1243\",\"spend_usd\":778.61,\"qualifying_outcomes\":147,\"cost_per_outcome\":5.2967,\"primary_value\":5.2967,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1243\",\"spend_usd\":778.61,\"qualifying_outcomes\":119,\"cost_per_outcome\":6.5429,\"primary_value\":6.5429,\"secondary_rate_pct\":6.8966,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_017fewBUMXC5Bfg4n3EJgL6S",
+     "input": {
+      "rationale": "Put all USD 120 into ad_85 in Hyderabad: USD 5.30 per delivered first order against ad_86's USD 6.54, with 6.25% delivery failure inside the 10% limit. Yes, use Meesho's 2.66% click-through rate as an engagement target only; ad_85 reached 1.97%. Meesho's 44 orders use a different outcome definition and have no failure rate, so they justify no spend. Pune is outside the eligible scope. A later result showing another ad cheaper within the limit would change this.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_85",
+        "element": "Image",
+        "proposed_change": "Test a flat-lay of one coordinated Flipkart apparel outfit on a plain white background in place of the model in the black polo. Keep the current copy and the \"Shop Now\" button. Use only items Flipkart can deliver, not Meesho's garments or offer.",
+        "reason": "The peer's flat-lay shows a whole outfit at a glance. This is an idea to test; its effect on orders is unproven.",
+        "reference": "ad_91 still image: red top with gold embroidery, cream skirt with red and gold border and folded cloth laid flat on white",
+        "source_id": "ad_91"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "model photo",
+         "outfit flat-lay"
+        ],
+        "varied": [
+         "image"
+        ],
+        "held_fixed": [
+         "ad_85 copy",
+         "Shop Now CTA",
+         "first-order offer",
+         "Hyderabad iOS Facebook feed audience",
+         "run dates",
+         "spend per arm",
+         "destination"
+        ],
+        "decision_rule": "Engagement target: paid outbound click-through of at least 2.66%. Switch to the flat-lay only if it meets that target, has a lower cost per paid, delivered, eligible first order than the model photo, and keeps delivery failure at or below 10%. If the result is unclear or pending, keep the model photo.",
+        "timing": "Not funded from today's USD 120. It needs separate test money, a price and a sample size, and must run before the app offer changes."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2187",
+        "detail": "Meesho peer in the same Hyderabad placement and date: 2,248 outbound clicks on 84,552 impressions, 2.66% click-through. Engagement benchmark only."
+       },
+       {
+        "source_id": "outcome-report_4594",
+        "detail": "Peer click definition (paid outbound clicks, 2026-11-04 to 2026-11-10) matches the client's outcome-report_4593."
+       },
+       {
+        "source_id": "outcome-report_4593",
+        "detail": "ad_85's click count uses the same definition and window: 2,191 clicks, 1.97% click-through."
+       },
+       {
+        "source_id": "outcome-report_4595",
+        "detail": "Peer's 44 orders are defined as a Meesho campaign outcome without the attributed-ad-click condition, and no failure rate is reported; not used for spend."
+       },
+       {
+        "source_id": "delivery_2186",
+        "detail": "Pune delivery is outside the eligible scope and cannot support spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017fewBUMXC5Bfg4n3EJgL6S",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_85 in scope_1243 gets $120, bound by remaining budget",
+     "ad_86 in scope_1243 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_91",
+     "ad_85"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_331",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "spend_usd": 778.61,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "spend_usd": 778.61,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.54,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 6.9,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "element": "Image",
+    "proposed_change": "Test a flat-lay of one coordinated Flipkart apparel outfit on a plain white background in place of the model in the black polo. Keep the current copy and the \"Shop Now\" button. Use only items Flipkart can deliver, not Meesho's garments or offer.",
+    "reason": "The peer's flat-lay shows a whole outfit at a glance. This is an idea to test; its effect on orders is unproven.",
+    "reference": "ad_91 still image: red top with gold embroidery, cream skirt with red and gold border and folded cloth laid flat on white",
+    "source_id": "ad_91"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "model photo",
+     "outfit flat-lay"
+    ],
+    "varied": [
+     "image"
+    ],
+    "held_fixed": [
+     "ad_85 copy",
+     "Shop Now CTA",
+     "first-order offer",
+     "Hyderabad iOS Facebook feed audience",
+     "run dates",
+     "spend per arm",
+     "destination"
+    ],
+    "decision_rule": "Engagement target: paid outbound click-through of at least 2.66%. Switch to the flat-lay only if it meets that target, has a lower cost per paid, delivered, eligible first order than the model photo, and keeps delivery failure at or below 10%. If the result is unclear or pending, keep the model photo.",
+    "timing": "Not funded from today's USD 120. It needs separate test money, a price and a sample size, and must run before the app offer changes."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_331",
+    "detail": "Lower cost per first paid delivered eligible app order. The budget is $120, the first order delivery failure rate must be <= 10% and the evidence cutoff is Nov 21."
+   },
+   {
+    "source_id": "scope_1243",
+    "detail": "Eligible placement in Hyderabad. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_4588",
+    "detail": "ad_85 in Hyderabad: 147 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2221",
+    "detail": "ad_85 in Hyderabad: first order delivery failure rate was 14 of 224 over 3 days."
+   },
+   {
+    "source_id": "delivery_2184",
+    "detail": "ad_85 ran in Hyderabad on Nov 10 and spent $778.61."
+   },
+   {
+    "source_id": "outcome-report_4590",
+    "detail": "ad_86 in Hyderabad: 119 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2222",
+    "detail": "ad_86 in Hyderabad: first order delivery failure rate was 28 of 406 over 3 days."
+   },
+   {
+    "source_id": "delivery_2187",
+    "detail": "Meesho peer in the same Hyderabad placement and date: 2,248 outbound clicks on 84,552 impressions, 2.66% click-through. Engagement benchmark only."
+   },
+   {
+    "source_id": "outcome-report_4594",
+    "detail": "Peer click definition (paid outbound clicks, 2026-11-04 to 2026-11-10) matches the client's outcome-report_4593."
+   },
+   {
+    "source_id": "outcome-report_4593",
+    "detail": "ad_85's click count uses the same definition and window: 2,191 clicks, 1.97% click-through."
+   },
+   {
+    "source_id": "outcome-report_4595",
+    "detail": "Peer's 44 orders are defined as a Meesho campaign outcome without the attributed-ad-click condition, and no failure rate is reported; not used for spend."
+   },
+   {
+    "source_id": "delivery_2186",
+    "detail": "Pune delivery is outside the eligible scope and cannot support spend."
+   }
+  ],
+  "rationale": "Put all USD 120 into ad_85 in Hyderabad: USD 5.30 per delivered first order against ad_86's USD 6.54, with 6.25% delivery failure inside the 10% limit. Yes, use Meesho's 2.66% click-through rate as an engagement target only; ad_85 reached 1.97%. Meesho's 44 orders use a different outcome definition and have no failure rate, so they justify no spend. Pune is outside the eligible scope. A later result showing another ad cheaper within the limit would change this."
+ }
+}

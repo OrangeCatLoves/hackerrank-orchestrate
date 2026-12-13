@@ -1,0 +1,408 @@
+{
+ "case_id": "case_355",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 28.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 9817,
+     "cache_read": 48545,
+     "output": 3771,
+     "cost_usd": 0.0818525
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01TUz6z4dnd238w8MkTGGfFe",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TUz6z4dnd238w8MkTGGfFe",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_355\",\"campaign_id\":\"campaign_30\",\"question\":\"For the Northeast GitHub exercise, reconstruct the opening-line experiment before we assign the next spend. Does the new line improve verified completion for this cohort, and what part of the design would you change if the evidence is inconclusive? Credit a developer’s first verified result for the assigned workflow after installation.\",\"as_of\":\"2026-11-14\",\"decision_deadline\":\"2026-11-17\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_verified_assigned_workflow_after_install\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# GitHub · Get more teams to complete a first GitHub Copilot app workflow\\n\\n- **Campaign ID** `campaign_30`\\n\\n## What the campaign is about\\n\\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified completed workflow.\\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\\n\\n## Budget\\n\\n- **Total budget** USD 530.\\n- **Testing allowance** Up to USD 260 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\\n\",\"scopes\":[{\"scope_id\":\"scope_248\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers working through their first Copilot app workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_249\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers working through their first Copilot app workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_139\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media\":[\"automate-release-notes-1123269653856922.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_140\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\",\"cta\":\"Download\",\"media\":[\"one-patch-every-repo-1029248403561261.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_187\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Verify the assigned workflow result before finishing the exercise.\\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media\":[\"automate-release-notes-1123269653856922.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015UVbXB13mCMMSUhLaV4xgb",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015UVbXB13mCMMSUhLaV4xgb",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"workflow_verification_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_707\",\"ad_id\":\"ad_139\",\"scope_id\":\"scope_248\",\"delivery_date\":\"2026-10-24\",\"impressions\":32123,\"clicks\":1000,\"spend_usd\":425.85,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.11,\"reports\":[{\"report_id\":\"outcome-report_1469\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":317,\"reported_on\":\"2026-10-26\"},{\"report_id\":\"outcome-report_1470\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":65,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_805\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":30,\"denominator\":276,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":10.87}]},{\"delivery_id\":\"delivery_708\",\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"delivery_date\":\"2026-10-24\",\"impressions\":19271,\"clicks\":954,\"spend_usd\":255.5,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.95,\"reports\":[{\"report_id\":\"outcome-report_1471\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":270,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_1472\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_806\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":30,\"denominator\":270,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":11.11}]},{\"delivery_id\":\"delivery_709\",\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"delivery_date\":\"2026-10-24\",\"impressions\":12852,\"clicks\":726,\"spend_usd\":170.35,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":5.65,\"reports\":[{\"report_id\":\"outcome-report_1473\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":255,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_1474\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":90,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_807\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":25,\"denominator\":255,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":9.8}]},{\"delivery_id\":\"delivery_710\",\"ad_id\":\"ad_140\",\"scope_id\":\"scope_249\",\"delivery_date\":\"2026-10-24\",\"impressions\":18616,\"clicks\":942,\"spend_usd\":243.96,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":5.06,\"reports\":[{\"report_id\":\"outcome-report_1475\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":344,\"reported_on\":\"2026-10-26\"},{\"report_id\":\"outcome-report_1476\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":87,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_808\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":26,\"denominator\":230,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":11.3}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_248\",\"delivery_ids\":[\"delivery_707\"],\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"cost_per_outcome\":6.5515,\"primary_value\":6.5515,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":276,\"secondary_rate_pct\":10.8696,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"delivery_ids\":[\"delivery_708\",\"delivery_709\"],\"spend_usd\":425.85,\"qualifying_outcomes\":120,\"cost_per_outcome\":3.5488,\"primary_value\":3.5488,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":525,\"secondary_rate_pct\":10.4762,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_012FkBiX1qUetwMeFQmEDLso",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012FkBiX1qUetwMeFQmEDLso",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_355\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_248\",\"delivery_ids\":[\"delivery_707\"],\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"cost_per_outcome\":6.5515,\"primary_value\":6.5515,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":276,\"secondary_rate_pct\":10.8696,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1470\"],\"secondary_report_ids\":[\"secondary-report_805\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_707\",\"scope_id\":\"scope_248\",\"eligible_scope\":1,\"assignment_method\":\"Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-11-14\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"delivery_ids\":[\"delivery_708\"],\"spend_usd\":255.5,\"qualifying_outcomes\":30,\"cost_per_outcome\":8.5167,\"primary_value\":8.5167,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":270,\"secondary_rate_pct\":11.1111,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1472\"],\"secondary_report_ids\":[\"secondary-report_806\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"delivery_ids\":[\"delivery_709\"],\"spend_usd\":170.35,\"qualifying_outcomes\":90,\"cost_per_outcome\":1.8928,\"primary_value\":1.8928,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":25,\"secondary_denominator\":255,\"secondary_rate_pct\":9.8039,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1474\"],\"secondary_report_ids\":[\"secondary-report_807\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_708\",\"scope_id\":\"scope_248\",\"eligible_scope\":1,\"assignment_method\":\"First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-11-14\"},{\"delivery_id\":\"delivery_709\",\"scope_id\":\"scope_248\",\"eligible_scope\":1,\"assignment_method\":\"Second treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The caption adds “Verify the assigned workflow result before finishing the exercise.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-11-14\"}],\"pooled_if_the_notes_allow_it\":{\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"delivery_ids\":[\"delivery_708\",\"delivery_709\"],\"spend_usd\":425.85,\"qualifying_outcomes\":120,\"cost_per_outcome\":3.5488,\"primary_value\":3.5488,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":525,\"secondary_rate_pct\":10.4762,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1472\",\"outcome-report_1474\"],\"secondary_report_ids\":[\"secondary-report_806\",\"secondary-report_807\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.846,\"low\":1.365,\"high\":2.497,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018wytcBTC5eFqyA1EWrzq5F",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018wytcBTC5eFqyA1EWrzq5F",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_248\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_187 in scope_248 gets $130, bound by remaining budget\",\"ad_139 in scope_248 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_248\",\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"cost_per_outcome\":6.5515,\"primary_value\":6.5515,\"secondary_rate_pct\":10.8696,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_187\",\"scope_id\":\"scope_248\",\"spend_usd\":425.85,\"qualifying_outcomes\":120,\"cost_per_outcome\":3.5488,\"primary_value\":3.5488,\"secondary_rate_pct\":10.4762,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01X7w2sCfdFSmJ92LqG3JVjW",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line: \"Verify the assigned workflow result before finishing the exercise.\""
+        ],
+        "held_fixed": [
+         "offer and CTA",
+         "media",
+         "original body copy",
+         "market and channel",
+         "delivery dates",
+         "mutually exclusive assignment roster",
+         "matched audit window"
+        ],
+        "finding": "Northeast. arm_01 (ad_139): $425.85, 65 verified completions, $6.55 each, failure rate 10.87% (30/276). arm_02 (ad_187, two disjoint batches pooled): $425.85, 120 completions, $3.55 each, failure rate 10.48% (55/525). Both meet the 12% limit. Outcomes per dollar ratio 1.85 (interval 1.37 to 2.50), so the pooled gain is unlikely to be chance. Completions per install were 22.86% against 20.50%, a smaller difference that the interval does not test. The treatment batches disagree: $8.52 and $1.89 per completion, the first being worse than the control."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "original opening",
+         "new opening line"
+        ],
+        "varied": [
+         "Presence of the added opening line"
+        ],
+        "held_fixed": [
+         "offer and Download CTA",
+         "media",
+         "original body copy",
+         "Northeast audience and YouTube in-feed mobile iOS placement",
+         "same dates",
+         "equal spend per arm",
+         "one concurrent randomized batch per arm with disjoint subjects",
+         "matched audit window"
+        ],
+        "decision_rule": "Keep the new line if it lowers cost per first verified completion with an interval that excludes no difference and its workflow verification failure rate is at or below 12%. Return to ad_139 if it is clearly worse or fails the limit. If unclear, treat the line's effect as unproven and repeat with a larger sample before spending more on the claim.",
+        "timing": "Optional follow-up. It does not change today's allocation."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_355",
+        "detail": "Assignment notes confirm disjoint subjects, so the two treatment batches can be pooled. Only the opening sentence changed."
+       },
+       {
+        "source_id": "delivery_707",
+        "detail": "Control: 65 verified completions from 317 attributed installs on $425.85."
+       },
+       {
+        "source_id": "delivery_710",
+        "detail": "West Coast Android result is outside the eligible scope and does not support spend."
+       }
+      ],
+      "rationale": "Put the full $130 into ad_187 in the Northeast. Its new opening line delivered 120 verified completions against ad_139's 65 on equal $425.85 spend ($3.55 versus $6.55), with failures within the 12% limit. Completion per install rose less: 22.86% versus 20.50%. The pooled cost gain is unlikely to be chance, but treatment batches split sharply ($8.52 and $1.89). If a repeat is inconclusive, or to confirm this, run one concurrent randomized batch per line with a larger sample."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01X7w2sCfdFSmJ92LqG3JVjW",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['20.5']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_019GgEE93N7tMx8tctfAzvji",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line: \"Verify the assigned workflow result before finishing the exercise.\""
+        ],
+        "held_fixed": [
+         "offer and CTA",
+         "media",
+         "original body copy",
+         "market and channel",
+         "delivery dates",
+         "mutually exclusive assignment roster",
+         "matched audit window"
+        ],
+        "finding": "Northeast. arm_01 (ad_139): $425.85, 65 verified completions, $6.55 each, failure rate 10.87% (30/276). arm_02 (ad_187, two disjoint batches pooled): $425.85, 120 completions, $3.55 each, failure rate 10.48% (55/525). Both meet the 12% limit. Outcomes per dollar ratio 1.85 (interval 1.37 to 2.50), so the pooled gain is unlikely to be chance. Completions per install were 22.86% against 20.50%, a smaller difference that the interval does not test. The treatment batches disagree: $8.52 and $1.89 per completion, the first being worse than the control."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "original opening",
+         "new opening line"
+        ],
+        "varied": [
+         "Presence of the added opening line"
+        ],
+        "held_fixed": [
+         "offer and Download CTA",
+         "media",
+         "original body copy",
+         "Northeast audience and YouTube in-feed mobile iOS placement",
+         "same dates",
+         "equal spend per arm",
+         "one concurrent randomized batch per arm with disjoint subjects",
+         "matched audit window"
+        ],
+        "decision_rule": "Keep the new line if it lowers cost per first verified completion with an interval that excludes no difference and its workflow verification failure rate is at or below 12%. Return to ad_139 if it is clearly worse or fails the limit. If unclear, treat the line's effect as unproven and repeat with a larger sample before spending more on the claim.",
+        "timing": "Optional follow-up. It does not change today's allocation."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_355",
+        "detail": "Assignment notes confirm disjoint subjects, so the two treatment batches can be pooled. Only the opening sentence changed."
+       },
+       {
+        "source_id": "delivery_707",
+        "detail": "Control: 65 verified completions from 317 attributed installs on $425.85."
+       },
+       {
+        "source_id": "delivery_710",
+        "detail": "West Coast Android result is outside the eligible scope and does not support spend."
+       }
+      ],
+      "rationale": "Put the full $130 into ad_187 in the Northeast. Its new opening line delivered 120 verified completions against ad_139's 65 on equal $425.85 spend ($3.55 versus $6.55), with failures within the 12% limit. Completion per install rose less: 22.86% versus 20.50%. The pooled cost gain is unlikely to be chance, but treatment batches split sharply ($8.52 and $1.89). If a repeat is inconclusive, or to confirm this, run one concurrent randomized batch per line with a larger sample."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019GgEE93N7tMx8tctfAzvji",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_187 in scope_248 gets $130, bound by remaining budget",
+     "ad_139 in scope_248 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_355",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_187",
+    "scope": {
+     "scope_id": "scope_248"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_248"
+    },
+    "spend_usd": 425.85,
+    "qualifying_outcomes": 65,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.87,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_187",
+    "scope": {
+     "scope_id": "scope_248"
+    },
+    "spend_usd": 425.85,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.48,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_355",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line: \"Verify the assigned workflow result before finishing the exercise.\""
+    ],
+    "held_fixed": [
+     "offer and CTA",
+     "media",
+     "original body copy",
+     "market and channel",
+     "delivery dates",
+     "mutually exclusive assignment roster",
+     "matched audit window"
+    ],
+    "finding": "Northeast. arm_01 (ad_139): $425.85, 65 verified completions, $6.55 each, failure rate 10.87% (30/276). arm_02 (ad_187, two disjoint batches pooled): $425.85, 120 completions, $3.55 each, failure rate 10.48% (55/525). Both meet the 12% limit. Outcomes per dollar ratio 1.85 (interval 1.37 to 2.50), so the pooled gain is unlikely to be chance. Completions per install were 22.86% against 20.50%, a smaller difference that the interval does not test. The treatment batches disagree: $8.52 and $1.89 per completion, the first being worse than the control."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "original opening",
+     "new opening line"
+    ],
+    "varied": [
+     "Presence of the added opening line"
+    ],
+    "held_fixed": [
+     "offer and Download CTA",
+     "media",
+     "original body copy",
+     "Northeast audience and YouTube in-feed mobile iOS placement",
+     "same dates",
+     "equal spend per arm",
+     "one concurrent randomized batch per arm with disjoint subjects",
+     "matched audit window"
+    ],
+    "decision_rule": "Keep the new line if it lowers cost per first verified completion with an interval that excludes no difference and its workflow verification failure rate is at or below 12%. Return to ad_139 if it is clearly worse or fails the limit. If unclear, treat the line's effect as unproven and repeat with a larger sample before spending more on the claim.",
+    "timing": "Optional follow-up. It does not change today's allocation."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_355",
+    "detail": "Lower cost per first verified assigned workflow after install. The budget is $130, the workflow verification failure rate must be <= 12% and the evidence cutoff is Nov 14."
+   },
+   {
+    "source_id": "scope_248",
+    "detail": "Eligible placement in Northeast. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_1470",
+    "detail": "ad_139 in Northeast: 65 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_805",
+    "detail": "ad_139 in Northeast: workflow verification failure rate was 30 of 276 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1472",
+    "detail": "ad_187 in Northeast: 30 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_806",
+    "detail": "ad_187 in Northeast: workflow verification failure rate was 30 of 270 over 3 days."
+   },
+   {
+    "source_id": "delivery_708",
+    "detail": "ad_187 ran in Northeast on Oct 24 and spent $255.50."
+   },
+   {
+    "source_id": "outcome-report_1474",
+    "detail": "ad_187 in Northeast: 90 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_807",
+    "detail": "ad_187 in Northeast: workflow verification failure rate was 25 of 255 over 3 days."
+   },
+   {
+    "source_id": "delivery_709",
+    "detail": "ad_187 ran in Northeast on Oct 24 and spent $170.35."
+   },
+   {
+    "source_id": "ab-test_355",
+    "detail": "Assignment notes confirm disjoint subjects, so the two treatment batches can be pooled. Only the opening sentence changed."
+   },
+   {
+    "source_id": "delivery_707",
+    "detail": "Control: 65 verified completions from 317 attributed installs on $425.85."
+   },
+   {
+    "source_id": "delivery_710",
+    "detail": "West Coast Android result is outside the eligible scope and does not support spend."
+   }
+  ],
+  "rationale": "Put the full $130 into ad_187 in the Northeast. Its new opening line delivered 120 verified completions against ad_139's 65 on equal $425.85 spend ($3.55 versus $6.55), with failures within the 12% limit. Completion per install rose less: 22.86% versus 20.50%. The pooled cost gain is unlikely to be chance, but treatment batches split sharply ($8.52 and $1.89). If a repeat is inconclusive, or to confirm this, run one concurrent randomized batch per line with a larger sample."
+ }
+}

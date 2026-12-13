@@ -1,0 +1,451 @@
+{
+ "case_id": "case_388",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 25.6,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 11138,
+     "cache_read": 49749,
+     "output": 3186,
+     "cost_usd": 0.08140689999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01CUvcd2uF5nDRAnv8vCEcr5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CUvcd2uF5nDRAnv8vCEcr5",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_388\",\"campaign_id\":\"campaign_19\",\"question\":\"The Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before releasing the budget. State what the comparison supports and a useful next test inside the approved language. Credit one first app order once it is paid, delivered, and eligible for the campaign. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-11-19\",\"decision_deadline\":\"2026-11-22\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1273\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"Shoppers comparing styles eligible for their first Flipkart order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1274\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"Shoppers comparing styles eligible for their first Flipkart order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_911\",\"scope_id\":\"scope_1273\",\"ad_id\":\"ad_216\",\"max_spend_usd\":120.0,\"effective_on\":\"2026-11-16\",\"reported_on\":\"2026-11-16\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_913\",\"scope_id\":\"scope_1273\",\"ad_id\":\"ad_217\",\"max_spend_usd\":120.0,\"effective_on\":\"2026-11-16\",\"reported_on\":\"2026-11-16\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_915\",\"scope_id\":\"scope_1273\",\"ad_id\":\"ad_216\",\"max_spend_usd\":120.0,\"effective_on\":\"2026-11-18\",\"reported_on\":\"2026-11-18\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_916\",\"scope_id\":\"scope_1273\",\"ad_id\":\"ad_217\",\"max_spend_usd\":120.0,\"effective_on\":\"2026-11-18\",\"reported_on\":\"2026-11-18\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_216\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_217\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"returning-shopper-offer-1452758810354364.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_90\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first\",\"cta\":\"Shop Now\",\"media\":[\"pet-accessory-first-order-4829636330599991.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"first-order-offer-953573607005202.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_014G2bKV7XSoggQYDfSknvxq",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014G2bKV7XSoggQYDfSknvxq",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_order_delivery_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2226\",\"ad_id\":\"ad_216\",\"scope_id\":\"scope_1273\",\"delivery_date\":\"2026-04-02\",\"impressions\":83940,\"clicks\":1897,\"spend_usd\":509.04,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":2.26,\"reports\":[{\"report_id\":\"outcome-report_4678\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":469,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_4679\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-04-14\"},{\"report_id\":\"outcome-report_5266\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":93,\"reported_on\":\"2026-11-19\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2254\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":35,\"denominator\":469,\"window_days\":3,\"reported_on\":\"2026-04-15\",\"rate_pct\":7.46}]},{\"delivery_id\":\"delivery_2227\",\"ad_id\":\"ad_217\",\"scope_id\":\"scope_1273\",\"delivery_date\":\"2026-04-02\",\"impressions\":65278,\"clicks\":2090,\"spend_usd\":509.04,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":3.2,\"reports\":[{\"report_id\":\"outcome-report_4680\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":448,\"reported_on\":\"2026-04-11\"},{\"report_id\":\"outcome-report_4681\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-04-14\"},{\"report_id\":\"outcome-report_5267\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":69,\"reported_on\":\"2026-11-19\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2255\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":35,\"denominator\":448,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"rate_pct\":7.81}]},{\"delivery_id\":\"delivery_2228\",\"ad_id\":\"ad_90\",\"scope_id\":\"scope_1274\",\"delivery_date\":\"2026-03-26\",\"impressions\":107901,\"clicks\":4464,\"spend_usd\":549.57,\"region\":\"Pune\",\"eligible_scope\":false,\"click_through_rate_pct\":4.14,\"reports\":[{\"report_id\":\"outcome-report_4682\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":665,\"reported_on\":\"2026-03-29\"},{\"report_id\":\"outcome-report_4683\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-03-31\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2256\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":49,\"denominator\":665,\"window_days\":3,\"reported_on\":\"2026-03-31\",\"rate_pct\":7.37}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_216\",\"scope_id\":\"scope_1273\",\"delivery_ids\":[\"delivery_2226\"],\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"cost_per_outcome\":5.4735,\"primary_value\":5.4735,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":469,\"secondary_rate_pct\":7.4627,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_217\",\"scope_id\":\"scope_1273\",\"delivery_ids\":[\"delivery_2227\"],\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"cost_per_outcome\":7.3774,\"primary_value\":7.3774,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":448,\"secondary_rate_pct\":7.8125,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01ThQXrKUFet7EJjFJyXo1U9",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ThQXrKUFet7EJjFJyXo1U9",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_388\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_217\",\"scope_id\":\"scope_1273\",\"delivery_ids\":[\"delivery_2227\"],\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"cost_per_outcome\":7.3774,\"primary_value\":7.3774,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":448,\"secondary_rate_pct\":7.8125,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5267\"],\"secondary_report_ids\":[\"secondary-report_2255\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2227\",\"scope_id\":\"scope_1273\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2227 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-11-18\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_216\",\"scope_id\":\"scope_1273\",\"delivery_ids\":[\"delivery_2226\"],\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"cost_per_outcome\":5.4735,\"primary_value\":5.4735,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":469,\"secondary_rate_pct\":7.4627,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5266\"],\"secondary_report_ids\":[\"secondary-report_2254\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2226\",\"scope_id\":\"scope_1273\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2226 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-11-18\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.348,\"low\":0.987,\"high\":1.84,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_019w7tJvP3ANZJE78jDi92mD",
+     "input": {
+      "ad_id": "ad_216",
+      "delivery_id": "delivery_2226"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019w7tJvP3ANZJE78jDi92mD",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_216\", \"copy\": \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apparel-first-order-2747340085716616.jpg: still image",
+      "[image, 14696 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01WYK8wcJb2Ejf35WcfcWoDJ",
+     "input": {
+      "ad_id": "ad_217",
+      "delivery_id": "delivery_2227"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WYK8wcJb2Ejf35WcfcWoDJ",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_217\", \"copy\": \"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apparel-first-order-2747340085716616.jpg: still image",
+      "[image, 14696 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01PawPXws2JVso6gfyM1aQQF",
+     "input": {
+      "governing_reports": {
+       "delivery_2226": "outcome-report_5266",
+       "delivery_2227": "outcome-report_5267"
+      },
+      "exclusions": [
+       {
+        "ad_id": "ad_217",
+        "scope_id": "scope_1273",
+        "reason": "Delivered body copy is Telugu; only English body copy is signed off.",
+        "condition_quote": "The placement partner has signed off only the English body copy for this booking."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PawPXws2JVso6gfyM1aQQF",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1273\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_216 in scope_1273 gets $120, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_216\",\"scope_id\":\"scope_1273\",\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"cost_per_outcome\":5.4735,\"primary_value\":5.4735,\"secondary_rate_pct\":7.4627,\"meets_limit\":true,\"scope_cap_usd\":120.0,\"ad_cap_usd\":120.0},{\"ad_id\":\"ad_217\",\"scope_id\":\"scope_1273\",\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"cost_per_outcome\":7.3774,\"primary_value\":7.3774,\"secondary_rate_pct\":7.8125,\"meets_limit\":true,\"scope_cap_usd\":120.0,\"ad_cap_usd\":120.0,\"blocked_because\":[\"excluded by you: Delivered body copy is Telugu; only English body copy is signed off.\"]}],\"rules\":{\"governing_reports\":{\"delivery_2226\":\"outcome-report_5266\",\"delivery_2227\":\"outcome-report_5267\"},\"exclusions\":[{\"ad_id\":\"ad_217\",\"scope_id\":\"scope_1273\",\"reason\":\"Delivered body copy is Telugu; only English body copy is signed off.\",\"condition_quote\":\"The placement partner has signed off only the English body copy for this booking.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JLYRLcqdc4TdJD56JLPGD9",
+     "input": {
+      "rationale": "Put all USD 120 into ad_216 in Hyderabad today. It delivered 93 orders at USD 5.47, with 7.46% delivery failure; ad_217 delivered 69 at USD 7.38, with 7.81%. Both pass the 10% limit, but only English body copy is signed off, so Telugu ad_217 cannot run. The 1.35 times advantage for ad_216 could be chance (interval 0.99–1.84). Nothing is left over, so the proposed test needs separate funding and copy sign-off.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_216",
+        "element": "Launch version: image, body copy and button",
+        "proposed_change": "Ship exactly as served: the still of a model in a black Nike polo on a plain light background, the English body copy, and the \"Shop Now\" button. Make no edits for today's booking.",
+        "reason": "It meets the signed handoff: English body copy, with the offer and button as served.",
+        "reference": "\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\"",
+        "source_id": "ad-limit_915"
+       },
+       {
+        "ad_variant_id": "ad_216",
+        "element": "Body copy sentence order (test variant only)",
+        "proposed_change": "Test this English line against the current one: \"New to Flipkart? Shop styles that can be delivered to your PIN code, and check the first-order offer in the app.\" Keep the image, the offer and \"Shop Now\" unchanged. Get placement partner sign-off before it runs.",
+        "reason": "This tests whether leading with PIN-code delivery earns more completed first orders than leading with the offer. It is a hypothesis; no record shows it will.",
+        "reference": "Current line: \"Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\"",
+        "source_id": "ad_216"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_388",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Body copy language: Telugu (arm_01, ad_217) versus English (arm_02, ad_216)"
+        ],
+        "held_fixed": [
+         "Image (same file)",
+         "Shop Now button",
+         "Offer",
+         "Destination",
+         "Eligible randomized audience",
+         "Hyderabad placement",
+         "Delivery date 2026-04-02",
+         "Spend of USD 509.04 per arm",
+         "Qualifying cohort"
+        ],
+        "finding": "arm_01 (ad_217, Telugu): USD 509.04, 69 qualifying orders, USD 7.38 each, delivery failure 35/448 = 7.81%, passes 10%. arm_02 (ad_216, English): USD 509.04, 93 orders, USD 5.47 each, failure 35/469 = 7.46%, passes. English had 1.35 times the orders per dollar, interval 0.99 to 1.84. The interval includes no difference, so this could be chance. It applies to this Hyderabad audience only."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current offer-first English line",
+         "PIN-code-first English line"
+        ],
+        "varied": [
+         "Order of the two ideas in the English body copy"
+        ],
+        "held_fixed": [
+         "Image",
+         "English language",
+         "First-order offer",
+         "Shop Now CTA",
+         "Destination",
+         "Hyderabad Facebook feed, iOS, ages 35-44, first-order-eligible shoppers",
+         "Same dates",
+         "Equal spend per arm",
+         "Randomized, mutually exclusive arms",
+         "Outcome definition"
+        ],
+        "decision_rule": "Switch to the PIN-code-first line only if its cost per first paid, delivered, eligible order is lower, the interval for orders per dollar excludes no difference, and its delivery failure rate is 10% or less. Otherwise, including an unclear result, keep the current line.",
+        "timing": "Not funded from today's USD 120. Run after partner sign-off of the new line and separate funding, before the app offer changes. No test price or sample size has been quoted."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_915",
+        "detail": "In-force handoff: only English body copy is signed off for ad_216 in this placement; offer and button stay as served."
+       },
+       {
+        "source_id": "ad-limit_916",
+        "detail": "Same in-force handoff for ad_217. Its delivered body copy is Telugu, so it is excluded."
+       },
+       {
+        "source_id": "ad-limit_911",
+        "detail": "Superseded preliminary spec that required Telugu body copy; it does not apply."
+       },
+       {
+        "source_id": "ab-test_388",
+        "detail": "Orders per dollar, English versus Telugu: 1.35, interval 0.99 to 1.84, which includes no difference."
+       },
+       {
+        "source_id": "outcome-report_5266",
+        "detail": "Final deduplicated count of 93 for ad_216 replaces the earlier 112."
+       },
+       {
+        "source_id": "outcome-report_5267",
+        "detail": "Final deduplicated count of 69 for ad_217 replaces the earlier 112."
+       },
+       {
+        "source_id": "ad_217",
+        "detail": "Served image and Shop Now button match ad_216; the body copy is in Telugu."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JLYRLcqdc4TdJD56JLPGD9",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_2226": "outcome-report_5266",
+      "delivery_2227": "outcome-report_5267"
+     },
+     "exclusions": [
+      {
+       "ad_id": "ad_217",
+       "scope_id": "scope_1273",
+       "reason": "Delivered body copy is Telugu; only English body copy is signed off.",
+       "condition_quote": "The placement partner has signed off only the English body copy for this booking."
+      }
+     ]
+    },
+    "steps": [
+     "ad_216 in scope_1273 gets $120, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_216",
+     "ad_217"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_388",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_216",
+    "scope": {
+     "scope_id": "scope_1273"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_216",
+    "scope": {
+     "scope_id": "scope_1273"
+    },
+    "spend_usd": 509.04,
+    "qualifying_outcomes": 93,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.47,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_217",
+    "scope": {
+     "scope_id": "scope_1273"
+    },
+    "spend_usd": 509.04,
+    "qualifying_outcomes": 69,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.81,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_216",
+    "element": "Launch version: image, body copy and button",
+    "proposed_change": "Ship exactly as served: the still of a model in a black Nike polo on a plain light background, the English body copy, and the \"Shop Now\" button. Make no edits for today's booking.",
+    "reason": "It meets the signed handoff: English body copy, with the offer and button as served.",
+    "reference": "\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\"",
+    "source_id": "ad-limit_915"
+   },
+   {
+    "ad_variant_id": "ad_216",
+    "element": "Body copy sentence order (test variant only)",
+    "proposed_change": "Test this English line against the current one: \"New to Flipkart? Shop styles that can be delivered to your PIN code, and check the first-order offer in the app.\" Keep the image, the offer and \"Shop Now\" unchanged. Get placement partner sign-off before it runs.",
+    "reason": "This tests whether leading with PIN-code delivery earns more completed first orders than leading with the offer. It is a hypothesis; no record shows it will.",
+    "reference": "Current line: \"Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\"",
+    "source_id": "ad_216"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_388",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Body copy language: Telugu (arm_01, ad_217) versus English (arm_02, ad_216)"
+    ],
+    "held_fixed": [
+     "Image (same file)",
+     "Shop Now button",
+     "Offer",
+     "Destination",
+     "Eligible randomized audience",
+     "Hyderabad placement",
+     "Delivery date 2026-04-02",
+     "Spend of USD 509.04 per arm",
+     "Qualifying cohort"
+    ],
+    "finding": "arm_01 (ad_217, Telugu): USD 509.04, 69 qualifying orders, USD 7.38 each, delivery failure 35/448 = 7.81%, passes 10%. arm_02 (ad_216, English): USD 509.04, 93 orders, USD 5.47 each, failure 35/469 = 7.46%, passes. English had 1.35 times the orders per dollar, interval 0.99 to 1.84. The interval includes no difference, so this could be chance. It applies to this Hyderabad audience only."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current offer-first English line",
+     "PIN-code-first English line"
+    ],
+    "varied": [
+     "Order of the two ideas in the English body copy"
+    ],
+    "held_fixed": [
+     "Image",
+     "English language",
+     "First-order offer",
+     "Shop Now CTA",
+     "Destination",
+     "Hyderabad Facebook feed, iOS, ages 35-44, first-order-eligible shoppers",
+     "Same dates",
+     "Equal spend per arm",
+     "Randomized, mutually exclusive arms",
+     "Outcome definition"
+    ],
+    "decision_rule": "Switch to the PIN-code-first line only if its cost per first paid, delivered, eligible order is lower, the interval for orders per dollar excludes no difference, and its delivery failure rate is 10% or less. Otherwise, including an unclear result, keep the current line.",
+    "timing": "Not funded from today's USD 120. Run after partner sign-off of the new line and separate funding, before the app offer changes. No test price or sample size has been quoted."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_388",
+    "detail": "Lower cost per first paid delivered eligible app order. The budget is $120, the first order delivery failure rate must be <= 10% and the evidence cutoff is Nov 19."
+   },
+   {
+    "source_id": "scope_1273",
+    "detail": "Eligible placement in Hyderabad. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_5266",
+    "detail": "ad_216 in Hyderabad: 93 qualifying outcomes. Final deduplicated count of 93 for ad_216 replaces the earlier 112."
+   },
+   {
+    "source_id": "secondary-report_2254",
+    "detail": "ad_216 in Hyderabad: first order delivery failure rate was 35 of 469 over 3 days."
+   },
+   {
+    "source_id": "delivery_2226",
+    "detail": "ad_216 ran in Hyderabad on Apr 2 and spent $509.04."
+   },
+   {
+    "source_id": "ad-limit_915",
+    "detail": "ad_216 in Hyderabad is capped at $120 at the cutoff. In-force handoff: only English body copy is signed off for ad_216 in this placement; offer and button stay as served."
+   },
+   {
+    "source_id": "outcome-report_5267",
+    "detail": "ad_217 in Hyderabad: 69 qualifying outcomes. Final deduplicated count of 69 for ad_217 replaces the earlier 112."
+   },
+   {
+    "source_id": "secondary-report_2255",
+    "detail": "ad_217 in Hyderabad: first order delivery failure rate was 35 of 448 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_916",
+    "detail": "ad_217 in Hyderabad is capped at $120 at the cutoff. Same in-force handoff for ad_217. Its delivered body copy is Telugu, so it is excluded."
+   },
+   {
+    "source_id": "ad-limit_911",
+    "detail": "Superseded preliminary spec that required Telugu body copy; it does not apply."
+   },
+   {
+    "source_id": "ab-test_388",
+    "detail": "Orders per dollar, English versus Telugu: 1.35, interval 0.99 to 1.84, which includes no difference."
+   },
+   {
+    "source_id": "ad_217",
+    "detail": "Served image and Shop Now button match ad_216; the body copy is in Telugu."
+   }
+  ],
+  "rationale": "Put all USD 120 into ad_216 in Hyderabad today. It delivered 93 orders at USD 5.47, with 7.46% delivery failure; ad_217 delivered 69 at USD 7.38, with 7.81%. Both pass the 10% limit, but only English body copy is signed off, so Telugu ad_217 cannot run. The 1.35 times advantage for ad_216 could be chance (interval 0.99–1.84). Nothing is left over, so the proposed test needs separate funding and copy sign-off."
+ }
+}

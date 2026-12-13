@@ -1,0 +1,422 @@
+{
+ "case_id": "case_371",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.0,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10475,
+     "cache_read": 47907,
+     "output": 2559,
+     "cost_usd": 0.0723007
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_019CjPyFHM4q8kjp8aKVEfZV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019CjPyFHM4q8kjp8aKVEfZV",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_371\",\"campaign_id\":\"campaign_17\",\"question\":\"Can we use Ford Pro UK to set an engagement target for the next creative test? Which client spend still makes sense for attended eligible Kangoo E-Tech test drives? Use delivery_2211 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\",\"as_of\":\"2026-04-26\",\"decision_deadline\":\"2026-04-30\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"secondary_metric\":\"dealer_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":18.0},\"campaign_brief\":\"# Renault · Get small fleets to a Kangoo test drive\\n\\n- **Campaign ID** `campaign_17`\\n\\n## What the campaign is about\\n\\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended eligible test drive.\\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\\n\\n## Budget\\n\\n- **Total budget** USD 810.\\n- **Testing allowance** Up to USD 420 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\\n\",\"scopes\":[{\"scope_id\":\"scope_1261\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Owner-operators looking up a participating Renault dealer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_1262\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Owner-operators looking up a participating Renault dealer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_75\",\"brand\":\"Renault\",\"source\":\"campaign\",\"copy\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"cta\":\"Learn More\",\"media\":[\"discover-kangoo-28046608111677272.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_76\",\"brand\":\"Renault\",\"source\":\"campaign\",\"copy\":\"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\",\"cta\":\"Book Now\",\"media\":[\"kangoo-electric-test-drive-958576530566999.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_77\",\"brand\":\"Ford Pro UK\",\"source\":\"peer\",\"copy\":\"Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\",\"cta\":\"Book Now\",\"media\":[\"ranger-72-hour-test-drive-1346224535237521.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_78\",\"brand\":\"Ford Pro UK\",\"source\":\"peer\",\"copy\":\"The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today\",\"cta\":\"Learn More\",\"media\":[\"e-transit-custom-grant-1446723580690528.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_019RBoZXf39yb523HpoAk8Wz",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019RBoZXf39yb523HpoAk8Wz",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"dealer_no_show_rate <= 18%\",\"deliveries\":[{\"delivery_id\":\"delivery_2208\",\"ad_id\":\"ad_75\",\"scope_id\":\"scope_1261\",\"delivery_date\":\"2026-04-15\",\"impressions\":55760,\"clicks\":776,\"spend_usd\":600.88,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":1.39,\"reports\":[{\"report_id\":\"outcome-report_4645\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":776,\"reported_on\":\"2026-04-16\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.\"},{\"report_id\":\"outcome-report_4639\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":175,\"reported_on\":\"2026-04-17\"},{\"report_id\":\"outcome-report_4640\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-04-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2239\",\"metric\":\"dealer_no_show_rate\",\"numerator\":25,\"denominator\":175,\"window_days\":3,\"reported_on\":\"2026-04-22\",\"rate_pct\":14.29}]},{\"delivery_id\":\"delivery_2209\",\"ad_id\":\"ad_76\",\"scope_id\":\"scope_1261\",\"delivery_date\":\"2026-04-15\",\"impressions\":43443,\"clicks\":950,\"spend_usd\":600.88,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.19,\"reports\":[{\"report_id\":\"outcome-report_4641\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":192,\"reported_on\":\"2026-04-18\"},{\"report_id\":\"outcome-report_4642\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-04-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2240\",\"metric\":\"dealer_no_show_rate\",\"numerator\":27,\"denominator\":192,\"window_days\":3,\"reported_on\":\"2026-04-19\",\"rate_pct\":14.06}]},{\"delivery_id\":\"delivery_2210\",\"ad_id\":\"ad_76\",\"scope_id\":\"scope_1262\",\"delivery_date\":\"2026-03-18\",\"impressions\":55882,\"clicks\":1955,\"spend_usd\":707.68,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":3.5,\"reports\":[{\"report_id\":\"outcome-report_4643\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":429,\"reported_on\":\"2026-03-19\"},{\"report_id\":\"outcome-report_4644\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":200,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2241\",\"metric\":\"dealer_no_show_rate\",\"numerator\":66,\"denominator\":429,\"window_days\":3,\"reported_on\":\"2026-03-25\",\"rate_pct\":15.38}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_1261\",\"delivery_ids\":[\"delivery_2208\"],\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"cost_per_outcome\":5.0073,\"primary_value\":5.0073,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":25,\"secondary_denominator\":175,\"secondary_rate_pct\":14.2857,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_1261\",\"delivery_ids\":[\"delivery_2209\"],\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"cost_per_outcome\":6.8282,\"primary_value\":6.8282,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":27,\"secondary_denominator\":192,\"secondary_rate_pct\":14.0625,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01C7Raq8Anqmu2721uANeZpf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01C7Raq8Anqmu2721uANeZpf",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01LuCzM9cMgUwdc4UF2kxA49",
+     "input": {
+      "delivery_id": "delivery_2211"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LuCzM9cMgUwdc4UF2kxA49",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2211\",\"ad_id\":\"ad_78\",\"delivery_date\":\"2026-04-15\",\"impressions\":9000,\"clicks\":270,\"interactions\":316,\"spend_usd\":85.0,\"source\":\"peer\",\"brand\":\"Ford Pro UK\",\"click_through_rate_pct\":3.0,\"interaction_rate_pct\":3.51,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Owner-operators looking up a participating Renault dealer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4646\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":270,\"reported_on\":\"2026-04-16\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.\"},{\"report_id\":\"outcome-report_4647\",\"event\":\"qualified_e_transit_enquiry\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-04-18\",\"measurement_definition\":\"Ford Pro UK campaign outcome. A company submitted an eligible E-Transit quote enquiry.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2208\",\"ad_id\":\"ad_75\",\"delivery_date\":\"2026-04-15\",\"impressions\":55760,\"clicks\":776,\"interactions\":1000,\"spend_usd\":600.88,\"source\":\"campaign\",\"brand\":\"Renault\",\"click_through_rate_pct\":1.39,\"interaction_rate_pct\":1.79,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Owner-operators looking up a participating Renault dealer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4645\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":776,\"reported_on\":\"2026-04-16\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.\"},{\"report_id\":\"outcome-report_4639\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":175,\"reported_on\":\"2026-04-17\"},{\"report_id\":\"outcome-report_4640\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-04-21\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2209\",\"ad_id\":\"ad_76\",\"delivery_date\":\"2026-04-15\",\"impressions\":43443,\"clicks\":950,\"interactions\":1200,\"spend_usd\":600.88,\"source\":\"campaign\",\"brand\":\"Renault\",\"click_through_rate_pct\":2.19,\"interaction_rate_pct\":2.76,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Owner-operators looking up a participating Renault dealer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4641\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":192,\"reported_on\":\"2026-04-18\"},{\"report_id\":\"outcome-report_4642\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-04-21\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2208\":[],\"delivery_2209\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01CbLyTR55554RrfWHPNLu63",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CbLyTR55554RrfWHPNLu63",
+     "is_error": false,
+     "output": [
+      "{\"recent_peer_deliveries\":[{\"delivery_id\":\"delivery_730\",\"ad_id\":\"ad_77\",\"brand\":\"Ford Pro UK\",\"delivery_date\":\"2026-04-16\",\"region\":\"Greater London\",\"audience\":\"eligible owner-operators and small fleets\",\"channel\":\"facebook_feed\"},{\"delivery_id\":\"delivery_731\",\"ad_id\":\"ad_77\",\"brand\":\"Ford Pro UK\",\"delivery_date\":\"2026-04-15\",\"region\":\"West Midlands\",\"audience\":\"eligible owner-operators and small fleets\",\"channel\":\"instagram_feed\"},{\"delivery_id\":\"delivery_733\",\"ad_id\":\"ad_78\",\"brand\":\"Ford Pro UK\",\"delivery_date\":\"2026-04-16\",\"region\":\"West Midlands\",\"audience\":\"eligible owner-operators and small fleets\",\"channel\":\"instagram_feed\"},{\"delivery_id\":\"delivery_2211\",\"ad_id\":\"ad_78\",\"brand\":\"Ford Pro UK\",\"delivery_date\":\"2026-04-15\",\"region\":\"Greater London\",\"audience\":\"Owner-operators looking up a participating Renault dealer\",\"channel\":\"facebook_feed\"},{\"delivery_id\":\"delivery_732\",\"ad_id\":\"ad_78\",\"brand\":\"Ford Pro UK\",\"delivery_date\":\"2026-04-13\",\"region\":\"Greater London\",\"audience\":\"eligible owner-operators and small fleets\",\"channel\":\"facebook_feed\"}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_015t7CFMyfG37aEBbNxBCHwN",
+     "input": {
+      "ad_id": "ad_77"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015t7CFMyfG37aEBbNxBCHwN",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_77\", \"copy\": \"Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\", \"cta\": \"Book Now\", \"note\": null}",
+      "ranger-72-hour-test-drive-1346224535237521.jpg: still image",
+      "[image, 24908 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012qUShJyytrovdeR2kU7UdV",
+     "input": {
+      "ad_id": "ad_78"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012qUShJyytrovdeR2kU7UdV",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_78\", \"copy\": \"The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today\", \"cta\": \"Learn More\", \"note\": null}",
+      "e-transit-custom-grant-1446723580690528.jpg: still image",
+      "[image, 53006 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01BQ56Vr7SygfRozEjYmC7j5",
+     "input": {
+      "ad_id": "ad_75"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BQ56Vr7SygfRozEjYmC7j5",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_75\", \"copy\": \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\", \"cta\": \"Learn More\", \"note\": null}",
+      "discover-kangoo-28046608111677272.jpg: still image",
+      "[image, 14120 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01S5M8S5MpnMrzbZvYxBPtXs",
+     "input": {
+      "ad_id": "ad_76"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01S5M8S5MpnMrzbZvYxBPtXs",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_76\", \"copy\": \"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\", \"cta\": \"Book Now\", \"note\": null}",
+      "kangoo-electric-test-drive-958576530566999.jpg: still image",
+      "[image, 23450 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Lvq3VstbJZccRHz4HMshsh",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Lvq3VstbJZccRHz4HMshsh",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_75 in scope_1261 gets $155, bound by remaining budget\",\"ad_76 in scope_1261 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_1261\",\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"cost_per_outcome\":5.0073,\"primary_value\":5.0073,\"secondary_rate_pct\":14.2857,\"meets_limit\":true,\"scope_cap_usd\":155.0},{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_1261\",\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"cost_per_outcome\":6.8282,\"primary_value\":6.8282,\"secondary_rate_pct\":14.0625,\"meets_limit\":true,\"scope_cap_usd\":155.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01WSto8rFQXCo3ixpoZ1qLvb",
+     "input": {
+      "rationale": "Put all USD 155 into ad_75 in Greater London: USD 5.01 per attended test drive and 14.29% no-shows, within 18%. ad_76 gets more clicks but costs USD 6.83. Yes, Ford Pro UK can set an engagement target: 3.00% outbound click-through, against ad_75's 1.39%. It cannot justify spend, because it counts E-Transit enquiries. West Midlands is ineligible. A test showing lower cost per attended drive could change the choice.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_75",
+        "element": "image",
+        "proposed_change": "Make a test version that swaps the studio backdrop for a working scene: a Kangoo E-Tech at a shopfront with its rear doors open while a business owner and a colleague load boxes. Keep the copy and the \"Learn More\" button. Do not borrow Ford's grant claim or headline.",
+        "reason": "Borrows the peer's idea of showing the van in a working day. This is a hypothesis to test, not proof that it brings more attended test drives.",
+        "reference": "ad_78 image: two people loading boxes through the open rear doors of an E-Transit Custom outside a shopfront",
+        "source_id": "ad_78"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_75 current studio image",
+         "ad_75 loading scene"
+        ],
+        "varied": [
+         "image"
+        ],
+        "held_fixed": [
+         "copy",
+         "Learn More CTA",
+         "Greater London iOS Facebook feed audience",
+         "offer",
+         "dates",
+         "spend per arm"
+        ],
+        "decision_rule": "Engagement target: 3.00% outbound click-through, measured as paid outbound clicks over impressions. Switch only if the loading scene has a lower cost per attended eligible test drive and a dealer no-show rate of 18% or less. If the result is unclear, keep the current ad_75, even if clicks rise.",
+        "timing": "Draft for the next creative test; it needs approval and its own budget and does not change today's allocation."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2211",
+        "detail": "Ford Pro UK reference: 270 outbound clicks on 9,000 impressions (3.00%), USD 85 spend, same Greater London placement and date as the client deliveries."
+       },
+       {
+        "source_id": "outcome-report_4646",
+        "detail": "Peer click definition and 2026-04-09 to 2026-04-15 window match the client's outbound click report for ad_75."
+       },
+       {
+        "source_id": "outcome-report_4645",
+        "detail": "ad_75 recorded 776 paid outbound clicks on 55,760 impressions (1.39%)."
+       },
+       {
+        "source_id": "outcome-report_4647",
+        "detail": "Peer outcome is a qualified E-Transit quote enquiry, not an attended Kangoo test drive, so it cannot support spend or a cost target."
+       },
+       {
+        "source_id": "delivery_2209",
+        "detail": "ad_76 cost USD 6.83 per attended drive (88 for USD 600.88) with 14.06% no-shows."
+       },
+       {
+        "source_id": "delivery_2210",
+        "detail": "West Midlands Android placement is not eligible, so its results do not justify spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WSto8rFQXCo3ixpoZ1qLvb",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_75 in scope_1261 gets $155, bound by remaining budget",
+     "ad_76 in scope_1261 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_77",
+     "ad_78",
+     "ad_75",
+     "ad_76"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_371",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1261"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1261"
+    },
+    "spend_usd": 600.88,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_1261"
+    },
+    "spend_usd": 600.88,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 14.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_75",
+    "element": "image",
+    "proposed_change": "Make a test version that swaps the studio backdrop for a working scene: a Kangoo E-Tech at a shopfront with its rear doors open while a business owner and a colleague load boxes. Keep the copy and the \"Learn More\" button. Do not borrow Ford's grant claim or headline.",
+    "reason": "Borrows the peer's idea of showing the van in a working day. This is a hypothesis to test, not proof that it brings more attended test drives.",
+    "reference": "ad_78 image: two people loading boxes through the open rear doors of an E-Transit Custom outside a shopfront",
+    "source_id": "ad_78"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_75 current studio image",
+     "ad_75 loading scene"
+    ],
+    "varied": [
+     "image"
+    ],
+    "held_fixed": [
+     "copy",
+     "Learn More CTA",
+     "Greater London iOS Facebook feed audience",
+     "offer",
+     "dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Engagement target: 3.00% outbound click-through, measured as paid outbound clicks over impressions. Switch only if the loading scene has a lower cost per attended eligible test drive and a dealer no-show rate of 18% or less. If the result is unclear, keep the current ad_75, even if clicks rise.",
+    "timing": "Draft for the next creative test; it needs approval and its own budget and does not change today's allocation."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_371",
+    "detail": "Lower cost per attended eligible kangoo e tech test drive. The budget is $155, the dealer no show rate must be <= 18% and the evidence cutoff is Apr 26."
+   },
+   {
+    "source_id": "scope_1261",
+    "detail": "Eligible placement in Greater London. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_4640",
+    "detail": "ad_75 in Greater London: 120 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2239",
+    "detail": "ad_75 in Greater London: dealer no show rate was 25 of 175 over 3 days."
+   },
+   {
+    "source_id": "delivery_2208",
+    "detail": "ad_75 ran in Greater London on Apr 15 and spent $600.88."
+   },
+   {
+    "source_id": "outcome-report_4642",
+    "detail": "ad_76 in Greater London: 88 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2240",
+    "detail": "ad_76 in Greater London: dealer no show rate was 27 of 192 over 3 days."
+   },
+   {
+    "source_id": "delivery_2211",
+    "detail": "Ford Pro UK reference: 270 outbound clicks on 9,000 impressions (3.00%), USD 85 spend, same Greater London placement and date as the client deliveries."
+   },
+   {
+    "source_id": "outcome-report_4646",
+    "detail": "Peer click definition and 2026-04-09 to 2026-04-15 window match the client's outbound click report for ad_75."
+   },
+   {
+    "source_id": "outcome-report_4645",
+    "detail": "ad_75 recorded 776 paid outbound clicks on 55,760 impressions (1.39%)."
+   },
+   {
+    "source_id": "outcome-report_4647",
+    "detail": "Peer outcome is a qualified E-Transit quote enquiry, not an attended Kangoo test drive, so it cannot support spend or a cost target."
+   },
+   {
+    "source_id": "delivery_2209",
+    "detail": "ad_76 cost USD 6.83 per attended drive (88 for USD 600.88) with 14.06% no-shows."
+   },
+   {
+    "source_id": "delivery_2210",
+    "detail": "West Midlands Android placement is not eligible, so its results do not justify spend."
+   }
+  ],
+  "rationale": "Put all USD 155 into ad_75 in Greater London: USD 5.01 per attended test drive and 14.29% no-shows, within 18%. ad_76 gets more clicks but costs USD 6.83. Yes, Ford Pro UK can set an engagement target: 3.00% outbound click-through, against ad_75's 1.39%. It cannot justify spend, because it counts E-Transit enquiries. West Midlands is ineligible. A test showing lower cost per attended drive could change the choice."
+ }
+}

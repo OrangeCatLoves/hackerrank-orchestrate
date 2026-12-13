@@ -1,0 +1,221 @@
+{
+ "case_id": "case_218",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 9.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4344,
+     "cache_read": 29262,
+     "output": 765,
+     "cost_usd": 0.0279682
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01MDZbndqZe6KX5EFS4wRiTT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MDZbndqZe6KX5EFS4wRiTT",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_218\",\"campaign_id\":\"campaign_18\",\"question\":\"Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-05\",\"decision_deadline\":\"2026-07-09\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_429\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-order shoppers comparing evening delivery slots\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_430\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"First-order shoppers comparing evening delivery slots\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_81\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_82\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Mwex8h3Nw6Lov2CjXjww4H",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Mwex8h3Nw6Lov2CjXjww4H",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_967\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_429\",\"delivery_date\":\"2026-06-16\",\"impressions\":62768,\"clicks\":2149,\"spend_usd\":691.2,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":3.42,\"reports\":[{\"report_id\":\"outcome-report_1980\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":738,\"reported_on\":\"2026-06-17\"},{\"report_id\":\"outcome-report_1981\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":136,\"reported_on\":\"2026-06-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1036\",\"metric\":\"substitution_rate\",\"numerator\":73,\"denominator\":730,\"window_days\":3,\"reported_on\":\"2026-06-19\",\"rate_pct\":10.0}]},{\"delivery_id\":\"delivery_968\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_429\",\"delivery_date\":\"2026-06-16\",\"impressions\":73534,\"clicks\":2440,\"spend_usd\":691.2,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":3.32,\"reports\":[{\"report_id\":\"outcome-report_1982\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":840,\"reported_on\":\"2026-06-19\"},{\"report_id\":\"outcome-report_1983\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":96,\"reported_on\":\"2026-06-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1037\",\"metric\":\"substitution_rate\",\"numerator\":64,\"denominator\":800,\"window_days\":3,\"reported_on\":\"2026-06-20\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_969\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_430\",\"delivery_date\":\"2026-06-04\",\"impressions\":70475,\"clicks\":2872,\"spend_usd\":863.92,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":4.08,\"reports\":[{\"report_id\":\"outcome-report_1984\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":1021,\"reported_on\":\"2026-06-05\"},{\"report_id\":\"outcome-report_1985\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":184,\"reported_on\":\"2026-06-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1038\",\"metric\":\"substitution_rate\",\"numerator\":72,\"denominator\":800,\"window_days\":3,\"reported_on\":\"2026-06-10\",\"rate_pct\":9.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_429\",\"delivery_ids\":[\"delivery_967\"],\"spend_usd\":691.2,\"qualifying_outcomes\":136,\"cost_per_outcome\":5.0824,\"primary_value\":5.0824,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":73,\"secondary_denominator\":730,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_429\",\"delivery_ids\":[\"delivery_968\"],\"spend_usd\":691.2,\"qualifying_outcomes\":96,\"cost_per_outcome\":7.2,\"primary_value\":7.2,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":800,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01G5xCtEh7mDmNnJf5zSi3A4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G5xCtEh7mDmNnJf5zSi3A4",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_011RMEyT1AkcAW27zNfmxkAb",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011RMEyT1AkcAW27zNfmxkAb",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_429\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_81 in scope_429 gets $160, bound by remaining budget\",\"ad_82 in scope_429 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_429\",\"spend_usd\":691.2,\"qualifying_outcomes\":136,\"cost_per_outcome\":5.0824,\"primary_value\":5.0824,\"secondary_rate_pct\":10.0,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_429\",\"spend_usd\":691.2,\"qualifying_outcomes\":96,\"cost_per_outcome\":7.2,\"primary_value\":7.2,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":160.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_015KQU7sLpyTSqnww42ydYzw",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_968",
+        "detail": "ad_82 in Atlanta also meets the limit, with an 8% substitution rate, but costs $7.20 per fulfilled first order (96 orders on $691.20)."
+       },
+       {
+        "source_id": "delivery_969",
+        "detail": "ad_81's Chicago result (184 orders on $863.92, about $4.70 each, 9% substitution) comes from an ineligible placement and does not support spend."
+       }
+      ],
+      "rationale": "Put the full $160 into ad_81 in Atlanta. It delivered fulfilled first orders at $5.08 each, against $7.20 for ad_82. Its 10% substitution rate meets the cap exactly, with no margin. ad_82 is safer on substitutions at 8% but costs more per order. Chicago's cheaper ad_81 result does not count because that placement is ineligible. Nothing is left over. A later ad_81 substitution rate above 10% would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015KQU7sLpyTSqnww42ydYzw",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_81 in scope_429 gets $160, bound by remaining budget",
+     "ad_82 in scope_429 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_218",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_429"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_429"
+    },
+    "spend_usd": 691.2,
+    "qualifying_outcomes": 136,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_429"
+    },
+    "spend_usd": 691.2,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_218",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $160, the substitution rate must be <= 10% and the evidence cutoff is Jul 5."
+   },
+   {
+    "source_id": "scope_429",
+    "detail": "Eligible placement in Atlanta. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_1981",
+    "detail": "ad_81 in Atlanta: 136 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1036",
+    "detail": "ad_81 in Atlanta: substitution rate was 73 of 730 over 3 days."
+   },
+   {
+    "source_id": "delivery_967",
+    "detail": "ad_81 ran in Atlanta on Jun 16 and spent $691.20."
+   },
+   {
+    "source_id": "outcome-report_1983",
+    "detail": "ad_82 in Atlanta: 96 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1037",
+    "detail": "ad_82 in Atlanta: substitution rate was 64 of 800 over 3 days."
+   },
+   {
+    "source_id": "delivery_968",
+    "detail": "ad_82 in Atlanta also meets the limit, with an 8% substitution rate, but costs $7.20 per fulfilled first order (96 orders on $691.20)."
+   },
+   {
+    "source_id": "delivery_969",
+    "detail": "ad_81's Chicago result (184 orders on $863.92, about $4.70 each, 9% substitution) comes from an ineligible placement and does not support spend."
+   }
+  ],
+  "rationale": "Put the full $160 into ad_81 in Atlanta. It delivered fulfilled first orders at $5.08 each, against $7.20 for ad_82. Its 10% substitution rate meets the cap exactly, with no margin. ad_82 is safer on substitutions at 8% but costs more per order. Chicago's cheaper ad_81 result does not count because that placement is ineligible. Nothing is left over. A later ad_81 substitution rate above 10% would change the plan."
+ }
+}

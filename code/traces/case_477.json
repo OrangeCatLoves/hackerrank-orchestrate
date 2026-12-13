@@ -1,0 +1,274 @@
+{
+ "case_id": "case_477",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5527,
+     "cache_read": 31168,
+     "output": 1020,
+     "cost_usd": 0.0354408
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01UfeQFX93oBQDREXkVXmSfS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UfeQFX93oBQDREXkVXmSfS",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_477\",\"campaign_id\":\"campaign_03\",\"question\":\"Seattle has two fixed Starbucks pickup bookings and can reserve only one. Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling. Count the first paid app order per new customer after an attributed install once a participating store fulfills it. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\",\"as_of\":\"2026-06-04\",\"decision_deadline\":\"2026-06-06\",\"budget_usd\":130.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_568\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_569\",\"country\":\"CA\",\"region\":\"Vancouver\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_720\",\"scope_id\":\"scope_568\",\"ad_id\":\"ad_12\",\"max_spend_usd\":122.0,\"effective_on\":\"2026-06-01\",\"reported_on\":\"2026-06-01\",\"reason\":\"Earlier provisional booking quote. The signed quote supersedes it.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_719\",\"scope_id\":\"scope_568\",\"ad_id\":\"ad_12\",\"max_spend_usd\":116.0,\"effective_on\":\"2026-06-03\",\"reported_on\":\"2026-06-03\",\"reason\":\"Signed indivisible booking for the next flight: $116 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_721\",\"scope_id\":\"scope_568\",\"ad_id\":\"ad_13\",\"max_spend_usd\":57.0,\"effective_on\":\"2026-06-03\",\"reported_on\":\"2026-06-03\",\"reason\":\"Signed indivisible booking for the next flight: $57 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01CVFziWJCp5wntUAnhWCm62",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CVFziWJCp5wntUAnhWCm62",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1178\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_568\",\"delivery_date\":\"2026-05-22\",\"impressions\":79243,\"clicks\":3149,\"spend_usd\":1183.49,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":3.97,\"reports\":[{\"report_id\":\"outcome-report_2461\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":1254,\"reported_on\":\"2026-05-25\"},{\"report_id\":\"outcome-report_2462\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":253,\"reported_on\":\"2026-05-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1247\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":99,\"denominator\":1254,\"window_days\":7,\"reported_on\":\"2026-05-31\",\"rate_pct\":7.89}]},{\"delivery_id\":\"delivery_1179\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_568\",\"delivery_date\":\"2026-05-22\",\"impressions\":86355,\"clicks\":4379,\"spend_usd\":1183.49,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":5.07,\"reports\":[{\"report_id\":\"outcome-report_2463\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":770,\"reported_on\":\"2026-05-25\"},{\"report_id\":\"outcome-report_2464\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":187,\"reported_on\":\"2026-05-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1248\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":55,\"denominator\":770,\"window_days\":7,\"reported_on\":\"2026-05-31\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_1180\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_569\",\"delivery_date\":\"2026-05-22\",\"impressions\":105281,\"clicks\":4499,\"spend_usd\":1183.49,\"region\":\"Vancouver\",\"eligible_scope\":false,\"click_through_rate_pct\":4.27,\"reports\":[{\"report_id\":\"outcome-report_2466\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":968,\"reported_on\":\"2026-05-25\"},{\"report_id\":\"outcome-report_2467\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":308,\"reported_on\":\"2026-05-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1249\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":66,\"denominator\":968,\"window_days\":7,\"reported_on\":\"2026-05-31\",\"rate_pct\":6.82}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_568\",\"delivery_ids\":[\"delivery_1178\"],\"spend_usd\":1183.49,\"qualifying_outcomes\":253,\"cost_per_outcome\":4.6778,\"primary_value\":253,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":99,\"secondary_denominator\":1254,\"secondary_rate_pct\":7.8947,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_568\",\"delivery_ids\":[\"delivery_1179\"],\"spend_usd\":1183.49,\"qualifying_outcomes\":187,\"cost_per_outcome\":6.3288,\"primary_value\":187,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":770,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01A1R8eosXQUD6XF81KsbYjt",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01A1R8eosXQUD6XF81KsbYjt",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01NY8pcA4vBUdYiybNY3wMy6",
+     "input": {
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_568",
+        "price_usd": 116
+       },
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_568",
+        "price_usd": 57
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NY8pcA4vBUdYiybNY3wMy6",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_568\"},\"allocation_usd\":116}],\"unallocated_budget_usd\":14,\"steps\":[\"ad_12 in scope_568 has the best whole-block projection\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_568\",\"spend_usd\":1183.49,\"qualifying_outcomes\":253,\"cost_per_outcome\":4.6778,\"primary_value\":253,\"secondary_rate_pct\":7.8947,\"meets_limit\":true,\"ad_cap_usd\":57.0,\"projection\":{\"price_usd\":57,\"projected_outcomes\":12,\"objective_value\":12}},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_568\",\"spend_usd\":1183.49,\"qualifying_outcomes\":187,\"cost_per_outcome\":6.3288,\"primary_value\":187,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"ad_cap_usd\":116.0,\"projection\":{\"price_usd\":116,\"projected_outcomes\":18,\"objective_value\":18}}],\"rules\":{\"fixed_blocks\":[{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_568\",\"price_usd\":116},{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_568\",\"price_usd\":57}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01VbHQ5EQEoc4gSUrTCsaEqW",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_721",
+        "detail": "Signed $57 whole block for ad_13, the alternative considered."
+       },
+       {
+        "source_id": "delivery_1178",
+        "detail": "ad_13 in Seattle: $1,183.49, 253 fulfilled first orders, 7.89% uninstall. $57 projects to 12 orders."
+       },
+       {
+        "source_id": "ad-limit_720",
+        "detail": "The $122 provisional quote for ad_12 is superseded by the signed $116 quote."
+       },
+       {
+        "source_id": "delivery_1180",
+        "detail": "Vancouver is ineligible, so its ad_13 results do not support this Seattle booking."
+       }
+      ],
+      "rationale": "Book the ad_12 block in Seattle for $116. It projects to 18 fulfilled first orders (187 orders on $1,183.49 spend), with 7.14% uninstalls against the 10% ceiling. The ad_13 block is cheaper per order but, at $57, projects to only 12. The remaining $14 stays unspent because only one complete block can be booked. A new signed quote or newer settled results could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VbHQ5EQEoc4gSUrTCsaEqW",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "fixed_blocks": [
+      {
+       "ad_id": "ad_12",
+       "scope_id": "scope_568",
+       "price_usd": 116
+      },
+      {
+       "ad_id": "ad_13",
+       "scope_id": "scope_568",
+       "price_usd": 57
+      }
+     ]
+    },
+    "steps": [
+     "ad_12 in scope_568 has the best whole-block projection"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_477",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "allocation_usd": 116
+   }
+  ],
+  "unallocated_budget_usd": 14,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 253,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 12,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 57,
+     "projected_outcomes": 12
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 187,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 18,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 116,
+     "projected_outcomes": 18
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_477",
+    "detail": "Maximize confirmed first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 4."
+   },
+   {
+    "source_id": "scope_568",
+    "detail": "Eligible placement in Seattle. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2462",
+    "detail": "ad_13 in Seattle: 253 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1247",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 99 of 1254 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_721",
+    "detail": "ad_13 in Seattle is capped at $57 at the cutoff. Signed $57 whole block for ad_13, the alternative considered."
+   },
+   {
+    "source_id": "outcome-report_2464",
+    "detail": "ad_12 in Seattle: 187 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1248",
+    "detail": "ad_12 in Seattle: seven day uninstall rate was 55 of 770 over 7 days."
+   },
+   {
+    "source_id": "delivery_1179",
+    "detail": "ad_12 ran in Seattle on May 22 and spent $1,183.49."
+   },
+   {
+    "source_id": "ad-limit_719",
+    "detail": "ad_12 in Seattle is capped at $116 at the cutoff."
+   },
+   {
+    "source_id": "delivery_1178",
+    "detail": "ad_13 in Seattle: $1,183.49, 253 fulfilled first orders, 7.89% uninstall. $57 projects to 12 orders."
+   },
+   {
+    "source_id": "ad-limit_720",
+    "detail": "The $122 provisional quote for ad_12 is superseded by the signed $116 quote."
+   },
+   {
+    "source_id": "delivery_1180",
+    "detail": "Vancouver is ineligible, so its ad_13 results do not support this Seattle booking."
+   }
+  ],
+  "rationale": "Book the ad_12 block in Seattle for $116. It projects to 18 fulfilled first orders (187 orders on $1,183.49 spend), with 7.14% uninstalls against the 10% ceiling. The ad_13 block is cheaper per order but, at $57, projects to only 12. The remaining $14 stays unspent because only one complete block can be booked. A new signed quote or newer settled results could change the choice."
+ }
+}

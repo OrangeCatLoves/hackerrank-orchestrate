@@ -1,0 +1,237 @@
+{
+ "case_id": "case_217",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 13.7,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 6570,
+     "cache_read": 42363,
+     "output": 1266,
+     "cost_usd": 0.0431963
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01HiQ3q66qbMvEQzVPVJLkK6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HiQ3q66qbMvEQzVPVJLkK6",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_217\",\"campaign_id\":\"campaign_28\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first sandbox campaigns published? Use delivery_2089 as the reference extract for this review. Count each eligible organization once when its first campaign is verified as published in the sandbox.\",\"as_of\":\"2026-08-29\",\"decision_deadline\":\"2026-09-01\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_sandbox_campaign_published\",\"secondary_metric\":\"first_sandbox_publish_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\\n\\n- **Campaign ID** `campaign_28`\\n\\n## What the campaign is about\\n\\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first campaign published.\\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\\n\\n## Budget\\n\\n- **Total budget** USD 510.\\n- **Testing allowance** Up to USD 250 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1171\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams preparing a first sandbox campaign\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1172\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams preparing a first sandbox campaign\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1173\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"New advertiser teams preparing a first sandbox campaign\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_131\",\"brand\":\"LinkedIn\",\"source\":\"campaign\",\"copy\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"cta\":\"Learn More\",\"media\":[\"designed-to-work-1117316390974202.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_132\",\"brand\":\"LinkedIn\",\"source\":\"campaign\",\"copy\":\"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\",\"cta\":\"Try the campaign exercise\",\"media\":[\"views-without-conversions-1132163459198338.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01SPXf7mD9rB4kj8gJFmukoD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SPXf7mD9rB4kj8gJFmukoD",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_sandbox_publish_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2089\",\"ad_id\":\"ad_131\",\"scope_id\":\"scope_1171\",\"delivery_date\":\"2026-07-28\",\"impressions\":43884,\"clicks\":1012,\"spend_usd\":488.16,\"region\":\"Texas\",\"eligible_scope\":false,\"click_through_rate_pct\":2.31,\"reports\":[{\"report_id\":\"outcome-report_4389\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1012,\"reported_on\":\"2026-07-29\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-22 through 2026-07-28.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2086\",\"ad_id\":\"ad_131\",\"scope_id\":\"scope_1172\",\"delivery_date\":\"2026-08-18\",\"impressions\":41460,\"clicks\":576,\"spend_usd\":516.88,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":1.39,\"reports\":[{\"report_id\":\"outcome-report_4388\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":576,\"reported_on\":\"2026-08-19\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-08-12 through 2026-08-18.\"},{\"report_id\":\"outcome-report_4382\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":192,\"reported_on\":\"2026-08-21\"},{\"report_id\":\"outcome-report_4383\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-08-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2137\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":16,\"denominator\":192,\"window_days\":3,\"reported_on\":\"2026-08-22\",\"rate_pct\":8.33}]},{\"delivery_id\":\"delivery_2087\",\"ad_id\":\"ad_132\",\"scope_id\":\"scope_1172\",\"delivery_date\":\"2026-08-18\",\"impressions\":31623,\"clicks\":743,\"spend_usd\":516.88,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.35,\"reports\":[{\"report_id\":\"outcome-report_4384\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":208,\"reported_on\":\"2026-08-19\"},{\"report_id\":\"outcome-report_4385\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":56,\"reported_on\":\"2026-08-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2138\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":16,\"denominator\":208,\"window_days\":3,\"reported_on\":\"2026-08-22\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_2088\",\"ad_id\":\"ad_132\",\"scope_id\":\"scope_1173\",\"delivery_date\":\"2026-07-21\",\"impressions\":43215,\"clicks\":998,\"spend_usd\":608.76,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":2.31,\"reports\":[{\"report_id\":\"outcome-report_4386\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":400,\"reported_on\":\"2026-07-23\"},{\"report_id\":\"outcome-report_4387\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-07-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2139\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":32,\"denominator\":400,\"window_days\":3,\"reported_on\":\"2026-07-26\",\"rate_pct\":8.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_1172\",\"delivery_ids\":[\"delivery_2086\"],\"spend_usd\":516.88,\"qualifying_outcomes\":72,\"cost_per_outcome\":7.1789,\"primary_value\":7.1789,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":192,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_1172\",\"delivery_ids\":[\"delivery_2087\"],\"spend_usd\":516.88,\"qualifying_outcomes\":56,\"cost_per_outcome\":9.23,\"primary_value\":9.23,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":208,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LovNbPDUKdyTcLwV6AJE19",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LovNbPDUKdyTcLwV6AJE19",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01SNzMUcGq9yQbikfVd7Sw9J",
+     "input": {
+      "delivery_id": "delivery_2089"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SNzMUcGq9yQbikfVd7Sw9J",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2089\",\"ad_id\":\"ad_131\",\"delivery_date\":\"2026-07-28\",\"impressions\":43884,\"clicks\":1012,\"interactions\":1400,\"spend_usd\":488.16,\"source\":\"campaign\",\"brand\":\"LinkedIn\",\"click_through_rate_pct\":2.31,\"interaction_rate_pct\":3.19,\"placement\":{\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams preparing a first sandbox campaign\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4389\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1012,\"reported_on\":\"2026-07-29\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-22 through 2026-07-28.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2086\",\"ad_id\":\"ad_131\",\"delivery_date\":\"2026-08-18\",\"impressions\":41460,\"clicks\":576,\"interactions\":760,\"spend_usd\":516.88,\"source\":\"campaign\",\"brand\":\"LinkedIn\",\"click_through_rate_pct\":1.39,\"interaction_rate_pct\":1.83,\"placement\":{\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams preparing a first sandbox campaign\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4388\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":576,\"reported_on\":\"2026-08-19\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-08-12 through 2026-08-18.\"},{\"report_id\":\"outcome-report_4382\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":192,\"reported_on\":\"2026-08-21\"},{\"report_id\":\"outcome-report_4383\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-08-22\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2087\",\"ad_id\":\"ad_132\",\"delivery_date\":\"2026-08-18\",\"impressions\":31623,\"clicks\":743,\"interactions\":1030,\"spend_usd\":516.88,\"source\":\"campaign\",\"brand\":\"LinkedIn\",\"click_through_rate_pct\":2.35,\"interaction_rate_pct\":3.26,\"placement\":{\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams preparing a first sandbox campaign\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4384\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":208,\"reported_on\":\"2026-08-19\"},{\"report_id\":\"outcome-report_4385\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":56,\"reported_on\":\"2026-08-22\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2086\":[],\"delivery_2087\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_014gg1Kh1VvrhPzJm4Dm4Gw5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014gg1Kh1VvrhPzJm4Dm4Gw5",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1172\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_131 in scope_1172 gets $120, bound by remaining budget\",\"ad_132 in scope_1172 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_1172\",\"spend_usd\":516.88,\"qualifying_outcomes\":72,\"cost_per_outcome\":7.1789,\"primary_value\":7.1789,\"secondary_rate_pct\":8.3333,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_1172\",\"spend_usd\":516.88,\"qualifying_outcomes\":56,\"cost_per_outcome\":9.23,\"primary_value\":9.23,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01NgKQ9XGEx3WLEMDsbggBpH",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2089",
+        "detail": "Benchmark only for click-through rate: same ad_131, Texas placement fields, seven-day window and paid outbound click definition (2.31% vs 1.39% on delivery_2086). It is in ineligible scope_1171 and has no verified publishing count or failure rate, so it cannot support spend."
+       },
+       {
+        "source_id": "delivery_2087",
+        "detail": "ad_132 in Texas: 56 verified publishes on USD 516.88 (USD 9.23 each), failure rate 16/208 = 7.69%. It passes the limit but costs more per publish than ad_131."
+       }
+      ],
+      "rationale": "Spend all USD 120 on ad_131 in Texas (scope_1172). It published verified first campaigns at USD 7.18 each, against USD 9.23 for ad_132, with an 8.33% failure rate within the 10% limit. The past report's 2.31% click-through, versus 1.39% now, is a usable engagement benchmark only: it has no publishing or failure results and ran in an ineligible placement. Nothing is left over. New eligible results showing a cheaper ad within the limit would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NgKQ9XGEx3WLEMDsbggBpH",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_131 in scope_1172 gets $120, bound by remaining budget",
+     "ad_132 in scope_1172 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_217",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1172"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1172"
+    },
+    "spend_usd": 516.88,
+    "qualifying_outcomes": 72,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1172"
+    },
+    "spend_usd": 516.88,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.23,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_217",
+    "detail": "Lower cost per verified first sandbox campaign published. The budget is $120, the first sandbox publish failure rate must be <= 10% and the evidence cutoff is Aug 29."
+   },
+   {
+    "source_id": "scope_1172",
+    "detail": "Eligible placement in Texas. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_4383",
+    "detail": "ad_131 in Texas: 72 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2137",
+    "detail": "ad_131 in Texas: first sandbox publish failure rate was 16 of 192 over 3 days."
+   },
+   {
+    "source_id": "delivery_2086",
+    "detail": "ad_131 ran in Texas on Aug 18 and spent $516.88."
+   },
+   {
+    "source_id": "outcome-report_4385",
+    "detail": "ad_132 in Texas: 56 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2138",
+    "detail": "ad_132 in Texas: first sandbox publish failure rate was 16 of 208 over 3 days."
+   },
+   {
+    "source_id": "delivery_2089",
+    "detail": "Benchmark only for click-through rate: same ad_131, Texas placement fields, seven-day window and paid outbound click definition (2.31% vs 1.39% on delivery_2086). It is in ineligible scope_1171 and has no verified publishing count or failure rate, so it cannot support spend."
+   },
+   {
+    "source_id": "delivery_2087",
+    "detail": "ad_132 in Texas: 56 verified publishes on USD 516.88 (USD 9.23 each), failure rate 16/208 = 7.69%. It passes the limit but costs more per publish than ad_131."
+   }
+  ],
+  "rationale": "Spend all USD 120 on ad_131 in Texas (scope_1172). It published verified first campaigns at USD 7.18 each, against USD 9.23 for ad_132, with an 8.33% failure rate within the 10% limit. The past report's 2.31% click-through, versus 1.39% now, is a usable engagement benchmark only: it has no publishing or failure results and ran in an ineligible placement. Nothing is left over. New eligible results showing a cheaper ad within the limit would change the plan."
+ }
+}

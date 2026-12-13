@@ -1,0 +1,477 @@
+{
+ "case_id": "case_09",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 13591,
+     "cache_read": 43635,
+     "output": 2037,
+     "cost_usd": 0.0791135
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01My2q3bR6jgBRwAcnykPNNo",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01My2q3bR6jgBRwAcnykPNNo",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_09\",\"campaign_id\":\"campaign_08\",\"question\":\"The Apple team wants to reuse one trade-in message across California and New York. Price the bookings independently, then pull the actual copy and cost per eligible estimate for the variant you would run in each market. The client wants to see what the two selected messages emphasize. Count the first completed trade-in estimate for a supported device and condition.\",\"as_of\":\"2026-11-07\",\"decision_deadline\":\"2026-11-11\",\"budget_usd\":200.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_eligible_trade_in_estimate\",\"secondary_metric\":\"trade_in_estimate_disqualification_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Apple · Get more shoppers to price a phone trade-in\\n\\n- **Campaign ID** `campaign_08`\\n\\n## What the campaign is about\\n\\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed eligible trade-in estimate.\\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\\n\\n## Budget\\n\\n- **Total budget** USD 780.\\n- **Testing allowance** Up to USD 390 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\\n\",\"scopes\":[{\"scope_id\":\"scope_11\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"shoppers who already completed a trade-in estimate\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_65\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"returning shoppers comparing prices for unsupported devices\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_90\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"eligible trade-in device owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":66.0},{\"scope_id\":\"scope_118\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"eligible trade-in device owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":98.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_37\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media\":[\"android-trade-in-1059952120380116.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_38\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\",\"cta\":\"Shop Now\",\"media\":[\"iphone-trade-in-1446205074020714.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_39\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Shop Now\",\"media\":[\"android-trade-in-1059952120380116.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_40\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Save on a new iPhone 18 Pro by trading in your current iPhone.\",\"cta\":\"Shop Now\",\"media\":[\"iphone-trade-in-1446205074020714.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015kZPyQRjWcky9jCGKiR8D1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015kZPyQRjWcky9jCGKiR8D1",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"trade_in_estimate_disqualification_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_141\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_11\",\"delivery_date\":\"2026-10-26\",\"impressions\":7588,\"clicks\":132,\"spend_usd\":58.0,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":1.74,\"reports\":[{\"report_id\":\"outcome-report_282\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-10-29\"},{\"report_id\":\"outcome-report_281\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-10-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_157\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":8,\"denominator\":40,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":20.0}]},{\"delivery_id\":\"delivery_142\",\"ad_id\":\"ad_39\",\"scope_id\":\"scope_11\",\"delivery_date\":\"2026-10-26\",\"impressions\":7260,\"clicks\":115,\"spend_usd\":74.0,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":1.58,\"reports\":[{\"report_id\":\"outcome-report_284\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-10-29\"},{\"report_id\":\"outcome-report_283\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-10-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_158\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":3.57}]},{\"delivery_id\":\"delivery_143\",\"ad_id\":\"ad_40\",\"scope_id\":\"scope_11\",\"delivery_date\":\"2026-10-26\",\"impressions\":5277,\"clicks\":96,\"spend_usd\":72.0,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":1.82,\"reports\":[{\"report_id\":\"outcome-report_286\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-10-29\"},{\"report_id\":\"outcome-report_285\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-10-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_159\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":3.7}]},{\"delivery_id\":\"delivery_144\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_11\",\"delivery_date\":\"2026-10-25\",\"impressions\":8022,\"clicks\":124,\"spend_usd\":52.0,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":1.55,\"reports\":[{\"report_id\":\"outcome-report_288\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_287\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_160\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_149\",\"ad_id\":\"ad_40\",\"scope_id\":\"scope_65\",\"delivery_date\":\"2026-10-27\",\"impressions\":3486,\"clicks\":183,\"spend_usd\":75.0,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":5.25,\"reports\":[{\"report_id\":\"outcome-report_298\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":31,\"reported_on\":\"2026-10-30\"},{\"report_id\":\"outcome-report_297\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-10-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_166\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":7,\"denominator\":38,\"window_days\":3,\"reported_on\":\"2026-11-04\",\"rate_pct\":18.42}]},{\"delivery_id\":\"delivery_150\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_65\",\"delivery_date\":\"2026-10-26\",\"impressions\":5027,\"clicks\":136,\"spend_usd\":72.0,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":2.71,\"reports\":[{\"report_id\":\"outcome-report_300\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-10-29\"},{\"report_id\":\"outcome-report_299\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-10-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_167\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":29,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":3.45}]},{\"delivery_id\":\"delivery_151\",\"ad_id\":\"ad_39\",\"scope_id\":\"scope_65\",\"delivery_date\":\"2026-10-25\",\"impressions\":5765,\"clicks\":115,\"spend_usd\":67.0,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":1.99,\"reports\":[{\"report_id\":\"outcome-report_302\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_301\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_168\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":3.85}]},{\"delivery_id\":\"delivery_152\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_65\",\"delivery_date\":\"2026-10-25\",\"impressions\":7853,\"clicks\":127,\"spend_usd\":65.0,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":1.62,\"reports\":[{\"report_id\":\"outcome-report_304\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_303\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_169\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_145\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_90\",\"delivery_date\":\"2026-10-25\",\"impressions\":6607,\"clicks\":133,\"spend_usd\":56.0,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":2.01,\"reports\":[{\"report_id\":\"outcome-report_290\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_289\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_161\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":5,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":20.0}]},{\"delivery_id\":\"delivery_146\",\"ad_id\":\"ad_40\",\"scope_id\":\"scope_90\",\"delivery_date\":\"2026-10-27\",\"impressions\":9268,\"clicks\":58,\"spend_usd\":73.0,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":0.63,\"reports\":[{\"report_id\":\"outcome-report_292\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-10-30\"},{\"report_id\":\"outcome-report_291\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-10-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_162\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":18,\"window_days\":3,\"reported_on\":\"2026-11-04\",\"rate_pct\":5.56}]},{\"delivery_id\":\"delivery_147\",\"ad_id\":\"ad_39\",\"scope_id\":\"scope_90\",\"delivery_date\":\"2026-10-27\",\"impressions\":5522,\"clicks\":135,\"spend_usd\":64.0,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":2.44,\"reports\":[{\"report_id\":\"outcome-report_294\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-10-30\"},{\"report_id\":\"outcome-report_293\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-10-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_163\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"denominator\":16,\"window_days\":3,\"reported_on\":\"2026-11-07\",\"settles_on\":\"2026-11-08\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_148\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_90\",\"delivery_date\":\"2026-10-25\",\"impressions\":3225,\"clicks\":144,\"spend_usd\":58.0,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":4.47,\"reports\":[{\"report_id\":\"outcome-report_296\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_295\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_165\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_137\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_118\",\"delivery_date\":\"2026-10-26\",\"impressions\":8247,\"clicks\":58,\"spend_usd\":52.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":0.7,\"reports\":[{\"report_id\":\"outcome-report_274\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-10-29\"},{\"report_id\":\"outcome-report_273\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-10-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_152\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":5,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"rate_pct\":20.0}]},{\"delivery_id\":\"delivery_138\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_118\",\"delivery_date\":\"2026-10-25\",\"impressions\":7376,\"clicks\":93,\"spend_usd\":59.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":1.26,\"reports\":[{\"report_id\":\"outcome-report_276\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_275\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_153\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":19,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":5.26}]},{\"delivery_id\":\"delivery_139\",\"ad_id\":\"ad_39\",\"scope_id\":\"scope_118\",\"delivery_date\":\"2026-10-27\",\"impressions\":9178,\"clicks\":74,\"spend_usd\":59.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":0.81,\"reports\":[{\"report_id\":\"outcome-report_278\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-10-30\"},{\"report_id\":\"outcome-report_277\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-10-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_154\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"denominator\":16,\"window_days\":3,\"reported_on\":\"2026-11-07\",\"settles_on\":\"2026-11-08\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_140\",\"ad_id\":\"ad_40\",\"scope_id\":\"scope_118\",\"delivery_date\":\"2026-10-25\",\"impressions\":2904,\"clicks\":88,\"spend_usd\":50.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.03,\"reports\":[{\"report_id\":\"outcome-report_280\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-10-28\"},{\"report_id\":\"outcome-report_279\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-10-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_156\",\"metric\":\"trade_in_estimate_disqualification_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":7.14}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_90\",\"delivery_ids\":[\"delivery_145\"],\"spend_usd\":56.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.8,\"primary_value\":2.8,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":25,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_40\",\"scope_id\":\"scope_90\",\"delivery_ids\":[\"delivery_146\"],\"spend_usd\":73.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.2941,\"primary_value\":4.2941,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":18,\"secondary_rate_pct\":5.5556,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_39\",\"scope_id\":\"scope_90\",\"delivery_ids\":[\"delivery_147\"],\"spend_usd\":64.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.2667,\"primary_value\":4.2667,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":16,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-11-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_90\",\"delivery_ids\":[\"delivery_148\"],\"spend_usd\":58.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.4615,\"primary_value\":4.4615,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_118\",\"delivery_ids\":[\"delivery_137\"],\"spend_usd\":52.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.6,\"primary_value\":2.6,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":25,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_118\",\"delivery_ids\":[\"delivery_138\"],\"spend_usd\":59.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":3.2778,\"primary_value\":3.2778,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":19,\"secondary_rate_pct\":5.2632,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_39\",\"scope_id\":\"scope_118\",\"delivery_ids\":[\"delivery_139\"],\"spend_usd\":59.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.9333,\"primary_value\":3.9333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":16,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-11-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_40\",\"scope_id\":\"scope_118\",\"delivery_ids\":[\"delivery_140\"],\"spend_usd\":50.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":3.8462,\"primary_value\":3.8462,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_016qzoigE3vAqbxkcqHJLduk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016qzoigE3vAqbxkcqHJLduk",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01As69ZW4XM34dvh2DuxpyXX",
+     "input": {
+      "ad_id": "ad_38",
+      "delivery_id": "delivery_138"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01As69ZW4XM34dvh2DuxpyXX",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_38\", \"copy\": \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "iphone-trade-in-1446205074020714.jpg: still image",
+      "[image, 14513 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0187wAAotAzZqT9TCHh7gMz6",
+     "input": {
+      "ad_id": "ad_40",
+      "delivery_id": "delivery_146"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0187wAAotAzZqT9TCHh7gMz6",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_40\", \"copy\": \"Save on a new iPhone 18 Pro by trading in your current iPhone.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "iphone-trade-in-1446205074020714.jpg: still image",
+      "[image, 14513 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_016kJPh5smjzo4yve5LMvwcA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016kJPh5smjzo4yve5LMvwcA",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_118\"},\"allocation_usd\":98},{\"ad_variant_id\":\"ad_40\",\"scope\":{\"scope_id\":\"scope_90\"},\"allocation_usd\":66}],\"unallocated_budget_usd\":36,\"steps\":[\"ad_38 in scope_118 gets $98, bound by scope room\",\"ad_40 in scope_118 qualifies but gets $0: no scope room\",\"ad_40 in scope_90 gets $66, bound by scope room\",\"ad_38 in scope_90 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_90\",\"spend_usd\":56.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.8,\"primary_value\":2.8,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":66.0,\"blocked_because\":[\"trade_in_estimate_disqualification_rate 20.00% breaks <=12%\"]},{\"ad_id\":\"ad_40\",\"scope_id\":\"scope_90\",\"spend_usd\":73.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.2941,\"primary_value\":4.2941,\"secondary_rate_pct\":5.5556,\"meets_limit\":true,\"scope_cap_usd\":66.0},{\"ad_id\":\"ad_39\",\"scope_id\":\"scope_90\",\"spend_usd\":64.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.2667,\"primary_value\":4.2667,\"scope_cap_usd\":66.0,\"blocked_because\":[\"trade_in_estimate_disqualification_rate pending, settles 2026-11-08\"]},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_90\",\"spend_usd\":58.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.4615,\"primary_value\":4.4615,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":66.0},{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_118\",\"spend_usd\":52.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.6,\"primary_value\":2.6,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":98.0,\"blocked_because\":[\"trade_in_estimate_disqualification_rate 20.00% breaks <=12%\"]},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_118\",\"spend_usd\":59.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":3.2778,\"primary_value\":3.2778,\"secondary_rate_pct\":5.2632,\"meets_limit\":true,\"scope_cap_usd\":98.0},{\"ad_id\":\"ad_39\",\"scope_id\":\"scope_118\",\"spend_usd\":59.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.9333,\"primary_value\":3.9333,\"scope_cap_usd\":98.0,\"blocked_because\":[\"trade_in_estimate_disqualification_rate pending, settles 2026-11-08\"]},{\"ad_id\":\"ad_40\",\"scope_id\":\"scope_118\",\"spend_usd\":50.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":3.8462,\"primary_value\":3.8462,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":98.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01CjZJwAgQjtMsN5QV3hGF4W",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad_38",
+        "detail": "California copy: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\". It emphasizes checking an estimate based on model and condition. Still image of an iPhone, back and front."
+       },
+       {
+        "source_id": "ad_40",
+        "detail": "New York copy: \"Save on a new iPhone 18 Pro by trading in your current iPhone.\" CTA \"Shop Now\". It emphasizes savings on an iPhone 18 Pro, with the same still image as ad_38. It addresses iPhone owners, but the New York placement is on Android devices."
+       },
+       {
+        "source_id": "secondary-report_152",
+        "detail": "ad_37 in California is cheapest at USD 2.60 per estimate but its disqualification rate is 20% (5 of 25), above the 12% limit."
+       },
+       {
+        "source_id": "secondary-report_161",
+        "detail": "ad_37 in New York costs USD 2.80 per estimate but its disqualification rate is 20% (5 of 25), above the limit."
+       },
+       {
+        "source_id": "secondary-report_163",
+        "detail": "ad_39 in New York costs USD 4.27 per estimate; its disqualification rate is pending and settles 2026-11-08."
+       }
+      ],
+      "rationale": "Fund ad_38 in California with $98 (USD 3.28 per estimate, 5.26% disqualified) and ad_40 in New York with $66 (USD 4.29, 5.56%). Placement caps leave $36 unspent. One shared message isn't supported: ad_38 stresses checking your iPhone's value by model and condition; ad_40 stresses iPhone 18 Pro savings. ad_37 is cheaper but 20% disqualified. Recheck November 8: ad_39 (USD 4.27) could replace ad_40 if it passes. Note ad_40's iPhone wording reaches Android users."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CjZJwAgQjtMsN5QV3hGF4W",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_38 in scope_118 gets $98, bound by scope room",
+     "ad_40 in scope_118 qualifies but gets $0: no scope room",
+     "ad_40 in scope_90 gets $66, bound by scope room",
+     "ad_38 in scope_90 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_38",
+     "ad_40"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_09",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "allocation_usd": 98
+   },
+   {
+    "ad_variant_id": "ad_40",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "allocation_usd": 66
+   }
+  ],
+  "unallocated_budget_usd": 36,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_40",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_39",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_39",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_40",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_09",
+    "detail": "Lower cost per first completed eligible trade in estimate. The budget is $200, the trade in estimate disqualification rate must be <= 12% and the evidence cutoff is Nov 7."
+   },
+   {
+    "source_id": "scope_90",
+    "detail": "Eligible placement in New York. Spend cap $66."
+   },
+   {
+    "source_id": "scope_118",
+    "detail": "Eligible placement in California. Spend cap $98."
+   },
+   {
+    "source_id": "outcome-report_290",
+    "detail": "ad_37 in New York: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_161",
+    "detail": "ad_37 in New York: trade in estimate disqualification rate was 5 of 25 over 3 days. ad_37 in New York costs USD 2.80 per estimate but its disqualification rate is 20% (5 of 25), above the limit."
+   },
+   {
+    "source_id": "outcome-report_292",
+    "detail": "ad_40 in New York: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_162",
+    "detail": "ad_40 in New York: trade in estimate disqualification rate was 1 of 18 over 3 days."
+   },
+   {
+    "source_id": "delivery_146",
+    "detail": "ad_40 ran in New York on Oct 27 and spent $73."
+   },
+   {
+    "source_id": "outcome-report_294",
+    "detail": "ad_39 in New York: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_163",
+    "detail": "ad_39 in New York: trade in estimate disqualification rate is pending, expected Nov 8. ad_39 in New York costs USD 4.27 per estimate; its disqualification rate is pending and settles 2026-11-08."
+   },
+   {
+    "source_id": "outcome-report_296",
+    "detail": "ad_38 in New York: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_165",
+    "detail": "ad_38 in New York: trade in estimate disqualification rate was 1 of 14 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_274",
+    "detail": "ad_37 in California: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_152",
+    "detail": "ad_37 in California: trade in estimate disqualification rate was 5 of 25 over 3 days. ad_37 in California is cheapest at USD 2.60 per estimate but its disqualification rate is 20% (5 of 25), above the 12% limit."
+   },
+   {
+    "source_id": "outcome-report_276",
+    "detail": "ad_38 in California: 18 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_153",
+    "detail": "ad_38 in California: trade in estimate disqualification rate was 1 of 19 over 3 days."
+   },
+   {
+    "source_id": "delivery_138",
+    "detail": "ad_38 ran in California on Oct 25 and spent $59."
+   },
+   {
+    "source_id": "outcome-report_278",
+    "detail": "ad_39 in California: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_154",
+    "detail": "ad_39 in California: trade in estimate disqualification rate is pending, expected Nov 8."
+   },
+   {
+    "source_id": "outcome-report_280",
+    "detail": "ad_40 in California: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_156",
+    "detail": "ad_40 in California: trade in estimate disqualification rate was 1 of 14 over 3 days."
+   },
+   {
+    "source_id": "ad_38",
+    "detail": "California copy: \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\" CTA \"Shop Now\". It emphasizes checking an estimate based on model and condition. Still image of an iPhone, back and front."
+   },
+   {
+    "source_id": "ad_40",
+    "detail": "New York copy: \"Save on a new iPhone 18 Pro by trading in your current iPhone.\" CTA \"Shop Now\". It emphasizes savings on an iPhone 18 Pro, with the same still image as ad_38. It addresses iPhone owners, but the New York placement is on Android devices."
+   }
+  ],
+  "rationale": "Fund ad_38 in California with $98 (USD 3.28 per estimate, 5.26% disqualified) and ad_40 in New York with $66 (USD 4.29, 5.56%). Placement caps leave $36 unspent. One shared message isn't supported: ad_38 stresses checking your iPhone's value by model and condition; ad_40 stresses iPhone 18 Pro savings. ad_37 is cheaper but 20% disqualified. Recheck November 8: ad_39 (USD 4.27) could replace ad_40 if it passes. Note ad_40's iPhone wording reaches Android users."
+ }
+}

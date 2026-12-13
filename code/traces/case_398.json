@@ -1,0 +1,229 @@
+{
+ "case_id": "case_398",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4831,
+     "cache_read": 29773,
+     "output": 1052,
+     "cost_usd": 0.0328373
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01G29hjJsjGV59XUcAfmDLqV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G29hjJsjGV59XUcAfmDLqV",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_398\",\"campaign_id\":\"campaign_29\",\"question\":\"Which additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-07\",\"decision_deadline\":\"2026-10-10\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\",\"scopes\":[{\"scope_id\":\"scope_900\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_901\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":75.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_320\",\"scope_id\":\"scope_900\",\"ad_id\":\"ad_135\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-10-01\",\"reported_on\":\"2026-10-01\",\"reason\":\"Provisional allocation before review of worker slots for the assigned tests and review exercise.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_321\",\"scope_id\":\"scope_900\",\"ad_id\":\"ad_135\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-10-06\",\"reported_on\":\"2026-10-06\",\"reason\":\"Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_322\",\"scope_id\":\"scope_900\",\"ad_id\":\"ad_135\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-10-11\",\"reported_on\":\"2026-10-07\",\"reason\":\"Next release for worker slots for the assigned tests and review exercise.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_323\",\"scope_id\":\"scope_901\",\"ad_id\":\"ad_136\",\"max_spend_usd\":62.0,\"effective_on\":\"2026-10-06\",\"reported_on\":\"2026-10-06\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_135\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media\":[\"review-agent-work-faster-1594766782215046.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_136\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media\":[\"demo-first-review-1533986461599660.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01SDa5mAMXyKuK1WmXjJGs8P",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SDa5mAMXyKuK1WmXjJGs8P",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_exercise_test_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1696\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_900\",\"delivery_date\":\"2026-09-24\",\"impressions\":37957,\"clicks\":1264,\"spend_usd\":446.95,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.33,\"reports\":[{\"report_id\":\"outcome-report_3564\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":504,\"reported_on\":\"2026-09-27\"},{\"report_id\":\"outcome-report_3565\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":110,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1765\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":49,\"denominator\":504,\"window_days\":3,\"reported_on\":\"2026-09-29\",\"rate_pct\":9.72}]},{\"delivery_id\":\"delivery_1697\",\"ad_id\":\"ad_136\",\"scope_id\":\"scope_901\",\"delivery_date\":\"2026-09-24\",\"impressions\":34176,\"clicks\":854,\"spend_usd\":446.95,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_3566\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":377,\"reported_on\":\"2026-09-25\"},{\"report_id\":\"outcome-report_3567\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1766\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":39,\"denominator\":377,\"window_days\":3,\"reported_on\":\"2026-09-29\",\"rate_pct\":10.34}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_900\",\"delivery_ids\":[\"delivery_1696\"],\"spend_usd\":446.95,\"qualifying_outcomes\":110,\"cost_per_outcome\":4.0632,\"primary_value\":4.0632,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":49,\"secondary_denominator\":504,\"secondary_rate_pct\":9.7222,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_901\",\"delivery_ids\":[\"delivery_1697\"],\"spend_usd\":446.95,\"qualifying_outcomes\":80,\"cost_per_outcome\":5.5869,\"primary_value\":5.5869,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":39,\"secondary_denominator\":377,\"secondary_rate_pct\":10.3448,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01HhHuUrumHQ9vywrUfswcVG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HhHuUrumHQ9vywrUfswcVG",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018aS6pBqzAne582RCkxEMBe",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018aS6pBqzAne582RCkxEMBe",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_900\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_135 in scope_900 gets $125, bound by remaining budget\",\"ad_136 in scope_901 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_900\",\"spend_usd\":446.95,\"qualifying_outcomes\":110,\"cost_per_outcome\":4.0632,\"primary_value\":4.0632,\"secondary_rate_pct\":9.7222,\"meets_limit\":true,\"ad_cap_usd\":125.0},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_901\",\"spend_usd\":446.95,\"qualifying_outcomes\":80,\"cost_per_outcome\":5.5869,\"primary_value\":5.5869,\"secondary_rate_pct\":10.3448,\"meets_limit\":true,\"scope_cap_usd\":75.0,\"ad_cap_usd\":62.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BmhWGk2rWU6RkkqbiJdyTr",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_321",
+        "detail": "The in-force approval allows up to USD 125 on ad_135 in the Northeast, for local worker slots that cannot be transferred."
+       },
+       {
+        "source_id": "ad-limit_323",
+        "detail": "ad_136 on the West Coast is capped at USD 62 by approved local backup capacity. It would be the fallback, but no budget remains for it."
+       },
+       {
+        "source_id": "outcome-report_3567",
+        "detail": "ad_136 recorded 80 qualifying reviews on USD 446.95, USD 5.59 each, a higher cost than ad_135."
+       }
+      ],
+      "rationale": "Put the full USD 125 on ad_135 in the Northeast. It delivered first submitted reviews at USD 4.06 each (110 reviews), with a 9.72% first-test failure rate, within the 12% limit. ad_136 on the West Coast also passes, but costs USD 5.59 per review. Nothing is left over, and the current approval covers the full USD 125. If Northeast worker slots fall before launch, ad_136 is the fallback, up to USD 62 on the West Coast."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BmhWGk2rWU6RkkqbiJdyTr",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_135 in scope_900 gets $125, bound by remaining budget",
+     "ad_136 in scope_901 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_398",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_900"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_900"
+    },
+    "spend_usd": 446.95,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.06,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.72,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_901"
+    },
+    "spend_usd": 446.95,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.34,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_398",
+    "detail": "Lower cost per first submitted review of passing agent change. The budget is $125, the first exercise test failure rate must be <= 12% and the evidence cutoff is Oct 7."
+   },
+   {
+    "source_id": "scope_900",
+    "detail": "Eligible placement in Northeast. No scope spend cap."
+   },
+   {
+    "source_id": "scope_901",
+    "detail": "Eligible placement in West Coast. Spend cap $75."
+   },
+   {
+    "source_id": "outcome-report_3565",
+    "detail": "ad_135 in Northeast: 110 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1765",
+    "detail": "ad_135 in Northeast: first exercise test failure rate was 49 of 504 over 3 days."
+   },
+   {
+    "source_id": "delivery_1696",
+    "detail": "ad_135 ran in Northeast on Sep 24 and spent $446.95."
+   },
+   {
+    "source_id": "ad-limit_321",
+    "detail": "ad_135 in Northeast is capped at $125 at the cutoff. The in-force approval allows up to USD 125 on ad_135 in the Northeast, for local worker slots that cannot be transferred."
+   },
+   {
+    "source_id": "outcome-report_3567",
+    "detail": "ad_136 in West Coast: 80 qualifying outcomes. ad_136 recorded 80 qualifying reviews on USD 446.95, USD 5.59 each, a higher cost than ad_135."
+   },
+   {
+    "source_id": "secondary-report_1766",
+    "detail": "ad_136 in West Coast: first exercise test failure rate was 39 of 377 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_323",
+    "detail": "ad_136 in West Coast is capped at $62 at the cutoff. ad_136 on the West Coast is capped at USD 62 by approved local backup capacity. It would be the fallback, but no budget remains for it."
+   }
+  ],
+  "rationale": "Put the full USD 125 on ad_135 in the Northeast. It delivered first submitted reviews at USD 4.06 each (110 reviews), with a 9.72% first-test failure rate, within the 12% limit. ad_136 on the West Coast also passes, but costs USD 5.59 per review. Nothing is left over, and the current approval covers the full USD 125. If Northeast worker slots fall before launch, ad_136 is the fallback, up to USD 62 on the West Coast."
+ }
+}

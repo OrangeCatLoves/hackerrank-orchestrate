@@ -1,0 +1,236 @@
+{
+ "case_id": "case_431",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5066,
+     "cache_read": 30525,
+     "output": 902,
+     "cost_usd": 0.0323525
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014A2JcNCCNfC433JLK8ugL8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014A2JcNCCNfC433JLK8ugL8",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_431\",\"campaign_id\":\"campaign_05\",\"question\":\"Which Postman guide ad can we reserve against the signed US audience audit today? Rank ads that pass the floor by cost per confirmed intended-guide download. The general and finance guides each count only when the advertised PDF is delivered once to an eligible person. The audited rate must be at least 84%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.\",\"as_of\":\"2026-02-20\",\"decision_deadline\":\"2026-02-23\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_intended_guide_download\",\"secondary_metric\":\"intended_audience_share_of_delivered_guides\",\"secondary_operator\":\">=\",\"secondary_limit_pct\":84.0},\"campaign_brief\":\"# Postman · Get more platform engineering guide downloads\\n\\n- **Campaign ID** `campaign_05`\\n\\n## What the campaign is about\\n\\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_550\",\"country\":\"US\",\"region\":\"United States\",\"audience\":\"API architects comparing ways to manage duplicate services\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_551\",\"country\":\"DE\",\"region\":\"Berlin\",\"audience\":\"API architects comparing ways to manage duplicate services\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-CA\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_24\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"cta\":\"Download\",\"media\":[\"api-platform-guide-908447204974668.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_25\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\",\"cta\":\"Download\",\"media\":[\"api-platform-finserv-guide-4126846444292440.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01GSX5Kw56s1SD3ZDGz8XxDh",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GSX5Kw56s1SD3ZDGz8XxDh",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"intended_audience_share_of_delivered_guides >= 84%\",\"deliveries\":[{\"delivery_id\":\"delivery_1151\",\"ad_id\":\"ad_24\",\"scope_id\":\"scope_550\",\"delivery_date\":\"2026-01-08\",\"impressions\":33863,\"clicks\":1661,\"spend_usd\":518.95,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":4.91,\"reports\":[{\"report_id\":\"outcome-report_2401\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":500,\"reported_on\":\"2026-01-10\"},{\"report_id\":\"outcome-report_2402\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-01-11\"},{\"report_id\":\"outcome-report_2405\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2026-01-18\",\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include wrong PDF edition, failed delivery, or repeat download.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1220\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":30,\"denominator\":500,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"rate_pct\":6.0},{\"report_id\":\"secondary-report_2503\",\"metric\":\"intended_audience_share_of_delivered_guides\",\"numerator\":108,\"denominator\":126,\"window_days\":7,\"reported_on\":\"2026-02-19\",\"rate_pct\":85.71}]},{\"delivery_id\":\"delivery_1152\",\"ad_id\":\"ad_25\",\"scope_id\":\"scope_550\",\"delivery_date\":\"2026-01-08\",\"impressions\":29228,\"clicks\":824,\"spend_usd\":518.95,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":2.82,\"reports\":[{\"report_id\":\"outcome-report_2403\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":261,\"reported_on\":\"2026-01-10\"},{\"report_id\":\"outcome-report_2404\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":75,\"reported_on\":\"2026-01-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1221\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":15,\"denominator\":261,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":5.75},{\"report_id\":\"secondary-report_2504\",\"metric\":\"intended_audience_share_of_delivered_guides\",\"numerator\":96,\"denominator\":122,\"window_days\":7,\"reported_on\":\"2026-02-19\",\"rate_pct\":78.69}]},{\"delivery_id\":\"delivery_1153\",\"ad_id\":\"ad_24\",\"scope_id\":\"scope_551\",\"delivery_date\":\"2026-01-08\",\"impressions\":38026,\"clicks\":1787,\"spend_usd\":518.95,\"region\":\"Berlin\",\"eligible_scope\":false,\"click_through_rate_pct\":4.7,\"reports\":[{\"report_id\":\"outcome-report_2406\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":545,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_2407\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":130,\"reported_on\":\"2026-01-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1222\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":30,\"denominator\":545,\"window_days\":3,\"reported_on\":\"2026-01-11\",\"rate_pct\":5.5}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_550\",\"delivery_ids\":[\"delivery_1151\"],\"spend_usd\":518.95,\"qualifying_outcomes\":55,\"cost_per_outcome\":9.4355,\"primary_value\":9.4355,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":108,\"secondary_denominator\":126,\"secondary_rate_pct\":85.7143,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_25\",\"scope_id\":\"scope_550\",\"delivery_ids\":[\"delivery_1152\"],\"spend_usd\":518.95,\"qualifying_outcomes\":75,\"cost_per_outcome\":6.9193,\"primary_value\":6.9193,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":96,\"secondary_denominator\":122,\"secondary_rate_pct\":78.6885,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01PuZvZaN2y9cG6ytsuYNerN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PuZvZaN2y9cG6ytsuYNerN",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01CDMrs6X8u9BHyQS9Zh8gMz",
+     "input": {
+      "governing_reports": {
+       "delivery_1151": "outcome-report_2405"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CDMrs6X8u9BHyQS9Zh8gMz",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_24 in scope_550 gets $140, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_550\",\"spend_usd\":518.95,\"qualifying_outcomes\":55,\"cost_per_outcome\":9.4355,\"primary_value\":9.4355,\"secondary_rate_pct\":85.7143,\"meets_limit\":true,\"scope_cap_usd\":140.0},{\"ad_id\":\"ad_25\",\"scope_id\":\"scope_550\",\"spend_usd\":518.95,\"qualifying_outcomes\":75,\"cost_per_outcome\":6.9193,\"primary_value\":6.9193,\"secondary_rate_pct\":78.6885,\"meets_limit\":false,\"scope_cap_usd\":140.0,\"blocked_because\":[\"intended_audience_share_of_delivered_guides 78.69% breaks >=84%\"]}],\"rules\":{\"governing_reports\":{\"delivery_1151\":\"outcome-report_2405\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01MW9mkD2UmwfKDnvoZyq3tF",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2405",
+        "detail": "The signed review replaces ad_24's earlier cumulative count of 105 with 55 confirmed downloads, excluding wrong edition, failed delivery and repeat downloads."
+       },
+       {
+        "source_id": "outcome-report_2402",
+        "detail": "Superseded count of 105 for ad_24; not used."
+       },
+       {
+        "source_id": "secondary-report_2504",
+        "detail": "ad_25 audited intended-audience share is 96 of 122, or 78.69%, below the 84% floor."
+       },
+       {
+        "source_id": "delivery_1153",
+        "detail": "Berlin delivery is outside the eligible US scope and does not support spend."
+       }
+      ],
+      "rationale": "Reserve the full USD 140 for ad_24 in the United States. Its audited intended-audience share is 85.71% (108 of 126), and it cost USD 9.44 per confirmed download (55 downloads, signed review). ad_25 was cheaper at USD 6.92 but its 78.69% share misses the 84% floor. Berlin results are ineligible. Nothing is left over. A later audit putting ad_25 at 84% or higher would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MW9mkD2UmwfKDnvoZyq3tF",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1151": "outcome-report_2405"
+     }
+    },
+    "steps": [
+     "ad_24 in scope_550 gets $140, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_431",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_550"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_550"
+    },
+    "spend_usd": 518.95,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "intended_audience_share_of_delivered_guides",
+     "value": 85.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 84.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_550"
+    },
+    "spend_usd": 518.95,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "intended_audience_share_of_delivered_guides",
+     "value": 78.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 84.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_431",
+    "detail": "Lower cost per unique confirmed intended guide download. The budget is $140, the intended audience share of delivered guides must be >= 84% and the evidence cutoff is Feb 20."
+   },
+   {
+    "source_id": "scope_550",
+    "detail": "Eligible placement in United States. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_2405",
+    "detail": "ad_24 in United States: 55 qualifying outcomes. The signed review replaces ad_24's earlier cumulative count of 105 with 55 confirmed downloads, excluding wrong edition, failed delivery and repeat downloads."
+   },
+   {
+    "source_id": "secondary-report_2503",
+    "detail": "ad_24 in United States: intended audience share of delivered guides was 108 of 126 over 7 days."
+   },
+   {
+    "source_id": "delivery_1151",
+    "detail": "ad_24 ran in United States on Jan 8 and spent $518.95."
+   },
+   {
+    "source_id": "outcome-report_2404",
+    "detail": "ad_25 in United States: 75 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2504",
+    "detail": "ad_25 in United States: intended audience share of delivered guides was 96 of 122 over 7 days. ad_25 audited intended-audience share is 96 of 122, or 78.69%, below the 84% floor."
+   },
+   {
+    "source_id": "outcome-report_2402",
+    "detail": "Superseded count of 105 for ad_24; not used."
+   },
+   {
+    "source_id": "delivery_1153",
+    "detail": "Berlin delivery is outside the eligible US scope and does not support spend."
+   }
+  ],
+  "rationale": "Reserve the full USD 140 for ad_24 in the United States. Its audited intended-audience share is 85.71% (108 of 126), and it cost USD 9.44 per confirmed download (55 downloads, signed review). ad_25 was cheaper at USD 6.92 but its 78.69% share misses the 84% floor. Berlin results are ineligible. Nothing is left over. A later audit putting ad_25 at 84% or higher would change the plan."
+ }
+}

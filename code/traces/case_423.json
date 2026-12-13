@@ -1,0 +1,240 @@
+{
+ "case_id": "case_423",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 9.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4629,
+     "cache_read": 29615,
+     "output": 874,
+     "cost_usd": 0.0302335
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01VUgPjCXmKyivjV7cbeUjxu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VUgPjCXmKyivjV7cbeUjxu",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_423\",\"campaign_id\":\"campaign_14\",\"question\":\"Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.\",\"as_of\":\"2026-09-16\",\"decision_deadline\":\"2026-09-18\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"eligible_attributed_first_app_open\",\"secondary_metric\":\"install_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":5.0},\"campaign_brief\":\"# DraftKings · Get football fans through their first app session\\n\\n- **Campaign ID** `campaign_14`\\n\\n## What the campaign is about\\n\\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per eligible first app open.\\n- **Qualifying outcome** One attributed first app open after an eligible new install.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\\n\",\"scopes\":[{\"scope_id\":\"scope_908\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Eligible adults viewing the lineup guide for a first contest\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_909\",\"country\":\"US\",\"region\":\"designated area B\",\"audience\":\"Eligible adults viewing the lineup guide for a first contest\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_334\",\"scope_id\":\"scope_908\",\"ad_id\":\"ad_63\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-09-10\",\"reported_on\":\"2026-09-10\",\"reason\":\"Provisional allocation before review of campaign delivery in eligible adult exercise areas.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_335\",\"scope_id\":\"scope_908\",\"ad_id\":\"ad_63\",\"max_spend_usd\":0.0,\"remaining_capacity\":0,\"effective_on\":\"2026-09-15\",\"reported_on\":\"2026-09-15\",\"reason\":\"Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_336\",\"scope_id\":\"scope_908\",\"ad_id\":\"ad_63\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-09-19\",\"reported_on\":\"2026-09-16\",\"reason\":\"Next release for campaign delivery in eligible adult exercise areas.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_337\",\"scope_id\":\"scope_909\",\"ad_id\":\"ad_64\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-09-15\",\"reported_on\":\"2026-09-15\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_63\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_64\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Dm8LViEShjD9D6bdn1N7hT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Dm8LViEShjD9D6bdn1N7hT",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"install_eligibility_rejection_rate <= 5%\",\"deliveries\":[{\"delivery_id\":\"delivery_1705\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_908\",\"delivery_date\":\"2026-09-03\",\"impressions\":45710,\"clicks\":2183,\"spend_usd\":486.0,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":4.78,\"reports\":[{\"report_id\":\"outcome-report_3583\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":708,\"reported_on\":\"2026-09-04\"},{\"report_id\":\"outcome-report_3584\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":126,\"reported_on\":\"2026-09-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1774\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":18,\"denominator\":708,\"window_days\":3,\"reported_on\":\"2026-09-08\",\"rate_pct\":2.54}]},{\"delivery_id\":\"delivery_1706\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_909\",\"delivery_date\":\"2026-09-03\",\"impressions\":44432,\"clicks\":2290,\"spend_usd\":486.0,\"region\":\"designated area B\",\"eligible_scope\":true,\"click_through_rate_pct\":5.15,\"reports\":[{\"report_id\":\"outcome-report_3585\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":624,\"reported_on\":\"2026-09-04\"},{\"report_id\":\"outcome-report_3586\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":90,\"reported_on\":\"2026-09-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1775\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":12,\"denominator\":624,\"window_days\":3,\"reported_on\":\"2026-09-06\",\"rate_pct\":1.92}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_908\",\"delivery_ids\":[\"delivery_1705\"],\"spend_usd\":486.0,\"qualifying_outcomes\":126,\"cost_per_outcome\":3.8571,\"primary_value\":3.8571,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":18,\"secondary_denominator\":708,\"secondary_rate_pct\":2.5424,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_909\",\"delivery_ids\":[\"delivery_1706\"],\"spend_usd\":486.0,\"qualifying_outcomes\":90,\"cost_per_outcome\":5.4,\"primary_value\":5.4,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":624,\"secondary_rate_pct\":1.9231,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_015q5MrNig1VsAHB1yKma2od",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015q5MrNig1VsAHB1yKma2od",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01DHJY3nidZLjCraQzzaPty7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DHJY3nidZLjCraQzzaPty7",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_909\"},\"allocation_usd\":70}],\"unallocated_budget_usd\":70,\"steps\":[\"ad_64 in scope_909 gets $70, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_908\",\"spend_usd\":486.0,\"qualifying_outcomes\":126,\"cost_per_outcome\":3.8571,\"primary_value\":3.8571,\"secondary_rate_pct\":2.5424,\"meets_limit\":true,\"ad_cap_usd\":0.0,\"blocked_because\":[\"ad cap is $0 (ad-limit_335)\"]},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_909\",\"spend_usd\":486.0,\"qualifying_outcomes\":90,\"cost_per_outcome\":5.4,\"primary_value\":5.4,\"secondary_rate_pct\":1.9231,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"ad_cap_usd\":70.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BgTrmUxL2ns1Litp5U63dX",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_335",
+        "detail": "In force from 2026-09-15: ad_63 has $0 capacity in designated area A, and availability cannot be transferred."
+       },
+       {
+        "source_id": "ad-limit_336",
+        "detail": "A $140 release for ad_63 takes effect 2026-09-19, after the 2026-09-18 decision deadline, so it does not fund spend today."
+       },
+       {
+        "source_id": "ad-limit_334",
+        "detail": "The earlier $140 provisional allocation for ad_63 is superseded."
+       },
+       {
+        "source_id": "ad-limit_337",
+        "detail": "In force: ad_64 has $70 of approved local backup capacity in designated area B."
+       }
+      ],
+      "rationale": "Spend $70 on ad_64 in designated area B and hold $70. ad_64 cost $5.40 per eligible first app open, with a 1.92% rejection rate against the 5% limit. ad_63 in designated area A was cheaper at $3.86, but its current approved capacity is $0. ad_64 is capped at $70, and area A's availability cannot be transferred. A $140 release for ad_63 starts 2026-09-19, after the 2026-09-18 deadline; revisit then if the timing still suits the game window."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BgTrmUxL2ns1Litp5U63dX",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_64 in scope_909 gets $70, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_423",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_909"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 70,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_908"
+    },
+    "spend_usd": 486.0,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.54,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_909"
+    },
+    "spend_usd": 486.0,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 1.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_423",
+    "detail": "Lower cost per eligible attributed first app open. The budget is $140, the install eligibility rejection rate must be <= 5% and the evidence cutoff is Sep 16."
+   },
+   {
+    "source_id": "scope_908",
+    "detail": "Eligible placement in designated area A. No scope spend cap."
+   },
+   {
+    "source_id": "scope_909",
+    "detail": "Eligible placement in designated area B. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_3584",
+    "detail": "ad_63 in designated area A: 126 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1774",
+    "detail": "ad_63 in designated area A: install eligibility rejection rate was 18 of 708 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_335",
+    "detail": "ad_63 in designated area A is capped at $0 at the cutoff. In force from 2026-09-15: ad_63 has $0 capacity in designated area A, and availability cannot be transferred."
+   },
+   {
+    "source_id": "outcome-report_3586",
+    "detail": "ad_64 in designated area B: 90 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1775",
+    "detail": "ad_64 in designated area B: install eligibility rejection rate was 12 of 624 over 3 days."
+   },
+   {
+    "source_id": "delivery_1706",
+    "detail": "ad_64 ran in designated area B on Sep 3 and spent $486."
+   },
+   {
+    "source_id": "ad-limit_337",
+    "detail": "ad_64 in designated area B is capped at $70 at the cutoff. In force: ad_64 has $70 of approved local backup capacity in designated area B."
+   },
+   {
+    "source_id": "ad-limit_336",
+    "detail": "A $140 release for ad_63 takes effect 2026-09-19, after the 2026-09-18 decision deadline, so it does not fund spend today."
+   },
+   {
+    "source_id": "ad-limit_334",
+    "detail": "The earlier $140 provisional allocation for ad_63 is superseded."
+   }
+  ],
+  "rationale": "Spend $70 on ad_64 in designated area B and hold $70. ad_64 cost $5.40 per eligible first app open, with a 1.92% rejection rate against the 5% limit. ad_63 in designated area A was cheaper at $3.86, but its current approved capacity is $0. ad_64 is capped at $70, and area A's availability cannot be transferred. A $140 release for ad_63 starts 2026-09-19, after the 2026-09-18 deadline; revisit then if the timing still suits the game window."
+ }
+}

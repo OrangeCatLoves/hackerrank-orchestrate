@@ -1,0 +1,339 @@
+{
+ "case_id": "case_85",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 18.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7907,
+     "cache_read": 33056,
+     "output": 2113,
+     "cost_usd": 0.0560796
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01AmpTreqBNtxXVySpRQE2zX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AmpTreqBNtxXVySpRQE2zX",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_85\",\"campaign_id\":\"campaign_21\",\"question\":\"Review the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\",\"as_of\":\"2026-10-17\",\"decision_deadline\":\"2026-10-21\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_first_app_order_from_new_install\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# PUMA · Turn early-access interest into a first PUMA app order\\n\\n- **Campaign ID** `campaign_21`\\n\\n## What the campaign is about\\n\\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first app order.\\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\\n\\n## Budget\\n\\n- **Total budget** USD 740.\\n- **Testing allowance** Up to USD 370 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\\n\",\"scopes\":[{\"scope_id\":\"scope_213\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"Mobile shoppers checking early access in the PUMA app\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_214\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Mobile shoppers checking early access in the PUMA app\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_174\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Check the PUMA app for products you can order during the drop.\\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media\":[\"app-early-access-1829335934289583.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_97\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media\":[\"app-early-access-1829335934289583.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_98\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media\":[\"app-exclusive-drops-1080446293931056.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01WE28Zcx9gwQ3p2zHrgP5fF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WE28Zcx9gwQ3p2zHrgP5fF",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_654\",\"ad_id\":\"ad_97\",\"scope_id\":\"scope_213\",\"delivery_date\":\"2026-10-02\",\"impressions\":36804,\"clicks\":2520,\"spend_usd\":476.84,\"region\":\"Colorado\",\"eligible_scope\":true,\"click_through_rate_pct\":6.85,\"reports\":[{\"report_id\":\"outcome-report_1363\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":1219,\"reported_on\":\"2026-10-07\"},{\"report_id\":\"outcome-report_1364\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-10-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_748\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":63,\"denominator\":665,\"window_days\":7,\"reported_on\":\"2026-10-16\",\"rate_pct\":9.47}]},{\"delivery_id\":\"delivery_655\",\"ad_id\":\"ad_174\",\"scope_id\":\"scope_213\",\"delivery_date\":\"2026-10-02\",\"impressions\":36804,\"clicks\":2912,\"spend_usd\":476.84,\"region\":\"Colorado\",\"eligible_scope\":true,\"click_through_rate_pct\":7.91,\"reports\":[{\"report_id\":\"outcome-report_1365\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":1061,\"reported_on\":\"2026-10-07\"},{\"report_id\":\"outcome-report_1366\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":147,\"reported_on\":\"2026-10-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_749\",\"metric\":\"seven_day_uninstall_rate\",\"denominator\":791,\"window_days\":7,\"reported_on\":\"2026-10-16\",\"settles_on\":\"2026-10-22\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_656\",\"ad_id\":\"ad_98\",\"scope_id\":\"scope_214\",\"delivery_date\":\"2026-10-02\",\"impressions\":32284,\"clicks\":2520,\"spend_usd\":405.37,\"region\":\"Texas\",\"eligible_scope\":false,\"click_through_rate_pct\":7.81,\"reports\":[{\"report_id\":\"outcome-report_1367\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":1173,\"reported_on\":\"2026-10-07\"},{\"report_id\":\"outcome-report_1368\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":182,\"reported_on\":\"2026-10-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_751\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":70,\"denominator\":791,\"window_days\":7,\"reported_on\":\"2026-10-16\",\"rate_pct\":8.85}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_213\",\"delivery_ids\":[\"delivery_654\"],\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"cost_per_outcome\":5.6767,\"primary_value\":5.6767,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":63,\"secondary_denominator\":665,\"secondary_rate_pct\":9.4737,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_174\",\"scope_id\":\"scope_213\",\"delivery_ids\":[\"delivery_655\"],\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"cost_per_outcome\":3.2438,\"primary_value\":3.2438,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":791,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-10-22\",\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_011hFELhEnmfG6fL1dk3tYoK",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011hFELhEnmfG6fL1dk3tYoK",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_85\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_213\",\"delivery_ids\":[\"delivery_654\"],\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"cost_per_outcome\":5.6767,\"primary_value\":5.6767,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":63,\"secondary_denominator\":665,\"secondary_rate_pct\":9.4737,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1364\"],\"secondary_report_ids\":[\"secondary-report_748\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_654\",\"scope_id\":\"scope_213\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-10-02.\",\"changed_element\":\"This is the PUMA control in Colorado. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-10-02.\",\"reported_on\":\"2026-10-15\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_174\",\"scope_id\":\"scope_213\",\"delivery_ids\":[\"delivery_655\"],\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"cost_per_outcome\":3.2438,\"primary_value\":3.2438,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":791,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"outcome_report_ids\":[\"outcome-report_1366\"],\"secondary_report_ids\":[\"secondary-report_749\"],\"secondary_settles_on\":\"2026-10-22\",\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_655\",\"scope_id\":\"scope_213\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Mobile shoppers checking early access in the PUMA app”. PUMA ran this ad in Colorado on 2026-10-02.\",\"changed_element\":\"This is the PUMA treatment in Colorado. The caption opens with “Check the PUMA app for products you can order during the drop.” The button reads “Install Now”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA treatment ran on Instagram feed in Colorado on 2026-10-02.\",\"reported_on\":\"2026-10-15\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.75,\"low\":1.338,\"high\":2.288,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Qyz5Pxa27M7QnWami1ryaK",
+     "input": {
+      "ad_id": "ad_97",
+      "delivery_id": "delivery_654"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01LzSALdCZqSDPWrnft7mNzh",
+     "input": {
+      "ad_id": "ad_174",
+      "delivery_id": "delivery_655"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01XfqTvQDx3VcsmwJRpL49zW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Qyz5Pxa27M7QnWami1ryaK",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_97\", \"copy\": \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\", \"cta\": \"Install Now\", \"note\": null}",
+      "app-early-access-1829335934289583.jpg: still image",
+      "[image, 27467 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LzSALdCZqSDPWrnft7mNzh",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_174\", \"copy\": \"Check the PUMA app for products you can order during the drop.\\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\", \"cta\": \"Install Now\", \"note\": null}",
+      "app-early-access-1829335934289583.jpg: still image",
+      "[image, 27467 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XfqTvQDx3VcsmwJRpL49zW",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_97 in scope_213 gets $130, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_213\",\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"cost_per_outcome\":5.6767,\"primary_value\":5.6767,\"secondary_rate_pct\":9.4737,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_174\",\"scope_id\":\"scope_213\",\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"cost_per_outcome\":3.2438,\"primary_value\":3.2438,\"scope_cap_usd\":130.0,\"blocked_because\":[\"seven_day_uninstall_rate pending, settles 2026-10-22\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01FyyuRnbC78n252E1PS8gCd",
+     "input": {
+      "rationale": "Not yet: put the USD 130 into ad_97 in Colorado, without the edit. ad_174, with the added line, cost USD 3.24 per fulfilled first order (147 orders) against USD 5.68 (84) for ad_97. However, its seven-day uninstall rate is pending until October 22, after the October 21 deadline. ad_97 passes at 9.47% against the 10% limit. Switch to ad_174 for later spend if its settled rate is 10% or lower.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_85",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line: \"Check the PUMA app for products you can order during the drop.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Instagram feed placement in Colorado",
+         "Delivery date 2026-10-02",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "Install Now CTA",
+         "Total arm spend"
+        ],
+        "finding": "arm_01 (ad_97): USD 476.84, 84 fulfilled first orders, USD 5.68 each, uninstall 9.47% (63/665), meets the 10% limit. arm_02 (ad_174): USD 476.84, 147 orders, USD 3.24 each, uninstall rate pending (denominator 791, settles 2026-10-22), so the limit cannot yet be judged. arm_02 delivered 1.75 times the orders per dollar (interval 1.34 to 2.29), so the order gain is unlikely to be chance. It applies to the tested Colorado audience.",
+        "decision_rule": "Keep ad_97 until ad_174's uninstall rate settles. Adopt the added line in Colorado if the settled rate is 10% or lower (79 or fewer of 791). Otherwise keep ad_97."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_174",
+        "element": "Opening caption line",
+        "proposed_change": "Hold the edit for now. Keep \"Check the PUMA app for products you can order during the drop.\" ready to add above the existing body copy, with the same image and Install Now button, once the uninstall rate settles at 10% or lower.",
+        "reason": "The line raised fulfilled first orders per dollar in the Colorado A/B test, but its uninstall result is not yet available.",
+        "reference": "\"Check the PUMA app for products you can order during the drop.\"",
+        "source_id": "ab-test_85"
+       },
+       {
+        "ad_variant_id": "ad_97",
+        "element": "Current caption, image and CTA",
+        "proposed_change": "Run unchanged: caption opening \"Looking for early-access drops?\", the still of two models in red PUMA sneakers beside a speaker, and Install Now.",
+        "reason": "It is the Colorado version with a confirmed uninstall rate within the limit.",
+        "reference": "\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\"",
+        "source_id": "delivery_654"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_749",
+        "detail": "ad_174's uninstall numerator is blank (denominator 791) and settles 2026-10-22, after the 2026-10-21 decision deadline."
+       },
+       {
+        "source_id": "ab-test_85",
+        "detail": "Randomized arms differing only by the added opening line; 1.75 times orders per dollar, interval 1.34 to 2.29."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FyyuRnbC78n252E1PS8gCd",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_97 in scope_213 gets $130, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_97",
+     "ad_174"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_85",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_213"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_213"
+    },
+    "spend_usd": 476.84,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 9.47,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_174",
+    "scope": {
+     "scope_id": "scope_213"
+    },
+    "spend_usd": 476.84,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.24,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_174",
+    "element": "Opening caption line",
+    "proposed_change": "Hold the edit for now. Keep \"Check the PUMA app for products you can order during the drop.\" ready to add above the existing body copy, with the same image and Install Now button, once the uninstall rate settles at 10% or lower.",
+    "reason": "The line raised fulfilled first orders per dollar in the Colorado A/B test, but its uninstall result is not yet available.",
+    "reference": "\"Check the PUMA app for products you can order during the drop.\"",
+    "source_id": "ab-test_85"
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "element": "Current caption, image and CTA",
+    "proposed_change": "Run unchanged: caption opening \"Looking for early-access drops?\", the still of two models in red PUMA sneakers beside a speaker, and Install Now.",
+    "reason": "It is the Colorado version with a confirmed uninstall rate within the limit.",
+    "reference": "\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\"",
+    "source_id": "delivery_654"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_85",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line: \"Check the PUMA app for products you can order during the drop.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Instagram feed placement in Colorado",
+     "Delivery date 2026-10-02",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Install Now CTA",
+     "Total arm spend"
+    ],
+    "finding": "arm_01 (ad_97): USD 476.84, 84 fulfilled first orders, USD 5.68 each, uninstall 9.47% (63/665), meets the 10% limit. arm_02 (ad_174): USD 476.84, 147 orders, USD 3.24 each, uninstall rate pending (denominator 791, settles 2026-10-22), so the limit cannot yet be judged. arm_02 delivered 1.75 times the orders per dollar (interval 1.34 to 2.29), so the order gain is unlikely to be chance. It applies to the tested Colorado audience.",
+    "decision_rule": "Keep ad_97 until ad_174's uninstall rate settles. Adopt the added line in Colorado if the settled rate is 10% or lower (79 or fewer of 791). Otherwise keep ad_97."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_85",
+    "detail": "Lower cost per fulfilled first app order from new install. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Oct 17."
+   },
+   {
+    "source_id": "scope_213",
+    "detail": "Eligible placement in Colorado. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_1364",
+    "detail": "ad_97 in Colorado: 84 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_748",
+    "detail": "ad_97 in Colorado: seven day uninstall rate was 63 of 665 over 7 days."
+   },
+   {
+    "source_id": "delivery_654",
+    "detail": "ad_97 ran in Colorado on Oct 2 and spent $476.84."
+   },
+   {
+    "source_id": "outcome-report_1366",
+    "detail": "ad_174 in Colorado: 147 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_749",
+    "detail": "ad_174 in Colorado: seven day uninstall rate is pending, expected Oct 22. ad_174's uninstall numerator is blank (denominator 791) and settles 2026-10-22, after the 2026-10-21 decision deadline."
+   },
+   {
+    "source_id": "ab-test_85",
+    "detail": "Randomized arms differing only by the added opening line; 1.75 times orders per dollar, interval 1.34 to 2.29."
+   }
+  ],
+  "rationale": "Not yet: put the USD 130 into ad_97 in Colorado, without the edit. ad_174, with the added line, cost USD 3.24 per fulfilled first order (147 orders) against USD 5.68 (84) for ad_97. However, its seven-day uninstall rate is pending until October 22, after the October 21 deadline. ad_97 passes at 9.47% against the 10% limit. Switch to ad_174 for later spend if its settled rate is 10% or lower."
+ }
+}

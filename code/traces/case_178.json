@@ -1,0 +1,327 @@
+{
+ "case_id": "case_178",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.7,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 7138,
+     "cache_read": 44665,
+     "output": 1664,
+     "cost_usd": 0.0496785
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_018FhQWCkXoNdnTMbDUrggjv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018FhQWCkXoNdnTMbDUrggjv",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_178\",\"campaign_id\":\"campaign_10\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for unique confirmed AI factory guide downloads? Explain which breakdown matters. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\",\"as_of\":\"2026-08-22\",\"decision_deadline\":\"2026-08-25\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_ai_factory_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# NVIDIA · Get infrastructure teams to download the AI factory guide\\n\\n- **Campaign ID** `campaign_10`\\n\\n## What the campaign is about\\n\\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed AI factory guide download.\\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\\n\\n## Budget\\n\\n- **Total budget** USD 800.\\n- **Testing allowance** Up to USD 400 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_744\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_745\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_746\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_46\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media\":[\"ai-factory-build-1713723466935127.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_47\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"cta\":\"Download\",\"media\":[\"ai-factory-roi-1124811817134233.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_014iPmXphxoWCvcGaJRhjqDw",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014iPmXphxoWCvcGaJRhjqDw",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1452\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_744\",\"delivery_date\":\"2026-06-26\",\"impressions\":36153,\"clicks\":909,\"spend_usd\":320.44,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.51,\"reports\":[{\"report_id\":\"outcome-report_3054\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":252,\"reported_on\":\"2026-06-27\"},{\"report_id\":\"outcome-report_3055\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":68,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1521\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":12,\"denominator\":252,\"window_days\":3,\"reported_on\":\"2026-07-01\",\"rate_pct\":4.76}]},{\"delivery_id\":\"delivery_1453\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_744\",\"delivery_date\":\"2026-06-26\",\"impressions\":23635,\"clicks\":733,\"spend_usd\":320.44,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.1,\"reports\":[{\"report_id\":\"outcome-report_3056\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":192,\"reported_on\":\"2026-06-27\"},{\"report_id\":\"outcome-report_3057\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":36,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1522\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":12,\"denominator\":192,\"window_days\":3,\"reported_on\":\"2026-06-30\",\"rate_pct\":6.25}]},{\"delivery_id\":\"delivery_1454\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_745\",\"delivery_date\":\"2026-06-26\",\"impressions\":33062,\"clicks\":1882,\"spend_usd\":320.44,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":5.69,\"reports\":[{\"report_id\":\"outcome-report_3058\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":568,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_3059\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1523\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":32,\"denominator\":568,\"window_days\":3,\"reported_on\":\"2026-06-30\",\"rate_pct\":5.63}]},{\"delivery_id\":\"delivery_1455\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_745\",\"delivery_date\":\"2026-06-26\",\"impressions\":28656,\"clicks\":1333,\"spend_usd\":320.44,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.65,\"reports\":[{\"report_id\":\"outcome-report_3060\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":429,\"reported_on\":\"2026-06-27\"},{\"report_id\":\"outcome-report_3061\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1524\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":27,\"denominator\":429,\"window_days\":3,\"reported_on\":\"2026-06-29\",\"rate_pct\":6.29}]},{\"delivery_id\":\"delivery_1456\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_746\",\"delivery_date\":\"2026-06-26\",\"impressions\":52765,\"clicks\":1461,\"spend_usd\":854.48,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.77,\"reports\":[{\"report_id\":\"outcome-report_3062\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":172,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_3063\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1525\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":12,\"denominator\":172,\"window_days\":3,\"reported_on\":\"2026-06-29\",\"rate_pct\":6.98}]},{\"delivery_id\":\"delivery_1457\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_746\",\"delivery_date\":\"2026-06-26\",\"impressions\":47583,\"clicks\":1383,\"spend_usd\":605.24,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.91,\"reports\":[{\"report_id\":\"outcome-report_3064\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":432,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_3065\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":116,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1526\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":24,\"denominator\":432,\"window_days\":3,\"reported_on\":\"2026-06-29\",\"rate_pct\":5.56}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_744\",\"delivery_ids\":[\"delivery_1452\"],\"spend_usd\":320.44,\"qualifying_outcomes\":68,\"cost_per_outcome\":4.7124,\"primary_value\":4.7124,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":252,\"secondary_rate_pct\":4.7619,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_744\",\"delivery_ids\":[\"delivery_1453\"],\"spend_usd\":320.44,\"qualifying_outcomes\":36,\"cost_per_outcome\":8.9011,\"primary_value\":8.9011,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":192,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_745\",\"delivery_ids\":[\"delivery_1454\"],\"spend_usd\":320.44,\"qualifying_outcomes\":32,\"cost_per_outcome\":10.0137,\"primary_value\":10.0137,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":568,\"secondary_rate_pct\":5.6338,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_745\",\"delivery_ids\":[\"delivery_1455\"],\"spend_usd\":320.44,\"qualifying_outcomes\":84,\"cost_per_outcome\":3.8148,\"primary_value\":3.8148,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":27,\"secondary_denominator\":429,\"secondary_rate_pct\":6.2937,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LXG7SDsCVpNZDoosxKSAXF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LXG7SDsCVpNZDoosxKSAXF",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01G9rjpCDDYdXx55QwnGVPtk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G9rjpCDDYdXx55QwnGVPtk",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_46 in scope_744 gets $120, bound by remaining budget\",\"ad_47 in scope_744 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_744\",\"spend_usd\":320.44,\"qualifying_outcomes\":68,\"cost_per_outcome\":4.7124,\"primary_value\":4.7124,\"secondary_rate_pct\":4.7619,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_744\",\"spend_usd\":320.44,\"qualifying_outcomes\":36,\"cost_per_outcome\":8.9011,\"primary_value\":8.9011,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_745\",\"spend_usd\":320.44,\"qualifying_outcomes\":32,\"cost_per_outcome\":10.0137,\"primary_value\":10.0137,\"secondary_rate_pct\":5.6338,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_745\",\"spend_usd\":320.44,\"qualifying_outcomes\":84,\"cost_per_outcome\":3.8148,\"primary_value\":3.8148,\"secondary_rate_pct\":6.2937,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_017YoVihSTNMMaTXA2mpPait",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3061",
+        "detail": "ad_47 in Northeast desktop (scope_745) had 84 confirmed downloads at USD 3.81 each, but that placement's spend cap is USD 0."
+       },
+       {
+        "source_id": "outcome-report_3059",
+        "detail": "ad_46 in Northeast desktop had 32 confirmed downloads at USD 10.01 each, so the ad ranking reverses between desktop and mobile."
+       },
+       {
+        "source_id": "outcome-report_3057",
+        "detail": "ad_47 in Northeast mobile had 36 confirmed downloads at USD 8.90 each."
+       },
+       {
+        "source_id": "outcome-report_3065",
+        "detail": "West Coast results are on an ineligible Android placement and do not support spend."
+       }
+      ],
+      "rationale": "Put all USD 120 into ad_46 on Northeast mobile: USD 4.71 per confirmed download, 4.76% failed delivery, versus ad_47's USD 8.90. The breakdown that matters is ad by device. Pooled across Northeast devices, ad_47 looks better (USD 5.34 versus 6.41), driven by desktop (USD 3.81), which has a USD 0 cap. West Coast is ineligible. Reopening desktop spend would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017YoVihSTNMMaTXA2mpPait",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['5.34', '6.41']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01UbU9KBmjmLrgbQMAx7NCeA",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3061",
+        "detail": "ad_47 in Northeast desktop (scope_745) had 84 confirmed downloads at USD 3.81 each, but that placement's spend cap is USD 0."
+       },
+       {
+        "source_id": "outcome-report_3059",
+        "detail": "ad_46 in Northeast desktop had 32 confirmed downloads at USD 10.01 each, so the ad ranking reverses between desktop and mobile."
+       },
+       {
+        "source_id": "outcome-report_3057",
+        "detail": "ad_47 in Northeast mobile had 36 confirmed downloads at USD 8.90 each."
+       },
+       {
+        "source_id": "outcome-report_3065",
+        "detail": "West Coast results are on an ineligible Android placement and do not support spend."
+       }
+      ],
+      "rationale": "Put all USD 120 into ad_46 on Northeast mobile: USD 4.71 per confirmed download, 4.76% failed delivery, versus ad_47's USD 8.90. The breakdown that matters is ad by device. Pooled across Northeast devices, ad_47 looks better (USD 5.34 versus 6.41), driven by desktop (USD 3.81), which has a USD 0 cap. West Coast is ineligible. Reopening desktop spend would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UbU9KBmjmLrgbQMAx7NCeA",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_46 in scope_744 gets $120, bound by remaining budget",
+     "ad_47 in scope_744 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_178",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "spend_usd": 320.44,
+    "qualifying_outcomes": 68,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "spend_usd": 320.44,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.9,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_745"
+    },
+    "spend_usd": 320.44,
+    "qualifying_outcomes": 32,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.63,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_745"
+    },
+    "spend_usd": 320.44,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.81,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_178",
+    "detail": "Lower cost per unique confirmed ai factory guide download. The budget is $120, the failed guide delivery rate must be <= 8% and the evidence cutoff is Aug 22."
+   },
+   {
+    "source_id": "scope_744",
+    "detail": "Eligible placement in Northeast. Spend cap $120."
+   },
+   {
+    "source_id": "scope_745",
+    "detail": "Eligible placement in Northeast. Spend cap $0."
+   },
+   {
+    "source_id": "outcome-report_3055",
+    "detail": "ad_46 in Northeast: 68 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1521",
+    "detail": "ad_46 in Northeast: failed guide delivery rate was 12 of 252 over 3 days."
+   },
+   {
+    "source_id": "delivery_1452",
+    "detail": "ad_46 ran in Northeast on Jun 26 and spent $320.44."
+   },
+   {
+    "source_id": "outcome-report_3057",
+    "detail": "ad_47 in Northeast: 36 qualifying outcomes. ad_47 in Northeast mobile had 36 confirmed downloads at USD 8.90 each."
+   },
+   {
+    "source_id": "secondary-report_1522",
+    "detail": "ad_47 in Northeast: failed guide delivery rate was 12 of 192 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3059",
+    "detail": "ad_46 in Northeast: 32 qualifying outcomes. ad_46 in Northeast desktop had 32 confirmed downloads at USD 10.01 each, so the ad ranking reverses between desktop and mobile."
+   },
+   {
+    "source_id": "secondary-report_1523",
+    "detail": "ad_46 in Northeast: failed guide delivery rate was 32 of 568 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3061",
+    "detail": "ad_47 in Northeast: 84 qualifying outcomes. ad_47 in Northeast desktop (scope_745) had 84 confirmed downloads at USD 3.81 each, but that placement's spend cap is USD 0."
+   },
+   {
+    "source_id": "secondary-report_1524",
+    "detail": "ad_47 in Northeast: failed guide delivery rate was 27 of 429 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3065",
+    "detail": "West Coast results are on an ineligible Android placement and do not support spend."
+   }
+  ],
+  "rationale": "Put all USD 120 into ad_46 on Northeast mobile: USD 4.71 per confirmed download, 4.76% failed delivery, versus ad_47's USD 8.90. The breakdown that matters is ad by device. Pooled across Northeast devices, ad_47 looks better (USD 5.34 versus 6.41), driven by desktop (USD 3.81), which has a USD 0 cap. West Coast is ineligible. Reopening desktop spend would change the plan."
+ }
+}

@@ -1,0 +1,474 @@
+{
+ "case_id": "case_04",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 18.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 17451,
+     "cache_read": 52850,
+     "output": 1980,
+     "cost_usd": 0.094905
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01HooRBk4iwp6UEwvxpr2smD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HooRBk4iwp6UEwvxpr2smD",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_04\",\"campaign_id\":\"campaign_03\",\"question\":\"Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.\",\"as_of\":\"2026-05-26\",\"decision_deadline\":\"2026-05-28\",\"budget_usd\":165.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":14.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_04\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"commuters who have already placed an app order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_32\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"existing app users browsing afternoon pickup offers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_69\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"new eligible iPhone customers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":81.0},{\"scope_id\":\"scope_103\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"new eligible iPhone customers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":0.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_14\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.\",\"cta\":\"Install Now\",\"media\":[\"payment-and-rewards-1154833236943632.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_15\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Need a coffee break? We've got you. Order in the app and pick the time that works for you.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_16\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩\",\"cta\":\"Install Now\",\"media\":[\"payment-and-rewards-1154833236943632.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01U6thvksckmsRxQLiKYj7TZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01U6thvksckmsRxQLiKYj7TZ",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 14%\",\"deliveries\":[{\"delivery_id\":\"delivery_60\",\"ad_id\":\"ad_15\",\"scope_id\":\"scope_04\",\"delivery_date\":\"2026-05-15\",\"impressions\":3518,\"clicks\":112,\"spend_usd\":71.0,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":3.18,\"reports\":[{\"report_id\":\"outcome-report_119\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_120\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_67\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":7,\"denominator\":39,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":17.95}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_27\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":491,\"reached_end\":394,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.2,\"retention_pct\":80.24},{\"id\":\"video-segment_28\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":394,\"reached_end\":320,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.76,\"retention_pct\":81.22}]},{\"delivery_id\":\"delivery_61\",\"ad_id\":\"ad_16\",\"scope_id\":\"scope_04\",\"delivery_date\":\"2026-05-15\",\"impressions\":4225,\"clicks\":184,\"spend_usd\":50.0,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":4.36,\"reports\":[{\"report_id\":\"outcome-report_121\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_122\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_68\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":51,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":1.96}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_29\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":1107,\"reached_end\":841,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.45,\"retention_pct\":75.97},{\"id\":\"video-segment_30\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":841,\"reached_end\":616,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.12,\"retention_pct\":73.25}]},{\"delivery_id\":\"delivery_62\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_04\",\"delivery_date\":\"2026-05-13\",\"impressions\":9018,\"clicks\":158,\"spend_usd\":54.0,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":1.75,\"reports\":[{\"report_id\":\"outcome-report_123\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_124\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_69\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":52,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":1.92}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_31\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":970,\"reached_end\":772,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.21,\"retention_pct\":79.59},{\"id\":\"video-segment_32\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":772,\"reached_end\":632,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.26,\"retention_pct\":81.87}]},{\"delivery_id\":\"delivery_63\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_04\",\"delivery_date\":\"2026-05-14\",\"impressions\":6152,\"clicks\":189,\"spend_usd\":75.0,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":3.07,\"reports\":[{\"report_id\":\"outcome-report_125\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-05-18\"},{\"report_id\":\"outcome-report_126\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-05-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_70\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":42,\"window_days\":7,\"reported_on\":\"2026-05-22\",\"rate_pct\":2.38}]},{\"delivery_id\":\"delivery_64\",\"ad_id\":\"ad_14\",\"scope_id\":\"scope_04\",\"delivery_date\":\"2026-05-13\",\"impressions\":7733,\"clicks\":186,\"spend_usd\":72.0,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":2.41,\"reports\":[{\"report_id\":\"outcome-report_127\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_128\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_71\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":46,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":2.17}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_33\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":576,\"reached_end\":351,\"cta_clicks\":26,\"cta_clicks_per_100_starts\":4.51,\"retention_pct\":60.94},{\"id\":\"video-segment_34\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":351,\"reached_end\":254,\"cta_clicks\":13,\"cta_clicks_per_100_starts\":3.7,\"retention_pct\":72.36}]},{\"delivery_id\":\"delivery_50\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_32\",\"delivery_date\":\"2026-05-14\",\"impressions\":6434,\"clicks\":110,\"spend_usd\":78.0,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":1.71,\"reports\":[{\"report_id\":\"outcome-report_99\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-05-18\"},{\"report_id\":\"outcome-report_100\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-05-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_56\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":7,\"denominator\":36,\"window_days\":7,\"reported_on\":\"2026-05-22\",\"rate_pct\":19.44}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_11\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":508,\"reached_end\":363,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.79,\"retention_pct\":71.46},{\"id\":\"video-segment_12\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":363,\"reached_end\":275,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":2.48,\"retention_pct\":75.76}]},{\"delivery_id\":\"delivery_51\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_32\",\"delivery_date\":\"2026-05-15\",\"impressions\":6511,\"clicks\":116,\"spend_usd\":81.0,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":1.78,\"reports\":[{\"report_id\":\"outcome-report_101\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_102\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_57\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":37,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":2.7}]},{\"delivery_id\":\"delivery_52\",\"ad_id\":\"ad_16\",\"scope_id\":\"scope_32\",\"delivery_date\":\"2026-05-15\",\"impressions\":4761,\"clicks\":154,\"spend_usd\":59.0,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":3.23,\"reports\":[{\"report_id\":\"outcome-report_103\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_104\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_58\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":37,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":2.7}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_13\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":749,\"reached_end\":476,\"cta_clicks\":22,\"cta_clicks_per_100_starts\":2.94,\"retention_pct\":63.55},{\"id\":\"video-segment_14\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":476,\"reached_end\":322,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.26,\"retention_pct\":67.65}]},{\"delivery_id\":\"delivery_53\",\"ad_id\":\"ad_14\",\"scope_id\":\"scope_32\",\"delivery_date\":\"2026-05-13\",\"impressions\":6725,\"clicks\":116,\"spend_usd\":78.0,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":1.72,\"reports\":[{\"report_id\":\"outcome-report_105\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_106\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_59\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":32,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":3.12}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_15\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":853,\"reached_end\":578,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.23,\"retention_pct\":67.76},{\"id\":\"video-segment_16\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":578,\"reached_end\":465,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":80.45}]},{\"delivery_id\":\"delivery_54\",\"ad_id\":\"ad_15\",\"scope_id\":\"scope_32\",\"delivery_date\":\"2026-05-15\",\"impressions\":3447,\"clicks\":108,\"spend_usd\":51.0,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":3.13,\"reports\":[{\"report_id\":\"outcome-report_107\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_108\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_60\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":36,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":2.78}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_17\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":654,\"reached_end\":413,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.46,\"retention_pct\":63.15},{\"id\":\"video-segment_18\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":413,\"reached_end\":293,\"cta_clicks\":27,\"cta_clicks_per_100_starts\":6.54,\"retention_pct\":70.94}]},{\"delivery_id\":\"delivery_45\",\"ad_id\":\"ad_14\",\"scope_id\":\"scope_69\",\"delivery_date\":\"2026-05-13\",\"impressions\":5689,\"clicks\":147,\"spend_usd\":64.0,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.58,\"reports\":[{\"report_id\":\"outcome-report_89\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_90\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_50\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":7,\"denominator\":38,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":18.42}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_03\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":567,\"reached_end\":390,\"cta_clicks\":10,\"cta_clicks_per_100_starts\":1.76,\"retention_pct\":68.78},{\"id\":\"video-segment_04\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":390,\"reached_end\":275,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.51,\"retention_pct\":70.51}]},{\"delivery_id\":\"delivery_46\",\"ad_id\":\"ad_16\",\"scope_id\":\"scope_69\",\"delivery_date\":\"2026-05-13\",\"impressions\":7490,\"clicks\":133,\"spend_usd\":67.0,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":1.78,\"reports\":[{\"report_id\":\"outcome-report_91\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_92\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_51\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":30,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":3.33}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_05\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":893,\"reached_end\":601,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.11,\"retention_pct\":67.3},{\"id\":\"video-segment_06\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":601,\"reached_end\":426,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.17,\"retention_pct\":70.88}]},{\"delivery_id\":\"delivery_47\",\"ad_id\":\"ad_15\",\"scope_id\":\"scope_69\",\"delivery_date\":\"2026-05-14\",\"impressions\":4659,\"clicks\":62,\"spend_usd\":76.0,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":1.33,\"reports\":[{\"report_id\":\"outcome-report_93\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-05-18\"},{\"report_id\":\"outcome-report_94\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-05-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_52\",\"metric\":\"seven_day_uninstall_rate\",\"denominator\":48,\"window_days\":7,\"reported_on\":\"2026-05-26\",\"settles_on\":\"2026-05-27\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_07\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":738,\"reached_end\":519,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.81,\"retention_pct\":70.33},{\"id\":\"video-segment_08\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":519,\"reached_end\":376,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.58,\"retention_pct\":72.45}]},{\"delivery_id\":\"delivery_48\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_69\",\"delivery_date\":\"2026-05-15\",\"impressions\":3185,\"clicks\":98,\"spend_usd\":62.0,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":3.08,\"reports\":[{\"report_id\":\"outcome-report_95\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_96\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_54\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":39,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":2.56}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_09\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":519,\"reached_end\":363,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.39,\"retention_pct\":69.94},{\"id\":\"video-segment_10\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":363,\"reached_end\":258,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":1.1,\"retention_pct\":71.07}]},{\"delivery_id\":\"delivery_49\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_69\",\"delivery_date\":\"2026-05-15\",\"impressions\":8222,\"clicks\":109,\"spend_usd\":68.0,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":1.33,\"reports\":[{\"report_id\":\"outcome-report_97\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_98\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":6,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_55\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":39,\"window_days\":7,\"reported_on\":\"2026-05-23\",\"rate_pct\":2.56}]},{\"delivery_id\":\"delivery_55\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_103\",\"delivery_date\":\"2026-05-14\",\"impressions\":5671,\"clicks\":78,\"spend_usd\":80.0,\"region\":\"Boston\",\"eligible_scope\":true,\"click_through_rate_pct\":1.38,\"reports\":[{\"report_id\":\"outcome-report_109\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":29,\"reported_on\":\"2026-05-18\"},{\"report_id\":\"outcome-report_110\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-05-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_61\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":5,\"denominator\":29,\"window_days\":7,\"reported_on\":\"2026-05-22\",\"rate_pct\":17.24}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_19\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":1100,\"reached_end\":907,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.27,\"retention_pct\":82.45},{\"id\":\"video-segment_20\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":907,\"reached_end\":756,\"cta_clicks\":26,\"cta_clicks_per_100_starts\":2.87,\"retention_pct\":83.35}]},{\"delivery_id\":\"delivery_56\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_103\",\"delivery_date\":\"2026-05-13\",\"impressions\":6640,\"clicks\":118,\"spend_usd\":73.0,\"region\":\"Boston\",\"eligible_scope\":true,\"click_through_rate_pct\":1.78,\"reports\":[{\"report_id\":\"outcome-report_111\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_112\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_62\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":40,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":2.5}]},{\"delivery_id\":\"delivery_57\",\"ad_id\":\"ad_15\",\"scope_id\":\"scope_103\",\"delivery_date\":\"2026-05-13\",\"impressions\":5285,\"clicks\":73,\"spend_usd\":78.0,\"region\":\"Boston\",\"eligible_scope\":true,\"click_through_rate_pct\":1.38,\"reports\":[{\"report_id\":\"outcome-report_113\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_114\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_63\",\"metric\":\"seven_day_uninstall_rate\",\"denominator\":30,\"window_days\":7,\"reported_on\":\"2026-05-26\",\"settles_on\":\"2026-05-27\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.033],\"video_segments\":[{\"id\":\"video-segment_21\",\"from_s\":0.0,\"to_s\":2.033,\"starts\":1034,\"reached_end\":830,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.58,\"retention_pct\":80.27},{\"id\":\"video-segment_22\",\"from_s\":2.033,\"to_s\":4.033,\"starts\":830,\"reached_end\":686,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.48,\"retention_pct\":82.65}]},{\"delivery_id\":\"delivery_58\",\"ad_id\":\"ad_16\",\"scope_id\":\"scope_103\",\"delivery_date\":\"2026-05-14\",\"impressions\":5050,\"clicks\":130,\"spend_usd\":55.0,\"region\":\"Boston\",\"eligible_scope\":true,\"click_through_rate_pct\":2.57,\"reports\":[{\"report_id\":\"outcome-report_115\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-05-18\"},{\"report_id\":\"outcome-report_116\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-05-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_65\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":47,\"window_days\":7,\"reported_on\":\"2026-05-22\",\"rate_pct\":2.13}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_23\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":1092,\"reached_end\":806,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":73.81},{\"id\":\"video-segment_24\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":806,\"reached_end\":580,\"cta_clicks\":16,\"cta_clicks_per_100_starts\":1.99,\"retention_pct\":71.96}]},{\"delivery_id\":\"delivery_59\",\"ad_id\":\"ad_14\",\"scope_id\":\"scope_103\",\"delivery_date\":\"2026-05-13\",\"impressions\":8259,\"clicks\":111,\"spend_usd\":72.0,\"region\":\"Boston\",\"eligible_scope\":true,\"click_through_rate_pct\":1.34,\"reports\":[{\"report_id\":\"outcome-report_117\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_118\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":7,\"reported_on\":\"2026-05-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_66\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":1,\"denominator\":36,\"window_days\":7,\"reported_on\":\"2026-05-21\",\"rate_pct\":2.78}],\"played_window_s\":[0.0,6.4],\"video_segments\":[{\"id\":\"video-segment_25\",\"from_s\":0.0,\"to_s\":3.1,\"starts\":1020,\"reached_end\":651,\"cta_clicks\":17,\"cta_clicks_per_100_starts\":1.67,\"retention_pct\":63.82},{\"id\":\"video-segment_26\",\"from_s\":3.1,\"to_s\":6.4,\"starts\":651,\"reached_end\":454,\"cta_clicks\":14,\"cta_clicks_per_100_starts\":2.15,\"retention_pct\":69.74}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_14\",\"scope_id\":\"scope_69\",\"delivery_ids\":[\"delivery_45\"],\"spend_usd\":64.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.3684,\"primary_value\":3.3684,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":7,\"secondary_denominator\":38,\"secondary_rate_pct\":18.4211,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_16\",\"scope_id\":\"scope_69\",\"delivery_ids\":[\"delivery_46\"],\"spend_usd\":67.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.9412,\"primary_value\":3.9412,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":30,\"secondary_rate_pct\":3.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_15\",\"scope_id\":\"scope_69\",\"delivery_ids\":[\"delivery_47\"],\"spend_usd\":76.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.8462,\"primary_value\":5.8462,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":48,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-05-27\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_69\",\"delivery_ids\":[\"delivery_48\"],\"spend_usd\":62.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":6.2,\"primary_value\":6.2,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":39,\"secondary_rate_pct\":2.5641,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_69\",\"delivery_ids\":[\"delivery_49\"],\"spend_usd\":68.0,\"qualifying_outcomes\":6,\"cost_per_outcome\":11.3333,\"primary_value\":11.3333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":39,\"secondary_rate_pct\":2.5641,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_103\",\"delivery_ids\":[\"delivery_55\"],\"spend_usd\":80.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":4.4444,\"primary_value\":4.4444,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":29,\"secondary_rate_pct\":17.2414,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_103\",\"delivery_ids\":[\"delivery_56\"],\"spend_usd\":73.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.2941,\"primary_value\":4.2941,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":40,\"secondary_rate_pct\":2.5,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_15\",\"scope_id\":\"scope_103\",\"delivery_ids\":[\"delivery_57\"],\"spend_usd\":78.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.5,\"primary_value\":6.5,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":30,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-05-27\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_16\",\"scope_id\":\"scope_103\",\"delivery_ids\":[\"delivery_58\"],\"spend_usd\":55.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":47,\"secondary_rate_pct\":2.1277,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_14\",\"scope_id\":\"scope_103\",\"delivery_ids\":[\"delivery_59\"],\"spend_usd\":72.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":10.2857,\"primary_value\":10.2857,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":36,\"secondary_rate_pct\":2.7778,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_017MnPYuwKUSxogXYBnq4BU4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017MnPYuwKUSxogXYBnq4BU4",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_014M17KGAwTNsecJkkfXnMGB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014M17KGAwTNsecJkkfXnMGB",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_16\",\"scope\":{\"scope_id\":\"scope_69\"},\"allocation_usd\":81}],\"unallocated_budget_usd\":84,\"steps\":[\"ad_16 in scope_69 gets $81, bound by scope room\",\"ad_13 in scope_69 qualifies but gets $0: no scope room\",\"ad_12 in scope_69 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_14\",\"scope_id\":\"scope_69\",\"spend_usd\":64.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.3684,\"primary_value\":3.3684,\"secondary_rate_pct\":18.4211,\"meets_limit\":false,\"scope_cap_usd\":81.0,\"blocked_because\":[\"seven_day_uninstall_rate 18.42% breaks <=14%\"]},{\"ad_id\":\"ad_16\",\"scope_id\":\"scope_69\",\"spend_usd\":67.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.9412,\"primary_value\":3.9412,\"secondary_rate_pct\":3.3333,\"meets_limit\":true,\"scope_cap_usd\":81.0},{\"ad_id\":\"ad_15\",\"scope_id\":\"scope_69\",\"spend_usd\":76.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.8462,\"primary_value\":5.8462,\"scope_cap_usd\":81.0,\"blocked_because\":[\"seven_day_uninstall_rate pending, settles 2026-05-27\"]},{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_69\",\"spend_usd\":62.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":6.2,\"primary_value\":6.2,\"secondary_rate_pct\":2.5641,\"meets_limit\":true,\"scope_cap_usd\":81.0},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_69\",\"spend_usd\":68.0,\"qualifying_outcomes\":6,\"cost_per_outcome\":11.3333,\"primary_value\":11.3333,\"secondary_rate_pct\":2.5641,\"meets_limit\":true,\"scope_cap_usd\":81.0},{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_103\",\"spend_usd\":80.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":4.4444,\"primary_value\":4.4444,\"secondary_rate_pct\":17.2414,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"seven_day_uninstall_rate 17.24% breaks <=14%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_103\",\"spend_usd\":73.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.2941,\"primary_value\":4.2941,\"secondary_rate_pct\":2.5,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_15\",\"scope_id\":\"scope_103\",\"spend_usd\":78.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.5,\"primary_value\":6.5,\"scope_cap_usd\":0.0,\"blocked_because\":[\"seven_day_uninstall_rate pending, settles 2026-05-27\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_16\",\"scope_id\":\"scope_103\",\"spend_usd\":55.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"secondary_rate_pct\":2.1277,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_14\",\"scope_id\":\"scope_103\",\"spend_usd\":72.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":10.2857,\"primary_value\":10.2857,\"secondary_rate_pct\":2.7778,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01RbusqpAniiD3xdikQVvrTZ",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_52",
+        "detail": "ad_15's Seattle uninstall result is pending until 2026-05-27, so it cannot be funded today."
+       },
+       {
+        "source_id": "outcome-report_94",
+        "detail": "ad_15 has 13 fulfilled orders on $76 in Seattle, $5.85 each, so clearing the limit would not beat ad_16 at $3.94."
+       },
+       {
+        "source_id": "outcome-report_96",
+        "detail": "ad_13, the cheapest qualifying ad with pickup copy, costs $6.20 per order in Seattle."
+       },
+       {
+        "source_id": "secondary-report_50",
+        "detail": "ad_14 is cheaper at $3.37 per order but its 18.42% uninstall rate breaks the 14% limit."
+       }
+      ],
+      "rationale": "Book $81 on ad_16 in Seattle: $3.94 per fulfilled order, 3.33% uninstall. ad_15, pending, would not beat it at $5.85 even if cleared. ad_14 is cheaper ($3.37) but fails at 18.42% uninstall. The $81 Seattle cap leaves $84 unspent; Boston is closed. ad_16's copy is about payment and Rewards: if you require pickup messaging, the choice is ad_13 ($6.20), which a cleared ad_15 would beat."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RbusqpAniiD3xdikQVvrTZ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_16 in scope_69 gets $81, bound by scope room",
+     "ad_13 in scope_69 qualifies but gets $0: no scope room",
+     "ad_12 in scope_69 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_04",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_16",
+    "scope": {
+     "scope_id": "scope_69"
+    },
+    "allocation_usd": 81
+   }
+  ],
+  "unallocated_budget_usd": 84,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_14",
+    "scope": {
+     "scope_id": "scope_69"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.37,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 18.42,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_16",
+    "scope": {
+     "scope_id": "scope_69"
+    },
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 3.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_15",
+    "scope": {
+     "scope_id": "scope_69"
+    },
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_69"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_69"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_103"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 17.24,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_103"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_15",
+    "scope": {
+     "scope_id": "scope_103"
+    },
+    "spend_usd": 78.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_16",
+    "scope": {
+     "scope_id": "scope_103"
+    },
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.13,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_14",
+    "scope": {
+     "scope_id": "scope_103"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.78,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_04",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $165, the seven day uninstall rate must be <= 14% and the evidence cutoff is May 26."
+   },
+   {
+    "source_id": "scope_69",
+    "detail": "Eligible placement in Seattle. Spend cap $81."
+   },
+   {
+    "source_id": "scope_103",
+    "detail": "Eligible placement in Boston. Spend cap $0."
+   },
+   {
+    "source_id": "outcome-report_90",
+    "detail": "ad_14 in Seattle: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_50",
+    "detail": "ad_14 in Seattle: seven day uninstall rate was 7 of 38 over 7 days. ad_14 is cheaper at $3.37 per order but its 18.42% uninstall rate breaks the 14% limit."
+   },
+   {
+    "source_id": "outcome-report_92",
+    "detail": "ad_16 in Seattle: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_51",
+    "detail": "ad_16 in Seattle: seven day uninstall rate was 1 of 30 over 7 days."
+   },
+   {
+    "source_id": "delivery_46",
+    "detail": "ad_16 ran in Seattle on May 13 and spent $67."
+   },
+   {
+    "source_id": "outcome-report_94",
+    "detail": "ad_15 in Seattle: 13 qualifying outcomes. ad_15 has 13 fulfilled orders on $76 in Seattle, $5.85 each, so clearing the limit would not beat ad_16 at $3.94."
+   },
+   {
+    "source_id": "secondary-report_52",
+    "detail": "ad_15 in Seattle: seven day uninstall rate is pending, expected May 27. ad_15's Seattle uninstall result is pending until 2026-05-27, so it cannot be funded today."
+   },
+   {
+    "source_id": "outcome-report_96",
+    "detail": "ad_13 in Seattle: 10 qualifying outcomes. ad_13, the cheapest qualifying ad with pickup copy, costs $6.20 per order in Seattle."
+   },
+   {
+    "source_id": "secondary-report_54",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 1 of 39 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_98",
+    "detail": "ad_12 in Seattle: 6 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_55",
+    "detail": "ad_12 in Seattle: seven day uninstall rate was 1 of 39 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_110",
+    "detail": "ad_13 in Boston: 18 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_61",
+    "detail": "ad_13 in Boston: seven day uninstall rate was 5 of 29 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_112",
+    "detail": "ad_12 in Boston: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_62",
+    "detail": "ad_12 in Boston: seven day uninstall rate was 1 of 40 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_114",
+    "detail": "ad_15 in Boston: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_63",
+    "detail": "ad_15 in Boston: seven day uninstall rate is pending, expected May 27."
+   },
+   {
+    "source_id": "outcome-report_116",
+    "detail": "ad_16 in Boston: 11 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_65",
+    "detail": "ad_16 in Boston: seven day uninstall rate was 1 of 47 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_118",
+    "detail": "ad_14 in Boston: 7 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_66",
+    "detail": "ad_14 in Boston: seven day uninstall rate was 1 of 36 over 7 days."
+   }
+  ],
+  "rationale": "Book $81 on ad_16 in Seattle: $3.94 per fulfilled order, 3.33% uninstall. ad_15, pending, would not beat it at $5.85 even if cleared. ad_14 is cheaper ($3.37) but fails at 18.42% uninstall. The $81 Seattle cap leaves $84 unspent; Boston is closed. ad_16's copy is about payment and Rewards: if you require pickup messaging, the choice is ad_13 ($6.20), which a cleared ad_15 would beat."
+ }
+}

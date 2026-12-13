@@ -1,0 +1,407 @@
+{
+ "case_id": "case_19",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 14696,
+     "cache_read": 48341,
+     "output": 1439,
+     "cost_usd": 0.0780241
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01NPQhmds8iwm6tYxT3928f6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NPQhmds8iwm6tYxT3928f6",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_19\",\"campaign_id\":\"campaign_18\",\"question\":\"Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-07\",\"decision_deadline\":\"2026-07-10\",\"budget_usd\":182.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":7.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_28\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"eligible first-time Amazon Grocery shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_43\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"existing online grocery customers shopping for a repeat order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_72\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"existing grocery subscribers building a weekly basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_74\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"eligible first-time Amazon Grocery shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":81.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_81\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_82\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_83\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_84\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_013eDAttfUtZSETnRyAyE81b",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013eDAttfUtZSETnRyAyE81b",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 7%\",\"deliveries\":[{\"delivery_id\":\"delivery_309\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_28\",\"delivery_date\":\"2026-06-24\",\"impressions\":3916,\"clicks\":78,\"spend_usd\":58.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":1.99,\"reports\":[{\"report_id\":\"outcome-report_617\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_618\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_345\",\"metric\":\"substitution_rate\",\"numerator\":5,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-07-02\",\"rate_pct\":18.52}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_219\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":940,\"reached_end\":707,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.21,\"retention_pct\":75.21},{\"id\":\"video-segment_220\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":707,\"reached_end\":580,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.14,\"retention_pct\":82.04}]},{\"delivery_id\":\"delivery_310\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_28\",\"delivery_date\":\"2026-06-26\",\"impressions\":3523,\"clicks\":88,\"spend_usd\":63.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_619\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-06-30\"},{\"report_id\":\"outcome-report_620\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-06-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_346\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":3,\"reported_on\":\"2026-07-04\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_221\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":1143,\"reached_end\":801,\"cta_clicks\":22,\"cta_clicks_per_100_starts\":1.92,\"retention_pct\":70.08},{\"id\":\"video-segment_222\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":801,\"reached_end\":662,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":1.0,\"retention_pct\":82.65}]},{\"delivery_id\":\"delivery_311\",\"ad_id\":\"ad_84\",\"scope_id\":\"scope_28\",\"delivery_date\":\"2026-06-25\",\"impressions\":6843,\"clicks\":151,\"spend_usd\":56.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":2.21,\"reports\":[{\"report_id\":\"outcome-report_621\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_622\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_347\",\"metric\":\"substitution_rate\",\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-07-07\",\"settles_on\":\"2026-07-08\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_223\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":496,\"reached_end\":351,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":1.01,\"retention_pct\":70.77},{\"id\":\"video-segment_224\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":351,\"reached_end\":275,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.57,\"retention_pct\":78.35}]},{\"delivery_id\":\"delivery_312\",\"ad_id\":\"ad_83\",\"scope_id\":\"scope_28\",\"delivery_date\":\"2026-06-25\",\"impressions\":4562,\"clicks\":124,\"spend_usd\":78.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":2.72,\"reports\":[{\"report_id\":\"outcome-report_623\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_624\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_349\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":15,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":6.67}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_225\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":963,\"reached_end\":683,\"cta_clicks\":25,\"cta_clicks_per_100_starts\":2.6,\"retention_pct\":70.92},{\"id\":\"video-segment_226\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":683,\"reached_end\":562,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.44,\"retention_pct\":82.28}]},{\"delivery_id\":\"delivery_305\",\"ad_id\":\"ad_83\",\"scope_id\":\"scope_43\",\"delivery_date\":\"2026-06-24\",\"impressions\":4613,\"clicks\":100,\"spend_usd\":72.0,\"region\":\"Atlanta\",\"eligible_scope\":false,\"click_through_rate_pct\":2.17,\"reports\":[{\"report_id\":\"outcome-report_609\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_610\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":34,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_341\",\"metric\":\"substitution_rate\",\"numerator\":8,\"denominator\":42,\"window_days\":3,\"reported_on\":\"2026-07-02\",\"rate_pct\":19.05}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_211\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":462,\"reached_end\":358,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":1.73,\"retention_pct\":77.49},{\"id\":\"video-segment_212\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":358,\"reached_end\":292,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":1.96,\"retention_pct\":81.56}]},{\"delivery_id\":\"delivery_306\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_43\",\"delivery_date\":\"2026-06-25\",\"impressions\":4832,\"clicks\":183,\"spend_usd\":60.0,\"region\":\"Atlanta\",\"eligible_scope\":false,\"click_through_rate_pct\":3.79,\"reports\":[{\"report_id\":\"outcome-report_611\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_612\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_342\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":31,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":3.23}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_213\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":862,\"reached_end\":648,\"cta_clicks\":12,\"cta_clicks_per_100_starts\":1.39,\"retention_pct\":75.17},{\"id\":\"video-segment_214\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":648,\"reached_end\":481,\"cta_clicks\":42,\"cta_clicks_per_100_starts\":6.48,\"retention_pct\":74.23}]},{\"delivery_id\":\"delivery_307\",\"ad_id\":\"ad_84\",\"scope_id\":\"scope_43\",\"delivery_date\":\"2026-06-25\",\"impressions\":6226,\"clicks\":150,\"spend_usd\":62.0,\"region\":\"Atlanta\",\"eligible_scope\":false,\"click_through_rate_pct\":2.41,\"reports\":[{\"report_id\":\"outcome-report_613\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_614\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_343\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":3.7}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_215\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":1125,\"reached_end\":806,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.18,\"retention_pct\":71.64},{\"id\":\"video-segment_216\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":806,\"reached_end\":620,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":76.92}]},{\"delivery_id\":\"delivery_308\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_43\",\"delivery_date\":\"2026-06-25\",\"impressions\":3547,\"clicks\":118,\"spend_usd\":54.0,\"region\":\"Atlanta\",\"eligible_scope\":false,\"click_through_rate_pct\":3.33,\"reports\":[{\"report_id\":\"outcome-report_615\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_616\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_344\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":3.85}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_217\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":1056,\"reached_end\":644,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.57,\"retention_pct\":60.98},{\"id\":\"video-segment_218\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":644,\"reached_end\":493,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.93,\"retention_pct\":76.55}]},{\"delivery_id\":\"delivery_313\",\"ad_id\":\"ad_83\",\"scope_id\":\"scope_72\",\"delivery_date\":\"2026-06-24\",\"impressions\":6053,\"clicks\":113,\"spend_usd\":80.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":1.87,\"reports\":[{\"report_id\":\"outcome-report_625\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_626\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":34,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_350\",\"metric\":\"substitution_rate\",\"numerator\":8,\"denominator\":42,\"window_days\":3,\"reported_on\":\"2026-07-02\",\"rate_pct\":19.05}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_227\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":556,\"reached_end\":430,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":1.26,\"retention_pct\":77.34},{\"id\":\"video-segment_228\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":430,\"reached_end\":362,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.47,\"retention_pct\":84.19}]},{\"delivery_id\":\"delivery_314\",\"ad_id\":\"ad_84\",\"scope_id\":\"scope_72\",\"delivery_date\":\"2026-06-24\",\"impressions\":4604,\"clicks\":121,\"spend_usd\":74.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.63,\"reports\":[{\"report_id\":\"outcome-report_627\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_628\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":29,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_351\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":30,\"window_days\":3,\"reported_on\":\"2026-07-02\",\"rate_pct\":3.33}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_229\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":786,\"reached_end\":497,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":63.23},{\"id\":\"video-segment_230\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":497,\"reached_end\":413,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.2,\"retention_pct\":83.1}]},{\"delivery_id\":\"delivery_315\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_72\",\"delivery_date\":\"2026-06-25\",\"impressions\":5218,\"clicks\":106,\"spend_usd\":74.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.03,\"reports\":[{\"report_id\":\"outcome-report_629\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_630\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_352\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":29,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":3.45}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_231\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":663,\"reached_end\":414,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.6,\"retention_pct\":62.44},{\"id\":\"video-segment_232\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":414,\"reached_end\":337,\"cta_clicks\":22,\"cta_clicks_per_100_starts\":5.31,\"retention_pct\":81.4}]},{\"delivery_id\":\"delivery_316\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_72\",\"delivery_date\":\"2026-06-25\",\"impressions\":7429,\"clicks\":169,\"spend_usd\":78.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.27,\"reports\":[{\"report_id\":\"outcome-report_631\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_632\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_353\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":4.0}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_233\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":931,\"reached_end\":551,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.11,\"retention_pct\":59.18},{\"id\":\"video-segment_234\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":551,\"reached_end\":405,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.36,\"retention_pct\":73.5}]},{\"delivery_id\":\"delivery_301\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_74\",\"delivery_date\":\"2026-06-25\",\"impressions\":4799,\"clicks\":73,\"spend_usd\":80.0,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":1.52,\"reports\":[{\"report_id\":\"outcome-report_601\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_602\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_336\",\"metric\":\"substitution_rate\",\"numerator\":5,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":18.52}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_203\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":544,\"reached_end\":356,\"cta_clicks\":18,\"cta_clicks_per_100_starts\":3.31,\"retention_pct\":65.44},{\"id\":\"video-segment_204\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":356,\"reached_end\":255,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.84,\"retention_pct\":71.63}]},{\"delivery_id\":\"delivery_302\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_74\",\"delivery_date\":\"2026-06-25\",\"impressions\":3188,\"clicks\":84,\"spend_usd\":69.0,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.63,\"reports\":[{\"report_id\":\"outcome-report_603\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-06-29\"},{\"report_id\":\"outcome-report_604\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-06-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_337\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_205\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":516,\"reached_end\":313,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.97,\"retention_pct\":60.66},{\"id\":\"video-segment_206\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":313,\"reached_end\":266,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.32,\"retention_pct\":84.98}]},{\"delivery_id\":\"delivery_303\",\"ad_id\":\"ad_84\",\"scope_id\":\"scope_74\",\"delivery_date\":\"2026-06-26\",\"impressions\":3315,\"clicks\":75,\"spend_usd\":54.0,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.26,\"reports\":[{\"report_id\":\"outcome-report_605\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-06-30\"},{\"report_id\":\"outcome-report_606\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-06-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_338\",\"metric\":\"substitution_rate\",\"denominator\":18,\"window_days\":3,\"reported_on\":\"2026-07-07\",\"settles_on\":\"2026-07-08\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.838],\"video_segments\":[{\"id\":\"video-segment_207\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":625,\"reached_end\":362,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.32,\"retention_pct\":57.92},{\"id\":\"video-segment_208\",\"from_s\":2.669,\"to_s\":4.838,\"starts\":362,\"reached_end\":271,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.55,\"retention_pct\":74.86}]},{\"delivery_id\":\"delivery_304\",\"ad_id\":\"ad_83\",\"scope_id\":\"scope_74\",\"delivery_date\":\"2026-06-24\",\"impressions\":3629,\"clicks\":130,\"spend_usd\":73.0,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":3.58,\"reports\":[{\"report_id\":\"outcome-report_607\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":31,\"reported_on\":\"2026-06-28\"},{\"report_id\":\"outcome-report_608\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_340\",\"metric\":\"substitution_rate\",\"numerator\":1,\"denominator\":16,\"window_days\":3,\"reported_on\":\"2026-07-02\",\"rate_pct\":6.25}],\"played_window_s\":[0.0,5.339],\"video_segments\":[{\"id\":\"video-segment_209\",\"from_s\":0.0,\"to_s\":2.669,\"starts\":476,\"reached_end\":346,\"cta_clicks\":23,\"cta_clicks_per_100_starts\":4.83,\"retention_pct\":72.69},{\"id\":\"video-segment_210\",\"from_s\":2.669,\"to_s\":5.339,\"starts\":346,\"reached_end\":235,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":2.6,\"retention_pct\":67.92}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_28\",\"delivery_ids\":[\"delivery_309\"],\"spend_usd\":58.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":2.6364,\"primary_value\":2.6364,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":27,\"secondary_rate_pct\":18.5185,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_28\",\"delivery_ids\":[\"delivery_310\"],\"spend_usd\":63.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.15,\"primary_value\":3.15,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":21,\"secondary_rate_pct\":4.7619,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_84\",\"scope_id\":\"scope_28\",\"delivery_ids\":[\"delivery_311\"],\"spend_usd\":56.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":3.5,\"primary_value\":3.5,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":17,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-07-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_83\",\"scope_id\":\"scope_28\",\"delivery_ids\":[\"delivery_312\"],\"spend_usd\":78.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.5714,\"primary_value\":5.5714,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":15,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_74\",\"delivery_ids\":[\"delivery_301\"],\"spend_usd\":80.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":3.6364,\"primary_value\":3.6364,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":27,\"secondary_rate_pct\":18.5185,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_74\",\"delivery_ids\":[\"delivery_302\"],\"spend_usd\":69.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.45,\"primary_value\":3.45,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":21,\"secondary_rate_pct\":4.7619,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_84\",\"scope_id\":\"scope_74\",\"delivery_ids\":[\"delivery_303\"],\"spend_usd\":54.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.1765,\"primary_value\":3.1765,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":18,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-07-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_83\",\"scope_id\":\"scope_74\",\"delivery_ids\":[\"delivery_304\"],\"spend_usd\":73.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.8667,\"primary_value\":4.8667,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":16,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_019J1SSN6T9hcuRPVkVjPqUC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019J1SSN6T9hcuRPVkVjPqUC",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01DV23RmBjFv3ze5rZHruwwE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DV23RmBjFv3ze5rZHruwwE",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_74\"},\"allocation_usd\":81}],\"unallocated_budget_usd\":101,\"steps\":[\"ad_82 in scope_74 gets $81, bound by scope room\",\"ad_83 in scope_74 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_28\",\"spend_usd\":58.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":2.6364,\"primary_value\":2.6364,\"secondary_rate_pct\":18.5185,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"substitution_rate 18.52% breaks <=7%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_28\",\"spend_usd\":63.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.15,\"primary_value\":3.15,\"secondary_rate_pct\":4.7619,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_84\",\"scope_id\":\"scope_28\",\"spend_usd\":56.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":3.5,\"primary_value\":3.5,\"scope_cap_usd\":0.0,\"blocked_because\":[\"substitution_rate pending, settles 2026-07-08\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_83\",\"scope_id\":\"scope_28\",\"spend_usd\":78.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.5714,\"primary_value\":5.5714,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_74\",\"spend_usd\":80.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":3.6364,\"primary_value\":3.6364,\"secondary_rate_pct\":18.5185,\"meets_limit\":false,\"scope_cap_usd\":81.0,\"blocked_because\":[\"substitution_rate 18.52% breaks <=7%\"]},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_74\",\"spend_usd\":69.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.45,\"primary_value\":3.45,\"secondary_rate_pct\":4.7619,\"meets_limit\":true,\"scope_cap_usd\":81.0},{\"ad_id\":\"ad_84\",\"scope_id\":\"scope_74\",\"spend_usd\":54.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.1765,\"primary_value\":3.1765,\"scope_cap_usd\":81.0,\"blocked_because\":[\"substitution_rate pending, settles 2026-07-08\"]},{\"ad_id\":\"ad_83\",\"scope_id\":\"scope_74\",\"spend_usd\":73.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.8667,\"primary_value\":4.8667,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":81.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_018CLFT4pww2jA5YWzCcuZ33",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_338",
+        "detail": "ad_84 Atlanta substitution rate is pending on 18 orders and settles 2026-07-08, before the 2026-07-10 decision deadline."
+       },
+       {
+        "source_id": "outcome-report_606",
+        "detail": "ad_84 Atlanta had 17 fulfilled first orders on $54 spend, or $3.18 each."
+       },
+       {
+        "source_id": "secondary-report_336",
+        "detail": "ad_81 Atlanta substitution rate is 18.52%, above the 7% limit."
+       }
+      ],
+      "rationale": "Commit $81 to ad_82 in Atlanta: $3.45 per fulfilled first order, 4.76% substitutions. ad_84 is cheaper at $3.18, but its substitution rate is pending. Yes, revisit it on July 8, before the July 10 deadline. At most 1 substitution in 18 (5.56%) would pass, and ad_84 should then replace ad_82 within the same $81; 2 in 18 (11.11%) would fail. The remaining $101 stays unspent because Atlanta is capped at $81 and Chicago at $0."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018CLFT4pww2jA5YWzCcuZ33",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_82 in scope_74 gets $81, bound by scope room",
+     "ad_83 in scope_74 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_19",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "allocation_usd": 81
+   }
+  ],
+  "unallocated_budget_usd": 101,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_84",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_83",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 78.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.45,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_84",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_83",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.87,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_19",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $182, the substitution rate must be <= 7% and the evidence cutoff is Jul 7."
+   },
+   {
+    "source_id": "scope_28",
+    "detail": "Eligible placement in Chicago. Spend cap $0."
+   },
+   {
+    "source_id": "scope_74",
+    "detail": "Eligible placement in Atlanta. Spend cap $81."
+   },
+   {
+    "source_id": "outcome-report_618",
+    "detail": "ad_81 in Chicago: 22 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_345",
+    "detail": "ad_81 in Chicago: substitution rate was 5 of 27 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_620",
+    "detail": "ad_82 in Chicago: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_346",
+    "detail": "ad_82 in Chicago: substitution rate was 1 of 21 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_622",
+    "detail": "ad_84 in Chicago: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_347",
+    "detail": "ad_84 in Chicago: substitution rate is pending, expected Jul 8."
+   },
+   {
+    "source_id": "outcome-report_624",
+    "detail": "ad_83 in Chicago: 14 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_349",
+    "detail": "ad_83 in Chicago: substitution rate was 1 of 15 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_602",
+    "detail": "ad_81 in Atlanta: 22 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_336",
+    "detail": "ad_81 in Atlanta: substitution rate was 5 of 27 over 3 days. ad_81 Atlanta substitution rate is 18.52%, above the 7% limit."
+   },
+   {
+    "source_id": "outcome-report_604",
+    "detail": "ad_82 in Atlanta: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_337",
+    "detail": "ad_82 in Atlanta: substitution rate was 1 of 21 over 3 days."
+   },
+   {
+    "source_id": "delivery_302",
+    "detail": "ad_82 ran in Atlanta on Jun 25 and spent $69."
+   },
+   {
+    "source_id": "outcome-report_606",
+    "detail": "ad_84 in Atlanta: 17 qualifying outcomes. ad_84 Atlanta had 17 fulfilled first orders on $54 spend, or $3.18 each."
+   },
+   {
+    "source_id": "secondary-report_338",
+    "detail": "ad_84 in Atlanta: substitution rate is pending, expected Jul 8. ad_84 Atlanta substitution rate is pending on 18 orders and settles 2026-07-08, before the 2026-07-10 decision deadline."
+   },
+   {
+    "source_id": "outcome-report_608",
+    "detail": "ad_83 in Atlanta: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_340",
+    "detail": "ad_83 in Atlanta: substitution rate was 1 of 16 over 3 days."
+   }
+  ],
+  "rationale": "Commit $81 to ad_82 in Atlanta: $3.45 per fulfilled first order, 4.76% substitutions. ad_84 is cheaper at $3.18, but its substitution rate is pending. Yes, revisit it on July 8, before the July 10 deadline. At most 1 substitution in 18 (5.56%) would pass, and ad_84 should then replace ad_82 within the same $81; 2 in 18 (11.11%) would fail. The remaining $101 stays unspent because Atlanta is capped at $81 and Chicago at $0."
+ }
+}

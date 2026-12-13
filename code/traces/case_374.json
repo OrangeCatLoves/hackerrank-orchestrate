@@ -1,0 +1,482 @@
+{
+ "case_id": "case_374",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 31.3,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 12289,
+     "cache_read": 65679,
+     "output": 4269,
+     "cost_usd": 0.0984379
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Ju7nhQa6L7Ff7RWJidsctP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Ju7nhQa6L7Ff7RWJidsctP",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_374\",\"campaign_id\":\"campaign_07\",\"question\":\"DailyObjects wants buyers to check their phone model before picking a colour. What A/B test would show whether leading with compatibility helps? Use the mature evidence to fund the approved rollout placements in Mumbai and Delhi NCR up to their applicable caps. Assess a separate test slot in Mumbai using the balance after those rollout allocations. A useful comparison requires at least $20 of media per arm plus a one-time $16 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-13\",\"decision_deadline\":\"2026-05-15\",\"budget_usd\":207.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_305\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"shoppers with compatible iPhones\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":106.0},{\"scope_id\":\"scope_306\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"shoppers with compatible iPhones\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":82.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_36\",\"scope_id\":\"scope_305\",\"ad_id\":\"ad_33\",\"max_spend_usd\":98.0,\"effective_on\":\"2026-05-08\",\"reported_on\":\"2026-05-08\",\"reason\":\"Provisional clearance before the placement review.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_37\",\"scope_id\":\"scope_305\",\"ad_id\":\"ad_33\",\"max_spend_usd\":88.0,\"effective_on\":\"2026-05-12\",\"reported_on\":\"2026-05-12\",\"reason\":\"Signed placement clearance for the current rollout.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Bq7qwqZudD2ReAqbPy1dFx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Bq7qwqZudD2ReAqbPy1dFx",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_case_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_777\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_305\",\"delivery_date\":\"2026-05-02\",\"impressions\":6655,\"clicks\":198,\"spend_usd\":100.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.98,\"reports\":[{\"report_id\":\"outcome-report_1554\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_1553\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-05-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_846\",\"metric\":\"eligible_case_return_rate\",\"numerator\":3,\"denominator\":47,\"window_days\":7,\"reported_on\":\"2026-05-09\",\"rate_pct\":6.38}]},{\"delivery_id\":\"delivery_779\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_305\",\"delivery_date\":\"2026-05-02\",\"impressions\":7475,\"clicks\":276,\"spend_usd\":100.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":3.69,\"reports\":[{\"report_id\":\"outcome-report_1558\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":55,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_1557\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-05-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_848\",\"metric\":\"eligible_case_return_rate\",\"numerator\":7,\"denominator\":55,\"window_days\":7,\"reported_on\":\"2026-05-09\",\"rate_pct\":12.73}]},{\"delivery_id\":\"delivery_778\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_306\",\"delivery_date\":\"2026-05-02\",\"impressions\":7065,\"clicks\":237,\"spend_usd\":100.0,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":3.35,\"reports\":[{\"report_id\":\"outcome-report_1556\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_1555\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-05-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_847\",\"metric\":\"eligible_case_return_rate\",\"numerator\":3,\"denominator\":44,\"window_days\":7,\"reported_on\":\"2026-05-09\",\"rate_pct\":6.82}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_305\",\"delivery_ids\":[\"delivery_777\"],\"spend_usd\":100.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":47,\"secondary_rate_pct\":6.383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_305\",\"delivery_ids\":[\"delivery_779\"],\"spend_usd\":100.0,\"qualifying_outcomes\":27,\"cost_per_outcome\":3.7037,\"primary_value\":3.7037,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":7,\"secondary_denominator\":55,\"secondary_rate_pct\":12.7273,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_306\",\"delivery_ids\":[\"delivery_778\"],\"spend_usd\":100.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":7.1429,\"primary_value\":7.1429,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":44,\"secondary_rate_pct\":6.8182,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_013DJRML2J5bkRifrm9MGaBb",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013DJRML2J5bkRifrm9MGaBb",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012xa3Xmjxhaz78ywtWWx4ab",
+     "input": {
+      "ad_id": "ad_33"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012xa3Xmjxhaz78ywtWWx4ab",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_33\", \"copy\": \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\", \"cta\": null, \"note\": null}",
+      "stack-leatherette-fit-and-finish-2566306807184176-01.jpg: card 1 of 8",
+      "[image, 21476 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-02.jpg: card 2 of 8",
+      "[image, 19769 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-03.jpg: card 3 of 8",
+      "[image, 18812 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-04.jpg: card 4 of 8",
+      "[image, 20021 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-05.jpg: card 5 of 8",
+      "[image, 21998 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-06.jpg: card 6 of 8",
+      "[image, 15590 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-07.jpg: card 7 of 8",
+      "[image, 17450 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-08.jpg: card 8 of 8",
+      "[image, 15890 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01GpnRDQYENS3vyFTLpbaZo1",
+     "input": {
+      "ad_id": "ad_34"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GpnRDQYENS3vyFTLpbaZo1",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_34\", \"copy\": \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\", \"cta\": null, \"note\": null}",
+      "stack-leatherette-fit-and-finish-2566306807184176-03.jpg: still image",
+      "[image, 18812 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01L7kePkcq3R8Aje1HqfrhG4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L7kePkcq3R8Aje1HqfrhG4",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"allocation_usd\":88},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"allocation_usd\":82}],\"unallocated_budget_usd\":37,\"steps\":[\"ad_33 in scope_305 gets $88, bound by ad cap\",\"ad_34 in scope_306 gets $82, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_305\",\"spend_usd\":100.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"secondary_rate_pct\":6.383,\"meets_limit\":true,\"scope_cap_usd\":106.0,\"ad_cap_usd\":88.0},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_305\",\"spend_usd\":100.0,\"qualifying_outcomes\":27,\"cost_per_outcome\":3.7037,\"primary_value\":3.7037,\"secondary_rate_pct\":12.7273,\"meets_limit\":false,\"scope_cap_usd\":106.0,\"blocked_because\":[\"eligible_case_return_rate 12.73% breaks <=10%\"]},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_306\",\"spend_usd\":100.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":7.1429,\"primary_value\":7.1429,\"secondary_rate_pct\":6.8182,\"meets_limit\":true,\"scope_cap_usd\":82.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "check_test_feasibility",
+     "call_id": "toolu_01HsR5mAoDDHX77oat15upC1",
+     "input": {
+      "media_per_arm_usd": 20,
+      "one_time_fee_usd": 16,
+      "start_date": "2026-05-13",
+      "review_days": 7,
+      "result_needed_by": "2026-05-15"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HsR5mAoDDHX77oat15upC1",
+     "is_error": false,
+     "output": [
+      "{\"estimated_cost_usd\":56,\"available_for_test_usd\":37,\"fits_budget\":false,\"surplus_or_shortfall_usd\":-19,\"feasible\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_014rP5RGwspt8BanmpbSyUyq",
+     "input": {
+      "rationale": "Fund ad_33 in Mumbai with $88 and ad_34 in Delhi NCR with $82. ad_34 was cheaper in Mumbai ($3.70 against $5.00) but its 12.73% return rate breaks the 10% limit. The remaining $37 stays unspent: the test needs $56, $19 more. A result also cannot mature by 15 May. To test, secure $19 more and a later review date. Switch to colour-first copy only if it clearly lowers cost per retained order with returns at or below 10%.",
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "compatibility-first",
+         "colour-first"
+        ],
+        "varied": [
+         "Order of the copy line. Compatibility-first (current): \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" Colour-first: \"Pick the colour that suits you and find the Stack Leatherette case for your phone model.\""
+        ],
+        "held_fixed": [
+         "ad_33 eight-card gallery and card order",
+         "Mumbai, Facebook feed, iOS mobile, en-IN, 18+, compatible iPhone owners",
+         "Offer and destination",
+         "No CTA button in either arm",
+         "Same dates",
+         "At least $20 media per arm, equal spend",
+         "Randomly assigned, non-overlapping audiences"
+        ],
+        "decision_rule": "Primary: cost per paid, fulfilled, eligible order kept after the return window. Each arm must have a return rate of 10% or less. Keep the current compatibility-first line unless colour-first has a lower cost, meets the return limit and the difference is unlikely to be chance. If colour-first wins clearly, compatibility-first is not helping, so switch. If the result is unclear or returns are pending, keep the current line and do not claim either order works better.",
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 37,
+        "fits_budget": false,
+        "fits_deadline": false,
+        "timing": "Not launchable now: $19 short. Allowing 7 days for returns, results would come after the 15 May decision deadline. It needs $19 more and a later review date. No sample size has been set, so $20 per arm is a minimum and may not give a conclusive result."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_33",
+        "element": "Primary copy line (test variant only)",
+        "proposed_change": "Keep the live line as the compatibility-first arm. Make one variant that reads \"Pick the colour that suits you and find the Stack Leatherette case for your phone model.\" Leave all eight cards unchanged, with no CTA button added.",
+        "reason": "The live copy already leads with the phone model, so reversing the order is the single change that shows whether leading with compatibility helps. This is untested.",
+        "reference": "\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\"",
+        "source_id": "ad_33"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_37",
+        "detail": "The in-force signed clearance caps ad_33 in Mumbai at $88. It replaces the superseded $98 provisional cap."
+       },
+       {
+        "source_id": "secondary-report_848",
+        "detail": "ad_34 in Mumbai had 7 returns from 55 orders (12.73%), above the 10% limit, despite 27 retained orders on $100."
+       },
+       {
+        "source_id": "ad_34",
+        "detail": "ad_34 is a single image (card 3) and ad_33 an eight-card gallery, both with the same copy. Their earlier results do not isolate the effect of leading with compatibility, and no completed A/B comparison exists."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014rP5RGwspt8BanmpbSyUyq",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"test cost fields differ from the last check_test_feasibility result: {'estimated_cost_usd': 56, 'available_for_test_usd': 37, 'fits_budget': False, 'surplus_or_shortfall_usd': -19, 'feasible': False}\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01LTv6peW8nvWP6MEr1JDTWr",
+     "input": {
+      "rationale": "Fund ad_33 in Mumbai with $88 and ad_34 in Delhi NCR with $82. ad_34 was cheaper in Mumbai ($3.70 against $5.00) but its 12.73% return rate breaks the 10% limit. The remaining $37 stays unspent: the test needs $56, $19 more. A result also cannot mature by 15 May. To test, secure $19 more and a later review date. Switch to colour-first copy only if it clearly lowers cost per retained order with returns at or below 10%.",
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "compatibility-first",
+         "colour-first"
+        ],
+        "varied": [
+         "Order of the copy line. Compatibility-first (current): \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" Colour-first: \"Pick the colour that suits you and find the Stack Leatherette case for your phone model.\""
+        ],
+        "held_fixed": [
+         "ad_33 eight-card gallery and card order",
+         "Mumbai, Facebook feed, iOS mobile, en-IN, 18+, compatible iPhone owners",
+         "Offer and destination",
+         "No CTA button in either arm",
+         "Same dates",
+         "At least $20 media per arm, equal spend",
+         "Randomly assigned, non-overlapping audiences"
+        ],
+        "decision_rule": "Primary: cost per paid, fulfilled, eligible order kept after the return window. Each arm must have a return rate of 10% or less. Keep the current compatibility-first line unless colour-first has a lower cost, meets the return limit and the difference is unlikely to be chance. If colour-first wins clearly, compatibility-first is not helping, so switch. If the result is unclear or returns are pending, keep the current line and do not claim either order works better.",
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 37,
+        "fits_budget": false,
+        "timing": "Not launchable now: $19 short. Allowing 7 days for returns, results would come after the 15 May decision deadline. It needs $19 more and a later review date. No sample size has been set, so $20 per arm is a minimum and may not give a conclusive result."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_33",
+        "element": "Primary copy line (test variant only)",
+        "proposed_change": "Keep the live line as the compatibility-first arm. Make one variant that reads \"Pick the colour that suits you and find the Stack Leatherette case for your phone model.\" Leave all eight cards unchanged, with no CTA button added.",
+        "reason": "The live copy already leads with the phone model, so reversing the order is the single change that shows whether leading with compatibility helps. This is untested.",
+        "reference": "\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\"",
+        "source_id": "ad_33"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_37",
+        "detail": "The in-force signed clearance caps ad_33 in Mumbai at $88. It replaces the superseded $98 provisional cap."
+       },
+       {
+        "source_id": "secondary-report_848",
+        "detail": "ad_34 in Mumbai had 7 returns from 55 orders (12.73%), above the 10% limit, despite 27 retained orders on $100."
+       },
+       {
+        "source_id": "ad_34",
+        "detail": "ad_34 is a single image (card 3) and ad_33 an eight-card gallery, both with the same copy. Their earlier results do not isolate the effect of leading with compatibility, and no completed A/B comparison exists."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LTv6peW8nvWP6MEr1JDTWr",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "Submitting is finished and the plan for case_374 was accepted, so I'm closing out now.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_33 in scope_305 gets $88, bound by ad cap",
+     "ad_34 in scope_306 gets $82, bound by scope room"
+    ],
+    "submissions": 2,
+    "inspected": [
+     "ad_33",
+     "ad_34"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_374",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_305"
+    },
+    "allocation_usd": 88
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_306"
+    },
+    "allocation_usd": 82
+   }
+  ],
+  "unallocated_budget_usd": 37,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_305"
+    },
+    "spend_usd": 100.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_305"
+    },
+    "spend_usd": 100.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 12.73,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_306"
+    },
+    "spend_usd": 100.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 6.82,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "element": "Primary copy line (test variant only)",
+    "proposed_change": "Keep the live line as the compatibility-first arm. Make one variant that reads \"Pick the colour that suits you and find the Stack Leatherette case for your phone model.\" Leave all eight cards unchanged, with no CTA button added.",
+    "reason": "The live copy already leads with the phone model, so reversing the order is the single change that shows whether leading with compatibility helps. This is untested.",
+    "reference": "\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\"",
+    "source_id": "ad_33"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "compatibility-first",
+     "colour-first"
+    ],
+    "varied": [
+     "Order of the copy line. Compatibility-first (current): \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" Colour-first: \"Pick the colour that suits you and find the Stack Leatherette case for your phone model.\""
+    ],
+    "held_fixed": [
+     "ad_33 eight-card gallery and card order",
+     "Mumbai, Facebook feed, iOS mobile, en-IN, 18+, compatible iPhone owners",
+     "Offer and destination",
+     "No CTA button in either arm",
+     "Same dates",
+     "At least $20 media per arm, equal spend",
+     "Randomly assigned, non-overlapping audiences"
+    ],
+    "decision_rule": "Primary: cost per paid, fulfilled, eligible order kept after the return window. Each arm must have a return rate of 10% or less. Keep the current compatibility-first line unless colour-first has a lower cost, meets the return limit and the difference is unlikely to be chance. If colour-first wins clearly, compatibility-first is not helping, so switch. If the result is unclear or returns are pending, keep the current line and do not claim either order works better.",
+    "estimated_cost_usd": 56,
+    "available_for_test_usd": 37,
+    "fits_budget": false,
+    "timing": "Not launchable now: $19 short. Allowing 7 days for returns, results would come after the 15 May decision deadline. It needs $19 more and a later review date. No sample size has been set, so $20 per arm is a minimum and may not give a conclusive result."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_374",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $207, the eligible case return rate must be <= 10% and the evidence cutoff is May 13."
+   },
+   {
+    "source_id": "scope_305",
+    "detail": "Eligible placement in Mumbai. Spend cap $106."
+   },
+   {
+    "source_id": "scope_306",
+    "detail": "Eligible placement in Delhi NCR. Spend cap $82."
+   },
+   {
+    "source_id": "outcome-report_1553",
+    "detail": "ad_33 in Mumbai: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_846",
+    "detail": "ad_33 in Mumbai: eligible case return rate was 3 of 47 over 7 days."
+   },
+   {
+    "source_id": "delivery_777",
+    "detail": "ad_33 ran in Mumbai on May 2 and spent $100."
+   },
+   {
+    "source_id": "ad-limit_37",
+    "detail": "ad_33 in Mumbai is capped at $88 at the cutoff. The in-force signed clearance caps ad_33 in Mumbai at $88. It replaces the superseded $98 provisional cap."
+   },
+   {
+    "source_id": "outcome-report_1557",
+    "detail": "ad_34 in Mumbai: 27 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_848",
+    "detail": "ad_34 in Mumbai: eligible case return rate was 7 of 55 over 7 days. ad_34 in Mumbai had 7 returns from 55 orders (12.73%), above the 10% limit, despite 27 retained orders on $100."
+   },
+   {
+    "source_id": "outcome-report_1555",
+    "detail": "ad_34 in Delhi NCR: 14 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_847",
+    "detail": "ad_34 in Delhi NCR: eligible case return rate was 3 of 44 over 7 days."
+   },
+   {
+    "source_id": "delivery_778",
+    "detail": "ad_34 ran in Delhi NCR on May 2 and spent $100."
+   },
+   {
+    "source_id": "ad_34",
+    "detail": "ad_34 is a single image (card 3) and ad_33 an eight-card gallery, both with the same copy. Their earlier results do not isolate the effect of leading with compatibility, and no completed A/B comparison exists."
+   }
+  ],
+  "rationale": "Fund ad_33 in Mumbai with $88 and ad_34 in Delhi NCR with $82. ad_34 was cheaper in Mumbai ($3.70 against $5.00) but its 12.73% return rate breaks the 10% limit. The remaining $37 stays unspent: the test needs $56, $19 more. A result also cannot mature by 15 May. To test, secure $19 more and a later review date. Switch to colour-first copy only if it clearly lowers cost per retained order with returns at or below 10%."
+ }
+}

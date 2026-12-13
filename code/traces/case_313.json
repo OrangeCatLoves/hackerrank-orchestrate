@@ -1,0 +1,384 @@
+{
+ "case_id": "case_313",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 11730,
+     "cache_read": 32016,
+     "output": 2339,
+     "cost_usd": 0.07352760000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01SEzd8ev8BMSd5AL2fj7Ebk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SEzd8ev8BMSd5AL2fj7Ebk",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_313\",\"campaign_id\":\"campaign_18\",\"question\":\"How should we split $160 across the two approved markets for fulfilled first grocery orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should the ZIP availability check appear before the basket example?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-01\",\"decision_deadline\":\"2026-07-05\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1403\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1404\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":100.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_529\",\"scope_id\":\"scope_1403\",\"ad_id\":\"ad_81\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-06-24\",\"reported_on\":\"2026-06-24\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_530\",\"scope_id\":\"scope_1403\",\"ad_id\":\"ad_81\",\"max_spend_usd\":95.0,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_532\",\"scope_id\":\"scope_1403\",\"ad_id\":\"ad_81\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-07-06\",\"reported_on\":\"2026-07-01\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_531\",\"scope_id\":\"scope_1404\",\"ad_id\":\"ad_82\",\"max_spend_usd\":90.0,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_81\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_82\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_84\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01P5b1PN9M5GoMHboGQGBZA1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01P5b1PN9M5GoMHboGQGBZA1",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2404\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1403\",\"delivery_date\":\"2026-06-20\",\"impressions\":94667,\"clicks\":1774,\"spend_usd\":1321.46,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":1.87,\"reports\":[{\"report_id\":\"outcome-report_5043\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":630,\"reported_on\":\"2026-06-23\"},{\"report_id\":\"outcome-report_5044\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":322,\"reported_on\":\"2026-06-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2415\",\"metric\":\"substitution_rate\",\"numerator\":42,\"denominator\":630,\"window_days\":3,\"reported_on\":\"2026-06-24\",\"rate_pct\":6.67}]},{\"delivery_id\":\"delivery_2406\",\"ad_id\":\"ad_84\",\"scope_id\":\"scope_1403\",\"delivery_date\":\"2026-06-20\",\"impressions\":101834,\"clicks\":3583,\"spend_usd\":1321.46,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":3.52,\"reports\":[{\"report_id\":\"outcome-report_5047\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":1372,\"reported_on\":\"2026-06-22\"},{\"report_id\":\"outcome-report_5048\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":434,\"reported_on\":\"2026-06-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2417\",\"metric\":\"substitution_rate\",\"numerator\":192,\"denominator\":1284,\"window_days\":3,\"reported_on\":\"2026-06-23\",\"rate_pct\":14.95}]},{\"delivery_id\":\"delivery_2405\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1404\",\"delivery_date\":\"2026-06-20\",\"impressions\":98838,\"clicks\":2832,\"spend_usd\":1321.46,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":2.87,\"reports\":[{\"report_id\":\"outcome-report_5045\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":950,\"reported_on\":\"2026-06-23\"},{\"report_id\":\"outcome-report_5046\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":224,\"reported_on\":\"2026-06-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2416\",\"metric\":\"substitution_rate\",\"numerator\":75,\"denominator\":950,\"window_days\":3,\"reported_on\":\"2026-06-23\",\"rate_pct\":7.89}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1403\",\"delivery_ids\":[\"delivery_2404\"],\"spend_usd\":1321.46,\"qualifying_outcomes\":322,\"cost_per_outcome\":4.1039,\"primary_value\":4.1039,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":42,\"secondary_denominator\":630,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_84\",\"scope_id\":\"scope_1403\",\"delivery_ids\":[\"delivery_2406\"],\"spend_usd\":1321.46,\"qualifying_outcomes\":434,\"cost_per_outcome\":3.0448,\"primary_value\":3.0448,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":192,\"secondary_denominator\":1284,\"secondary_rate_pct\":14.9533,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1404\",\"delivery_ids\":[\"delivery_2405\"],\"spend_usd\":1321.46,\"qualifying_outcomes\":224,\"cost_per_outcome\":5.8994,\"primary_value\":5.8994,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":75,\"secondary_denominator\":950,\"secondary_rate_pct\":7.8947,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01G3pqXTYDzq6oNHFh8rwA4V",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G3pqXTYDzq6oNHFh8rwA4V",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_016C1bFZy5d4y5ZmK912cfkM",
+     "input": {
+      "ad_id": "ad_81",
+      "delivery_id": "delivery_2404"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016C1bFZy5d4y5ZmK912cfkM",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_81\", \"copy\": \"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "grocery-feeding-a-household-1075967455322605.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 95714 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01P53PsPc9DAa1X3nJkiVFRd",
+     "input": {
+      "ad_id": "ad_82",
+      "delivery_id": "delivery_2405"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01P53PsPc9DAa1X3nJkiVFRd",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_82\", \"copy\": \"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "grocery-fiber-staples-1651592216504856.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 90617 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_013fuLRtCDWXd16ReKQwFwPK",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013fuLRtCDWXd16ReKQwFwPK",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1403\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1404\"},\"allocation_usd\":65}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_81 in scope_1403 gets $95, bound by ad cap\",\"ad_82 in scope_1404 gets $65, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1403\",\"spend_usd\":1321.46,\"qualifying_outcomes\":322,\"cost_per_outcome\":4.1039,\"primary_value\":4.1039,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":95.0},{\"ad_id\":\"ad_84\",\"scope_id\":\"scope_1403\",\"spend_usd\":1321.46,\"qualifying_outcomes\":434,\"cost_per_outcome\":3.0448,\"primary_value\":3.0448,\"secondary_rate_pct\":14.9533,\"meets_limit\":false,\"scope_cap_usd\":160.0,\"blocked_because\":[\"substitution_rate 14.95% breaks <=10%\"]},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1404\",\"spend_usd\":1321.46,\"qualifying_outcomes\":224,\"cost_per_outcome\":5.8994,\"primary_value\":5.8994,\"secondary_rate_pct\":7.8947,\"meets_limit\":true,\"scope_cap_usd\":100.0,\"ad_cap_usd\":90.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01TbyYSK7FEydDBqoqkDd3zU",
+     "input": {
+      "rationale": "Fund ad_81 in Atlanta with $95 (its signed cap) and ad_82 in Chicago with the remaining $65. Their cost per fulfilled first order was $4.10 and $5.90, with substitution rates of 6.67% and 7.89%. ad_84 was cheaper at $3.04, but its 14.95% substitution rate breaks the 10% limit. The unapproved ZIP-order comparison should not affect today's spend. Run it once approved; a clear win on cost within the substitution limit could change which version we fund.",
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Basket first (current ad_81)",
+         "ZIP check first"
+        ],
+        "varied": [
+         "Order of the basket and ZIP-check clauses in the ad_81 caption"
+        ],
+        "held_fixed": [
+         "ad_81 video, all shots, timing and end card",
+         "Opening line 'Planning dinners for the week?'",
+         "Shop Now CTA and destination",
+         "Atlanta placement (scope_1403), Instagram feed, iOS mobile, ages 35-54, en-US",
+         "New Amazon Grocery customers checking ZIP-code delivery",
+         "Same dates and equal spend per arm",
+         "One paid and fulfilled first grocery order per eligible customer"
+        ],
+        "decision_rule": "Randomly assign separate customers to each arm. Switch to ZIP-first only if it lowers cost per fulfilled first grocery order by more than chance would explain and its substitution rate is 10% or lower. If the difference is unclear or the rate is above 10%, keep the current ad_81.",
+        "timing": "Only after approval, and separate from today's $160. Set sample size, spend per arm and dates before launch, and read results after orders and substitutions settle."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_81",
+        "element": "Caption clause order (test version only)",
+        "proposed_change": "Use \"Planning dinners for the week? Check delivery for your ZIP code and build your first Amazon Grocery basket.\" Keep the video and Shop Now button unchanged. Do not ship it in today's allocation.",
+        "reason": "This isolates the draft question of whether the ZIP check should come before the basket. Whether it earns more fulfilled orders is untested.",
+        "reference": "Current caption: \"Build your first Amazon Grocery basket and check delivery for your ZIP code.\"",
+        "source_id": "ad_81"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_530",
+        "detail": "The in-force $95 cap on ad_81 in Atlanta governs. The $75 cap is superseded and the $160 cap does not take effect until 2026-07-06."
+       },
+       {
+        "source_id": "ad-limit_531",
+        "detail": "The in-force cap on ad_82 in Chicago is $90, so the $65 remainder fits."
+       },
+       {
+        "source_id": "secondary-report_2417",
+        "detail": "ad_84 had 192 substitutions out of 1,284 (14.95%), which fails the 10% limit."
+       },
+       {
+        "source_id": "ad_81",
+        "detail": "In the sampled frames of the video, no ZIP check is visible. The basket and ZIP-check order appears in the caption, so the proposed test changes the caption only."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TbyYSK7FEydDBqoqkDd3zU",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_81 in scope_1403 gets $95, bound by ad cap",
+     "ad_82 in scope_1404 gets $65, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_81",
+     "ad_82"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_313",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1403"
+    },
+    "allocation_usd": 95
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_1404"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1403"
+    },
+    "spend_usd": 1321.46,
+    "qualifying_outcomes": 322,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_84",
+    "scope": {
+     "scope_id": "scope_1403"
+    },
+    "spend_usd": 1321.46,
+    "qualifying_outcomes": 434,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 14.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_1404"
+    },
+    "spend_usd": 1321.46,
+    "qualifying_outcomes": 224,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.9,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "element": "Caption clause order (test version only)",
+    "proposed_change": "Use \"Planning dinners for the week? Check delivery for your ZIP code and build your first Amazon Grocery basket.\" Keep the video and Shop Now button unchanged. Do not ship it in today's allocation.",
+    "reason": "This isolates the draft question of whether the ZIP check should come before the basket. Whether it earns more fulfilled orders is untested.",
+    "reference": "Current caption: \"Build your first Amazon Grocery basket and check delivery for your ZIP code.\"",
+    "source_id": "ad_81"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Basket first (current ad_81)",
+     "ZIP check first"
+    ],
+    "varied": [
+     "Order of the basket and ZIP-check clauses in the ad_81 caption"
+    ],
+    "held_fixed": [
+     "ad_81 video, all shots, timing and end card",
+     "Opening line 'Planning dinners for the week?'",
+     "Shop Now CTA and destination",
+     "Atlanta placement (scope_1403), Instagram feed, iOS mobile, ages 35-54, en-US",
+     "New Amazon Grocery customers checking ZIP-code delivery",
+     "Same dates and equal spend per arm",
+     "One paid and fulfilled first grocery order per eligible customer"
+    ],
+    "decision_rule": "Randomly assign separate customers to each arm. Switch to ZIP-first only if it lowers cost per fulfilled first grocery order by more than chance would explain and its substitution rate is 10% or lower. If the difference is unclear or the rate is above 10%, keep the current ad_81.",
+    "timing": "Only after approval, and separate from today's $160. Set sample size, spend per arm and dates before launch, and read results after orders and substitutions settle."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_313",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $160, the substitution rate must be <= 10% and the evidence cutoff is Jul 1."
+   },
+   {
+    "source_id": "scope_1403",
+    "detail": "Eligible placement in Atlanta. Spend cap $160."
+   },
+   {
+    "source_id": "scope_1404",
+    "detail": "Eligible placement in Chicago. Spend cap $100."
+   },
+   {
+    "source_id": "outcome-report_5044",
+    "detail": "ad_81 in Atlanta: 322 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2415",
+    "detail": "ad_81 in Atlanta: substitution rate was 42 of 630 over 3 days."
+   },
+   {
+    "source_id": "delivery_2404",
+    "detail": "ad_81 ran in Atlanta on Jun 20 and spent $1,321.46."
+   },
+   {
+    "source_id": "ad-limit_530",
+    "detail": "ad_81 in Atlanta is capped at $95 at the cutoff. The in-force $95 cap on ad_81 in Atlanta governs. The $75 cap is superseded and the $160 cap does not take effect until 2026-07-06."
+   },
+   {
+    "source_id": "outcome-report_5048",
+    "detail": "ad_84 in Atlanta: 434 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2417",
+    "detail": "ad_84 in Atlanta: substitution rate was 192 of 1284 over 3 days. ad_84 had 192 substitutions out of 1,284 (14.95%), which fails the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_5046",
+    "detail": "ad_82 in Chicago: 224 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2416",
+    "detail": "ad_82 in Chicago: substitution rate was 75 of 950 over 3 days."
+   },
+   {
+    "source_id": "delivery_2405",
+    "detail": "ad_82 ran in Chicago on Jun 20 and spent $1,321.46."
+   },
+   {
+    "source_id": "ad-limit_531",
+    "detail": "ad_82 in Chicago is capped at $90 at the cutoff. The in-force cap on ad_82 in Chicago is $90, so the $65 remainder fits."
+   },
+   {
+    "source_id": "ad_81",
+    "detail": "In the sampled frames of the video, no ZIP check is visible. The basket and ZIP-check order appears in the caption, so the proposed test changes the caption only."
+   }
+  ],
+  "rationale": "Fund ad_81 in Atlanta with $95 (its signed cap) and ad_82 in Chicago with the remaining $65. Their cost per fulfilled first order was $4.10 and $5.90, with substitution rates of 6.67% and 7.89%. ad_84 was cheaper at $3.04, but its 14.95% substitution rate breaks the 10% limit. The unapproved ZIP-order comparison should not affect today's spend. Run it once approved; a clear win on cost within the substitution limit could change which version we fund."
+ }
+}

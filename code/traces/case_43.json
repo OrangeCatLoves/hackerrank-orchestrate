@@ -1,0 +1,231 @@
+{
+ "case_id": "case_43",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.0,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 10144,
+     "cache_read": 24184,
+     "output": 1099,
+     "cost_usd": 0.054000400000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01GTMfGKFivbMpLjZ5U4vg4r",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GTMfGKFivbMpLjZ5U4vg4r",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_43\",\"campaign_id\":\"campaign_09\",\"question\":\"Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"as_of\":\"2026-03-24\",\"decision_deadline\":\"2026-03-27\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_333\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers who opened the Smart Switch guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_71\",\"scope_id\":\"scope_333\",\"ad_id\":\"ad_42\",\"max_spend_usd\":80.0,\"effective_on\":\"2026-03-23\",\"reported_on\":\"2026-03-23\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_41\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_42\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_44\",\"brand\":\"Google Pixel\",\"source\":\"peer\",\"copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media\":[\"hilight-messaging-feature-preview-1961730711459941.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_018RRPddoYFBP7VaHCmdJv43",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018RRPddoYFBP7VaHCmdJv43",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_fold8_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_820\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_333\",\"delivery_date\":\"2026-03-13\",\"impressions\":4901,\"clicks\":146,\"spend_usd\":82.98,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.98,\"reports\":[{\"report_id\":\"outcome-report_1639\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":56,\"reported_on\":\"2026-03-14\"},{\"report_id\":\"outcome-report_1642\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-03-21\",\"settles_on\":\"2026-03-23\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_1643\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-24\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_889\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":4,\"denominator\":56,\"window_days\":7,\"reported_on\":\"2026-03-21\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_821\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_333\",\"delivery_date\":\"2026-03-13\",\"impressions\":8662,\"clicks\":252,\"spend_usd\":82.98,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.91,\"reports\":[{\"report_id\":\"outcome-report_1640\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":81,\"reported_on\":\"2026-03-14\"},{\"report_id\":\"outcome-report_1641\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-03-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_890\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":6,\"denominator\":81,\"window_days\":7,\"reported_on\":\"2026-03-22\",\"rate_pct\":7.41}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_333\",\"delivery_ids\":[\"delivery_820\"],\"spend_usd\":82.98,\"qualifying_outcomes\":20,\"cost_per_outcome\":4.149,\"primary_value\":4.149,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":56,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_333\",\"delivery_ids\":[\"delivery_821\"],\"spend_usd\":82.98,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.5436,\"primary_value\":7.5436,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":81,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Jbwp9DH9QzGd7Yas9QXeT2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Jbwp9DH9QzGd7Yas9QXeT2",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01E57As9iVHt16Kj4Wtakenf",
+     "input": {
+      "governing_reports": {
+       "delivery_820": "outcome-report_1643"
+      },
+      "min_confirmed_outcomes": 9
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01E57As9iVHt16Kj4Wtakenf",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_41 in scope_333 gets $160, bound by remaining budget\",\"ad_42 in scope_333 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_333\",\"spend_usd\":82.98,\"qualifying_outcomes\":20,\"cost_per_outcome\":4.149,\"primary_value\":4.149,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_333\",\"spend_usd\":82.98,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.5436,\"primary_value\":7.5436,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":80.0}],\"rules\":{\"governing_reports\":{\"delivery_820\":\"outcome-report_1643\"},\"min_confirmed_outcomes\":9}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_014wsr7pJn6mA39mQahjcr48",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1643",
+        "detail": "Final reconciled count for ad_41: 20 retained eligible switcher orders, above the minimum of 9. It governs over the earlier open-review snapshot outcome-report_1642."
+       },
+       {
+        "source_id": "outcome-report_1641",
+        "detail": "ad_42 has 11 retained orders on $82.98, or $7.54 each, so it qualifies but costs more than ad_41."
+       },
+       {
+        "source_id": "ad-limit_71",
+        "detail": "The in-force $80 ceiling applies to ad_42 only, not to ad_41."
+       }
+      ],
+      "rationale": "Yes, commit all $160 today to ad_41 in California. It has 20 confirmed retained orders, above your minimum of 9, at $4.15 each, with a 7.14% return rate against the 10% limit. ad_42 also qualifies but cost $7.54 per order. Nothing is left over. Book by March 27. This rests on one day of delivery per ad, not a controlled test, so revisit if reconciled orders, return rates or spend limits change before booking."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014wsr7pJn6mA39mQahjcr48",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_820": "outcome-report_1643"
+     },
+     "min_confirmed_outcomes": 9
+    },
+    "steps": [
+     "ad_41 in scope_333 gets $160, bound by remaining budget",
+     "ad_42 in scope_333 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_43",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "spend_usd": 82.98,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "spend_usd": 82.98,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.54,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_43",
+    "detail": "Lower cost per retained eligible fold8 switcher order. The budget is $160, the eligible fold8 return rate must be <= 10% and the evidence cutoff is Mar 24."
+   },
+   {
+    "source_id": "scope_333",
+    "detail": "Eligible placement in California. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_1643",
+    "detail": "ad_41 in California: 20 qualifying outcomes. Final reconciled count for ad_41: 20 retained eligible switcher orders, above the minimum of 9. It governs over the earlier open-review snapshot outcome-report_1642."
+   },
+   {
+    "source_id": "secondary-report_889",
+    "detail": "ad_41 in California: eligible fold8 return rate was 4 of 56 over 7 days."
+   },
+   {
+    "source_id": "delivery_820",
+    "detail": "ad_41 ran in California on Mar 13 and spent $82.98."
+   },
+   {
+    "source_id": "outcome-report_1641",
+    "detail": "ad_42 in California: 11 qualifying outcomes. ad_42 has 11 retained orders on $82.98, or $7.54 each, so it qualifies but costs more than ad_41."
+   },
+   {
+    "source_id": "secondary-report_890",
+    "detail": "ad_42 in California: eligible fold8 return rate was 6 of 81 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_71",
+    "detail": "ad_42 in California is capped at $80 at the cutoff. The in-force $80 ceiling applies to ad_42 only, not to ad_41."
+   }
+  ],
+  "rationale": "Yes, commit all $160 today to ad_41 in California. It has 20 confirmed retained orders, above your minimum of 9, at $4.15 each, with a 7.14% return rate against the 10% limit. ad_42 also qualifies but cost $7.54 per order. Nothing is left over. Book by March 27. This rests on one day of delivery per ad, not a controlled test, so revisit if reconciled orders, return rates or spend limits change before booking."
+ }
+}

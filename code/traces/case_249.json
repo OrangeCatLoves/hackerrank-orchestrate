@@ -1,0 +1,457 @@
+{
+ "case_id": "case_249",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 30.8,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 16672,
+     "cache_read": 60365,
+     "output": 3569,
+     "cost_usd": 0.1084345
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01RRRucm6oibD1mDUKXxG1zR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RRRucm6oibD1mDUKXxG1zR",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_249\",\"campaign_id\":\"campaign_03\",\"question\":\"Seattle is reopening its pickup placement. Which of the delivered Starbucks cuts should run next, and what did the comparison actually establish? Check what played in the placement and the current creative handoff. Credit one first paid app order after an attributed new install, once a participating store fulfills it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-06-05\",\"decision_deadline\":\"2026-06-07\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_792\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users who viewed the pickup menu near work\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_793\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users who viewed the pickup menu near work\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_794\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"iPhone users who viewed the pickup menu near work\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_767\",\"scope_id\":\"scope_792\",\"ad_id\":\"ad_192\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-02\",\"reported_on\":\"2026-06-02\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_769\",\"scope_id\":\"scope_792\",\"ad_id\":\"ad_193\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-02\",\"reported_on\":\"2026-06-02\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_771\",\"scope_id\":\"scope_792\",\"ad_id\":\"ad_192\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-04\",\"reported_on\":\"2026-06-04\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_772\",\"scope_id\":\"scope_792\",\"ad_id\":\"ad_193\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-04\",\"reported_on\":\"2026-06-04\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_192\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Learn More\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_193\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015GBa2Mv2CkqemTWWQ8h47J",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015GBa2Mv2CkqemTWWQ8h47J",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1531\",\"ad_id\":\"ad_192\",\"scope_id\":\"scope_792\",\"delivery_date\":\"2026-05-18\",\"impressions\":43178,\"clicks\":1149,\"spend_usd\":593.44,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.66,\"reports\":[{\"report_id\":\"outcome-report_3219\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":312,\"reported_on\":\"2026-05-20\"},{\"report_id\":\"outcome-report_3220\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":152,\"reported_on\":\"2026-05-22\"},{\"report_id\":\"outcome-report_5218\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-06-05\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1600\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":16,\"denominator\":312,\"window_days\":7,\"reported_on\":\"2026-05-25\",\"rate_pct\":5.13}],\"played_window_s\":[0.0,3.9],\"video_segments\":[{\"id\":\"video-segment_507\",\"from_s\":0.0,\"to_s\":1.247,\"starts\":9931,\"reached_end\":7845,\"cta_clicks\":34,\"cta_clicks_per_100_starts\":0.34,\"retention_pct\":79.0},{\"id\":\"video-segment_508\",\"from_s\":1.247,\"to_s\":2.768,\"starts\":7845,\"reached_end\":6157,\"cta_clicks\":57,\"cta_clicks_per_100_starts\":0.73,\"retention_pct\":78.48},{\"id\":\"video-segment_509\",\"from_s\":2.768,\"to_s\":3.9,\"starts\":6157,\"reached_end\":5462,\"cta_clicks\":45,\"cta_clicks_per_100_starts\":0.73,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_1532\",\"ad_id\":\"ad_193\",\"scope_id\":\"scope_792\",\"delivery_date\":\"2026-05-18\",\"impressions\":45672,\"clicks\":1561,\"spend_usd\":593.44,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":3.42,\"reports\":[{\"report_id\":\"outcome-report_3221\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":535,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_3222\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-05-22\"},{\"report_id\":\"outcome-report_5219\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":38,\"reported_on\":\"2026-06-05\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1601\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":35,\"denominator\":535,\"window_days\":7,\"reported_on\":\"2026-05-27\",\"rate_pct\":6.54}],\"played_window_s\":[0.0,10.005],\"video_segments\":[{\"id\":\"video-segment_510\",\"from_s\":0.0,\"to_s\":3.201,\"starts\":10505,\"reached_end\":8298,\"cta_clicks\":46,\"cta_clicks_per_100_starts\":0.44,\"retention_pct\":78.99},{\"id\":\"video-segment_511\",\"from_s\":3.201,\"to_s\":7.102,\"starts\":8298,\"reached_end\":6513,\"cta_clicks\":78,\"cta_clicks_per_100_starts\":0.94,\"retention_pct\":78.49},{\"id\":\"video-segment_512\",\"from_s\":7.102,\"to_s\":10.005,\"starts\":6513,\"reached_end\":5777,\"cta_clicks\":62,\"cta_clicks_per_100_starts\":0.95,\"retention_pct\":88.7}]},{\"delivery_id\":\"delivery_1533\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_793\",\"delivery_date\":\"2026-05-18\",\"impressions\":44090,\"clicks\":2762,\"spend_usd\":593.44,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":6.26,\"reports\":[{\"report_id\":\"outcome-report_3223\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":1043,\"reported_on\":\"2026-05-21\"},{\"report_id\":\"outcome-report_3224\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-05-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1602\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":84,\"denominator\":1043,\"window_days\":7,\"reported_on\":\"2026-05-26\",\"rate_pct\":8.05}]},{\"delivery_id\":\"delivery_1534\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_793\",\"delivery_date\":\"2026-05-18\",\"impressions\":42523,\"clicks\":1403,\"spend_usd\":593.44,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":3.3,\"reports\":[{\"report_id\":\"outcome-report_3225\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":462,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_3226\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":184,\"reported_on\":\"2026-05-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1603\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":35,\"denominator\":462,\"window_days\":7,\"reported_on\":\"2026-05-25\",\"rate_pct\":7.58}]},{\"delivery_id\":\"delivery_1535\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_794\",\"delivery_date\":\"2026-05-18\",\"impressions\":76369,\"clicks\":2995,\"spend_usd\":1582.56,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":3.92,\"reports\":[{\"report_id\":\"outcome-report_3227\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":760,\"reported_on\":\"2026-05-20\"},{\"report_id\":\"outcome-report_3228\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":176,\"reported_on\":\"2026-05-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1604\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":56,\"denominator\":760,\"window_days\":7,\"reported_on\":\"2026-05-25\",\"rate_pct\":7.37}]},{\"delivery_id\":\"delivery_1536\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_794\",\"delivery_date\":\"2026-05-18\",\"impressions\":91884,\"clicks\":1975,\"spend_usd\":1121.04,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":2.15,\"reports\":[{\"report_id\":\"outcome-report_3229\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":400,\"reported_on\":\"2026-05-19\"},{\"report_id\":\"outcome-report_3230\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":248,\"reported_on\":\"2026-05-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1605\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":24,\"denominator\":400,\"window_days\":7,\"reported_on\":\"2026-05-27\",\"rate_pct\":6.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_192\",\"scope_id\":\"scope_792\",\"delivery_ids\":[\"delivery_1531\"],\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"cost_per_outcome\":21.1943,\"primary_value\":21.1943,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":312,\"secondary_rate_pct\":5.1282,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_193\",\"scope_id\":\"scope_792\",\"delivery_ids\":[\"delivery_1532\"],\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"cost_per_outcome\":15.6168,\"primary_value\":15.6168,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":535,\"secondary_rate_pct\":6.5421,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01W3AGJNv9eBq4hrwJE178BB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W3AGJNv9eBq4hrwJE178BB",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_249\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_192\",\"scope_id\":\"scope_792\",\"delivery_ids\":[\"delivery_1531\"],\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"cost_per_outcome\":21.1943,\"primary_value\":21.1943,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":312,\"secondary_rate_pct\":5.1282,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5218\"],\"secondary_report_ids\":[\"secondary-report_1600\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_1531\",\"scope_id\":\"scope_792\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1531 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-06-04\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_193\",\"scope_id\":\"scope_792\",\"delivery_ids\":[\"delivery_1532\"],\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"cost_per_outcome\":15.6168,\"primary_value\":15.6168,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":535,\"secondary_rate_pct\":6.5421,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5219\"],\"secondary_report_ids\":[\"secondary-report_1601\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_1532\",\"scope_id\":\"scope_792\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1532 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-06-04\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.357,\"low\":0.833,\"high\":2.211,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_016Lod2YkfhAKy67andDmPY2",
+     "input": {
+      "ad_id": "ad_192",
+      "delivery_id": "delivery_1531"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01PubeDdqnwWdyn6nTPhQ9mZ",
+     "input": {
+      "ad_id": "ad_193",
+      "delivery_id": "delivery_1532"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016Lod2YkfhAKy67andDmPY2",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_192\", \"copy\": \"Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Learn More\", \"note\": \"Only 00:00.0 to 00:03.9 is recorded as played in delivery_1531.\"}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:00.2, 00:00.7, 00:01.2, 00:01.7, 00:02.2, 00:02.7, 00:03.2, 00:03.7",
+      "[image, 133736 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PubeDdqnwWdyn6nTPhQ9mZ",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_193\", \"copy\": \"Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": \"Only 00:00.0 to 00:10.0 is recorded as played in delivery_1532.\"}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 145214 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_019WnvEkhKGTsXocJFv5LP33",
+     "input": {
+      "ad_id": "ad_192",
+      "delivery_id": "delivery_1531",
+      "start_s": 1.5,
+      "end_s": 2.5
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01PZ2JALnjDykDUQobjf8xfJ",
+     "input": {
+      "governing_reports": {
+       "delivery_1531": "outcome-report_5218",
+       "delivery_1532": "outcome-report_5219"
+      },
+      "exclusions": [
+       {
+        "ad_id": "ad_193",
+        "scope_id": "scope_792",
+        "reason": "Played 00:00.0-00:10.0, longer than the 4-second slot.",
+        "condition_quote": "The publisher has sold a maximum 4-second video slot."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019WnvEkhKGTsXocJFv5LP33",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_192\", \"copy\": \"Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Learn More\", \"note\": null}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:01.6, 00:01.7, 00:01.8, 00:01.9, 00:02.1, 00:02.2, 00:02.3, 00:02.4",
+      "[image, 132320 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PZ2JALnjDykDUQobjf8xfJ",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_792\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_192 in scope_792 gets $130, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_192\",\"scope_id\":\"scope_792\",\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"cost_per_outcome\":21.1943,\"primary_value\":21.1943,\"secondary_rate_pct\":5.1282,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":130.0},{\"ad_id\":\"ad_193\",\"scope_id\":\"scope_792\",\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"cost_per_outcome\":15.6168,\"primary_value\":15.6168,\"secondary_rate_pct\":6.5421,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":130.0,\"blocked_because\":[\"excluded by you: Played 00:00.0-00:10.0, longer than the 4-second slot.\"]}],\"rules\":{\"governing_reports\":{\"delivery_1531\":\"outcome-report_5218\",\"delivery_1532\":\"outcome-report_5219\"},\"exclusions\":[{\"ad_id\":\"ad_193\",\"scope_id\":\"scope_792\",\"reason\":\"Played 00:00.0-00:10.0, longer than the 4-second slot.\",\"condition_quote\":\"The publisher has sold a maximum 4-second video slot.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_015ZwyRy87NnWkraCvxB9Y4U",
+     "input": {
+      "rationale": "Run ad_192 in Seattle's Facebook feed with all USD 130, keeping \"Learn More\". Its 3.9-second cut fits the 4-second slot; ad_193 played 10 seconds and cannot run, despite cheaper orders (USD 15.62 versus 21.19; 38 versus 28 from USD 593.44 each). Uninstalls were 6.54% versus 5.13%, both within 10%. The gap could be chance, and length and CTA changed together. A longer approved slot could reopen ad_193.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_192",
+        "element": "Rollout package",
+        "proposed_change": "Ship the 00:00.0–00:03.9 cut unchanged, with the caption \"Order in the Starbucks app and choose a pickup time at a participating store.\" and the \"Learn More\" button. Do not extend it to the pickup-time selector or the download end card.",
+        "reason": "The signed handoff caps the video slot at 4 seconds and requires the order-ahead message and the delivered caption and CTA.",
+        "reference": "\"Order ahead in the app\" is on screen by 00:02.4 and remains at 00:03.7",
+        "source_id": "ad-limit_771"
+       },
+       {
+        "ad_variant_id": "ad_192",
+        "element": "Opening headline (test variant only)",
+        "proposed_change": "Replace \"Coffee break? We've got you.\" with \"On a tight break?\" over the same footage and timing. Keep \"Order ahead in the app\", the caption and \"Learn More\" unchanged.",
+        "reason": "This tests a more time-pressed opening using the client's own line. It is a hypothesis, not a proven improvement.",
+        "reference": "00:00.2–00:01.7 \"Coffee break? We've got you.\"; \"On a tight break?\" is from ad_13's copy",
+        "source_id": "ad_13"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Presentation: ad_192 played 00:00.0–00:03.9; ad_193 played 00:00.0–00:10.0, adding the pickup-time selector and download end card",
+         "CTA: Learn More (ad_192) versus Install Now (ad_193)"
+        ],
+        "held_fixed": [
+         "Eligible randomized audience",
+         "Seattle Facebook feed placement",
+         "Delivery date",
+         "Qualifying cohort",
+         "Offer",
+         "Destination"
+        ],
+        "finding": "arm_01 (ad_192): USD 593.44, 28 orders, USD 21.19 per order, 5.13% uninstall (16/312), meets the 10% limit. arm_02 (ad_193): USD 593.44, 38 orders, USD 15.62 per order, 6.54% uninstall (35/535), meets the limit. arm_02 had 1.36 times the orders per dollar (interval 0.83 to 2.21), so the difference could be chance. Length and CTA both changed, so no single element gets credit."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current opening",
+         "Tight-break opening"
+        ],
+        "varied": [
+         "Opening headline: \"Coffee break? We've got you.\" versus \"On a tight break?\""
+        ],
+        "held_fixed": [
+         "ad_192 footage and 3.9-second length",
+         "\"Order ahead in the app\" cue and its timing",
+         "Caption",
+         "Learn More CTA",
+         "Offer",
+         "Destination",
+         "Seattle iPhone pickup-menu viewers aged 35-44",
+         "Facebook feed placement",
+         "Same dates and equal spend per arm",
+         "Randomized, mutually exclusive arms"
+        ],
+        "decision_rule": "Switch only if the new opening has a lower cost per first fulfilled order, the interval for the difference excludes no difference, and its seven-day uninstall rate is at most 10%. If unclear or over the limit, keep the current opening.",
+        "timing": "Not part of today's USD 130. Needs separate budget approval, publisher clearance of the new headline, and a sample size and dates set before launch. Read after attribution, fulfillment and seven-day uninstall windows settle."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_771",
+        "detail": "In-force signed handoff: 4-second maximum video slot, order-ahead message, delivered caption and CTA. It supersedes the preliminary selector requirement."
+       },
+       {
+        "source_id": "outcome-report_5218",
+        "detail": "Final deduplicated count of 28 orders for ad_192, replacing the earlier 152."
+       },
+       {
+        "source_id": "outcome-report_5219",
+        "detail": "Final deduplicated count of 38 orders for ad_193, replacing the earlier 88."
+       },
+       {
+        "source_id": "ab-test_249",
+        "detail": "Orders-per-dollar ratio of 1.36 for ad_193 over ad_192, interval 0.83 to 2.21, with presentation and CTA both changed."
+       },
+       {
+        "source_id": "ad_193",
+        "detail": "Its played window of 00:00.0–00:10.0 exceeds the 4-second slot."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015ZwyRy87NnWkraCvxB9Y4U",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1531": "outcome-report_5218",
+      "delivery_1532": "outcome-report_5219"
+     },
+     "exclusions": [
+      {
+       "ad_id": "ad_193",
+       "scope_id": "scope_792",
+       "reason": "Played 00:00.0-00:10.0, longer than the 4-second slot.",
+       "condition_quote": "The publisher has sold a maximum 4-second video slot."
+      }
+     ]
+    },
+    "steps": [
+     "ad_192 in scope_792 gets $130, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_192",
+     "ad_193",
+     "ad_192"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_249",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_192",
+    "scope": {
+     "scope_id": "scope_792"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_192",
+    "scope": {
+     "scope_id": "scope_792"
+    },
+    "spend_usd": 593.44,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 21.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 5.13,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_193",
+    "scope": {
+     "scope_id": "scope_792"
+    },
+    "spend_usd": 593.44,
+    "qualifying_outcomes": 38,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 15.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.54,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_192",
+    "element": "Rollout package",
+    "proposed_change": "Ship the 00:00.0–00:03.9 cut unchanged, with the caption \"Order in the Starbucks app and choose a pickup time at a participating store.\" and the \"Learn More\" button. Do not extend it to the pickup-time selector or the download end card.",
+    "reason": "The signed handoff caps the video slot at 4 seconds and requires the order-ahead message and the delivered caption and CTA.",
+    "reference": "\"Order ahead in the app\" is on screen by 00:02.4 and remains at 00:03.7",
+    "source_id": "ad-limit_771"
+   },
+   {
+    "ad_variant_id": "ad_192",
+    "element": "Opening headline (test variant only)",
+    "proposed_change": "Replace \"Coffee break? We've got you.\" with \"On a tight break?\" over the same footage and timing. Keep \"Order ahead in the app\", the caption and \"Learn More\" unchanged.",
+    "reason": "This tests a more time-pressed opening using the client's own line. It is a hypothesis, not a proven improvement.",
+    "reference": "00:00.2–00:01.7 \"Coffee break? We've got you.\"; \"On a tight break?\" is from ad_13's copy",
+    "source_id": "ad_13"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_249",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Presentation: ad_192 played 00:00.0–00:03.9; ad_193 played 00:00.0–00:10.0, adding the pickup-time selector and download end card",
+     "CTA: Learn More (ad_192) versus Install Now (ad_193)"
+    ],
+    "held_fixed": [
+     "Eligible randomized audience",
+     "Seattle Facebook feed placement",
+     "Delivery date",
+     "Qualifying cohort",
+     "Offer",
+     "Destination"
+    ],
+    "finding": "arm_01 (ad_192): USD 593.44, 28 orders, USD 21.19 per order, 5.13% uninstall (16/312), meets the 10% limit. arm_02 (ad_193): USD 593.44, 38 orders, USD 15.62 per order, 6.54% uninstall (35/535), meets the limit. arm_02 had 1.36 times the orders per dollar (interval 0.83 to 2.21), so the difference could be chance. Length and CTA both changed, so no single element gets credit."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current opening",
+     "Tight-break opening"
+    ],
+    "varied": [
+     "Opening headline: \"Coffee break? We've got you.\" versus \"On a tight break?\""
+    ],
+    "held_fixed": [
+     "ad_192 footage and 3.9-second length",
+     "\"Order ahead in the app\" cue and its timing",
+     "Caption",
+     "Learn More CTA",
+     "Offer",
+     "Destination",
+     "Seattle iPhone pickup-menu viewers aged 35-44",
+     "Facebook feed placement",
+     "Same dates and equal spend per arm",
+     "Randomized, mutually exclusive arms"
+    ],
+    "decision_rule": "Switch only if the new opening has a lower cost per first fulfilled order, the interval for the difference excludes no difference, and its seven-day uninstall rate is at most 10%. If unclear or over the limit, keep the current opening.",
+    "timing": "Not part of today's USD 130. Needs separate budget approval, publisher clearance of the new headline, and a sample size and dates set before launch. Read after attribution, fulfillment and seven-day uninstall windows settle."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_249",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 5."
+   },
+   {
+    "source_id": "scope_792",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_5218",
+    "detail": "ad_192 in Seattle: 28 qualifying outcomes. Final deduplicated count of 28 orders for ad_192, replacing the earlier 152."
+   },
+   {
+    "source_id": "secondary-report_1600",
+    "detail": "ad_192 in Seattle: seven day uninstall rate was 16 of 312 over 7 days."
+   },
+   {
+    "source_id": "delivery_1531",
+    "detail": "ad_192 ran in Seattle on May 18 and spent $593.44."
+   },
+   {
+    "source_id": "ad-limit_771",
+    "detail": "ad_192 in Seattle is capped at $130 at the cutoff. In-force signed handoff: 4-second maximum video slot, order-ahead message, delivered caption and CTA. It supersedes the preliminary selector requirement."
+   },
+   {
+    "source_id": "outcome-report_5219",
+    "detail": "ad_193 in Seattle: 38 qualifying outcomes. Final deduplicated count of 38 orders for ad_193, replacing the earlier 88."
+   },
+   {
+    "source_id": "secondary-report_1601",
+    "detail": "ad_193 in Seattle: seven day uninstall rate was 35 of 535 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_772",
+    "detail": "ad_193 in Seattle is capped at $130 at the cutoff."
+   },
+   {
+    "source_id": "ab-test_249",
+    "detail": "Orders-per-dollar ratio of 1.36 for ad_193 over ad_192, interval 0.83 to 2.21, with presentation and CTA both changed."
+   },
+   {
+    "source_id": "ad_193",
+    "detail": "Its played window of 00:00.0–00:10.0 exceeds the 4-second slot."
+   }
+  ],
+  "rationale": "Run ad_192 in Seattle's Facebook feed with all USD 130, keeping \"Learn More\". Its 3.9-second cut fits the 4-second slot; ad_193 played 10 seconds and cannot run, despite cheaper orders (USD 15.62 versus 21.19; 38 versus 28 from USD 593.44 each). Uninstalls were 6.54% versus 5.13%, both within 10%. The gap could be chance, and length and CTA changed together. A longer approved slot could reopen ad_193."
+ }
+}

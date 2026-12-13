@@ -1,0 +1,389 @@
+{
+ "case_id": "case_160",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 11956,
+     "cache_read": 35609,
+     "output": 2700,
+     "cost_usd": 0.07840090000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01HLLyCyvcrb3NUSBAMzBKMy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HLLyCyvcrb3NUSBAMzBKMy",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_160\",\"campaign_id\":\"campaign_04\",\"question\":\"Can we use Lindt to set an engagement target for the next creative test? Which client spend still makes sense for confirmed free-gift claims? Use delivery_2050 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\",\"as_of\":\"2026-12-13\",\"decision_deadline\":\"2026-12-15\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"secondary_metric\":\"rejected_eligible_area_claim_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\",\"scopes\":[{\"scope_id\":\"scope_1144\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Christmas gift shoppers checking how to claim a bar\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1145\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Christmas gift shoppers checking how to claim a bar\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_20\",\"brand\":\"Lindt\",\"source\":\"peer\",\"copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\",\"cta\":\"Shop Now\",\"media\":[\"christmas-gifts-delivered-1155160400293009.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_21\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_23\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-shushing-santa-10s-4489686971290814.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01TRuMKP8pF3pXxZ5iqgs69C",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TRuMKP8pF3pXxZ5iqgs69C",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"rejected_eligible_area_claim_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2047\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1144\",\"delivery_date\":\"2026-12-02\",\"impressions\":73910,\"clicks\":900,\"spend_usd\":1135.4,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":1.22,\"reports\":[{\"report_id\":\"outcome-report_4300\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":475,\"reported_on\":\"2026-12-03\"},{\"report_id\":\"outcome-report_4306\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":900,\"reported_on\":\"2026-12-03\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-26 through 2026-12-02.\"},{\"report_id\":\"outcome-report_4301\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-12-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2104\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":19,\"denominator\":475,\"window_days\":3,\"reported_on\":\"2026-12-06\",\"rate_pct\":4.0}]},{\"delivery_id\":\"delivery_2048\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1144\",\"delivery_date\":\"2026-12-02\",\"impressions\":76913,\"clicks\":1647,\"spend_usd\":1135.4,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.14,\"reports\":[{\"report_id\":\"outcome-report_4302\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":520,\"reported_on\":\"2026-12-03\"},{\"report_id\":\"outcome-report_4303\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-12-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2105\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":30,\"denominator\":520,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"rate_pct\":5.77}]},{\"delivery_id\":\"delivery_2049\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1145\",\"delivery_date\":\"2026-11-04\",\"impressions\":99377,\"clicks\":3369,\"spend_usd\":1337.2,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":3.39,\"reports\":[{\"report_id\":\"outcome-report_4305\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":240,\"reported_on\":\"2026-11-07\"},{\"report_id\":\"outcome-report_4304\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":1140,\"reported_on\":\"2026-11-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2106\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":60,\"denominator\":1140,\"window_days\":3,\"reported_on\":\"2026-11-08\",\"rate_pct\":5.26}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1144\",\"delivery_ids\":[\"delivery_2047\"],\"spend_usd\":1135.4,\"qualifying_outcomes\":140,\"cost_per_outcome\":8.11,\"primary_value\":8.11,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":19,\"secondary_denominator\":475,\"secondary_rate_pct\":4.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1144\",\"delivery_ids\":[\"delivery_2048\"],\"spend_usd\":1135.4,\"qualifying_outcomes\":100,\"cost_per_outcome\":11.354,\"primary_value\":11.354,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":520,\"secondary_rate_pct\":5.7692,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01CxNhuPoRduKPWaKSgr1a3h",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CxNhuPoRduKPWaKSgr1a3h",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01AoD2BsZTsHDfktU3Yc5eic",
+     "input": {
+      "delivery_id": "delivery_2050"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AoD2BsZTsHDfktU3Yc5eic",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2050\",\"ad_id\":\"ad_20\",\"delivery_date\":\"2026-12-02\",\"impressions\":58023,\"clicks\":1539,\"interactions\":2025,\"spend_usd\":735.84,\"source\":\"peer\",\"brand\":\"Lindt\",\"click_through_rate_pct\":2.65,\"interaction_rate_pct\":3.49,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Christmas gift shoppers checking how to claim a bar\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4307\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1539,\"reported_on\":\"2026-12-03\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-26 through 2026-12-02.\"},{\"report_id\":\"outcome-report_4308\",\"event\":\"fulfilled_paid_chocolate_gift_order\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-12-05\",\"measurement_definition\":\"Lindt campaign outcome. A paid chocolate gift order fulfilled within the advertised deadline.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2047\",\"ad_id\":\"ad_21\",\"delivery_date\":\"2026-12-02\",\"impressions\":73910,\"clicks\":900,\"interactions\":1270,\"spend_usd\":1135.4,\"source\":\"campaign\",\"brand\":\"Cadbury\",\"click_through_rate_pct\":1.22,\"interaction_rate_pct\":1.72,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Christmas gift shoppers checking how to claim a bar\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4300\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":475,\"reported_on\":\"2026-12-03\"},{\"report_id\":\"outcome-report_4306\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":900,\"reported_on\":\"2026-12-03\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-26 through 2026-12-02.\"},{\"report_id\":\"outcome-report_4301\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-12-05\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2048\",\"ad_id\":\"ad_23\",\"delivery_date\":\"2026-12-02\",\"impressions\":76913,\"clicks\":1647,\"interactions\":2278,\"spend_usd\":1135.4,\"source\":\"campaign\",\"brand\":\"Cadbury\",\"click_through_rate_pct\":2.14,\"interaction_rate_pct\":2.96,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Christmas gift shoppers checking how to claim a bar\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4302\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":520,\"reported_on\":\"2026-12-03\"},{\"report_id\":\"outcome-report_4303\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-12-05\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2047\":[],\"delivery_2048\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01D8BLup4WnzYNDhGvj845hS",
+     "input": {
+      "ad_id": "ad_20"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01QZaBtmDwNStdAsnrWqGb5F",
+     "input": {
+      "ad_id": "ad_21",
+      "delivery_id": "delivery_2047"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01WPmko1GYKmP9j8QyYtz1Za",
+     "input": {
+      "ad_id": "ad_23",
+      "delivery_id": "delivery_2048"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01PxKc6972NYm3YiEfPuwQ2h",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01D8BLup4WnzYNDhGvj845hS",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_20\", \"copy\": \"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\", \"cta\": \"Shop Now\", \"note\": null}",
+      "christmas-gifts-delivered-1155160400293009.jpg: still image",
+      "[image, 49568 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QZaBtmDwNStdAsnrWqGb5F",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_21\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": null}",
+      "secret-santa-jeff-6s-1654608049659933.mp4: 6.1s video, frames left to right then down at 00:00.4, 00:01.1, 00:01.9, 00:02.7, 00:03.4, 00:04.2, 00:04.9, 00:05.7",
+      "[image, 165794 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WPmko1GYKmP9j8QyYtz1Za",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_23\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": null}",
+      "secret-santa-shushing-santa-10s-4489686971290814.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 192347 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PxKc6972NYm3YiEfPuwQ2h",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1144\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_21 in scope_1144 gets $135, bound by remaining budget\",\"ad_23 in scope_1144 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1144\",\"spend_usd\":1135.4,\"qualifying_outcomes\":140,\"cost_per_outcome\":8.11,\"primary_value\":8.11,\"secondary_rate_pct\":4.0,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1144\",\"spend_usd\":1135.4,\"qualifying_outcomes\":100,\"cost_per_outcome\":11.354,\"primary_value\":11.354,\"secondary_rate_pct\":5.7692,\"meets_limit\":true,\"scope_cap_usd\":135.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01D9M24LhwU9HEE8gseJYhKe",
+     "input": {
+      "rationale": "Put all $135.00 into ad_21 in Greater London: $8.11 per confirmed claim (140 claims), 4.0% rejected. ad_23 also passes but costs $11.35. West Midlands looks cheaper but is ineligible. Yes, use Lindt's 2.65% outbound click rate as the next test's engagement target (ad_21: 1.22%), not as spend evidence; Lindt counts paid orders. Nothing is left over, so testing needs new budget. A better eligible cost per claim would change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_21",
+        "element": "Opening visual (test variant only)",
+        "proposed_change": "As the blind lifts, show the presenter holding a purple-wrapped Cadbury bar parcel tied with a red ribbon, next to the existing \"Send a free gift secretly\" card. Keep the card wording, Cadbury branding, terms line and \"Learn More\" button. Do not add Lindt's paid-shopping or door-delivery promises.",
+        "reason": "Makes the gift itself visible. This is an idea to test; nothing shows it will raise clicks or confirmed claims.",
+        "reference": "ad_20 image: wrapped red and green gift boxes with red ribbons under the tree. ad_21 at 00:01–00:04 shows only a text card, no gift.",
+        "source_id": "ad_20"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_21 current",
+         "ad_21 wrapped parcel"
+        ],
+        "varied": [
+         "Wrapped bar parcel shown in the presenter's hands"
+        ],
+        "held_fixed": [
+         "Greater London iOS Facebook feed, mobile, 18+",
+         "Christmas gift shoppers audience",
+         "Card wording, ad copy, offer and Learn More button",
+         "Video length, dates and spend per arm",
+         "Random, non-overlapping audience split"
+        ],
+        "decision_rule": "Switch only if the parcel version has a lower cost per confirmed eligible gift claim and its rejected eligible-area claim rate is 8% or less. Track outbound click rate against the 2.65% target; clicks alone do not justify a switch. If the difference could be chance, keep current ad_21.",
+        "timing": "Needs separately approved budget, as today's $135.00 is fully allocated, and must finish before the promotion closes on 20 December 2026."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2050",
+        "detail": "Lindt reference: 1,539 outbound clicks on 58,023 impressions (2.65%), in the same placement as the client's London deliveries. Supports an engagement target only."
+       },
+       {
+        "source_id": "outcome-report_4307",
+        "detail": "Lindt clicks are paid outbound clicks for 26 November to 2 December 2026, the same definition and window as the ad_21 click report."
+       },
+       {
+        "source_id": "outcome-report_4306",
+        "detail": "ad_21 paid outbound clicks: 900 on 73,910 impressions (1.22%)."
+       },
+       {
+        "source_id": "outcome-report_4308",
+        "detail": "Lindt's 72 outcomes are fulfilled paid chocolate orders, not confirmed free-gift claims, so they cannot justify spend."
+       },
+       {
+        "source_id": "delivery_2048",
+        "detail": "ad_23 in London: $1,135.40 for 100 confirmed claims ($11.35), 5.77% rejected. Passes but costs more."
+       },
+       {
+        "source_id": "delivery_2049",
+        "detail": "West Midlands Android delivery from November is outside the eligible scope, so its lower cost per claim is not used."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01D9M24LhwU9HEE8gseJYhKe",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_21 in scope_1144 gets $135, bound by remaining budget",
+     "ad_23 in scope_1144 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_20",
+     "ad_21",
+     "ad_23"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_160",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1144"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1144"
+    },
+    "spend_usd": 1135.4,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_1144"
+    },
+    "spend_usd": 1135.4,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.35,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 5.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "element": "Opening visual (test variant only)",
+    "proposed_change": "As the blind lifts, show the presenter holding a purple-wrapped Cadbury bar parcel tied with a red ribbon, next to the existing \"Send a free gift secretly\" card. Keep the card wording, Cadbury branding, terms line and \"Learn More\" button. Do not add Lindt's paid-shopping or door-delivery promises.",
+    "reason": "Makes the gift itself visible. This is an idea to test; nothing shows it will raise clicks or confirmed claims.",
+    "reference": "ad_20 image: wrapped red and green gift boxes with red ribbons under the tree. ad_21 at 00:01–00:04 shows only a text card, no gift.",
+    "source_id": "ad_20"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_21 current",
+     "ad_21 wrapped parcel"
+    ],
+    "varied": [
+     "Wrapped bar parcel shown in the presenter's hands"
+    ],
+    "held_fixed": [
+     "Greater London iOS Facebook feed, mobile, 18+",
+     "Christmas gift shoppers audience",
+     "Card wording, ad copy, offer and Learn More button",
+     "Video length, dates and spend per arm",
+     "Random, non-overlapping audience split"
+    ],
+    "decision_rule": "Switch only if the parcel version has a lower cost per confirmed eligible gift claim and its rejected eligible-area claim rate is 8% or less. Track outbound click rate against the 2.65% target; clicks alone do not justify a switch. If the difference could be chance, keep current ad_21.",
+    "timing": "Needs separately approved budget, as today's $135.00 is fully allocated, and must finish before the promotion closes on 20 December 2026."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_160",
+    "detail": "Lower cost per confirmed eligible gift claim. The budget is $135, the rejected eligible area claim rate must be <= 8% and the evidence cutoff is Dec 13."
+   },
+   {
+    "source_id": "scope_1144",
+    "detail": "Eligible placement in Greater London. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_4301",
+    "detail": "ad_21 in Greater London: 140 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2104",
+    "detail": "ad_21 in Greater London: rejected eligible area claim rate was 19 of 475 over 3 days."
+   },
+   {
+    "source_id": "delivery_2047",
+    "detail": "ad_21 ran in Greater London on Dec 2 and spent $1,135.40."
+   },
+   {
+    "source_id": "outcome-report_4303",
+    "detail": "ad_23 in Greater London: 100 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2105",
+    "detail": "ad_23 in Greater London: rejected eligible area claim rate was 30 of 520 over 3 days."
+   },
+   {
+    "source_id": "delivery_2050",
+    "detail": "Lindt reference: 1,539 outbound clicks on 58,023 impressions (2.65%), in the same placement as the client's London deliveries. Supports an engagement target only."
+   },
+   {
+    "source_id": "outcome-report_4307",
+    "detail": "Lindt clicks are paid outbound clicks for 26 November to 2 December 2026, the same definition and window as the ad_21 click report."
+   },
+   {
+    "source_id": "outcome-report_4306",
+    "detail": "ad_21 paid outbound clicks: 900 on 73,910 impressions (1.22%)."
+   },
+   {
+    "source_id": "outcome-report_4308",
+    "detail": "Lindt's 72 outcomes are fulfilled paid chocolate orders, not confirmed free-gift claims, so they cannot justify spend."
+   },
+   {
+    "source_id": "delivery_2048",
+    "detail": "ad_23 in London: $1,135.40 for 100 confirmed claims ($11.35), 5.77% rejected. Passes but costs more."
+   },
+   {
+    "source_id": "delivery_2049",
+    "detail": "West Midlands Android delivery from November is outside the eligible scope, so its lower cost per claim is not used."
+   }
+  ],
+  "rationale": "Put all $135.00 into ad_21 in Greater London: $8.11 per confirmed claim (140 claims), 4.0% rejected. ad_23 also passes but costs $11.35. West Midlands looks cheaper but is ineligible. Yes, use Lindt's 2.65% outbound click rate as the next test's engagement target (ad_21: 1.22%), not as spend evidence; Lindt counts paid orders. Nothing is left over, so testing needs new budget. A better eligible cost per claim would change the plan."
+ }
+}

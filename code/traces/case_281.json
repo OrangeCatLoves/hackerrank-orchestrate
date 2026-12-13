@@ -1,0 +1,353 @@
+{
+ "case_id": "case_281",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 18.0,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8825,
+     "cache_read": 33123,
+     "output": 2116,
+     "cost_usd": 0.0597883
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01E8kwDx8LhR2GKEwucZnMzV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01E8kwDx8LhR2GKEwucZnMzV",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_281\",\"campaign_id\":\"campaign_29\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-06\",\"decision_deadline\":\"2026-10-09\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\",\"scopes\":[{\"scope_id\":\"scope_469\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers who cloned the starter repo and opened setup\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"desktop\",\"os\":\"Windows\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_470\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers who cloned the starter repo and opened setup\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"desktop\",\"os\":\"Windows\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_100\",\"scope_id\":\"scope_469\",\"ad_id\":\"ad_136\",\"max_spend_usd\":62.0,\"effective_on\":\"2026-10-05\",\"reported_on\":\"2026-10-05\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_135\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media\":[\"review-agent-work-faster-1594766782215046.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_136\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media\":[\"demo-first-review-1533986461599660.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01MaTxGqQg4LjQFQMX4tuyAt",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MaTxGqQg4LjQFQMX4tuyAt",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_exercise_test_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1028\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_469\",\"delivery_date\":\"2026-09-22\",\"impressions\":36623,\"clicks\":1080,\"spend_usd\":440.28,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.95,\"reports\":[{\"report_id\":\"outcome-report_2121\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":512,\"reported_on\":\"2026-09-26\"},{\"report_id\":\"outcome-report_2124\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"reported_on\":\"2026-10-03\",\"settles_on\":\"2026-10-05\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2128\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-10-06\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"},{\"report_id\":\"outcome-report_2125\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":0,\"reported_on\":\"2026-10-06\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1097\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":52,\"denominator\":512,\"window_days\":3,\"reported_on\":\"2026-09-28\",\"rate_pct\":10.16}]},{\"delivery_id\":\"delivery_1029\",\"ad_id\":\"ad_136\",\"scope_id\":\"scope_469\",\"delivery_date\":\"2026-09-22\",\"impressions\":30261,\"clicks\":1105,\"spend_usd\":522.84,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.65,\"reports\":[{\"report_id\":\"outcome-report_2122\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":344,\"reported_on\":\"2026-09-26\"},{\"report_id\":\"outcome-report_2123\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1098\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":36,\"denominator\":344,\"window_days\":3,\"reported_on\":\"2026-09-28\",\"rate_pct\":10.47}]},{\"delivery_id\":\"delivery_1030\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_470\",\"delivery_date\":\"2026-09-13\",\"impressions\":21210,\"clicks\":570,\"spend_usd\":220.16,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.69,\"reports\":[{\"report_id\":\"outcome-report_2126\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":236,\"reported_on\":\"2026-09-17\"},{\"report_id\":\"outcome-report_2127\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-09-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1099\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":20,\"denominator\":236,\"window_days\":3,\"reported_on\":\"2026-09-19\",\"rate_pct\":8.47}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_469\",\"delivery_ids\":[\"delivery_1028\"],\"spend_usd\":440.28,\"qualifying_outcomes\":0,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":52,\"secondary_denominator\":512,\"secondary_rate_pct\":10.1562,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_469\",\"delivery_ids\":[\"delivery_1029\"],\"spend_usd\":522.84,\"qualifying_outcomes\":44,\"cost_per_outcome\":11.8827,\"primary_value\":11.8827,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":344,\"secondary_rate_pct\":10.4651,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Q2TRh5EUaNnbXiYruovmXe",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Q2TRh5EUaNnbXiYruovmXe",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Fb8YKiNiZ3nbWWEgM2mCLc",
+     "input": {
+      "governing_reports": {
+       "delivery_1028": "outcome-report_2125"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Fb8YKiNiZ3nbWWEgM2mCLc",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"allocation_usd\":62}],\"unallocated_budget_usd\":63,\"steps\":[\"ad_136 in scope_469 gets $62, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_469\",\"spend_usd\":440.28,\"qualifying_outcomes\":0,\"secondary_rate_pct\":10.1562,\"meets_limit\":true,\"blocked_because\":[\"zero settled qualifying outcomes, so no supported cost per outcome\"]},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_469\",\"spend_usd\":522.84,\"qualifying_outcomes\":44,\"cost_per_outcome\":11.8827,\"primary_value\":11.8827,\"secondary_rate_pct\":10.4651,\"meets_limit\":true,\"ad_cap_usd\":62.0}],\"rules\":{\"governing_reports\":{\"delivery_1028\":\"outcome-report_2125\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01ShFyeENrmkUSJzpZRTfgKp",
+     "input": {
+      "ad_id": "ad_135",
+      "delivery_id": "delivery_1028"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ShFyeENrmkUSJzpZRTfgKp",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_135\", \"copy\": \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\", \"cta\": \"Open the starter exercise\", \"note\": null}",
+      "review-agent-work-faster-1594766782215046.mp4: 27.9s video, frames left to right then down at 00:01.7, 00:05.2, 00:08.7, 00:12.2, 00:15.7, 00:19.2, 00:22.6, 00:26.1",
+      "[image, 63008 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_011GQhXKGqitR6X1Tf5CNRrg",
+     "input": {
+      "ad_id": "ad_136",
+      "delivery_id": "delivery_1029"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011GQhXKGqitR6X1Tf5CNRrg",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_136\", \"copy\": \"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\", \"cta\": \"Sign Up\", \"note\": null}",
+      "demo-first-review-1533986461599660.mp4: 26.4s video, frames left to right then down at 00:01.6, 00:04.9, 00:08.2, 00:11.5, 00:14.8, 00:18.1, 00:21.4, 00:24.7",
+      "[image, 46886 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016tffVVquh2Tq6sDSWYtWUv",
+     "input": {
+      "rationale": "Commit $62 to ad_136 in the Northeast, its approved ceiling. It earned 44 first reviews at $11.88 each, with a 10.47% test failure rate against the 12% limit. Hold $63. ad_135 spent $440.28 for a settled zero, so test a revised ad_135 message next, once priced and approved. West Coast is ineligible. A higher ceiling or confirmed test results could change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_135",
+        "element": "Ad copy",
+        "proposed_change": "In the test version, replace the whole current copy with \"Open the starter repository. Get your agent's assigned change to pass the exercise tests, then submit your first review.\" Keep the video and the \"Open the starter exercise\" button unchanged.",
+        "reason": "The current copy talks about running multiple models and shipping, and does not ask for a submitted review of a passing change. Whether this wording lifts reviews is untested.",
+        "reference": "\"Run one prompt across multiple models. Pick the best output, then ship.\"",
+        "source_id": "ad_135"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_135 current copy",
+         "ad_135 review-task copy"
+        ],
+        "varied": [
+         "Ad copy"
+        ],
+        "held_fixed": [
+         "Video",
+         "CTA \"Open the starter exercise\"",
+         "Northeast scope_469 audience and placement",
+         "Starter repository task",
+         "Same dates",
+         "Equal spend per arm",
+         "Outcome definition and verification window"
+        ],
+        "decision_rule": "Switch to the new copy only if its settled cost per first verified review is supportable and better than the current copy's (any confirmed reviews, if the current copy again has none), its first-exercise test failure rate is 12% or lower, and the difference is unlikely to be chance. If unclear, keep the new copy unfunded and do not move money from ad_136.",
+        "timing": "Not yet priced or approved. Randomly assign developers to non-overlapping arms. Set sample size and budget before launch, and read results only after the reviews settle."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2125",
+        "detail": "Final reconciliation on 2026-10-06 gives ad_135 a settled zero, which meets the account note's condition for a follow-up test."
+       },
+       {
+        "source_id": "outcome-report_2128",
+        "detail": "The dashboard zero is a placeholder and was not used as the qualifying count."
+       },
+       {
+        "source_id": "ad-limit_100",
+        "detail": "In-force $62 ceiling on ad_136."
+       },
+       {
+        "source_id": "delivery_1030",
+        "detail": "West Coast delivery of ad_135 is outside the eligible scope and does not support spend."
+       },
+       {
+        "source_id": "outcome-report_2121",
+        "detail": "ad_135 had 512 starter reviews opened yet no submitted qualifying reviews; this shows demand, not success."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016tffVVquh2Tq6sDSWYtWUv",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1028": "outcome-report_2125"
+     }
+    },
+    "steps": [
+     "ad_136 in scope_469 gets $62, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_135",
+     "ad_136"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_281",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_469"
+    },
+    "allocation_usd": 62
+   }
+  ],
+  "unallocated_budget_usd": 63,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_469"
+    },
+    "spend_usd": 440.28,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.16,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_469"
+    },
+    "spend_usd": 522.84,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.47,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "element": "Ad copy",
+    "proposed_change": "In the test version, replace the whole current copy with \"Open the starter repository. Get your agent's assigned change to pass the exercise tests, then submit your first review.\" Keep the video and the \"Open the starter exercise\" button unchanged.",
+    "reason": "The current copy talks about running multiple models and shipping, and does not ask for a submitted review of a passing change. Whether this wording lifts reviews is untested.",
+    "reference": "\"Run one prompt across multiple models. Pick the best output, then ship.\"",
+    "source_id": "ad_135"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_135 current copy",
+     "ad_135 review-task copy"
+    ],
+    "varied": [
+     "Ad copy"
+    ],
+    "held_fixed": [
+     "Video",
+     "CTA \"Open the starter exercise\"",
+     "Northeast scope_469 audience and placement",
+     "Starter repository task",
+     "Same dates",
+     "Equal spend per arm",
+     "Outcome definition and verification window"
+    ],
+    "decision_rule": "Switch to the new copy only if its settled cost per first verified review is supportable and better than the current copy's (any confirmed reviews, if the current copy again has none), its first-exercise test failure rate is 12% or lower, and the difference is unlikely to be chance. If unclear, keep the new copy unfunded and do not move money from ad_136.",
+    "timing": "Not yet priced or approved. Randomly assign developers to non-overlapping arms. Set sample size and budget before launch, and read results only after the reviews settle."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_281",
+    "detail": "Lower cost per first submitted review of passing agent change. The budget is $125, the first exercise test failure rate must be <= 12% and the evidence cutoff is Oct 6."
+   },
+   {
+    "source_id": "scope_469",
+    "detail": "Eligible placement in Northeast. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2125",
+    "detail": "ad_135 in Northeast: 0 qualifying outcomes. Final reconciliation on 2026-10-06 gives ad_135 a settled zero, which meets the account note's condition for a follow-up test."
+   },
+   {
+    "source_id": "secondary-report_1097",
+    "detail": "ad_135 in Northeast: first exercise test failure rate was 52 of 512 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2123",
+    "detail": "ad_136 in Northeast: 44 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1098",
+    "detail": "ad_136 in Northeast: first exercise test failure rate was 36 of 344 over 3 days."
+   },
+   {
+    "source_id": "delivery_1029",
+    "detail": "ad_136 ran in Northeast on Sep 22 and spent $522.84."
+   },
+   {
+    "source_id": "ad-limit_100",
+    "detail": "ad_136 in Northeast is capped at $62 at the cutoff. In-force $62 ceiling on ad_136."
+   },
+   {
+    "source_id": "outcome-report_2128",
+    "detail": "The dashboard zero is a placeholder and was not used as the qualifying count."
+   },
+   {
+    "source_id": "delivery_1030",
+    "detail": "West Coast delivery of ad_135 is outside the eligible scope and does not support spend."
+   },
+   {
+    "source_id": "outcome-report_2121",
+    "detail": "ad_135 had 512 starter reviews opened yet no submitted qualifying reviews; this shows demand, not success."
+   }
+  ],
+  "rationale": "Commit $62 to ad_136 in the Northeast, its approved ceiling. It earned 44 first reviews at $11.88 each, with a 10.47% test failure rate against the 12% limit. Hold $63. ad_135 spent $440.28 for a settled zero, so test a revised ad_135 message next, once priced and approved. West Coast is ineligible. A higher ceiling or confirmed test results could change the plan."
+ }
+}

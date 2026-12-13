@@ -1,0 +1,276 @@
+{
+ "case_id": "case_258",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5669,
+     "cache_read": 31284,
+     "output": 1049,
+     "cost_usd": 0.0363104
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014PeVx25xEqUSb6SfvdQb2k",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014PeVx25xEqUSb6SfvdQb2k",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_258\",\"campaign_id\":\"campaign_23\",\"question\":\"The latest performance deck credits one creative for first completed assigned test-mode checkouts. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\",\"as_of\":\"2026-10-22\",\"decision_deadline\":\"2026-10-25\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_assigned_test_mode_checkout\",\"secondary_metric\":\"live_mode_misrouting_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":2.0},\"campaign_brief\":\"# Stripe · Get merchants to complete their first Payment Link checkout\\n\\n- **Campaign ID** `campaign_23`\\n\\n## What the campaign is about\\n\\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed test checkout.\\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\\n\",\"scopes\":[{\"scope_id\":\"scope_802\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Small merchants working through their assigned Payment Link exercise\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"desktop\",\"os\":\"Linux\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":70.0},{\"scope_id\":\"scope_803\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Small merchants working through their assigned Payment Link exercise\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"desktop\",\"os\":\"Linux\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_232\",\"scope_id\":\"scope_802\",\"ad_id\":\"ad_107\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-10-21\",\"reported_on\":\"2026-10-21\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_233\",\"scope_id\":\"scope_802\",\"ad_id\":\"ad_108\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-10-21\",\"reported_on\":\"2026-10-21\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_107\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\",\"cta\":\"Sign Up\",\"media\":[\"share-a-payment-link-1683921193299585.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_108\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\",\"cta\":\"Sign Up\",\"media\":[\"get-paid-without-code-956203527035969.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_109\",\"brand\":\"Square\",\"source\":\"peer\",\"copy\":\"Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\",\"cta\":\"Learn More\",\"media\":[\"stored-card-invoice-workflow-1035355455972728.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_110\",\"brand\":\"Square\",\"source\":\"peer\",\"copy\":\"Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\",\"cta\":\"See details\",\"media\":[\"merchant-payment-setup-1430259711995845.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01KmfGDK9sjkVh3YMgtrMKoT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KmfGDK9sjkVh3YMgtrMKoT",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"live_mode_misrouting_rate <= 2%\",\"deliveries\":[{\"delivery_id\":\"delivery_1548\",\"ad_id\":\"ad_107\",\"scope_id\":\"scope_802\",\"delivery_date\":\"2026-08-10\",\"impressions\":46294,\"clicks\":1302,\"spend_usd\":483.2,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":2.81,\"reports\":[{\"report_id\":\"outcome-report_3254\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":360,\"reported_on\":\"2026-08-11\"},{\"report_id\":\"outcome-report_3255\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":50,\"reported_on\":\"2026-08-13\"},{\"report_id\":\"outcome-report_3260\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":80,\"reported_on\":\"2026-08-19\",\"measurement_definition\":\"Planning deck labels this result as ad_107 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1617\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":0,\"denominator\":360,\"window_days\":3,\"reported_on\":\"2026-08-16\",\"rate_pct\":0.0}]},{\"delivery_id\":\"delivery_1549\",\"ad_id\":\"ad_108\",\"scope_id\":\"scope_802\",\"delivery_date\":\"2026-08-10\",\"impressions\":36532,\"clicks\":1271,\"spend_usd\":483.2,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.48,\"reports\":[{\"report_id\":\"outcome-report_3256\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":330,\"reported_on\":\"2026-08-13\"},{\"report_id\":\"outcome-report_3257\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-08-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1618\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":0,\"denominator\":330,\"window_days\":3,\"reported_on\":\"2026-08-16\",\"rate_pct\":0.0}]},{\"delivery_id\":\"delivery_1550\",\"ad_id\":\"ad_108\",\"scope_id\":\"scope_803\",\"delivery_date\":\"2026-08-10\",\"impressions\":58421,\"clicks\":1130,\"spend_usd\":513.4,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_3258\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":330,\"reported_on\":\"2026-08-11\"},{\"report_id\":\"outcome-report_3259\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":35,\"reported_on\":\"2026-08-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1619\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":0,\"denominator\":330,\"window_days\":3,\"reported_on\":\"2026-08-16\",\"rate_pct\":0.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_802\",\"delivery_ids\":[\"delivery_1548\"],\"spend_usd\":483.2,\"qualifying_outcomes\":50,\"cost_per_outcome\":9.664,\"primary_value\":9.664,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":360,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_802\",\"delivery_ids\":[\"delivery_1549\"],\"spend_usd\":483.2,\"qualifying_outcomes\":80,\"cost_per_outcome\":6.04,\"primary_value\":6.04,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":330,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_803\",\"delivery_ids\":[\"delivery_1550\"],\"spend_usd\":513.4,\"qualifying_outcomes\":35,\"cost_per_outcome\":14.6686,\"primary_value\":14.6686,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":330,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Ln4qESbLCHWH45hYJ6RcBu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Ln4qESbLCHWH45hYJ6RcBu",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015kTaNVV7wRvPFD6M4SRdsW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015kTaNVV7wRvPFD6M4SRdsW",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_802\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_803\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":35,\"steps\":[\"ad_108 in scope_802 gets $70, bound by scope room\",\"ad_107 in scope_802 qualifies but gets $0: no scope room\",\"ad_108 in scope_803 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_802\",\"spend_usd\":483.2,\"qualifying_outcomes\":50,\"cost_per_outcome\":9.664,\"primary_value\":9.664,\"secondary_rate_pct\":0.0,\"meets_limit\":true,\"scope_cap_usd\":70.0,\"ad_cap_usd\":70.0},{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_802\",\"spend_usd\":483.2,\"qualifying_outcomes\":80,\"cost_per_outcome\":6.04,\"primary_value\":6.04,\"secondary_rate_pct\":0.0,\"meets_limit\":true,\"scope_cap_usd\":70.0,\"ad_cap_usd\":70.0},{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_803\",\"spend_usd\":513.4,\"qualifying_outcomes\":35,\"cost_per_outcome\":14.6686,\"primary_value\":14.6686,\"secondary_rate_pct\":0.0,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01J2wXSvviz7rik9JRzBX2ac",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3260",
+        "detail": "The planning deck credits 80 outcomes to ad_107 across two delivery records. It is a planning attribution, not a confirmed count."
+       },
+       {
+        "source_id": "outcome-report_3255",
+        "detail": "ad_107's confirmed count in US Eastern is 50 first completed checkouts, at USD 9.66 each."
+       },
+       {
+        "source_id": "outcome-report_3257",
+        "detail": "The 80 confirmed first completed checkouts in US Eastern belong to ad_108, at USD 6.04 each."
+       }
+      ],
+      "rationale": "Fund ad_108: USD 70 in US Eastern and USD 35 in US Pacific, for USD 105 of 140. The deck's credit to ad_107 is only a planning attribution. In Eastern, ad_108 delivered 80 confirmed checkouts at USD 6.04 each, against ad_107's 50 at USD 9.66. Pacific cost USD 14.67. Misrouting was 0% everywhere, within the 2% limit. USD 35 stays unspent because both placements are at their caps. More approved room or new confirmed results could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01J2wXSvviz7rik9JRzBX2ac",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_108 in scope_802 gets $70, bound by scope room",
+     "ad_107 in scope_802 qualifies but gets $0: no scope room",
+     "ad_108 in scope_803 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_258",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_802"
+    },
+    "allocation_usd": 70
+   },
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_803"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 35,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_802"
+    },
+    "spend_usd": 483.2,
+    "qualifying_outcomes": 50,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.66,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_802"
+    },
+    "spend_usd": 483.2,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_803"
+    },
+    "spend_usd": 513.4,
+    "qualifying_outcomes": 35,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 14.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_258",
+    "detail": "Lower cost per first completed assigned test mode checkout. The budget is $140, the live mode misrouting rate must be <= 2% and the evidence cutoff is Oct 22."
+   },
+   {
+    "source_id": "scope_802",
+    "detail": "Eligible placement in US Eastern. Spend cap $70."
+   },
+   {
+    "source_id": "scope_803",
+    "detail": "Eligible placement in US Pacific. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3255",
+    "detail": "ad_107 in US Eastern: 50 qualifying outcomes. ad_107's confirmed count in US Eastern is 50 first completed checkouts, at USD 9.66 each."
+   },
+   {
+    "source_id": "secondary-report_1617",
+    "detail": "ad_107 in US Eastern: live mode misrouting rate was 0 of 360 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_232",
+    "detail": "ad_107 in US Eastern is capped at $70 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3257",
+    "detail": "ad_108 in US Eastern: 80 qualifying outcomes. The 80 confirmed first completed checkouts in US Eastern belong to ad_108, at USD 6.04 each."
+   },
+   {
+    "source_id": "secondary-report_1618",
+    "detail": "ad_108 in US Eastern: live mode misrouting rate was 0 of 330 over 3 days."
+   },
+   {
+    "source_id": "delivery_1549",
+    "detail": "ad_108 ran in US Eastern on Aug 10 and spent $483.20."
+   },
+   {
+    "source_id": "ad-limit_233",
+    "detail": "ad_108 in US Eastern is capped at $70 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3259",
+    "detail": "ad_108 in US Pacific: 35 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1619",
+    "detail": "ad_108 in US Pacific: live mode misrouting rate was 0 of 330 over 3 days."
+   },
+   {
+    "source_id": "delivery_1550",
+    "detail": "ad_108 ran in US Pacific on Aug 10 and spent $513.40."
+   },
+   {
+    "source_id": "outcome-report_3260",
+    "detail": "The planning deck credits 80 outcomes to ad_107 across two delivery records. It is a planning attribution, not a confirmed count."
+   }
+  ],
+  "rationale": "Fund ad_108: USD 70 in US Eastern and USD 35 in US Pacific, for USD 105 of 140. The deck's credit to ad_107 is only a planning attribution. In Eastern, ad_108 delivered 80 confirmed checkouts at USD 6.04 each, against ad_107's 50 at USD 9.66. Pacific cost USD 14.67. Misrouting was 0% everywhere, within the 2% limit. USD 35 stays unspent because both placements are at their caps. More approved room or new confirmed results could change the plan."
+ }
+}

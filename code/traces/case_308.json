@@ -1,0 +1,276 @@
+{
+ "case_id": "case_308",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5712,
+     "cache_read": 31183,
+     "output": 1204,
+     "cost_usd": 0.0380223
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014Zk9v9ed6fGEEjnUdtkDa6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014Zk9v9ed6fGEEjnUdtkDa6",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_308\",\"campaign_id\":\"campaign_28\",\"question\":\"For the upcoming Texas sandbox enrollment, the account team wants the highest total verified first publications from one of the offered LinkedIn blocks. Check the failure ceiling and compare the whole bookings. Credit the first verified sandbox campaign publication once per eligible organization. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\",\"as_of\":\"2026-08-27\",\"decision_deadline\":\"2026-08-30\",\"budget_usd\":120.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"verified_first_sandbox_campaign_published\",\"secondary_metric\":\"first_sandbox_publish_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\\n\\n- **Campaign ID** `campaign_28`\\n\\n## What the campaign is about\\n\\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first campaign published.\\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\\n\\n## Budget\\n\\n- **Total budget** USD 510.\\n- **Testing allowance** Up to USD 250 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_482\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams who opened the setup checklist\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"Windows\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_483\",\"country\":\"AU\",\"region\":\"Sydney\",\"audience\":\"New advertiser teams who opened the setup checklist\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"Windows\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_735\",\"scope_id\":\"scope_482\",\"ad_id\":\"ad_131\",\"max_spend_usd\":118.0,\"effective_on\":\"2026-08-24\",\"reported_on\":\"2026-08-24\",\"reason\":\"Earlier provisional booking quote. The signed quote supersedes it.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_734\",\"scope_id\":\"scope_482\",\"ad_id\":\"ad_131\",\"max_spend_usd\":112.0,\"effective_on\":\"2026-08-26\",\"reported_on\":\"2026-08-26\",\"reason\":\"Signed indivisible booking for the next flight: $112 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_736\",\"scope_id\":\"scope_482\",\"ad_id\":\"ad_132\",\"max_spend_usd\":55.0,\"effective_on\":\"2026-08-26\",\"reported_on\":\"2026-08-26\",\"reason\":\"Signed indivisible booking for the next flight: $55 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_131\",\"brand\":\"LinkedIn\",\"source\":\"campaign\",\"copy\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"cta\":\"Learn More\",\"media\":[\"designed-to-work-1117316390974202.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_132\",\"brand\":\"LinkedIn\",\"source\":\"campaign\",\"copy\":\"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\",\"cta\":\"Try the campaign exercise\",\"media\":[\"views-without-conversions-1132163459198338.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01SC5MWtBfyvzq7Yjx9yf1Ae",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SC5MWtBfyvzq7Yjx9yf1Ae",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_sandbox_publish_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1048\",\"ad_id\":\"ad_131\",\"scope_id\":\"scope_482\",\"delivery_date\":\"2026-07-23\",\"impressions\":31385,\"clicks\":709,\"spend_usd\":617.33,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.26,\"reports\":[{\"report_id\":\"outcome-report_2167\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":202,\"reported_on\":\"2026-07-25\"},{\"report_id\":\"outcome-report_2168\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-07-27\"},{\"report_id\":\"outcome-report_2171\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":70,\"reported_on\":\"2026-08-02\",\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include existing advertiser, repeat org, or no verified sandbox publish.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1117\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":16,\"denominator\":202,\"window_days\":3,\"reported_on\":\"2026-07-29\",\"rate_pct\":7.92}]},{\"delivery_id\":\"delivery_1049\",\"ad_id\":\"ad_132\",\"scope_id\":\"scope_482\",\"delivery_date\":\"2026-07-23\",\"impressions\":41111,\"clicks\":1209,\"spend_usd\":617.33,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.94,\"reports\":[{\"report_id\":\"outcome-report_2169\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":426,\"reported_on\":\"2026-07-24\"},{\"report_id\":\"outcome-report_2170\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":98,\"reported_on\":\"2026-07-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1118\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":30,\"denominator\":426,\"window_days\":3,\"reported_on\":\"2026-07-27\",\"rate_pct\":7.04}]},{\"delivery_id\":\"delivery_1050\",\"ad_id\":\"ad_131\",\"scope_id\":\"scope_483\",\"delivery_date\":\"2026-07-23\",\"impressions\":31308,\"clicks\":981,\"spend_usd\":617.33,\"region\":\"Sydney\",\"eligible_scope\":false,\"click_through_rate_pct\":3.13,\"reports\":[{\"report_id\":\"outcome-report_2172\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":336,\"reported_on\":\"2026-07-24\"},{\"report_id\":\"outcome-report_2173\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":175,\"reported_on\":\"2026-07-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1119\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":24,\"denominator\":336,\"window_days\":3,\"reported_on\":\"2026-07-26\",\"rate_pct\":7.14}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_482\",\"delivery_ids\":[\"delivery_1048\"],\"spend_usd\":617.33,\"qualifying_outcomes\":70,\"cost_per_outcome\":8.819,\"primary_value\":70,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":202,\"secondary_rate_pct\":7.9208,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_482\",\"delivery_ids\":[\"delivery_1049\"],\"spend_usd\":617.33,\"qualifying_outcomes\":98,\"cost_per_outcome\":6.2993,\"primary_value\":98,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":426,\"secondary_rate_pct\":7.0423,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0168fH3QvqH1y1txWj4z1dk5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0168fH3QvqH1y1txWj4z1dk5",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Q46zrWH5sK8TVSMdGmSJjN",
+     "input": {
+      "governing_reports": {
+       "delivery_1048": "outcome-report_2171"
+      },
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_482",
+        "price_usd": 112
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_482",
+        "price_usd": 55
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Q46zrWH5sK8TVSMdGmSJjN",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"allocation_usd\":112}],\"unallocated_budget_usd\":8,\"steps\":[\"ad_131 in scope_482 has the best whole-block projection\"],\"candidates\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_482\",\"spend_usd\":617.33,\"qualifying_outcomes\":70,\"cost_per_outcome\":8.819,\"primary_value\":70,\"secondary_rate_pct\":7.9208,\"meets_limit\":true,\"scope_cap_usd\":120.0,\"ad_cap_usd\":112.0,\"projection\":{\"price_usd\":112,\"projected_outcomes\":12,\"objective_value\":12}},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_482\",\"spend_usd\":617.33,\"qualifying_outcomes\":98,\"cost_per_outcome\":6.2993,\"primary_value\":98,\"secondary_rate_pct\":7.0423,\"meets_limit\":true,\"scope_cap_usd\":120.0,\"ad_cap_usd\":55.0,\"projection\":{\"price_usd\":55,\"projected_outcomes\":8,\"objective_value\":8}}],\"rules\":{\"governing_reports\":{\"delivery_1048\":\"outcome-report_2171\"},\"fixed_blocks\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_482\",\"price_usd\":112},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_482\",\"price_usd\":55}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01ERtEfboxhzxH1oaCXzYQ1D",
+     "input": {
+      "rationale": "Book the ad_131 block in Texas for $112. It projects 12 verified first publications, against 8 for ad_132's $55 block. Its failure rate is 7.92%, within the 10% ceiling. ad_132 was cheaper per publication ($6.30 versus $8.82) and also passes at 7.04%, but its smaller block yields fewer in total. The remaining $8 stays unspent because partial blocks are not allowed. A new signed quote giving ad_132 a larger block could change the choice.",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2171",
+        "detail": "Signed review replaces the earlier cumulative count of 140 for ad_131 in Texas with 70 verified first publications."
+       },
+       {
+        "source_id": "outcome-report_2168",
+        "detail": "Superseded count of 140; not used in the projection."
+       },
+       {
+        "source_id": "ad-limit_734",
+        "detail": "Signed indivisible ad_131 booking of $112, superseding the $118 provisional quote."
+       },
+       {
+        "source_id": "ad-limit_736",
+        "detail": "Signed indivisible ad_132 booking of $55, projecting 8 publications (55 / 617.33 x 98, rounded down)."
+       },
+       {
+        "source_id": "outcome-report_2170",
+        "detail": "ad_132 had 98 verified first publications on $617.33 in Texas."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ERtEfboxhzxH1oaCXzYQ1D",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1048": "outcome-report_2171"
+     },
+     "fixed_blocks": [
+      {
+       "ad_id": "ad_131",
+       "scope_id": "scope_482",
+       "price_usd": 112
+      },
+      {
+       "ad_id": "ad_132",
+       "scope_id": "scope_482",
+       "price_usd": 55
+      }
+     ]
+    },
+    "steps": [
+     "ad_131 in scope_482 has the best whole-block projection"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_308",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "allocation_usd": 112
+   }
+  ],
+  "unallocated_budget_usd": 8,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "spend_usd": 617.33,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 12,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 112,
+     "projected_outcomes": 12
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "spend_usd": 617.33,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 8,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 55,
+     "projected_outcomes": 8
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.04,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_308",
+    "detail": "Maximize confirmed verified first sandbox campaign published. The budget is $120, the first sandbox publish failure rate must be <= 10% and the evidence cutoff is Aug 27."
+   },
+   {
+    "source_id": "scope_482",
+    "detail": "Eligible placement in Texas. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_2171",
+    "detail": "ad_131 in Texas: 70 qualifying outcomes. Signed review replaces the earlier cumulative count of 140 for ad_131 in Texas with 70 verified first publications."
+   },
+   {
+    "source_id": "secondary-report_1117",
+    "detail": "ad_131 in Texas: first sandbox publish failure rate was 16 of 202 over 3 days."
+   },
+   {
+    "source_id": "delivery_1048",
+    "detail": "ad_131 ran in Texas on Jul 23 and spent $617.33."
+   },
+   {
+    "source_id": "ad-limit_734",
+    "detail": "ad_131 in Texas is capped at $112 at the cutoff. Signed indivisible ad_131 booking of $112, superseding the $118 provisional quote."
+   },
+   {
+    "source_id": "outcome-report_2170",
+    "detail": "ad_132 in Texas: 98 qualifying outcomes. ad_132 had 98 verified first publications on $617.33 in Texas."
+   },
+   {
+    "source_id": "secondary-report_1118",
+    "detail": "ad_132 in Texas: first sandbox publish failure rate was 30 of 426 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_736",
+    "detail": "ad_132 in Texas is capped at $55 at the cutoff. Signed indivisible ad_132 booking of $55, projecting 8 publications (55 / 617.33 x 98, rounded down)."
+   },
+   {
+    "source_id": "outcome-report_2168",
+    "detail": "Superseded count of 140; not used in the projection."
+   }
+  ],
+  "rationale": "Book the ad_131 block in Texas for $112. It projects 12 verified first publications, against 8 for ad_132's $55 block. Its failure rate is 7.92%, within the 10% ceiling. ad_132 was cheaper per publication ($6.30 versus $8.82) and also passes at 7.04%, but its smaller block yields fewer in total. The remaining $8 stays unspent because partial blocks are not allowed. A new signed quote giving ad_132 a larger block could change the choice."
+ }
+}

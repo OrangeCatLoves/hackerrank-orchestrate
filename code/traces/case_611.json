@@ -1,0 +1,339 @@
+{
+ "case_id": "case_611",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 16.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 7316,
+     "cache_read": 44805,
+     "output": 1869,
+     "cost_usd": 0.0524545
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01KD3MBg2zHky8Mp7mYQBC6f",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KD3MBg2zHky8Mp7mYQBC6f",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_611\",\"campaign_id\":\"campaign_29\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-09\",\"decision_deadline\":\"2026-10-12\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\",\"scopes\":[{\"scope_id\":\"scope_1058\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers who cloned the starter repo and opened setup\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1059\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers who cloned the starter repo and opened setup\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_1060\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers who cloned the starter repo and opened setup\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_135\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media\":[\"review-agent-work-faster-1594766782215046.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_136\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media\":[\"demo-first-review-1533986461599660.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015x62sXma1BevzHXArVoZpC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015x62sXma1BevzHXArVoZpC",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_exercise_test_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1926\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1058\",\"delivery_date\":\"2026-04-11\",\"impressions\":18364,\"clicks\":416,\"spend_usd\":297.16,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.27,\"reports\":[{\"report_id\":\"outcome-report_4048\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":116,\"reported_on\":\"2026-04-14\"},{\"report_id\":\"outcome-report_4049\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1995\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":12,\"denominator\":116,\"window_days\":3,\"reported_on\":\"2026-04-16\",\"rate_pct\":10.34}]},{\"delivery_id\":\"delivery_1927\",\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1058\",\"delivery_date\":\"2026-04-11\",\"impressions\":32625,\"clicks\":972,\"spend_usd\":297.16,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.98,\"reports\":[{\"report_id\":\"outcome-report_4050\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":336,\"reported_on\":\"2026-04-13\"},{\"report_id\":\"outcome-report_4051\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1996\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":32,\"denominator\":336,\"window_days\":3,\"reported_on\":\"2026-04-15\",\"rate_pct\":9.52}]},{\"delivery_id\":\"delivery_1928\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1059\",\"delivery_date\":\"2026-04-11\",\"impressions\":20192,\"clicks\":1008,\"spend_usd\":297.16,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.99,\"reports\":[{\"report_id\":\"outcome-report_4052\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":244,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_4053\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1997\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":24,\"denominator\":244,\"window_days\":3,\"reported_on\":\"2026-04-15\",\"rate_pct\":9.84}]},{\"delivery_id\":\"delivery_1929\",\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1059\",\"delivery_date\":\"2026-04-11\",\"impressions\":23999,\"clicks\":1076,\"spend_usd\":297.16,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.48,\"reports\":[{\"report_id\":\"outcome-report_4054\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":340,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_4055\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":96,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1998\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":32,\"denominator\":340,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"rate_pct\":9.41}]},{\"delivery_id\":\"delivery_1930\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1060\",\"delivery_date\":\"2026-04-11\",\"impressions\":40067,\"clicks\":1192,\"spend_usd\":792.44,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.98,\"reports\":[{\"report_id\":\"outcome-report_4056\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":296,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_4057\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":92,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1999\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":28,\"denominator\":296,\"window_days\":3,\"reported_on\":\"2026-04-15\",\"rate_pct\":9.46}]},{\"delivery_id\":\"delivery_1931\",\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1060\",\"delivery_date\":\"2026-04-11\",\"impressions\":33516,\"clicks\":1076,\"spend_usd\":561.28,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":3.21,\"reports\":[{\"report_id\":\"outcome-report_4058\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":192,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_4059\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":128,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2000\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":16,\"denominator\":192,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"rate_pct\":8.33}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1058\",\"delivery_ids\":[\"delivery_1926\"],\"spend_usd\":297.16,\"qualifying_outcomes\":80,\"cost_per_outcome\":3.7145,\"primary_value\":3.7145,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":116,\"secondary_rate_pct\":10.3448,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1058\",\"delivery_ids\":[\"delivery_1927\"],\"spend_usd\":297.16,\"qualifying_outcomes\":48,\"cost_per_outcome\":6.1908,\"primary_value\":6.1908,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":336,\"secondary_rate_pct\":9.5238,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1059\",\"delivery_ids\":[\"delivery_1928\"],\"spend_usd\":297.16,\"qualifying_outcomes\":44,\"cost_per_outcome\":6.7536,\"primary_value\":6.7536,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":244,\"secondary_rate_pct\":9.8361,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1059\",\"delivery_ids\":[\"delivery_1929\"],\"spend_usd\":297.16,\"qualifying_outcomes\":96,\"cost_per_outcome\":3.0954,\"primary_value\":3.0954,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":340,\"secondary_rate_pct\":9.4118,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Mm6P9dJLp8S5Dv6qjCPhpz",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Mm6P9dJLp8S5Dv6qjCPhpz",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01GZ8ubcj5frBYmyJ65cG8hd",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GZ8ubcj5frBYmyJ65cG8hd",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_135 in scope_1058 gets $125, bound by remaining budget\",\"ad_136 in scope_1058 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1058\",\"spend_usd\":297.16,\"qualifying_outcomes\":80,\"cost_per_outcome\":3.7145,\"primary_value\":3.7145,\"secondary_rate_pct\":10.3448,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1058\",\"spend_usd\":297.16,\"qualifying_outcomes\":48,\"cost_per_outcome\":6.1908,\"primary_value\":6.1908,\"secondary_rate_pct\":9.5238,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1059\",\"spend_usd\":297.16,\"qualifying_outcomes\":44,\"cost_per_outcome\":6.7536,\"primary_value\":6.7536,\"secondary_rate_pct\":9.8361,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1059\",\"spend_usd\":297.16,\"qualifying_outcomes\":96,\"cost_per_outcome\":3.0954,\"primary_value\":3.0954,\"secondary_rate_pct\":9.4118,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BvmW6CwZz1oCrPCNqazvXn",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1927",
+        "detail": "ad_136 on Northeast mobile: $6.19 per review (48 reviews), failure rate 9.52%. It passes the limit but costs more than ad_135."
+       },
+       {
+        "source_id": "delivery_1929",
+        "detail": "ad_136 on Northeast desktop: $3.10 per review (96 reviews), the cheapest eligible result, but the desktop spend cap is $0."
+       },
+       {
+        "source_id": "delivery_1928",
+        "detail": "ad_135 on Northeast desktop: $6.75 per review (44 reviews). The ad ranking reverses between devices, so pooling them misleads: $4.13 for ad_136 against $4.79 for ad_135."
+       },
+       {
+        "source_id": "delivery_1931",
+        "detail": "West Coast desktop is not an eligible scope, so its results ($4.39 per review for ad_136) cannot justify spend."
+       }
+      ],
+      "rationale": "Put all USD 125 into ad_135 on Northeast mobile: USD 3.71 per review, 10.34% test failures (limit 12%). Device is the breakdown that matters. Pooled across devices, ad_136 looks cheaper (USD 4.13 versus 4.79), but on mobile it costs USD 6.19. Its USD 3.10 desktop result cannot be funded because desktop's cap is zero. West Coast is ineligible. Nothing is left over. A raised desktop cap would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BvmW6CwZz1oCrPCNqazvXn",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['4.13', '4.79']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01DMdVrhv1ixuVzzjLkwdAuN",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1927",
+        "detail": "ad_136 on Northeast mobile: $6.19 per review (48 reviews), failure rate 9.52%. It passes the limit but costs more than ad_135."
+       },
+       {
+        "source_id": "delivery_1929",
+        "detail": "ad_136 on Northeast desktop: $3.10 per review (96 reviews), the cheapest eligible result, but the desktop spend cap is $0."
+       },
+       {
+        "source_id": "delivery_1928",
+        "detail": "ad_135 on Northeast desktop: $6.75 per review (44 reviews). The ad ranking reverses between devices, so pooling them misleads: $4.13 for ad_136 against $4.79 for ad_135."
+       },
+       {
+        "source_id": "delivery_1931",
+        "detail": "West Coast desktop is not an eligible scope, so its results ($4.39 per review for ad_136) cannot justify spend."
+       }
+      ],
+      "rationale": "Put all USD 125 into ad_135 on Northeast mobile: USD 3.71 per review, 10.34% test failures (limit 12%). Device is the breakdown that matters. Pooled across devices, ad_136 looks cheaper (USD 4.13 versus 4.79), but on mobile it costs USD 6.19. Its USD 3.10 desktop result cannot be funded because desktop's cap is zero. West Coast is ineligible. Nothing is left over. A raised desktop cap would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DMdVrhv1ixuVzzjLkwdAuN",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_135 in scope_1058 gets $125, bound by remaining budget",
+     "ad_136 in scope_1058 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_611",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1058"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1058"
+    },
+    "spend_usd": 297.16,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.34,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_1058"
+    },
+    "spend_usd": 297.16,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1059"
+    },
+    "spend_usd": 297.16,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.75,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_1059"
+    },
+    "spend_usd": 297.16,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_611",
+    "detail": "Lower cost per first submitted review of passing agent change. The budget is $125, the first exercise test failure rate must be <= 12% and the evidence cutoff is Oct 9."
+   },
+   {
+    "source_id": "scope_1058",
+    "detail": "Eligible placement in Northeast. Spend cap $125."
+   },
+   {
+    "source_id": "scope_1059",
+    "detail": "Eligible placement in Northeast. Spend cap $0."
+   },
+   {
+    "source_id": "outcome-report_4049",
+    "detail": "ad_135 in Northeast: 80 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1995",
+    "detail": "ad_135 in Northeast: first exercise test failure rate was 12 of 116 over 3 days."
+   },
+   {
+    "source_id": "delivery_1926",
+    "detail": "ad_135 ran in Northeast on Apr 11 and spent $297.16."
+   },
+   {
+    "source_id": "outcome-report_4051",
+    "detail": "ad_136 in Northeast: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1996",
+    "detail": "ad_136 in Northeast: first exercise test failure rate was 32 of 336 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4053",
+    "detail": "ad_135 in Northeast: 44 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1997",
+    "detail": "ad_135 in Northeast: first exercise test failure rate was 24 of 244 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4055",
+    "detail": "ad_136 in Northeast: 96 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1998",
+    "detail": "ad_136 in Northeast: first exercise test failure rate was 32 of 340 over 3 days."
+   },
+   {
+    "source_id": "delivery_1927",
+    "detail": "ad_136 on Northeast mobile: $6.19 per review (48 reviews), failure rate 9.52%. It passes the limit but costs more than ad_135."
+   },
+   {
+    "source_id": "delivery_1929",
+    "detail": "ad_136 on Northeast desktop: $3.10 per review (96 reviews), the cheapest eligible result, but the desktop spend cap is $0."
+   },
+   {
+    "source_id": "delivery_1928",
+    "detail": "ad_135 on Northeast desktop: $6.75 per review (44 reviews). The ad ranking reverses between devices, so pooling them misleads: $4.13 for ad_136 against $4.79 for ad_135."
+   },
+   {
+    "source_id": "delivery_1931",
+    "detail": "West Coast desktop is not an eligible scope, so its results ($4.39 per review for ad_136) cannot justify spend."
+   }
+  ],
+  "rationale": "Put all USD 125 into ad_135 on Northeast mobile: USD 3.71 per review, 10.34% test failures (limit 12%). Device is the breakdown that matters. Pooled across devices, ad_136 looks cheaper (USD 4.13 versus 4.79), but on mobile it costs USD 6.19. Its USD 3.10 desktop result cannot be funded because desktop's cap is zero. West Coast is ineligible. Nothing is left over. A raised desktop cap would change the plan."
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "case_id": "case_427",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8805,
+     "cache_read": 34144,
+     "output": 2113,
+     "cost_usd": 0.0597804
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01TbxBsfJnCzJKsUrK2QKcW7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TbxBsfJnCzJKsUrK2QKcW7",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_427\",\"campaign_id\":\"campaign_29\",\"question\":\"The account team credits a single creative edit for the improvement in first submitted reviews of passing agent changes. What can we claim and where could we repeat it? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-09\",\"decision_deadline\":\"2026-10-12\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\",\"scopes\":[{\"scope_id\":\"scope_244\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers setting up the assigned Cursor starter repo\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_245\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers setting up the assigned Cursor starter repo\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_135\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media\":[\"review-agent-work-faster-1594766782215046.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_136\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media\":[\"demo-first-review-1533986461599660.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_185\",\"brand\":\"Cursor\",\"source\":\"campaign\",\"copy\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media\":[\"review-agent-work-faster-1594766782215046.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_014Ax5XDKLF12VqQH8GomZ6n",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014Ax5XDKLF12VqQH8GomZ6n",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_exercise_test_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_701\",\"ad_id\":\"ad_135\",\"scope_id\":\"scope_244\",\"delivery_date\":\"2026-07-30\",\"impressions\":12441,\"clicks\":513,\"spend_usd\":212.49,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.12,\"reports\":[{\"report_id\":\"outcome-report_1457\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":317,\"reported_on\":\"2026-07-31\"},{\"report_id\":\"outcome-report_1458\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":36,\"reported_on\":\"2026-08-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_799\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":33,\"denominator\":309,\"window_days\":3,\"reported_on\":\"2026-08-09\",\"rate_pct\":10.68}]},{\"delivery_id\":\"delivery_702\",\"ad_id\":\"ad_185\",\"scope_id\":\"scope_244\",\"delivery_date\":\"2026-07-30\",\"impressions\":12441,\"clicks\":849,\"spend_usd\":212.49,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":6.82,\"reports\":[{\"report_id\":\"outcome-report_1459\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":531,\"reported_on\":\"2026-08-02\"},{\"report_id\":\"outcome-report_1460\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-08-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_800\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":30,\"denominator\":276,\"window_days\":3,\"reported_on\":\"2026-08-09\",\"rate_pct\":10.87}]},{\"delivery_id\":\"delivery_703\",\"ad_id\":\"ad_136\",\"scope_id\":\"scope_245\",\"delivery_date\":\"2026-07-30\",\"impressions\":17241,\"clicks\":1029,\"spend_usd\":180.63,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":5.97,\"reports\":[{\"report_id\":\"outcome-report_1461\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":651,\"reported_on\":\"2026-07-31\"},{\"report_id\":\"outcome-report_1462\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":93,\"reported_on\":\"2026-08-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_801\",\"metric\":\"first_exercise_test_failure_rate\",\"numerator\":42,\"denominator\":375,\"window_days\":3,\"reported_on\":\"2026-08-09\",\"rate_pct\":11.2}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_244\",\"delivery_ids\":[\"delivery_701\"],\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"cost_per_outcome\":5.9025,\"primary_value\":5.9025,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":309,\"secondary_rate_pct\":10.6796,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_185\",\"scope_id\":\"scope_244\",\"delivery_ids\":[\"delivery_702\"],\"spend_usd\":212.49,\"qualifying_outcomes\":78,\"cost_per_outcome\":2.7242,\"primary_value\":2.7242,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":276,\"secondary_rate_pct\":10.8696,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01S36fbGEBY6UAFf3TDUzxLZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01S36fbGEBY6UAFf3TDUzxLZ",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_427\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_244\",\"delivery_ids\":[\"delivery_701\"],\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"cost_per_outcome\":5.9025,\"primary_value\":5.9025,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":309,\"secondary_rate_pct\":10.6796,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1458\"],\"secondary_report_ids\":[\"secondary-report_799\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_701\",\"scope_id\":\"scope_244\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-07-30.\",\"changed_element\":\"This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-07-30.\",\"reported_on\":\"2026-08-08\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_185\",\"scope_id\":\"scope_244\",\"delivery_ids\":[\"delivery_702\"],\"spend_usd\":212.49,\"qualifying_outcomes\":78,\"cost_per_outcome\":2.7242,\"primary_value\":2.7242,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":276,\"secondary_rate_pct\":10.8696,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1460\"],\"secondary_report_ids\":[\"secondary-report_800\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_702\",\"scope_id\":\"scope_244\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Developers setting up the assigned Cursor starter repo”. Cursor ran this ad in Northeast on 2026-07-30.\",\"changed_element\":\"This is the Cursor treatment in Northeast. The caption opens with “Run the starter tests before submitting your first agent-change review.” The button reads “Open the starter exercise”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor treatment ran on LinkedIn feed in Northeast on 2026-07-30.\",\"reported_on\":\"2026-08-08\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.167,\"low\":1.46,\"high\":3.216,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01BP6XMfT9T6RJetkKpU2RjS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BP6XMfT9T6RJetkKpU2RjS",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_185 in scope_244 gets $125, bound by remaining budget\",\"ad_135 in scope_244 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_244\",\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"cost_per_outcome\":5.9025,\"primary_value\":5.9025,\"secondary_rate_pct\":10.6796,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_185\",\"scope_id\":\"scope_244\",\"spend_usd\":212.49,\"qualifying_outcomes\":78,\"cost_per_outcome\":2.7242,\"primary_value\":2.7242,\"secondary_rate_pct\":10.8696,\"meets_limit\":true,\"scope_cap_usd\":125.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01WgKBzHGm4dw9RftFj3dTX8",
+     "input": {
+      "ad_id": "ad_185",
+      "delivery_id": "delivery_702"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WgKBzHGm4dw9RftFj3dTX8",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_185\", \"copy\": \"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\", \"cta\": \"Open the starter exercise\", \"note\": null}",
+      "review-agent-work-faster-1594766782215046.mp4: 27.9s video, frames left to right then down at 00:01.7, 00:05.2, 00:08.7, 00:12.2, 00:15.7, 00:19.2, 00:22.6, 00:26.1",
+      "[image, 63008 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01M4A62YtQFRS5TryMTyTVvG",
+     "input": {
+      "rationale": "Put all $125 on ad_185 in the Northeast. Adding the opening line \"Run the starter tests before submitting your first agent-change review.\" produced 78 reviews at $2.72, against 36 at $5.90 for ad_135: 2.17 times more per dollar (interval 1.46–3.22). Both pass the 12% failure limit (10.87% and 10.68%). We can claim this for Northeast only. West Coast is a hypothesis to test; its ad_136 results cannot justify spend. Nothing is left over.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_427",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line: \"Run the starter tests before submitting your first agent-change review.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "LinkedIn feed placement in Northeast",
+         "Delivery date 2026-07-30",
+         "Video",
+         "Offer",
+         "Original body copy",
+         "CTA \"Open the starter exercise\"",
+         "Spend of $212.49 per arm"
+        ],
+        "finding": "arm_01 (ad_135): $212.49, 36 reviews, $5.90 each, failure rate 10.68% (33/309), meets the 12% limit. arm_02 (ad_185): $212.49, 78 reviews, $2.72 each, failure rate 10.87% (30/276), meets the limit. Reviews per dollar ratio 2.17, interval 1.46 to 3.22, which excludes no difference. The gain can be credited to the added line for this audience and market."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "without line",
+         "with line"
+        ],
+        "varied": [
+         "The added opening line \"Run the starter tests before submitting your first agent-change review.\""
+        ],
+        "held_fixed": [
+         "West Coast developers setting up the assigned starter repo, randomly split with no overlap",
+         "LinkedIn feed, desktop",
+         "Video",
+         "Original body copy",
+         "CTA \"Open the starter exercise\"",
+         "Same dates and equal spend per arm"
+        ],
+        "decision_rule": "Use the line in West Coast if it lowers cost per first submitted review of a passing change, the uncertainty interval excludes no difference, and its first-test failure rate is 12% or less. If the result is unclear, do not claim the effect for West Coast.",
+        "timing": "Only after West Coast is made eligible for spend. It is not funded from this $125, and no price or sample size has been set."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_185",
+        "element": "Opening caption line",
+        "proposed_change": "Keep \"Run the starter tests before submitting your first agent-change review.\" as the first line. Leave the video, remaining copy and \"Open the starter exercise\" button unchanged.",
+        "reason": "It was the only change between the two arms, and reviews per dollar rose while the failure rate stayed within the limit.",
+        "reference": "\"Run the starter tests before submitting your first agent-change review.\"",
+        "source_id": "ab-test_427"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_427",
+        "detail": "Randomized Northeast comparison in which only the opening caption line changed; ratio 2.17, interval 1.46 to 3.22."
+       },
+       {
+        "source_id": "delivery_701",
+        "detail": "Control ad_135: 36 reviews on $212.49, 33/309 first-test failures."
+       },
+       {
+        "source_id": "delivery_703",
+        "detail": "ad_136 ran in West Coast, which is not eligible for spend. It is a different ad and cannot show whether the added line works there."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01M4A62YtQFRS5TryMTyTVvG",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_185 in scope_244 gets $125, bound by remaining budget",
+     "ad_135 in scope_244 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_185"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_427",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_185",
+    "scope": {
+     "scope_id": "scope_244"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_244"
+    },
+    "spend_usd": 212.49,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.9,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.68,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_185",
+    "scope": {
+     "scope_id": "scope_244"
+    },
+    "spend_usd": 212.49,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.87,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_185",
+    "element": "Opening caption line",
+    "proposed_change": "Keep \"Run the starter tests before submitting your first agent-change review.\" as the first line. Leave the video, remaining copy and \"Open the starter exercise\" button unchanged.",
+    "reason": "It was the only change between the two arms, and reviews per dollar rose while the failure rate stayed within the limit.",
+    "reference": "\"Run the starter tests before submitting your first agent-change review.\"",
+    "source_id": "ab-test_427"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_427",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening caption line: \"Run the starter tests before submitting your first agent-change review.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "LinkedIn feed placement in Northeast",
+     "Delivery date 2026-07-30",
+     "Video",
+     "Offer",
+     "Original body copy",
+     "CTA \"Open the starter exercise\"",
+     "Spend of $212.49 per arm"
+    ],
+    "finding": "arm_01 (ad_135): $212.49, 36 reviews, $5.90 each, failure rate 10.68% (33/309), meets the 12% limit. arm_02 (ad_185): $212.49, 78 reviews, $2.72 each, failure rate 10.87% (30/276), meets the limit. Reviews per dollar ratio 2.17, interval 1.46 to 3.22, which excludes no difference. The gain can be credited to the added line for this audience and market."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "without line",
+     "with line"
+    ],
+    "varied": [
+     "The added opening line \"Run the starter tests before submitting your first agent-change review.\""
+    ],
+    "held_fixed": [
+     "West Coast developers setting up the assigned starter repo, randomly split with no overlap",
+     "LinkedIn feed, desktop",
+     "Video",
+     "Original body copy",
+     "CTA \"Open the starter exercise\"",
+     "Same dates and equal spend per arm"
+    ],
+    "decision_rule": "Use the line in West Coast if it lowers cost per first submitted review of a passing change, the uncertainty interval excludes no difference, and its first-test failure rate is 12% or less. If the result is unclear, do not claim the effect for West Coast.",
+    "timing": "Only after West Coast is made eligible for spend. It is not funded from this $125, and no price or sample size has been set."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_427",
+    "detail": "Lower cost per first submitted review of passing agent change. The budget is $125, the first exercise test failure rate must be <= 12% and the evidence cutoff is Oct 9."
+   },
+   {
+    "source_id": "scope_244",
+    "detail": "Eligible placement in Northeast. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_1458",
+    "detail": "ad_135 in Northeast: 36 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_799",
+    "detail": "ad_135 in Northeast: first exercise test failure rate was 33 of 309 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1460",
+    "detail": "ad_185 in Northeast: 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_800",
+    "detail": "ad_185 in Northeast: first exercise test failure rate was 30 of 276 over 3 days."
+   },
+   {
+    "source_id": "delivery_702",
+    "detail": "ad_185 ran in Northeast on Jul 30 and spent $212.49."
+   },
+   {
+    "source_id": "ab-test_427",
+    "detail": "Randomized Northeast comparison in which only the opening caption line changed; ratio 2.17, interval 1.46 to 3.22."
+   },
+   {
+    "source_id": "delivery_701",
+    "detail": "Control ad_135: 36 reviews on $212.49, 33/309 first-test failures."
+   },
+   {
+    "source_id": "delivery_703",
+    "detail": "ad_136 ran in West Coast, which is not eligible for spend. It is a different ad and cannot show whether the added line works there."
+   }
+  ],
+  "rationale": "Put all $125 on ad_185 in the Northeast. Adding the opening line \"Run the starter tests before submitting your first agent-change review.\" produced 78 reviews at $2.72, against 36 at $5.90 for ad_135: 2.17 times more per dollar (interval 1.46–3.22). Both pass the 12% failure limit (10.87% and 10.68%). We can claim this for Northeast only. West Coast is a hypothesis to test; its ad_136 results cannot justify spend. Nothing is left over."
+ }
+}

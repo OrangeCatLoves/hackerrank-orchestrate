@@ -1,0 +1,271 @@
+{
+ "case_id": "case_640",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 13.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6889,
+     "cache_read": 33194,
+     "output": 1399,
+     "cost_usd": 0.044881399999999995
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_012RqZicifMSF3ZyCXqcN28X",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012RqZicifMSF3ZyCXqcN28X",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_640\",\"campaign_id\":\"campaign_19\",\"question\":\"Flipkart wants to know whether the Telugu version earned better first-order results in Hyderabad. Where should the next budget go, and what can the team credit to the translation? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\",\"as_of\":\"2026-11-20\",\"decision_deadline\":\"2026-11-23\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1458\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"te-IN\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1459\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"New Flipkart app shoppers checking PIN-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_189\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_85\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_86\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\",\"cta\":\"Shop Now\",\"media\":[\"pet-accessory-first-order-4829636330599991.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"returning-shopper-offer-1452758810354364.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"first-order-offer-953573607005202.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_0125pbWC1gTxutjEJxhhYh1p",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0125pbWC1gTxutjEJxhhYh1p",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_order_delivery_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2476\",\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1458\",\"delivery_date\":\"2026-10-11\",\"impressions\":103647,\"clicks\":3619,\"spend_usd\":706.79,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":3.49,\"reports\":[{\"report_id\":\"outcome-report_5187\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":661,\"reported_on\":\"2026-10-12\"},{\"report_id\":\"outcome-report_5188\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":98,\"reported_on\":\"2026-10-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2487\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":60,\"denominator\":660,\"window_days\":3,\"reported_on\":\"2026-10-21\",\"rate_pct\":9.09}]},{\"delivery_id\":\"delivery_2477\",\"ad_id\":\"ad_189\",\"scope_id\":\"scope_1458\",\"delivery_date\":\"2026-10-11\",\"impressions\":103647,\"clicks\":3734,\"spend_usd\":706.79,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":3.6,\"reports\":[{\"report_id\":\"outcome-report_5189\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1151,\"reported_on\":\"2026-10-12\"},{\"report_id\":\"outcome-report_5190\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-10-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2488\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":77,\"denominator\":847,\"window_days\":3,\"reported_on\":\"2026-10-21\",\"rate_pct\":9.09}]},{\"delivery_id\":\"delivery_2478\",\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1459\",\"delivery_date\":\"2026-10-11\",\"impressions\":105090,\"clicks\":4022,\"spend_usd\":600.74,\"region\":\"Pune\",\"eligible_scope\":false,\"click_through_rate_pct\":3.83,\"reports\":[{\"report_id\":\"outcome-report_5191\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":1245,\"reported_on\":\"2026-10-12\"},{\"report_id\":\"outcome-report_5192\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":231,\"reported_on\":\"2026-10-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2489\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":63,\"denominator\":679,\"window_days\":3,\"reported_on\":\"2026-10-21\",\"rate_pct\":9.28}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1458\",\"delivery_ids\":[\"delivery_2476\"],\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"cost_per_outcome\":7.2121,\"primary_value\":7.2121,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":60,\"secondary_denominator\":660,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_189\",\"scope_id\":\"scope_1458\",\"delivery_ids\":[\"delivery_2477\"],\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"cost_per_outcome\":3.6061,\"primary_value\":3.6061,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":77,\"secondary_denominator\":847,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01DtDwH7n3vv7CEvxURjreg9",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DtDwH7n3vv7CEvxURjreg9",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_640\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1458\",\"delivery_ids\":[\"delivery_2476\"],\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"cost_per_outcome\":7.2121,\"primary_value\":7.2121,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":60,\"secondary_denominator\":660,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5188\"],\"secondary_report_ids\":[\"secondary-report_2487\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2476\",\"scope_id\":\"scope_1458\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-11.\",\"changed_element\":\"This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the change. Primary ad copy language from English to Telugu.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Flipkart control ran on Instagram feed in Hyderabad on 2026-10-11.\",\"reported_on\":\"2026-10-20\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_189\",\"scope_id\":\"scope_1458\",\"delivery_ids\":[\"delivery_2477\"],\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"cost_per_outcome\":3.6061,\"primary_value\":3.6061,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":77,\"secondary_denominator\":847,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5190\"],\"secondary_report_ids\":[\"secondary-report_2488\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2477\",\"scope_id\":\"scope_1458\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)”. Flipkart ran this ad in Hyderabad on 2026-10-11.\",\"changed_element\":\"This is the Flipkart treatment in Hyderabad. The caption opens with “ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను…” The button reads “Shop Now”. Primary ad copy language from English to Telugu.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Flipkart treatment ran on Instagram feed in Hyderabad on 2026-10-11.\",\"reported_on\":\"2026-10-20\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.0,\"low\":1.569,\"high\":2.549,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_013pQTJwm8TJKtzpDSm2Hx4P",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013pQTJwm8TJKtzpDSm2Hx4P",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_189 in scope_1458 gets $120, bound by remaining budget\",\"ad_85 in scope_1458 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1458\",\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"cost_per_outcome\":7.2121,\"primary_value\":7.2121,\"secondary_rate_pct\":9.0909,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_189\",\"scope_id\":\"scope_1458\",\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"cost_per_outcome\":3.6061,\"primary_value\":3.6061,\"secondary_rate_pct\":9.0909,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_018dds2pNJ67kku3rTveEubu",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_640",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Primary ad copy language (English to Telugu)"
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Platform and placement",
+         "Delivery dates",
+         "Media asset",
+         "Offer",
+         "Destination",
+         "CTA label (Shop Now)",
+         "Total arm spend"
+        ],
+        "finding": "English ad_85: $706.79, 98 first orders, $7.21 each, delivery failure 9.09% (60/660), meets the 10% limit. Telugu ad_189: $706.79, 196 first orders, $3.61 each, failure 9.09% (77/847), meets the limit. Telugu earned 2.0 times the orders per dollar (interval 1.57 to 2.55), so chance is an unlikely explanation. The gain can be credited to the Telugu copy for this Hyderabad audience."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_640",
+        "detail": "Randomized arms in Hyderabad differed only in caption language; Telugu earned 2.0 times the orders per dollar, interval 1.57 to 2.55."
+       },
+       {
+        "source_id": "outcome-report_5188",
+        "detail": "English ad_85 had 98 first paid, delivered, eligible orders on $706.79."
+       },
+       {
+        "source_id": "delivery_2478",
+        "detail": "The Pune result (ad_86) is outside the eligible scope and uses a different ad, so it does not support spend or a translation claim."
+       }
+      ],
+      "rationale": "Put the full USD 120 into the Telugu ad, ad_189, in Hyderabad. It won 196 first orders at USD 3.61 each, against 98 at USD 7.21 for English ad_85. Both had 9.09% delivery failure, within 10%. Only the caption language changed, so Telugu copy can be credited for this Hyderabad test audience, not Pune or other markets. Nothing is left over. A failure rate above 10% or a changed offer would reopen the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018dds2pNJ67kku3rTveEubu",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_189 in scope_1458 gets $120, bound by remaining budget",
+     "ad_85 in scope_1458 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_640",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_189",
+    "scope": {
+     "scope_id": "scope_1458"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1458"
+    },
+    "spend_usd": 706.79,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_189",
+    "scope": {
+     "scope_id": "scope_1458"
+    },
+    "spend_usd": 706.79,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.61,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_640",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Primary ad copy language (English to Telugu)"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement",
+     "Delivery dates",
+     "Media asset",
+     "Offer",
+     "Destination",
+     "CTA label (Shop Now)",
+     "Total arm spend"
+    ],
+    "finding": "English ad_85: $706.79, 98 first orders, $7.21 each, delivery failure 9.09% (60/660), meets the 10% limit. Telugu ad_189: $706.79, 196 first orders, $3.61 each, failure 9.09% (77/847), meets the limit. Telugu earned 2.0 times the orders per dollar (interval 1.57 to 2.55), so chance is an unlikely explanation. The gain can be credited to the Telugu copy for this Hyderabad audience."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_640",
+    "detail": "Lower cost per first paid delivered eligible app order. The budget is $120, the first order delivery failure rate must be <= 10% and the evidence cutoff is Nov 20."
+   },
+   {
+    "source_id": "scope_1458",
+    "detail": "Eligible placement in Hyderabad. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_5188",
+    "detail": "ad_85 in Hyderabad: 98 qualifying outcomes. English ad_85 had 98 first paid, delivered, eligible orders on $706.79."
+   },
+   {
+    "source_id": "secondary-report_2487",
+    "detail": "ad_85 in Hyderabad: first order delivery failure rate was 60 of 660 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_5190",
+    "detail": "ad_189 in Hyderabad: 196 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2488",
+    "detail": "ad_189 in Hyderabad: first order delivery failure rate was 77 of 847 over 3 days."
+   },
+   {
+    "source_id": "delivery_2477",
+    "detail": "ad_189 ran in Hyderabad on Oct 11 and spent $706.79."
+   },
+   {
+    "source_id": "ab-test_640",
+    "detail": "Randomized arms in Hyderabad differed only in caption language; Telugu earned 2.0 times the orders per dollar, interval 1.57 to 2.55."
+   },
+   {
+    "source_id": "delivery_2478",
+    "detail": "The Pune result (ad_86) is outside the eligible scope and uses a different ad, so it does not support spend or a translation claim."
+   }
+  ],
+  "rationale": "Put the full USD 120 into the Telugu ad, ad_189, in Hyderabad. It won 196 first orders at USD 3.61 each, against 98 at USD 7.21 for English ad_85. Both had 9.09% delivery failure, within 10%. Only the caption language changed, so Telugu copy can be credited for this Hyderabad test audience, not Pune or other markets. Nothing is left over. A failure rate above 10% or a changed offer would reopen the plan."
+ }
+}

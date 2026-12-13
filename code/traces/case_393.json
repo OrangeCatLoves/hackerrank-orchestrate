@@ -1,0 +1,306 @@
+{
+ "case_id": "case_393",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 16.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7217,
+     "cache_read": 32623,
+     "output": 1747,
+     "cost_usd": 0.0496163
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01JqsFNU1VwD9XExya5CnRhE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JqsFNU1VwD9XExya5CnRhE",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_393\",\"campaign_id\":\"campaign_01\",\"question\":\"The account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\",\"as_of\":\"2026-01-30\",\"decision_deadline\":\"2026-02-02\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_kit_request\",\"secondary_metric\":\"kit_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# IKEA · Get the free wall-anchoring kit\\n\\n- **Campaign ID** `campaign_01`\\n\\n## What the campaign is about\\n\\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_129\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"Dresser owners looking up anchoring instructions\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_130\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Dresser owners looking up anchoring instructions\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_01\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_05\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_144\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Check your dresser model before requesting the free anchoring kit.\\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"See Details\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Vmb9z9qn2e3JDwVQPVpBe6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Vmb9z9qn2e3JDwVQPVpBe6",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"kit_eligibility_rejection_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_526\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_129\",\"delivery_date\":\"2025-12-06\",\"impressions\":27504,\"clicks\":1090,\"spend_usd\":464.45,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":3.96,\"reports\":[{\"report_id\":\"outcome-report_1107\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":518,\"reported_on\":\"2025-12-07\"},{\"report_id\":\"outcome-report_1108\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2025-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_615\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":45,\"denominator\":420,\"window_days\":3,\"reported_on\":\"2025-12-16\",\"rate_pct\":10.71}]},{\"delivery_id\":\"delivery_527\",\"ad_id\":\"ad_144\",\"scope_id\":\"scope_129\",\"delivery_date\":\"2025-12-06\",\"impressions\":27504,\"clicks\":1245,\"spend_usd\":464.45,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":4.53,\"reports\":[{\"report_id\":\"outcome-report_1109\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":582,\"reported_on\":\"2025-12-08\"},{\"report_id\":\"outcome-report_1110\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":130,\"reported_on\":\"2025-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_616\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":55,\"denominator\":505,\"window_days\":3,\"reported_on\":\"2025-12-16\",\"rate_pct\":10.89}]},{\"delivery_id\":\"delivery_528\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_130\",\"delivery_date\":\"2025-12-06\",\"impressions\":22213,\"clicks\":1613,\"spend_usd\":394.8,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":7.26,\"reports\":[{\"report_id\":\"outcome-report_1111\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":904,\"reported_on\":\"2025-12-08\"},{\"report_id\":\"outcome-report_1112\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":155,\"reported_on\":\"2025-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_617\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":65,\"denominator\":600,\"window_days\":3,\"reported_on\":\"2025-12-16\",\"rate_pct\":10.83}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_129\",\"delivery_ids\":[\"delivery_526\"],\"spend_usd\":464.45,\"qualifying_outcomes\":60,\"cost_per_outcome\":7.7408,\"primary_value\":7.7408,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":45,\"secondary_denominator\":420,\"secondary_rate_pct\":10.7143,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_144\",\"scope_id\":\"scope_129\",\"delivery_ids\":[\"delivery_527\"],\"spend_usd\":464.45,\"qualifying_outcomes\":130,\"cost_per_outcome\":3.5727,\"primary_value\":3.5727,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":505,\"secondary_rate_pct\":10.8911,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01L8TNR1L7Ssq6DC3tTEayS9",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L8TNR1L7Ssq6DC3tTEayS9",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_393\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_129\",\"delivery_ids\":[\"delivery_526\"],\"spend_usd\":464.45,\"qualifying_outcomes\":60,\"cost_per_outcome\":7.7408,\"primary_value\":7.7408,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":45,\"secondary_denominator\":420,\"secondary_rate_pct\":10.7143,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1108\"],\"secondary_report_ids\":[\"secondary-report_615\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_526\",\"scope_id\":\"scope_129\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Dresser owners looking up anchoring instructions”. IKEA ran this ad in New York City on 2025-12-06.\",\"changed_element\":\"This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06.\",\"reported_on\":\"2025-12-15\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_144\",\"scope_id\":\"scope_129\",\"delivery_ids\":[\"delivery_527\"],\"spend_usd\":464.45,\"qualifying_outcomes\":130,\"cost_per_outcome\":3.5727,\"primary_value\":3.5727,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":505,\"secondary_rate_pct\":10.8911,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1110\"],\"secondary_report_ids\":[\"secondary-report_616\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_527\",\"scope_id\":\"scope_129\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Dresser owners looking up anchoring instructions”. IKEA ran this ad in New York City on 2025-12-06.\",\"changed_element\":\"This is the IKEA treatment in New York City. The caption opens with “Check your dresser model before requesting the free anchoring kit.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA treatment ran on Instagram feed in New York City on 2025-12-06.\",\"reported_on\":\"2025-12-15\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.167,\"low\":1.596,\"high\":2.942,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01UTGuncCABNbDQfgihx71Az",
+     "input": {
+      "ad_id": "ad_144",
+      "delivery_id": "delivery_527"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UTGuncCABNbDQfgihx71Az",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_144\", \"copy\": \"Check your dresser model before requesting the free anchoring kit.\\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\", \"cta\": \"See Details\", \"note\": null}",
+      "free-kit-family-context-1336231831609815.jpg: still image",
+      "[image, 25862 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01ErxpG6MhFT7W2nX1wCE8jD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ErxpG6MhFT7W2nX1wCE8jD",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_144 in scope_129 gets $120, bound by remaining budget\",\"ad_01 in scope_129 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_129\",\"spend_usd\":464.45,\"qualifying_outcomes\":60,\"cost_per_outcome\":7.7408,\"primary_value\":7.7408,\"secondary_rate_pct\":10.7143,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_144\",\"scope_id\":\"scope_129\",\"spend_usd\":464.45,\"qualifying_outcomes\":130,\"cost_per_outcome\":3.5727,\"primary_value\":3.5727,\"secondary_rate_pct\":10.8911,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_015Jo6sr2naWtyXCPqHw8xEL",
+     "input": {
+      "rationale": "Put all $120 into ad_144 in New York City. It produced 130 confirmed kit requests to ad_01's 60 on equal $464.45 spend ($3.57 vs $7.74 each; ratio 2.17, interval 1.60–2.94). Rejections were 10.89% vs 10.71%, both within 12%. Credit the new opening line and \"See Details\" button together, not either alone. Repeat it with the tested New York City audience; Chicago is ineligible and untested. A one-change test could separate the two edits.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_393",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line \"Check your dresser model before requesting the free anchoring kit.\"",
+         "CTA changed from \"Learn More\" to \"See Details\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Instagram feed placement in New York City",
+         "Delivery date 2025-12-06",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "Total arm spend $464.45"
+        ],
+        "finding": "ad_01: $464.45, 60 confirmed requests, $7.74 each, 10.71% rejection (45/420), meets the 12% limit. ad_144: $464.45, 130 confirmed requests, $3.57 each, 10.89% rejection (55/505), meets the limit. ad_144 delivered 2.17 times the requests per dollar (interval 1.60–2.94, excludes no difference). Two elements changed, so the gain belongs to the combined edit."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_144",
+        "element": "Opening caption line and CTA button, kept as one package",
+        "proposed_change": "Run ad_144 as tested in New York City: open with \"Check your dresser model before requesting the free anchoring kit.\", keep the \"See Details\" button, and keep the same image and body copy. Do not move only the line or only the button to other ads and expect the same result.",
+        "reason": "The two edits were tested together, so their separate effects are unknown.",
+        "reference": "Opening line \"Check your dresser model before requesting the free anchoring kit.\" with CTA \"See Details\"; ad_01 used \"Learn More\" without that line.",
+        "source_id": "ab-test_393"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_393",
+        "detail": "Random assignment with the same media, offer, dates and spend; both the opening line and the CTA changed, so no single edit can be credited."
+       },
+       {
+        "source_id": "delivery_528",
+        "detail": "The Chicago delivery ran a different ad (ad_05) to an ineligible Android scope, so it neither justifies spend there nor shows the edit would work there."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015Jo6sr2naWtyXCPqHw8xEL",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_144 in scope_129 gets $120, bound by remaining budget",
+     "ad_01 in scope_129 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_144"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_393",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_144",
+    "scope": {
+     "scope_id": "scope_129"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_129"
+    },
+    "spend_usd": 464.45,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 10.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_144",
+    "scope": {
+     "scope_id": "scope_129"
+    },
+    "spend_usd": 464.45,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 10.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_144",
+    "element": "Opening caption line and CTA button, kept as one package",
+    "proposed_change": "Run ad_144 as tested in New York City: open with \"Check your dresser model before requesting the free anchoring kit.\", keep the \"See Details\" button, and keep the same image and body copy. Do not move only the line or only the button to other ads and expect the same result.",
+    "reason": "The two edits were tested together, so their separate effects are unknown.",
+    "reference": "Opening line \"Check your dresser model before requesting the free anchoring kit.\" with CTA \"See Details\"; ad_01 used \"Learn More\" without that line.",
+    "source_id": "ab-test_393"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_393",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line \"Check your dresser model before requesting the free anchoring kit.\"",
+     "CTA changed from \"Learn More\" to \"See Details\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Instagram feed placement in New York City",
+     "Delivery date 2025-12-06",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total arm spend $464.45"
+    ],
+    "finding": "ad_01: $464.45, 60 confirmed requests, $7.74 each, 10.71% rejection (45/420), meets the 12% limit. ad_144: $464.45, 130 confirmed requests, $3.57 each, 10.89% rejection (55/505), meets the limit. ad_144 delivered 2.17 times the requests per dollar (interval 1.60–2.94, excludes no difference). Two elements changed, so the gain belongs to the combined edit."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_393",
+    "detail": "Lower cost per confirmed eligible kit request. The budget is $120, the kit eligibility rejection rate must be <= 12% and the evidence cutoff is Jan 30."
+   },
+   {
+    "source_id": "scope_129",
+    "detail": "Eligible placement in New York City. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_1108",
+    "detail": "ad_01 in New York City: 60 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_615",
+    "detail": "ad_01 in New York City: kit eligibility rejection rate was 45 of 420 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1110",
+    "detail": "ad_144 in New York City: 130 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_616",
+    "detail": "ad_144 in New York City: kit eligibility rejection rate was 55 of 505 over 3 days."
+   },
+   {
+    "source_id": "delivery_527",
+    "detail": "ad_144 ran in New York City on Dec 6 and spent $464.45."
+   },
+   {
+    "source_id": "ab-test_393",
+    "detail": "Random assignment with the same media, offer, dates and spend; both the opening line and the CTA changed, so no single edit can be credited."
+   },
+   {
+    "source_id": "delivery_528",
+    "detail": "The Chicago delivery ran a different ad (ad_05) to an ineligible Android scope, so it neither justifies spend there nor shows the edit would work there."
+   }
+  ],
+  "rationale": "Put all $120 into ad_144 in New York City. It produced 130 confirmed kit requests to ad_01's 60 on equal $464.45 spend ($3.57 vs $7.74 each; ratio 2.17, interval 1.60–2.94). Rejections were 10.89% vs 10.71%, both within 12%. Credit the new opening line and \"See Details\" button together, not either alone. Repeat it with the tested New York City audience; Chicago is ineligible and untested. A one-change test could separate the two edits."
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "case_id": "case_33",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 23.8,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 8851,
+     "cache_read": 41058,
+     "output": 2765,
+     "cost_usd": 0.0671798
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01BxSxDoBjydtuZXi7RKMUH1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BxSxDoBjydtuZXi7RKMUH1",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_33\",\"campaign_id\":\"campaign_19\",\"question\":\"Meesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark. Propose an approved delivery-message test alongside the client-funded booking. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\",\"as_of\":\"2026-11-18\",\"decision_deadline\":\"2026-11-21\",\"budget_usd\":50.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_124\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"eligible first-time app shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":50.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_85\",\"brand\":\"Flipkart\",\"source\":\"campaign\",\"copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media\":[\"apparel-first-order-2747340085716616.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"returning-shopper-offer-1452758810354364.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"source\":\"peer\",\"copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media\":[\"first-order-offer-953573607005202.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01P9W8fpmSYdGeWXd4uSS1WS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01P9W8fpmSYdGeWXd4uSS1WS",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_order_delivery_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_519\",\"ad_id\":\"ad_85\",\"scope_id\":\"scope_124\",\"delivery_date\":\"2026-11-06\",\"impressions\":6000,\"clicks\":150,\"spend_usd\":40.0,\"region\":\"Hyderabad\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_1037\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-11-16\"},{\"report_id\":\"outcome-report_1038\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-11-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_580\",\"metric\":\"first_order_delivery_failure_rate\",\"numerator\":2,\"denominator\":50,\"window_days\":4,\"reported_on\":\"2026-11-18\",\"rate_pct\":4.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_124\",\"delivery_ids\":[\"delivery_519\"],\"spend_usd\":40.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":50,\"secondary_rate_pct\":4.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Y9JKq7Uqwi4QfawBRturVB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Y9JKq7Uqwi4QfawBRturVB",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0117FPsgKna7yCNv41G3TgR5",
+     "input": {
+      "ad_id": "ad_91"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0117FPsgKna7yCNv41G3TgR5",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_91\", \"copy\": \"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\", \"cta\": \"Shop Now\", \"note\": null}",
+      "first-order-offer-953573607005202.jpg: still image",
+      "[image, 22178 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01B8DC3QBnyohwfne6d9fHw9",
+     "input": {
+      "ad_id": "ad_85",
+      "delivery_id": "delivery_519"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01B8DC3QBnyohwfne6d9fHw9",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_85\", \"copy\": \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apparel-first-order-2747340085716616.jpg: still image",
+      "[image, 14696 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01Y6so2n5xyWfpVLJuyNkoRx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Y6so2n5xyWfpVLJuyNkoRx",
+     "is_error": false,
+     "output": [
+      "{\"recent_peer_deliveries\":[{\"delivery_id\":\"delivery_734\",\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"delivery_date\":\"2026-11-12\",\"region\":\"Hyderabad\",\"audience\":\"returning app shoppers\",\"channel\":\"facebook_feed\"},{\"delivery_id\":\"delivery_735\",\"ad_id\":\"ad_88\",\"brand\":\"Meesho\",\"delivery_date\":\"2026-11-11\",\"region\":\"Pune\",\"audience\":\"returning app shoppers\",\"channel\":\"instagram_feed\"},{\"delivery_id\":\"delivery_736\",\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"delivery_date\":\"2026-11-12\",\"region\":\"Hyderabad\",\"audience\":\"eligible first-time app shoppers\",\"channel\":\"facebook_feed\"},{\"delivery_id\":\"delivery_737\",\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"delivery_date\":\"2026-11-10\",\"region\":\"Pune\",\"audience\":\"eligible first-time app shoppers\",\"channel\":\"instagram_feed\"},{\"delivery_id\":\"delivery_1984\",\"ad_id\":\"ad_91\",\"brand\":\"Meesho\",\"delivery_date\":\"2026-11-10\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"channel\":\"facebook_feed\"}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_011rmyN3DZuekjQKL5evmHXn",
+     "input": {
+      "delivery_id": "delivery_736"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011rmyN3DZuekjQKL5evmHXn",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_736\",\"ad_id\":\"ad_91\",\"delivery_date\":\"2026-11-12\",\"impressions\":4578,\"clicks\":174,\"interactions\":227,\"spend_usd\":68.0,\"source\":\"peer\",\"brand\":\"Meesho\",\"click_through_rate_pct\":3.8,\"interaction_rate_pct\":4.96,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"eligible first-time app shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_1074\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-11-15\",\"measurement_definition\":\"The first paid app order was delivered to an eligible new shopper.\"},{\"report_id\":\"outcome-report_1073\",\"event\":\"next_step_started\",\"stage\":\"funnel\",\"count\":63,\"reported_on\":\"2026-11-15\",\"measurement_definition\":\"Tracked starts of the next step in the peer exercise.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_519\",\"ad_id\":\"ad_85\",\"delivery_date\":\"2026-11-06\",\"impressions\":6000,\"clicks\":150,\"interactions\":195,\"spend_usd\":40.0,\"source\":\"campaign\",\"brand\":\"Flipkart\",\"click_through_rate_pct\":2.5,\"interaction_rate_pct\":3.25,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"eligible first-time app shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_1037\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-11-16\"},{\"report_id\":\"outcome-report_1038\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-11-16\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_519\":[\"language\"]},\"reference_has_client_success_event\":true}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_016DkdEehupKDxz3Tz4TFoL5",
+     "input": {
+      "delivery_id": "delivery_1984"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016DkdEehupKDxz3Tz4TFoL5",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_1984\",\"ad_id\":\"ad_91\",\"delivery_date\":\"2026-11-10\",\"impressions\":312970,\"clicks\":7098,\"interactions\":7868,\"spend_usd\":1387.82,\"source\":\"peer\",\"brand\":\"Meesho\",\"click_through_rate_pct\":2.27,\"interaction_rate_pct\":2.51,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4169\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":7868,\"reported_on\":\"2026-11-11\",\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-10-28 through 2026-11-10.\"},{\"report_id\":\"outcome-report_4170\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-11-13\",\"measurement_definition\":\"Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_519\",\"ad_id\":\"ad_85\",\"delivery_date\":\"2026-11-06\",\"impressions\":6000,\"clicks\":150,\"interactions\":195,\"spend_usd\":40.0,\"source\":\"campaign\",\"brand\":\"Flipkart\",\"click_through_rate_pct\":2.5,\"interaction_rate_pct\":3.25,\"placement\":{\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"eligible first-time app shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_1037\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-11-16\"},{\"report_id\":\"outcome-report_1038\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-11-16\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_519\":[\"audience\"]},\"reference_has_client_success_event\":true}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01B7UrJhh2nXFkLW1VTuWDN6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01B7UrJhh2nXFkLW1VTuWDN6",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_124\"},\"allocation_usd\":50}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_85 in scope_124 gets $50, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_124\",\"spend_usd\":40.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"secondary_rate_pct\":4.0,\"meets_limit\":true,\"scope_cap_usd\":50.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011FFbz6332TSgV6SKFh45kC",
+     "input": {
+      "rationale": "Put the full $50 into ad_85 in Hyderabad: 10 qualifying first orders from $40 ($4.00 each) and 4% delivery failure, within the 10% limit. Meesho's ad_91 bundles free delivery with other incentives, so its results cannot benchmark Flipkart or show what delivery messaging does. Nothing is left over; the delivery-message test needs separately approved money. A test showing cheaper qualifying orders within the limit would change the copy.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_85",
+        "element": "Delivery line in the ad copy (test variant only)",
+        "proposed_change": "Test this copy against the current copy: \"New to Flipkart? Check the first-order offer in the app. Enter your PIN code to see which styles can be delivered to you.\" Keep the Shop Now button and the black polo image. Do not add free delivery, a discount, cash on delivery or returns claims. Get client sign-off on the line before launch, and confirm the app supports the PIN code check.",
+        "reason": "It isolates the delivery message using the PIN code serviceability idea already in Flipkart's own copy. Its effect on orders is untested.",
+        "reference": "Current copy: \"shop styles that can be delivered to your PIN code.\"",
+        "source_id": "ad_85"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current_delivery_line",
+         "pin_check_line"
+        ],
+        "varied": [
+         "Delivery sentence in the ad copy"
+        ],
+        "held_fixed": [
+         "Black polo image",
+         "Shop Now button",
+         "First-order offer and opening line",
+         "Hyderabad eligible first-time app shoppers",
+         "Facebook feed, iOS mobile, en-IN, 18+",
+         "Same dates",
+         "Equal spend per arm",
+         "Same outcome definition and measurement windows"
+        ],
+        "decision_rule": "Randomly split people with no overlap. Switch only if the PIN check line has a lower cost per first paid, delivered, eligible app order after an attributed click, its delivery failure rate is 10% or lower, and the difference is unlikely to be chance. If the result is unclear or the rate is pending, keep the current line.",
+        "timing": "Not part of the $50, which is fully booked. Needs client sign-off, separate test money (the brief allows up to $330 of the $670 campaign total for testing), and an agreed price, sample size and dates. No result is expected before the 2026-11-21 decision."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_91",
+        "detail": "Peer copy bundles up to 35% off the first order, Free Delivery, Cash-on-delivery and Easy returns. The image shows a children's-style red top and cream skirt set and carries no delivery message."
+       },
+       {
+        "source_id": "delivery_736",
+        "detail": "Rejected as a benchmark: a different brand and offer bundle, language recorded as en rather than en-IN, no click attribution stated in the outcome definition, and no delivery failure measure."
+       },
+       {
+        "source_id": "delivery_1984",
+        "detail": "Rejected as a benchmark: audience is first-time shoppers browsing clothes with the welcome offer, the outcome definition states no click attribution, and there is no delivery failure measure."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011FFbz6332TSgV6SKFh45kC",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_85 in scope_124 gets $50, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_91",
+     "ad_85"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_33",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_124"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_124"
+    },
+    "spend_usd": 40.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_85",
+    "element": "Delivery line in the ad copy (test variant only)",
+    "proposed_change": "Test this copy against the current copy: \"New to Flipkart? Check the first-order offer in the app. Enter your PIN code to see which styles can be delivered to you.\" Keep the Shop Now button and the black polo image. Do not add free delivery, a discount, cash on delivery or returns claims. Get client sign-off on the line before launch, and confirm the app supports the PIN code check.",
+    "reason": "It isolates the delivery message using the PIN code serviceability idea already in Flipkart's own copy. Its effect on orders is untested.",
+    "reference": "Current copy: \"shop styles that can be delivered to your PIN code.\"",
+    "source_id": "ad_85"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current_delivery_line",
+     "pin_check_line"
+    ],
+    "varied": [
+     "Delivery sentence in the ad copy"
+    ],
+    "held_fixed": [
+     "Black polo image",
+     "Shop Now button",
+     "First-order offer and opening line",
+     "Hyderabad eligible first-time app shoppers",
+     "Facebook feed, iOS mobile, en-IN, 18+",
+     "Same dates",
+     "Equal spend per arm",
+     "Same outcome definition and measurement windows"
+    ],
+    "decision_rule": "Randomly split people with no overlap. Switch only if the PIN check line has a lower cost per first paid, delivered, eligible app order after an attributed click, its delivery failure rate is 10% or lower, and the difference is unlikely to be chance. If the result is unclear or the rate is pending, keep the current line.",
+    "timing": "Not part of the $50, which is fully booked. Needs client sign-off, separate test money (the brief allows up to $330 of the $670 campaign total for testing), and an agreed price, sample size and dates. No result is expected before the 2026-11-21 decision."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_33",
+    "detail": "Lower cost per first paid delivered eligible app order. The budget is $50, the first order delivery failure rate must be <= 10% and the evidence cutoff is Nov 18."
+   },
+   {
+    "source_id": "scope_124",
+    "detail": "Eligible placement in Hyderabad. Spend cap $50."
+   },
+   {
+    "source_id": "outcome-report_1038",
+    "detail": "ad_85 in Hyderabad: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_580",
+    "detail": "ad_85 in Hyderabad: first order delivery failure rate was 2 of 50 over 4 days."
+   },
+   {
+    "source_id": "delivery_519",
+    "detail": "ad_85 ran in Hyderabad on Nov 6 and spent $40."
+   },
+   {
+    "source_id": "ad_91",
+    "detail": "Peer copy bundles up to 35% off the first order, Free Delivery, Cash-on-delivery and Easy returns. The image shows a children's-style red top and cream skirt set and carries no delivery message."
+   },
+   {
+    "source_id": "delivery_736",
+    "detail": "Rejected as a benchmark: a different brand and offer bundle, language recorded as en rather than en-IN, no click attribution stated in the outcome definition, and no delivery failure measure."
+   },
+   {
+    "source_id": "delivery_1984",
+    "detail": "Rejected as a benchmark: audience is first-time shoppers browsing clothes with the welcome offer, the outcome definition states no click attribution, and there is no delivery failure measure."
+   }
+  ],
+  "rationale": "Put the full $50 into ad_85 in Hyderabad: 10 qualifying first orders from $40 ($4.00 each) and 4% delivery failure, within the 10% limit. Meesho's ad_91 bundles free delivery with other incentives, so its results cannot benchmark Flipkart or show what delivery messaging does. Nothing is left over; the delivery-message test needs separately approved money. A test showing cheaper qualifying orders within the limit would change the copy."
+ }
+}

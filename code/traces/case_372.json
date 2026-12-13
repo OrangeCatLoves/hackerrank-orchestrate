@@ -1,0 +1,285 @@
+{
+ "case_id": "case_372",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.9,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 6986,
+     "cache_read": 43992,
+     "output": 1894,
+     "cost_usd": 0.0513032
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01WEpiHzk7Q8yurktcuvqZya",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WEpiHzk7Q8yurktcuvqZya",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_372\",\"campaign_id\":\"campaign_25\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-17\",\"decision_deadline\":\"2026-07-20\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_885\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"JBL shoppers who opened the clips fit guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_886\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"JBL shoppers who opened the clips fit guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_887\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"JBL shoppers who opened the clips fit guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_117\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-getaway-1148597707925628.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_118\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-training-1022795287549995.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_119\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_122\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01FZEdjsWPHkQSoJ8PMHHyqM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FZEdjsWPHkQSoJ8PMHHyqM",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_soundgear_clips_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1670\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_885\",\"delivery_date\":\"2026-02-12\",\"impressions\":72160,\"clicks\":2391,\"spend_usd\":979.77,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":3.31,\"reports\":[{\"report_id\":\"outcome-report_3510\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":735,\"reported_on\":\"2026-02-13\"},{\"report_id\":\"outcome-report_3511\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":165,\"reported_on\":\"2026-02-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1739\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":56,\"denominator\":735,\"window_days\":7,\"reported_on\":\"2026-02-21\",\"rate_pct\":7.62}]},{\"delivery_id\":\"delivery_1671\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_885\",\"delivery_date\":\"2026-02-12\",\"impressions\":81394,\"clicks\":2484,\"spend_usd\":979.77,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":3.05,\"reports\":[{\"report_id\":\"outcome-report_3512\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":765,\"reported_on\":\"2026-02-14\"},{\"report_id\":\"outcome-report_3513\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":77,\"reported_on\":\"2026-02-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1740\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":63,\"denominator\":765,\"window_days\":7,\"reported_on\":\"2026-02-20\",\"rate_pct\":8.24}]},{\"delivery_id\":\"delivery_1672\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_886\",\"delivery_date\":\"2026-02-12\",\"impressions\":54629,\"clicks\":2101,\"spend_usd\":979.77,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.85,\"reports\":[{\"report_id\":\"outcome-report_3514\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":407,\"reported_on\":\"2026-02-15\"},{\"report_id\":\"outcome-report_3515\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":66,\"reported_on\":\"2026-02-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1741\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":33,\"denominator\":407,\"window_days\":7,\"reported_on\":\"2026-02-19\",\"rate_pct\":8.11}]},{\"delivery_id\":\"delivery_1673\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_886\",\"delivery_date\":\"2026-02-12\",\"impressions\":77025,\"clicks\":2301,\"spend_usd\":979.77,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.99,\"reports\":[{\"report_id\":\"outcome-report_3516\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":550,\"reported_on\":\"2026-02-13\"},{\"report_id\":\"outcome-report_3517\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":209,\"reported_on\":\"2026-02-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1742\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":33,\"denominator\":550,\"window_days\":7,\"reported_on\":\"2026-02-20\",\"rate_pct\":6.0}]},{\"delivery_id\":\"delivery_1674\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_887\",\"delivery_date\":\"2026-02-12\",\"impressions\":181220,\"clicks\":3272,\"spend_usd\":2612.61,\"region\":\"Florida\",\"eligible_scope\":false,\"click_through_rate_pct\":1.81,\"reports\":[{\"report_id\":\"outcome-report_3518\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":429,\"reported_on\":\"2026-02-15\"},{\"report_id\":\"outcome-report_3519\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":198,\"reported_on\":\"2026-02-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1743\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":22,\"denominator\":429,\"window_days\":7,\"reported_on\":\"2026-02-21\",\"rate_pct\":5.13}]},{\"delivery_id\":\"delivery_1675\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_887\",\"delivery_date\":\"2026-02-12\",\"impressions\":128008,\"clicks\":4303,\"spend_usd\":1850.64,\"region\":\"Florida\",\"eligible_scope\":false,\"click_through_rate_pct\":3.36,\"reports\":[{\"report_id\":\"outcome-report_3520\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":1480,\"reported_on\":\"2026-02-14\"},{\"report_id\":\"outcome-report_3521\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":297,\"reported_on\":\"2026-02-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1744\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":110,\"denominator\":1480,\"window_days\":7,\"reported_on\":\"2026-02-22\",\"rate_pct\":7.43}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_886\",\"delivery_ids\":[\"delivery_1672\"],\"spend_usd\":979.77,\"qualifying_outcomes\":66,\"cost_per_outcome\":14.845,\"primary_value\":14.845,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":407,\"secondary_rate_pct\":8.1081,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_886\",\"delivery_ids\":[\"delivery_1673\"],\"spend_usd\":979.77,\"qualifying_outcomes\":209,\"cost_per_outcome\":4.6879,\"primary_value\":4.6879,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":550,\"secondary_rate_pct\":6.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LoDxc9TfCFntEhMLdGD4G4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LoDxc9TfCFntEhMLdGD4G4",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_0158JnP3W8CMJK88kkCbQdkk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0158JnP3W8CMJK88kkCbQdkk",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_886\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_118 in scope_886 gets $150, bound by remaining budget\",\"ad_117 in scope_886 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_886\",\"spend_usd\":979.77,\"qualifying_outcomes\":66,\"cost_per_outcome\":14.845,\"primary_value\":14.845,\"secondary_rate_pct\":8.1081,\"meets_limit\":true,\"scope_cap_usd\":150.0},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_886\",\"spend_usd\":979.77,\"qualifying_outcomes\":209,\"cost_per_outcome\":4.6879,\"primary_value\":4.6879,\"secondary_rate_pct\":6.0,\"meets_limit\":true,\"scope_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_014ejWNzDJeyfVzyhzQrWx1T",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1672",
+        "detail": "Eligible California desktop alternative: ad_117 spent USD 979.77 for 66 retained orders (USD 14.85 each), with an 8.11% return rate."
+       },
+       {
+        "source_id": "delivery_1670",
+        "detail": "Ineligible California mobile: ad_117 got 165 retained orders on USD 979.77 (USD 5.94 each), reversing the desktop ranking."
+       },
+       {
+        "source_id": "delivery_1671",
+        "detail": "Ineligible California mobile: ad_118 got 77 retained orders on USD 979.77 (USD 12.72 each)."
+       },
+       {
+        "source_id": "delivery_1674",
+        "detail": "Ineligible Florida mobile: ad_117 got 198 retained orders on USD 2612.61 (USD 13.19 each)."
+       },
+       {
+        "source_id": "delivery_1675",
+        "detail": "Ineligible Florida mobile: ad_118 got 297 retained orders on USD 1850.64 (USD 6.23 each)."
+       }
+      ],
+      "rationale": "Put all USD 150 into ad_118 on California desktop Facebook feed. It delivered 209 retained orders at USD 4.69 each with a 6.00% return rate, against ad_117 at USD 14.85 and 8.11%. The breakdown that matters is region and device: ad_117 looks stronger on California mobile (USD 5.94), but mobile and Florida are not eligible. Nothing is left over. New eligible-placement results or a change in eligibility could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014ejWNzDJeyfVzyhzQrWx1T",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['5.94']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016cfxGEMsdjdg6hZheBd4iW",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1672",
+        "detail": "Eligible California desktop alternative: ad_117 spent USD 979.77 for 66 retained orders (USD 14.85 each), with an 8.11% return rate."
+       },
+       {
+        "source_id": "delivery_1670",
+        "detail": "Ineligible California mobile: ad_117 got 165 retained orders on USD 979.77 (USD 5.94 each), reversing the desktop ranking."
+       },
+       {
+        "source_id": "delivery_1671",
+        "detail": "Ineligible California mobile: ad_118 got 77 retained orders on USD 979.77 (USD 12.72 each)."
+       },
+       {
+        "source_id": "delivery_1674",
+        "detail": "Ineligible Florida mobile: ad_117 got 198 retained orders on USD 2612.61 (USD 13.19 each)."
+       },
+       {
+        "source_id": "delivery_1675",
+        "detail": "Ineligible Florida mobile: ad_118 got 297 retained orders on USD 1850.64 (USD 6.23 each)."
+       }
+      ],
+      "rationale": "Put all USD 150 into ad_118 on California desktop Facebook feed. It delivered 209 retained orders at USD 4.69 each with a 6.00% return rate, against ad_117 at USD 14.85 and 8.11%. The breakdown that matters is region and device: ad_117 looks stronger on California mobile (USD 5.94), but mobile and Florida are not eligible. Nothing is left over. New eligible-placement results or a change in eligibility could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016cfxGEMsdjdg6hZheBd4iW",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_118 in scope_886 gets $150, bound by remaining budget",
+     "ad_117 in scope_886 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_372",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_886"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_886"
+    },
+    "spend_usd": 979.77,
+    "qualifying_outcomes": 66,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 14.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 8.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_886"
+    },
+    "spend_usd": 979.77,
+    "qualifying_outcomes": 209,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.69,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_372",
+    "detail": "Lower cost per retained eligible soundgear clips order. The budget is $150, the eligible soundgear clips return rate must be <= 10% and the evidence cutoff is Jul 17."
+   },
+   {
+    "source_id": "scope_886",
+    "detail": "Eligible placement in California. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_3515",
+    "detail": "ad_117 in California: 66 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1741",
+    "detail": "ad_117 in California: eligible soundgear clips return rate was 33 of 407 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_3517",
+    "detail": "ad_118 in California: 209 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1742",
+    "detail": "ad_118 in California: eligible soundgear clips return rate was 33 of 550 over 7 days."
+   },
+   {
+    "source_id": "delivery_1673",
+    "detail": "ad_118 ran in California on Feb 12 and spent $979.77."
+   },
+   {
+    "source_id": "delivery_1672",
+    "detail": "Eligible California desktop alternative: ad_117 spent USD 979.77 for 66 retained orders (USD 14.85 each), with an 8.11% return rate."
+   },
+   {
+    "source_id": "delivery_1670",
+    "detail": "Ineligible California mobile: ad_117 got 165 retained orders on USD 979.77 (USD 5.94 each), reversing the desktop ranking."
+   },
+   {
+    "source_id": "delivery_1671",
+    "detail": "Ineligible California mobile: ad_118 got 77 retained orders on USD 979.77 (USD 12.72 each)."
+   },
+   {
+    "source_id": "delivery_1674",
+    "detail": "Ineligible Florida mobile: ad_117 got 198 retained orders on USD 2612.61 (USD 13.19 each)."
+   },
+   {
+    "source_id": "delivery_1675",
+    "detail": "Ineligible Florida mobile: ad_118 got 297 retained orders on USD 1850.64 (USD 6.23 each)."
+   }
+  ],
+  "rationale": "Put all USD 150 into ad_118 on California desktop Facebook feed. It delivered 209 retained orders at USD 4.69 each with a 6.00% return rate, against ad_117 at USD 14.85 and 8.11%. The breakdown that matters is region and device: ad_117 looks stronger on California mobile (USD 5.94), but mobile and Florida are not eligible. Nothing is left over. New eligible-placement results or a change in eligibility could change this."
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "case_id": "case_501",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7881,
+     "cache_read": 33079,
+     "output": 2019,
+     "cost_usd": 0.0550379
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_013KifkhKjzk5efWQsu4gWfU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013KifkhKjzk5efWQsu4gWfU",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_501\",\"campaign_id\":\"campaign_14\",\"question\":\"The account team credits a single creative edit for the improvement in eligible attributed first app opens. What can we claim and where could we repeat it? Count one eligible first app open following a new install attributed to the ad.\",\"as_of\":\"2026-09-18\",\"decision_deadline\":\"2026-09-20\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"eligible_attributed_first_app_open\",\"secondary_metric\":\"install_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":5.0},\"campaign_brief\":\"# DraftKings · Get football fans through their first app session\\n\\n- **Campaign ID** `campaign_14`\\n\\n## What the campaign is about\\n\\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per eligible first app open.\\n- **Qualifying outcome** One attributed first app open after an eligible new install.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\\n\",\"scopes\":[{\"scope_id\":\"scope_181\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Eligible adults exploring their first fantasy football app\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_182\",\"country\":\"US\",\"region\":\"designated area B\",\"audience\":\"Eligible adults exploring their first fantasy football app\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_164\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Eligible adults can open the fantasy app to see the Battle Royale format.\\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_63\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_64\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_018rTCUnRcK9NK7sp4MzoYna",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018rTCUnRcK9NK7sp4MzoYna",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"install_eligibility_rejection_rate <= 5%\",\"deliveries\":[{\"delivery_id\":\"delivery_605\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_181\",\"delivery_date\":\"2026-08-30\",\"impressions\":32430,\"clicks\":1338,\"spend_usd\":516.84,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":4.13,\"reports\":[{\"report_id\":\"outcome-report_1265\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":336,\"reported_on\":\"2026-08-31\"},{\"report_id\":\"outcome-report_1266\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-09-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_697\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":12,\"denominator\":328,\"window_days\":3,\"reported_on\":\"2026-09-09\",\"rate_pct\":3.66}]},{\"delivery_id\":\"delivery_606\",\"ad_id\":\"ad_164\",\"scope_id\":\"scope_181\",\"delivery_date\":\"2026-08-30\",\"impressions\":32430,\"clicks\":1500,\"spend_usd\":516.84,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":4.63,\"reports\":[{\"report_id\":\"outcome-report_1267\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":377,\"reported_on\":\"2026-09-01\"},{\"report_id\":\"outcome-report_1268\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-09-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_698\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":12,\"denominator\":321,\"window_days\":3,\"reported_on\":\"2026-09-09\",\"rate_pct\":3.74}]},{\"delivery_id\":\"delivery_607\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_182\",\"delivery_date\":\"2026-08-30\",\"impressions\":28958,\"clicks\":2029,\"spend_usd\":439.32,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":7.01,\"reports\":[{\"report_id\":\"outcome-report_1269\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":555,\"reported_on\":\"2026-08-31\"},{\"report_id\":\"outcome-report_1270\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":192,\"reported_on\":\"2026-09-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_699\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":18,\"denominator\":522,\"window_days\":3,\"reported_on\":\"2026-09-09\",\"rate_pct\":3.45}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_181\",\"delivery_ids\":[\"delivery_605\"],\"spend_usd\":516.84,\"qualifying_outcomes\":78,\"cost_per_outcome\":6.6262,\"primary_value\":6.6262,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":328,\"secondary_rate_pct\":3.6585,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_164\",\"scope_id\":\"scope_181\",\"delivery_ids\":[\"delivery_606\"],\"spend_usd\":516.84,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.1904,\"primary_value\":3.1904,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":321,\"secondary_rate_pct\":3.7383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01UtHoNwpC8M6R1r5MmB84qc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UtHoNwpC8M6R1r5MmB84qc",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_501\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_181\",\"delivery_ids\":[\"delivery_605\"],\"spend_usd\":516.84,\"qualifying_outcomes\":78,\"cost_per_outcome\":6.6262,\"primary_value\":6.6262,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":328,\"secondary_rate_pct\":3.6585,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1266\"],\"secondary_report_ids\":[\"secondary-report_697\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_605\",\"scope_id\":\"scope_181\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-08-30.\",\"changed_element\":\"This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-08-30.\",\"reported_on\":\"2026-09-08\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_164\",\"scope_id\":\"scope_181\",\"delivery_ids\":[\"delivery_606\"],\"spend_usd\":516.84,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.1904,\"primary_value\":3.1904,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":321,\"secondary_rate_pct\":3.7383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1268\"],\"secondary_report_ids\":[\"secondary-report_698\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_606\",\"scope_id\":\"scope_181\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-08-30.\",\"changed_element\":\"This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Install Now”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-08-30.\",\"reported_on\":\"2026-09-08\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.077,\"low\":1.585,\"high\":2.721,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01TZC9ASwrYHtA9iFpy63nDF",
+     "input": {
+      "ad_id": "ad_164",
+      "delivery_id": "delivery_606"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TZC9ASwrYHtA9iFpy63nDF",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_164\", \"copy\": \"Eligible adults can open the fantasy app to see the Battle Royale format.\\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\", \"cta\": \"Install Now\", \"note\": null}",
+      "battle-royale-app-1697032385453118.jpg: still image",
+      "[image, 28469 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012S78H1RggVJk2MyK6xvW5L",
+     "input": {
+      "ad_id": "ad_63",
+      "delivery_id": "delivery_605"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012S78H1RggVJk2MyK6xvW5L",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_63\", \"copy\": \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\", \"cta\": \"Install Now\", \"note\": null}",
+      "battle-royale-app-1697032385453118.jpg: still image",
+      "[image, 28469 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01BNhBUKFYZetGJhmP2XbJcu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BNhBUKFYZetGJhmP2XbJcu",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_181\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_164 in scope_181 gets $140, bound by remaining budget\",\"ad_63 in scope_181 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_181\",\"spend_usd\":516.84,\"qualifying_outcomes\":78,\"cost_per_outcome\":6.6262,\"primary_value\":6.6262,\"secondary_rate_pct\":3.6585,\"meets_limit\":true,\"scope_cap_usd\":140.0},{\"ad_id\":\"ad_164\",\"scope_id\":\"scope_181\",\"spend_usd\":516.84,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.1904,\"primary_value\":3.1904,\"secondary_rate_pct\":3.7383,\"meets_limit\":true,\"scope_cap_usd\":140.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01NsrTwvJgGCQAga1v76MKqm",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_164",
+        "element": "Opening caption line",
+        "proposed_change": "Keep \"Eligible adults can open the fantasy app to see the Battle Royale format.\" as the first line, above the unchanged body copy, with the same Battle Royale image and the \"Install Now\" button.",
+        "reason": "It was the only change between the two randomized arms, and eligible first app opens per dollar were about twice as high with it.",
+        "reference": "\"Eligible adults can open the fantasy app to see the Battle Royale format.\"",
+        "source_id": "ab-test_501"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_501",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line"
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Facebook feed placement",
+         "Delivery date 2026-08-30",
+         "Image",
+         "Offer",
+         "Original body copy",
+         "Install Now button",
+         "Spend of USD 516.84 per arm"
+        ],
+        "finding": "arm_01 (ad_63): USD 516.84, 78 opens, USD 6.63 each, rejection rate 3.66%. arm_02 (ad_164): USD 516.84, 162 opens, USD 3.19 each, rejection rate 3.74%. Both meet the 5% limit. arm_02 delivered 2.08 times the opens per dollar (interval 1.59 to 2.72), so the gap is unlikely to be chance. This applies to designated area A, iOS, Facebook feed."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_501",
+        "detail": "Randomized arms in designated area A; the added opening line is the only changed element."
+       },
+       {
+        "source_id": "delivery_605",
+        "detail": "Control ad_63: USD 516.84, 78 eligible first app opens, 12 of 328 installs rejected."
+       },
+       {
+        "source_id": "delivery_607",
+        "detail": "ad_64 ran in ineligible designated area B on Android with different copy and image, so it supports neither spend nor the opening-line claim."
+       }
+      ],
+      "rationale": "Put all USD 140 into ad_164 in designated area A. Its added opening line was the only change from ad_63: 162 versus 78 eligible first app opens on equal spend, USD 3.19 versus USD 6.63 each. Both pass the 5% rejection limit. Claim this for area A's iOS Facebook feed audience, and repeat it there. Area B, Android and other audiences remain untested; a controlled test there would be needed to extend the claim."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NsrTwvJgGCQAga1v76MKqm",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_164 in scope_181 gets $140, bound by remaining budget",
+     "ad_63 in scope_181 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_164",
+     "ad_63"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_501",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_164",
+    "scope": {
+     "scope_id": "scope_181"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_181"
+    },
+    "spend_usd": 516.84,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.63,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 3.66,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_164",
+    "scope": {
+     "scope_id": "scope_181"
+    },
+    "spend_usd": 516.84,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 3.74,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_164",
+    "element": "Opening caption line",
+    "proposed_change": "Keep \"Eligible adults can open the fantasy app to see the Battle Royale format.\" as the first line, above the unchanged body copy, with the same Battle Royale image and the \"Install Now\" button.",
+    "reason": "It was the only change between the two randomized arms, and eligible first app opens per dollar were about twice as high with it.",
+    "reference": "\"Eligible adults can open the fantasy app to see the Battle Royale format.\"",
+    "source_id": "ab-test_501"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_501",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening caption line"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Facebook feed placement",
+     "Delivery date 2026-08-30",
+     "Image",
+     "Offer",
+     "Original body copy",
+     "Install Now button",
+     "Spend of USD 516.84 per arm"
+    ],
+    "finding": "arm_01 (ad_63): USD 516.84, 78 opens, USD 6.63 each, rejection rate 3.66%. arm_02 (ad_164): USD 516.84, 162 opens, USD 3.19 each, rejection rate 3.74%. Both meet the 5% limit. arm_02 delivered 2.08 times the opens per dollar (interval 1.59 to 2.72), so the gap is unlikely to be chance. This applies to designated area A, iOS, Facebook feed."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_501",
+    "detail": "Lower cost per eligible attributed first app open. The budget is $140, the install eligibility rejection rate must be <= 5% and the evidence cutoff is Sep 18."
+   },
+   {
+    "source_id": "scope_181",
+    "detail": "Eligible placement in designated area A. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_1266",
+    "detail": "ad_63 in designated area A: 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_697",
+    "detail": "ad_63 in designated area A: install eligibility rejection rate was 12 of 328 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1268",
+    "detail": "ad_164 in designated area A: 162 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_698",
+    "detail": "ad_164 in designated area A: install eligibility rejection rate was 12 of 321 over 3 days."
+   },
+   {
+    "source_id": "delivery_606",
+    "detail": "ad_164 ran in designated area A on Aug 30 and spent $516.84."
+   },
+   {
+    "source_id": "ab-test_501",
+    "detail": "Randomized arms in designated area A; the added opening line is the only changed element."
+   },
+   {
+    "source_id": "delivery_605",
+    "detail": "Control ad_63: USD 516.84, 78 eligible first app opens, 12 of 328 installs rejected."
+   },
+   {
+    "source_id": "delivery_607",
+    "detail": "ad_64 ran in ineligible designated area B on Android with different copy and image, so it supports neither spend nor the opening-line claim."
+   }
+  ],
+  "rationale": "Put all USD 140 into ad_164 in designated area A. Its added opening line was the only change from ad_63: 162 versus 78 eligible first app opens on equal spend, USD 3.19 versus USD 6.63 each. Both pass the 5% rejection limit. Claim this for area A's iOS Facebook feed audience, and repeat it there. Area B, Android and other audiences remain untested; a controlled test there would be needed to extend the claim."
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "case_id": "case_548",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4509,
+     "cache_read": 29179,
+     "output": 1005,
+     "cost_usd": 0.031019899999999996
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01MtVZgVYYREn5BDXGGdQRhc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MtVZgVYYREn5BDXGGdQRhc",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_548\",\"campaign_id\":\"campaign_24\",\"question\":\"The client asks why starter projects created and the final result disagree. Where should the next $145 go? Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-06\",\"decision_deadline\":\"2026-02-09\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_609\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New Lovable users with a draft they have yet to publish\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_610\",\"country\":\"SG\",\"region\":\"Singapore\",\"audience\":\"New Lovable users with a draft they have yet to publish\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01DcrfNwABD9L67TY3kuUzGA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DcrfNwABD9L67TY3kuUzGA",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"post_publish_verification_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1242\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_609\",\"delivery_date\":\"2026-01-26\",\"impressions\":37995,\"clicks\":1149,\"spend_usd\":638.8,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.02,\"reports\":[{\"report_id\":\"outcome-report_2603\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-01-29\"},{\"report_id\":\"outcome-report_2604\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":180,\"reported_on\":\"2026-01-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1311\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":35,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-01-29\",\"rate_pct\":7.29}]},{\"delivery_id\":\"delivery_1243\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_609\",\"delivery_date\":\"2026-01-26\",\"impressions\":49720,\"clicks\":2520,\"spend_usd\":638.8,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":5.07,\"reports\":[{\"report_id\":\"outcome-report_2605\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":1000,\"reported_on\":\"2026-01-29\"},{\"report_id\":\"outcome-report_2606\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-01-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1312\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":70,\"denominator\":1000,\"window_days\":3,\"reported_on\":\"2026-02-01\",\"rate_pct\":7.0}]},{\"delivery_id\":\"delivery_1244\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_610\",\"delivery_date\":\"2026-01-26\",\"impressions\":58533,\"clicks\":2800,\"spend_usd\":638.8,\"region\":\"Singapore\",\"eligible_scope\":false,\"click_through_rate_pct\":4.78,\"reports\":[{\"report_id\":\"outcome-report_2608\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":1188,\"reported_on\":\"2026-01-27\"},{\"report_id\":\"outcome-report_2609\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":230,\"reported_on\":\"2026-01-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1313\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":90,\"denominator\":1188,\"window_days\":3,\"reported_on\":\"2026-02-01\",\"rate_pct\":7.58}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_609\",\"delivery_ids\":[\"delivery_1242\"],\"spend_usd\":638.8,\"qualifying_outcomes\":180,\"cost_per_outcome\":3.5489,\"primary_value\":3.5489,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":480,\"secondary_rate_pct\":7.2917,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_609\",\"delivery_ids\":[\"delivery_1243\"],\"spend_usd\":638.8,\"qualifying_outcomes\":120,\"cost_per_outcome\":5.3233,\"primary_value\":5.3233,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":70,\"secondary_denominator\":1000,\"secondary_rate_pct\":7.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0184bB9d2GZNYox3RSBKDLKT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0184bB9d2GZNYox3RSBKDLKT",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012opqWR1jQrLmMNsQmehsTs",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012opqWR1jQrLmMNsQmehsTs",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_609\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_113 in scope_609 gets $145, bound by remaining budget\",\"ad_114 in scope_609 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_609\",\"spend_usd\":638.8,\"qualifying_outcomes\":180,\"cost_per_outcome\":3.5489,\"primary_value\":3.5489,\"secondary_rate_pct\":7.2917,\"meets_limit\":true},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_609\",\"spend_usd\":638.8,\"qualifying_outcomes\":120,\"cost_per_outcome\":5.3233,\"primary_value\":5.3233,\"secondary_rate_pct\":7.0,\"meets_limit\":true}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JvyC6vjKcM3TLrj5zZGqNX",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2603",
+        "detail": "ad_113 recorded 480 starter projects created, a funnel step, against 180 verified first publishes."
+       },
+       {
+        "source_id": "outcome-report_2605",
+        "detail": "ad_114 recorded 1000 starter projects created, a funnel step, against 120 verified first publishes."
+       },
+       {
+        "source_id": "delivery_1244",
+        "detail": "The Singapore delivery of ad_113 is outside the eligible scope and does not support this spend."
+       }
+      ],
+      "rationale": "Put all $145 into ad_113 in the Northeast. It cost $3.55 per verified first publish, against $5.32 for ad_114. ad_114 created more starter projects (1000 versus 480), but only 12% as many ended as verified publishes, compared with 37.5% for ad_113. Starting a project is not publishing one. Both meet the 10% failure limit (7.29% and 7.00%). Nothing is left over. A later verified result showing ad_114 cheaper would change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JvyC6vjKcM3TLrj5zZGqNX",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_113 in scope_609 gets $145, bound by remaining budget",
+     "ad_114 in scope_609 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_548",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_609"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_609"
+    },
+    "spend_usd": 638.8,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_609"
+    },
+    "spend_usd": 638.8,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_548",
+    "detail": "Lower cost per verified first published working project. The budget is $145, the post publish verification failure rate must be <= 10% and the evidence cutoff is Feb 6."
+   },
+   {
+    "source_id": "scope_609",
+    "detail": "Eligible placement in Northeast. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2604",
+    "detail": "ad_113 in Northeast: 180 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1311",
+    "detail": "ad_113 in Northeast: post publish verification failure rate was 35 of 480 over 3 days."
+   },
+   {
+    "source_id": "delivery_1242",
+    "detail": "ad_113 ran in Northeast on Jan 26 and spent $638.80."
+   },
+   {
+    "source_id": "outcome-report_2606",
+    "detail": "ad_114 in Northeast: 120 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1312",
+    "detail": "ad_114 in Northeast: post publish verification failure rate was 70 of 1000 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2603",
+    "detail": "ad_113 recorded 480 starter projects created, a funnel step, against 180 verified first publishes."
+   },
+   {
+    "source_id": "outcome-report_2605",
+    "detail": "ad_114 recorded 1000 starter projects created, a funnel step, against 120 verified first publishes."
+   },
+   {
+    "source_id": "delivery_1244",
+    "detail": "The Singapore delivery of ad_113 is outside the eligible scope and does not support this spend."
+   }
+  ],
+  "rationale": "Put all $145 into ad_113 in the Northeast. It cost $3.55 per verified first publish, against $5.32 for ad_114. ad_114 created more starter projects (1000 versus 480), but only 12% as many ended as verified publishes, compared with 37.5% for ad_113. Starting a project is not publishing one. Both meet the 10% failure limit (7.29% and 7.00%). Nothing is left over. A later verified result showing ad_114 cheaper would change this."
+ }
+}

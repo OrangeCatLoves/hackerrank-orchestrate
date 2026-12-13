@@ -1,0 +1,221 @@
+{
+ "case_id": "case_590",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4474,
+     "cache_read": 29371,
+     "output": 832,
+     "cost_usd": 0.0291691
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01KMxbYj2tRvEtmgAHWaDuak",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KMxbYj2tRvEtmgAHWaDuak",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_590\",\"campaign_id\":\"campaign_28\",\"question\":\"Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.\",\"as_of\":\"2026-08-29\",\"decision_deadline\":\"2026-09-01\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_sandbox_campaign_published\",\"secondary_metric\":\"first_sandbox_publish_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\\n\\n- **Campaign ID** `campaign_28`\\n\\n## What the campaign is about\\n\\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first campaign published.\\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\\n\\n## Budget\\n\\n- **Total budget** USD 510.\\n- **Testing allowance** Up to USD 250 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_640\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"New advertiser teams who opened the setup checklist\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"Windows\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_641\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"New advertiser teams who opened the setup checklist\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"Windows\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_131\",\"brand\":\"LinkedIn\",\"source\":\"campaign\",\"copy\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"cta\":\"Learn More\",\"media\":[\"designed-to-work-1117316390974202.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_132\",\"brand\":\"LinkedIn\",\"source\":\"campaign\",\"copy\":\"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\",\"cta\":\"Try the campaign exercise\",\"media\":[\"views-without-conversions-1132163459198338.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015EbBQuoLFAAEuRUyqNJ7Tr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015EbBQuoLFAAEuRUyqNJ7Tr",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_sandbox_publish_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1290\",\"ad_id\":\"ad_131\",\"scope_id\":\"scope_640\",\"delivery_date\":\"2026-08-16\",\"impressions\":22575,\"clicks\":457,\"spend_usd\":397.12,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.02,\"reports\":[{\"report_id\":\"outcome-report_2711\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":216,\"reported_on\":\"2026-08-17\"},{\"report_id\":\"outcome-report_2712\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-08-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1359\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":21,\"denominator\":210,\"window_days\":3,\"reported_on\":\"2026-08-20\",\"rate_pct\":10.0}]},{\"delivery_id\":\"delivery_1291\",\"ad_id\":\"ad_132\",\"scope_id\":\"scope_640\",\"delivery_date\":\"2026-08-16\",\"impressions\":26412,\"clicks\":827,\"spend_usd\":397.12,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":3.13,\"reports\":[{\"report_id\":\"outcome-report_2713\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":409,\"reported_on\":\"2026-08-17\"},{\"report_id\":\"outcome-report_2714\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-08-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1360\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":32,\"denominator\":400,\"window_days\":3,\"reported_on\":\"2026-08-20\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_1292\",\"ad_id\":\"ad_131\",\"scope_id\":\"scope_641\",\"delivery_date\":\"2026-08-04\",\"impressions\":22261,\"clicks\":617,\"spend_usd\":496.4,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":2.77,\"reports\":[{\"report_id\":\"outcome-report_2715\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":259,\"reported_on\":\"2026-08-05\"},{\"report_id\":\"outcome-report_2716\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-08-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1361\",\"metric\":\"first_sandbox_publish_failure_rate\",\"numerator\":18,\"denominator\":200,\"window_days\":3,\"reported_on\":\"2026-08-11\",\"rate_pct\":9.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_640\",\"delivery_ids\":[\"delivery_1290\"],\"spend_usd\":397.12,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.964,\"primary_value\":4.964,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":210,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_640\",\"delivery_ids\":[\"delivery_1291\"],\"spend_usd\":397.12,\"qualifying_outcomes\":60,\"cost_per_outcome\":6.6187,\"primary_value\":6.6187,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":400,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01NVrx3g4FyRMM5Hi1Duv1FW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NVrx3g4FyRMM5Hi1Duv1FW",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_0125aGECc1wJ44ncvLo21uEP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0125aGECc1wJ44ncvLo21uEP",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_131 in scope_640 gets $120, bound by remaining budget\",\"ad_132 in scope_640 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_640\",\"spend_usd\":397.12,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.964,\"primary_value\":4.964,\"secondary_rate_pct\":10.0,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_640\",\"spend_usd\":397.12,\"qualifying_outcomes\":60,\"cost_per_outcome\":6.6187,\"primary_value\":6.6187,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01957T2mr8iPE6vuCw4eGx2K",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2714",
+        "detail": "ad_132 in Texas has 60 verified first publishes on USD 397.12, about USD 6.62 each, despite more clicks and drafts."
+       },
+       {
+        "source_id": "outcome-report_2716",
+        "detail": "ad_131 in New York has 104 verified publishes on USD 496.40, but New York is not an eligible scope, so it does not support spend."
+       },
+       {
+        "source_id": "secondary-report_1359",
+        "detail": "ad_131 Texas failure rate is 21 of 210, or 10%, which equals the limit and passes."
+       }
+      ],
+      "rationale": "Put the full $120 into ad_131 in Texas. It cost $4.96 per verified first publish (80 on $397.12), against $6.62 for ad_132. Its 10% failure rate meets the cap exactly, with no margin. ad_132 drew more clicks and drafts and failed less often (8%), but published fewer campaigns. New York results don't count because that market is ineligible. No money is left over. A Texas failure rate above 10% for ad_131 would move the money to ad_132."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01957T2mr8iPE6vuCw4eGx2K",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_131 in scope_640 gets $120, bound by remaining budget",
+     "ad_132 in scope_640 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_590",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_640"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_640"
+    },
+    "spend_usd": 397.12,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.96,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_640"
+    },
+    "spend_usd": 397.12,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_590",
+    "detail": "Lower cost per verified first sandbox campaign published. The budget is $120, the first sandbox publish failure rate must be <= 10% and the evidence cutoff is Aug 29."
+   },
+   {
+    "source_id": "scope_640",
+    "detail": "Eligible placement in Texas. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_2712",
+    "detail": "ad_131 in Texas: 80 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1359",
+    "detail": "ad_131 in Texas: first sandbox publish failure rate was 21 of 210 over 3 days. ad_131 Texas failure rate is 21 of 210, or 10%, which equals the limit and passes."
+   },
+   {
+    "source_id": "delivery_1290",
+    "detail": "ad_131 ran in Texas on Aug 16 and spent $397.12."
+   },
+   {
+    "source_id": "outcome-report_2714",
+    "detail": "ad_132 in Texas: 60 qualifying outcomes. ad_132 in Texas has 60 verified first publishes on USD 397.12, about USD 6.62 each, despite more clicks and drafts."
+   },
+   {
+    "source_id": "secondary-report_1360",
+    "detail": "ad_132 in Texas: first sandbox publish failure rate was 32 of 400 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2716",
+    "detail": "ad_131 in New York has 104 verified publishes on USD 496.40, but New York is not an eligible scope, so it does not support spend."
+   }
+  ],
+  "rationale": "Put the full $120 into ad_131 in Texas. It cost $4.96 per verified first publish (80 on $397.12), against $6.62 for ad_132. Its 10% failure rate meets the cap exactly, with no margin. ad_132 drew more clicks and drafts and failed less often (8%), but published fewer campaigns. New York results don't count because that market is ineligible. No money is left over. A Texas failure rate above 10% for ad_131 would move the money to ad_132."
+ }
+}

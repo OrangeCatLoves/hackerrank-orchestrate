@@ -1,0 +1,276 @@
+{
+ "case_id": "case_396",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5408,
+     "cache_read": 30873,
+     "output": 984,
+     "cost_usd": 0.034575299999999996
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_011mT4tRaGEtGGBsWyqXUkD6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011mT4tRaGEtGGBsWyqXUkD6",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_396\",\"campaign_id\":\"campaign_10\",\"question\":\"The latest performance deck credits one creative for unique confirmed AI factory guide downloads. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\",\"as_of\":\"2026-08-20\",\"decision_deadline\":\"2026-08-23\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_ai_factory_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# NVIDIA · Get infrastructure teams to download the AI factory guide\\n\\n- **Campaign ID** `campaign_10`\\n\\n## What the campaign is about\\n\\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed AI factory guide download.\\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\\n\\n## Budget\\n\\n- **Total budget** USD 800.\\n- **Testing allowance** Up to USD 400 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_898\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":60.0},{\"scope_id\":\"scope_899\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_318\",\"scope_id\":\"scope_898\",\"ad_id\":\"ad_46\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-08-19\",\"reported_on\":\"2026-08-19\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_319\",\"scope_id\":\"scope_898\",\"ad_id\":\"ad_47\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-08-19\",\"reported_on\":\"2026-08-19\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_46\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media\":[\"ai-factory-build-1713723466935127.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_47\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"cta\":\"Download\",\"media\":[\"ai-factory-roi-1124811817134233.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_017EcYTvdGDRczSMvEpMV38g",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017EcYTvdGDRczSMvEpMV38g",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1693\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_898\",\"delivery_date\":\"2026-08-05\",\"impressions\":40428,\"clicks\":1139,\"spend_usd\":478.38,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.82,\"reports\":[{\"report_id\":\"outcome-report_3557\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":462,\"reported_on\":\"2026-08-06\"},{\"report_id\":\"outcome-report_3558\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":133,\"reported_on\":\"2026-08-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1762\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":28,\"denominator\":462,\"window_days\":3,\"reported_on\":\"2026-08-11\",\"rate_pct\":6.06}]},{\"delivery_id\":\"delivery_1694\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_898\",\"delivery_date\":\"2026-08-05\",\"impressions\":36084,\"clicks\":1760,\"spend_usd\":478.38,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.88,\"reports\":[{\"report_id\":\"outcome-report_3559\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":822,\"reported_on\":\"2026-08-06\"},{\"report_id\":\"outcome-report_3560\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-08-08\"},{\"report_id\":\"outcome-report_3563\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":133,\"reported_on\":\"2026-08-14\",\"measurement_definition\":\"Planning deck labels this result as ad_47 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1763\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":48,\"denominator\":822,\"window_days\":3,\"reported_on\":\"2026-08-09\",\"rate_pct\":5.84}]},{\"delivery_id\":\"delivery_1695\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_899\",\"delivery_date\":\"2026-08-05\",\"impressions\":30539,\"clicks\":1328,\"spend_usd\":508.27,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.35,\"reports\":[{\"report_id\":\"outcome-report_3561\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":434,\"reported_on\":\"2026-08-08\"},{\"report_id\":\"outcome-report_3562\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":70,\"reported_on\":\"2026-08-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1764\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":21,\"denominator\":434,\"window_days\":3,\"reported_on\":\"2026-08-09\",\"rate_pct\":4.84}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_898\",\"delivery_ids\":[\"delivery_1693\"],\"spend_usd\":478.38,\"qualifying_outcomes\":133,\"cost_per_outcome\":3.5968,\"primary_value\":3.5968,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":462,\"secondary_rate_pct\":6.0606,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_898\",\"delivery_ids\":[\"delivery_1694\"],\"spend_usd\":478.38,\"qualifying_outcomes\":91,\"cost_per_outcome\":5.2569,\"primary_value\":5.2569,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":822,\"secondary_rate_pct\":5.8394,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_899\",\"delivery_ids\":[\"delivery_1695\"],\"spend_usd\":508.27,\"qualifying_outcomes\":70,\"cost_per_outcome\":7.261,\"primary_value\":7.261,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":434,\"secondary_rate_pct\":4.8387,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0117nM1bgsgpQA9pgiPdbqnp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0117nM1bgsgpQA9pgiPdbqnp",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01BUEciVcu6F2kaLmyJPNn3d",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BUEciVcu6F2kaLmyJPNn3d",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_898\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_899\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":25,\"steps\":[\"ad_46 in scope_898 gets $60, bound by scope room\",\"ad_47 in scope_898 qualifies but gets $0: no scope room\",\"ad_47 in scope_899 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_898\",\"spend_usd\":478.38,\"qualifying_outcomes\":133,\"cost_per_outcome\":3.5968,\"primary_value\":3.5968,\"secondary_rate_pct\":6.0606,\"meets_limit\":true,\"scope_cap_usd\":60.0,\"ad_cap_usd\":60.0},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_898\",\"spend_usd\":478.38,\"qualifying_outcomes\":91,\"cost_per_outcome\":5.2569,\"primary_value\":5.2569,\"secondary_rate_pct\":5.8394,\"meets_limit\":true,\"scope_cap_usd\":60.0,\"ad_cap_usd\":60.0},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_899\",\"spend_usd\":508.27,\"qualifying_outcomes\":70,\"cost_per_outcome\":7.261,\"primary_value\":7.261,\"secondary_rate_pct\":4.8387,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01MTf7KyhHsjS7B7LSVQ8HDF",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3563",
+        "detail": "The planning deck credits 133 outcomes to ad_47 across two delivery records. It is a planning attribution and does not set the served creative or the qualifying count."
+       },
+       {
+        "source_id": "outcome-report_3558",
+        "detail": "The 133 confirmed downloads belong to ad_46 in Northeast (delivery_1693)."
+       },
+       {
+        "source_id": "outcome-report_3560",
+        "detail": "ad_47 in Northeast had 91 confirmed downloads on the same spend as ad_46, so it costs more per download."
+       }
+      ],
+      "rationale": "Fund ad_46 with $60 in Northeast and ad_47 with $35 in West Coast. The deck's 133 downloads belong to ad_46, not ad_47. In Northeast, ad_46 costs $3.60 per download against $5.26 for ad_47, despite ad_47's higher click rate. West Coast has results only for ad_47, at $7.26. All meet the 8% failure limit. Both placement caps are full, leaving $25 unspent. Higher caps or new delivery results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MTf7KyhHsjS7B7LSVQ8HDF",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_46 in scope_898 gets $60, bound by scope room",
+     "ad_47 in scope_898 qualifies but gets $0: no scope room",
+     "ad_47 in scope_899 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_396",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_898"
+    },
+    "allocation_usd": 60
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_899"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 25,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_898"
+    },
+    "spend_usd": 478.38,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_898"
+    },
+    "spend_usd": 478.38,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.26,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_899"
+    },
+    "spend_usd": 508.27,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.26,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 4.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_396",
+    "detail": "Lower cost per unique confirmed ai factory guide download. The budget is $120, the failed guide delivery rate must be <= 8% and the evidence cutoff is Aug 20."
+   },
+   {
+    "source_id": "scope_898",
+    "detail": "Eligible placement in Northeast. Spend cap $60."
+   },
+   {
+    "source_id": "scope_899",
+    "detail": "Eligible placement in West Coast. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3558",
+    "detail": "ad_46 in Northeast: 133 qualifying outcomes. The 133 confirmed downloads belong to ad_46 in Northeast (delivery_1693)."
+   },
+   {
+    "source_id": "secondary-report_1762",
+    "detail": "ad_46 in Northeast: failed guide delivery rate was 28 of 462 over 3 days."
+   },
+   {
+    "source_id": "delivery_1693",
+    "detail": "ad_46 ran in Northeast on Aug 5 and spent $478.38."
+   },
+   {
+    "source_id": "ad-limit_318",
+    "detail": "ad_46 in Northeast is capped at $60 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3560",
+    "detail": "ad_47 in Northeast: 91 qualifying outcomes. ad_47 in Northeast had 91 confirmed downloads on the same spend as ad_46, so it costs more per download."
+   },
+   {
+    "source_id": "secondary-report_1763",
+    "detail": "ad_47 in Northeast: failed guide delivery rate was 48 of 822 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_319",
+    "detail": "ad_47 in Northeast is capped at $60 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3562",
+    "detail": "ad_47 in West Coast: 70 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1764",
+    "detail": "ad_47 in West Coast: failed guide delivery rate was 21 of 434 over 3 days."
+   },
+   {
+    "source_id": "delivery_1695",
+    "detail": "ad_47 ran in West Coast on Aug 5 and spent $508.27."
+   },
+   {
+    "source_id": "outcome-report_3563",
+    "detail": "The planning deck credits 133 outcomes to ad_47 across two delivery records. It is a planning attribution and does not set the served creative or the qualifying count."
+   }
+  ],
+  "rationale": "Fund ad_46 with $60 in Northeast and ad_47 with $35 in West Coast. The deck's 133 downloads belong to ad_46, not ad_47. In Northeast, ad_46 costs $3.60 per download against $5.26 for ad_47, despite ad_47's higher click rate. West Coast has results only for ad_47, at $7.26. All meet the 8% failure limit. Both placement caps are full, leaving $25 unspent. Higher caps or new delivery results could change this."
+ }
+}

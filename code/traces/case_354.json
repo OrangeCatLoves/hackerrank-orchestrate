@@ -1,0 +1,289 @@
+{
+ "case_id": "case_354",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 18.1,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 7502,
+     "cache_read": 54598,
+     "output": 2146,
+     "cost_usd": 0.0569518
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01SZzBwWrotyqXHPRwZyFf7e",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SZzBwWrotyqXHPRwZyFf7e",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_354\",\"campaign_id\":\"campaign_12\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for attended qualified demos? Use delivery_2199 as the reference extract for this review. Count one attended Token Spend Management demo per qualifying company.\",\"as_of\":\"2026-01-17\",\"decision_deadline\":\"2026-01-21\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_qualified_token_spend_demo\",\"secondary_metric\":\"qualified_demo_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":20.0},\"campaign_brief\":\"# Ramp · Get finance teams to attend a Ramp AI-spend demo\\n\\n- **Campaign ID** `campaign_12`\\n\\n## What the campaign is about\\n\\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended qualified demo.\\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\\n\\n## Budget\\n\\n- **Total budget** USD 770.\\n- **Testing allowance** Up to USD 380 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\\n\",\"scopes\":[{\"scope_id\":\"scope_1251\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1252\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1253\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_54\",\"brand\":\"Ramp\",\"source\":\"campaign\",\"copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media\":[\"ai-cost-ownership-2699190287187759.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_55\",\"brand\":\"Ramp\",\"source\":\"campaign\",\"copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media\":[\"ai-spend-visibility-29895819873336825.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01SHSdGsLJF8hvZ6kH8zQ7L8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SHSdGsLJF8hvZ6kH8zQ7L8",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"qualified_demo_no_show_rate <= 20%\",\"deliveries\":[{\"delivery_id\":\"delivery_2199\",\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1251\",\"delivery_date\":\"2025-12-16\",\"impressions\":24828,\"clicks\":536,\"spend_usd\":372.48,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.16,\"reports\":[{\"report_id\":\"outcome-report_4620\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":536,\"reported_on\":\"2025-12-17\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2025-12-10 through 2025-12-16.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2196\",\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1252\",\"delivery_date\":\"2026-01-06\",\"impressions\":24364,\"clicks\":328,\"spend_usd\":394.4,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.35,\"reports\":[{\"report_id\":\"outcome-report_4619\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":328,\"reported_on\":\"2026-01-07\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2025-12-31 through 2026-01-06.\"},{\"report_id\":\"outcome-report_4613\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":152,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_4614\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-01-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2230\",\"metric\":\"qualified_demo_no_show_rate\",\"numerator\":28,\"denominator\":152,\"window_days\":3,\"reported_on\":\"2026-01-10\",\"rate_pct\":18.42}]},{\"delivery_id\":\"delivery_2197\",\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1252\",\"delivery_date\":\"2026-01-06\",\"impressions\":27849,\"clicks\":746,\"spend_usd\":394.4,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.68,\"reports\":[{\"report_id\":\"outcome-report_4615\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":204,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_4616\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-01-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2231\",\"metric\":\"qualified_demo_no_show_rate\",\"numerator\":32,\"denominator\":204,\"window_days\":3,\"reported_on\":\"2026-01-11\",\"rate_pct\":15.69}]},{\"delivery_id\":\"delivery_2198\",\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1253\",\"delivery_date\":\"2025-12-09\",\"impressions\":27033,\"clicks\":610,\"spend_usd\":464.52,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.26,\"reports\":[{\"report_id\":\"outcome-report_4617\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":190,\"reported_on\":\"2025-12-11\"},{\"report_id\":\"outcome-report_4618\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2025-12-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2232\",\"metric\":\"qualified_demo_no_show_rate\",\"numerator\":34,\"denominator\":190,\"window_days\":3,\"reported_on\":\"2025-12-12\",\"rate_pct\":17.89}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1252\",\"delivery_ids\":[\"delivery_2196\"],\"spend_usd\":394.4,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.93,\"primary_value\":4.93,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":152,\"secondary_rate_pct\":18.4211,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1252\",\"delivery_ids\":[\"delivery_2197\"],\"spend_usd\":394.4,\"qualifying_outcomes\":64,\"cost_per_outcome\":6.1625,\"primary_value\":6.1625,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":204,\"secondary_rate_pct\":15.6863,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01S1eoCH6TMC9ckbUduUEzPz",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01S1eoCH6TMC9ckbUduUEzPz",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01Wkp153CAaZBY1y6Am83Sh6",
+     "input": {
+      "delivery_id": "delivery_2199"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Wkp153CAaZBY1y6Am83Sh6",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2199\",\"ad_id\":\"ad_54\",\"delivery_date\":\"2025-12-16\",\"impressions\":24828,\"clicks\":536,\"interactions\":668,\"spend_usd\":372.48,\"source\":\"campaign\",\"brand\":\"Ramp\",\"click_through_rate_pct\":2.16,\"interaction_rate_pct\":2.69,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4620\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":536,\"reported_on\":\"2025-12-17\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2025-12-10 through 2025-12-16.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2196\",\"ad_id\":\"ad_54\",\"delivery_date\":\"2026-01-06\",\"impressions\":24364,\"clicks\":328,\"interactions\":448,\"spend_usd\":394.4,\"source\":\"campaign\",\"brand\":\"Ramp\",\"click_through_rate_pct\":1.35,\"interaction_rate_pct\":1.84,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4619\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":328,\"reported_on\":\"2026-01-07\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2025-12-31 through 2026-01-06.\"},{\"report_id\":\"outcome-report_4613\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":152,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_4614\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-01-11\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2197\",\"ad_id\":\"ad_55\",\"delivery_date\":\"2026-01-06\",\"impressions\":27849,\"clicks\":746,\"interactions\":966,\"spend_usd\":394.4,\"source\":\"campaign\",\"brand\":\"Ramp\",\"click_through_rate_pct\":2.68,\"interaction_rate_pct\":3.47,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4615\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":204,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_4616\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-01-11\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2196\":[],\"delivery_2197\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01NzepBuamXJsvY64DfBPNQj",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NzepBuamXJsvY64DfBPNQj",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1252\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_54 in scope_1252 gets $130, bound by remaining budget\",\"ad_55 in scope_1252 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1252\",\"spend_usd\":394.4,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.93,\"primary_value\":4.93,\"secondary_rate_pct\":18.4211,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1252\",\"spend_usd\":394.4,\"qualifying_outcomes\":64,\"cost_per_outcome\":6.1625,\"primary_value\":6.1625,\"secondary_rate_pct\":15.6863,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JFkcuYXZWfj2Mm5yypFfpF",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2199",
+        "detail": "Reference extract: same Northeast placement fields and paid outbound click definition over a full 7-day window, so it is a click benchmark only (CTR 2.16%, $0.69 per click, against ad_54's 1.35% and $1.20 in delivery_2196). It has no attended-demo or no-show data and sits in ineligible scope_1251."
+       },
+       {
+        "source_id": "outcome-report_4620",
+        "detail": "Defines the reference count as paid outbound clicks, 2025-12-10 through 2025-12-16, not attended demos."
+       },
+       {
+        "source_id": "delivery_2197",
+        "detail": "ad_55 passes the no-show limit at 15.69% but costs $6.16 per attended qualified demo, against $4.93 for ad_54."
+       },
+       {
+        "source_id": "delivery_2198",
+        "detail": "ad_55 West Coast cost of $3.87 per attended demo comes from ineligible scope_1253, so it cannot justify spend."
+       }
+      ],
+      "rationale": "Put all $130 into ad_54 in the eligible Northeast placement (scope_1252): $4.93 per attended qualified demo and 18.42% no-shows, within the 20% limit. ad_55 costs $6.16. delivery_2199 benchmarks outbound clicks only (2.16% click-through, $0.69 per click); it records no demos. West Coast's $3.87 is ineligible. No money is left over. Changed eligibility or newer attendance results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JFkcuYXZWfj2Mm5yypFfpF",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['0.69', '3.87']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JpFL5fGw3SSnmeF5vQSj4a",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2199",
+        "detail": "Reference extract: same Northeast placement fields and paid outbound click definition over a full 7-day window, so it is a click benchmark only (CTR 2.16%, $0.69 per click, against ad_54's 1.35% and $1.20 in delivery_2196). It has no attended-demo or no-show data and sits in ineligible scope_1251."
+       },
+       {
+        "source_id": "outcome-report_4620",
+        "detail": "Defines the reference count as paid outbound clicks, 2025-12-10 through 2025-12-16, not attended demos."
+       },
+       {
+        "source_id": "delivery_2197",
+        "detail": "ad_55 passes the no-show limit at 15.69% but costs $6.16 per attended qualified demo, against $4.93 for ad_54."
+       },
+       {
+        "source_id": "delivery_2198",
+        "detail": "ad_55 West Coast cost of $3.87 per attended demo comes from ineligible scope_1253, so it cannot justify spend."
+       }
+      ],
+      "rationale": "Put all $130 into ad_54 in the eligible Northeast placement (scope_1252): $4.93 per attended qualified demo and 18.42% no-shows, within the 20% limit. ad_55 costs $6.16. delivery_2199 benchmarks outbound clicks only (2.16% click-through, $0.69 per click); it records no demos. West Coast's $3.87 is ineligible. No money is left over. Changed eligibility or newer attendance results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JpFL5fGw3SSnmeF5vQSj4a",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_54 in scope_1252 gets $130, bound by remaining budget",
+     "ad_55 in scope_1252 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_354",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 18.42,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 15.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_354",
+    "detail": "Lower cost per attended qualified token spend demo. The budget is $130, the qualified demo no show rate must be <= 20% and the evidence cutoff is Jan 17."
+   },
+   {
+    "source_id": "scope_1252",
+    "detail": "Eligible placement in Northeast. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4614",
+    "detail": "ad_54 in Northeast: 80 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2230",
+    "detail": "ad_54 in Northeast: qualified demo no show rate was 28 of 152 over 3 days."
+   },
+   {
+    "source_id": "delivery_2196",
+    "detail": "ad_54 ran in Northeast on Jan 6 and spent $394.40."
+   },
+   {
+    "source_id": "outcome-report_4616",
+    "detail": "ad_55 in Northeast: 64 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2231",
+    "detail": "ad_55 in Northeast: qualified demo no show rate was 32 of 204 over 3 days."
+   },
+   {
+    "source_id": "delivery_2199",
+    "detail": "Reference extract: same Northeast placement fields and paid outbound click definition over a full 7-day window, so it is a click benchmark only (CTR 2.16%, $0.69 per click, against ad_54's 1.35% and $1.20 in delivery_2196). It has no attended-demo or no-show data and sits in ineligible scope_1251."
+   },
+   {
+    "source_id": "outcome-report_4620",
+    "detail": "Defines the reference count as paid outbound clicks, 2025-12-10 through 2025-12-16, not attended demos."
+   },
+   {
+    "source_id": "delivery_2197",
+    "detail": "ad_55 passes the no-show limit at 15.69% but costs $6.16 per attended qualified demo, against $4.93 for ad_54."
+   },
+   {
+    "source_id": "delivery_2198",
+    "detail": "ad_55 West Coast cost of $3.87 per attended demo comes from ineligible scope_1253, so it cannot justify spend."
+   }
+  ],
+  "rationale": "Put all $130 into ad_54 in the eligible Northeast placement (scope_1252): $4.93 per attended qualified demo and 18.42% no-shows, within the 20% limit. ad_55 costs $6.16. delivery_2199 benchmarks outbound clicks only (2.16% click-through, $0.69 per click); it records no demos. West Coast's $3.87 is ineligible. No money is left over. Changed eligibility or newer attendance results could change this."
+ }
+}

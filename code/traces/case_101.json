@@ -1,0 +1,321 @@
+{
+ "case_id": "case_101",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 18.1,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10093,
+     "cache_read": 42595,
+     "output": 2003,
+     "cost_usd": 0.0646815
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01MhLWoDBj16QTqAqRAuijKx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MhLWoDBj16QTqAqRAuijKx",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_101\",\"campaign_id\":\"campaign_22\",\"question\":\"LA store ops has sent the final pickup availability note for CHAGEE. Which image can we put into the placement today, and what visual element should carry over to a refresh? Use the current cancellation review as well. A paid order counts once after a shop fulfills the featured tiramisu drink.\",\"as_of\":\"2026-07-24\",\"decision_deadline\":\"2026-07-26\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_1113\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Local tea shoppers checking what they can order for pickup\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1114\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Local tea shoppers checking what they can order for pickup\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_649\",\"scope_id\":\"scope_1113\",\"ad_id\":\"ad_102\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-07-20\",\"reported_on\":\"2026-07-20\",\"reason\":\"Preliminary art request was for a matcha comparison card, subject to pickup inventory.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_652\",\"scope_id\":\"scope_1113\",\"ad_id\":\"ad_101\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-07-20\",\"reported_on\":\"2026-07-20\",\"reason\":\"Preliminary art request was for a matcha comparison card, subject to pickup inventory.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_650\",\"scope_id\":\"scope_1113\",\"ad_id\":\"ad_102\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-07-23\",\"reported_on\":\"2026-07-23\",\"reason\":\"The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_653\",\"scope_id\":\"scope_1113\",\"ad_id\":\"ad_101\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-07-23\",\"reported_on\":\"2026-07-23\",\"reason\":\"Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_106\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\",\"cta\":\"Learn More\",\"media\":[\"tiramisu-teas-2-1891550318706123-01.jpg\",\"tiramisu-teas-2-1891550318706123-02.jpg\",\"tiramisu-teas-2-1891550318706123-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_013EBsbr9pJxj9P3DEgMLNFJ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013EBsbr9pJxj9P3DEgMLNFJ",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2005\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_1113\",\"delivery_date\":\"2026-07-09\",\"impressions\":62210,\"clicks\":1928,\"spend_usd\":709.17,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":3.1,\"reports\":[{\"report_id\":\"outcome-report_4212\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":357,\"reported_on\":\"2026-07-10\"},{\"report_id\":\"outcome-report_4213\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":161,\"reported_on\":\"2026-07-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2068\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":21,\"denominator\":357,\"window_days\":3,\"reported_on\":\"2026-07-12\",\"rate_pct\":5.88}]},{\"delivery_id\":\"delivery_2006\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_1113\",\"delivery_date\":\"2026-07-09\",\"impressions\":59630,\"clicks\":1969,\"spend_usd\":709.17,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":3.3,\"reports\":[{\"report_id\":\"outcome-report_4214\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":406,\"reported_on\":\"2026-07-10\"},{\"report_id\":\"outcome-report_4215\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":161,\"reported_on\":\"2026-07-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2069\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":21,\"denominator\":406,\"window_days\":3,\"reported_on\":\"2026-07-12\",\"rate_pct\":5.17}]},{\"delivery_id\":\"delivery_2007\",\"ad_id\":\"ad_106\",\"scope_id\":\"scope_1114\",\"delivery_date\":\"2026-06-25\",\"impressions\":55721,\"clicks\":5106,\"spend_usd\":842.17,\"region\":\"Orange County\",\"eligible_scope\":false,\"click_through_rate_pct\":9.16,\"reports\":[{\"report_id\":\"outcome-report_4216\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":896,\"reported_on\":\"2026-06-27\"},{\"report_id\":\"outcome-report_4217\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":203,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2070\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":49,\"denominator\":896,\"window_days\":3,\"reported_on\":\"2026-06-30\",\"rate_pct\":5.47}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_1113\",\"delivery_ids\":[\"delivery_2005\"],\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"cost_per_outcome\":4.4048,\"primary_value\":4.4048,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":357,\"secondary_rate_pct\":5.8824,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_1113\",\"delivery_ids\":[\"delivery_2006\"],\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"cost_per_outcome\":4.4048,\"primary_value\":4.4048,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":406,\"secondary_rate_pct\":5.1724,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01BpUsWXVTS6u6RsYPe1U3QK",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BpUsWXVTS6u6RsYPe1U3QK",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_014awohpPCZ5Sghir8khk33g",
+     "input": {
+      "ad_id": "ad_101",
+      "delivery_id": "delivery_2006"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014awohpPCZ5Sghir8khk33g",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_101\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-02.jpg: still image",
+      "[image, 34673 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Sg5Z2QzdMqXuSuMFuHYEJB",
+     "input": {
+      "ad_id": "ad_102",
+      "delivery_id": "delivery_2005"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Sg5Z2QzdMqXuSuMFuHYEJB",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_102\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-01.jpg: still image",
+      "[image, 33947 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_016PRXy96zUS2JQXZRp7SaW5",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_1113",
+        "reason": "Image shows two served matcha drinks as the hero.",
+        "condition_quote": "Two served drinks or any matcha hero are outside the placement."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016PRXy96zUS2JQXZRp7SaW5",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1113\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_102 in scope_1113 gets $135, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_1113\",\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"cost_per_outcome\":4.4048,\"primary_value\":4.4048,\"secondary_rate_pct\":5.8824,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":135.0},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_1113\",\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"cost_per_outcome\":4.4048,\"primary_value\":4.4048,\"secondary_rate_pct\":5.1724,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":135.0,\"blocked_because\":[\"excluded by you: Image shows two served matcha drinks as the hero.\"]}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_1113\",\"reason\":\"Image shows two served matcha drinks as the hero.\",\"condition_quote\":\"Two served drinks or any matcha hero are outside the placement.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01137NcSPdJLq9RGfFZbnvxJ",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_102",
+        "element": "Single served cocoa-topped Da Hong Pao cup",
+        "proposed_change": "Keep one served Da Hong Pao with Cap cup, with its flat cocoa-dusted top clearly visible, as the hero of the refresh. The Da Hong Pao tea swirl inset may stay. Add no second served drink and no matcha hero.",
+        "reason": "It meets the current pickup availability sign-off.",
+        "reference": "Still image: one cocoa-topped CHAGEE cup in the main frame, labelled \"Silky cap & cocoa dusting\", with a \"Da Hong Pao tea\" swirl inset at right.",
+        "source_id": "ad-limit_650"
+       },
+       {
+        "ad_variant_id": "ad_102",
+        "element": "Caption",
+        "proposed_change": "In the refresh, replace the caption with \"Pick up the Da Hong Pao tiramisu milk tea with Cap at a participating CHAGEE shop.\" Confirm with store ops whether today's caption also needs this change.",
+        "reason": "The shipped caption offers matcha, while the availability note says shops can safely show only the Da Hong Pao with Cap.",
+        "reference": "\"Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\"",
+        "source_id": "ad-limit_650"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_650",
+        "detail": "In-force sign-off: only a single served Da Hong Pao with Cap cup; an ingredient inset is allowed; two served drinks or a matcha hero are not. It replaces the preliminary matcha comparison card request (ad-limit_649)."
+       },
+       {
+        "source_id": "ad-limit_653",
+        "detail": "Applies the same sign-off to ad_101, whose image shows two served matcha drinks."
+       },
+       {
+        "source_id": "delivery_2006",
+        "detail": "ad_101 matched ad_102 at $4.40 per fulfilled order with 5.17% cancellation, but its image fails the sign-off."
+       }
+      ],
+      "rationale": "Put the full $135 into ad_102, the single Da Hong Pao cup image, in Los Angeles. It delivered 161 fulfilled orders at $4.40 each, with 5.88% cancellations (21 of 357), within the 8% limit. ad_101 matched on cost and cancelled less (5.17%), but shows two matcha drinks, which the pickup note bars. Carry the single cocoa-topped cup into the refresh. Nothing is left over. A revised availability note could change this; check that the caption's matcha mention is acceptable."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01137NcSPdJLq9RGfFZbnvxJ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_101",
+       "scope_id": "scope_1113",
+       "reason": "Image shows two served matcha drinks as the hero.",
+       "condition_quote": "Two served drinks or any matcha hero are outside the placement."
+      }
+     ]
+    },
+    "steps": [
+     "ad_102 in scope_1113 gets $135, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_101",
+     "ad_102"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_101",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_1113"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_1113"
+    },
+    "spend_usd": 709.17,
+    "qualifying_outcomes": 161,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_1113"
+    },
+    "spend_usd": 709.17,
+    "qualifying_outcomes": 161,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "element": "Single served cocoa-topped Da Hong Pao cup",
+    "proposed_change": "Keep one served Da Hong Pao with Cap cup, with its flat cocoa-dusted top clearly visible, as the hero of the refresh. The Da Hong Pao tea swirl inset may stay. Add no second served drink and no matcha hero.",
+    "reason": "It meets the current pickup availability sign-off.",
+    "reference": "Still image: one cocoa-topped CHAGEE cup in the main frame, labelled \"Silky cap & cocoa dusting\", with a \"Da Hong Pao tea\" swirl inset at right.",
+    "source_id": "ad-limit_650"
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "element": "Caption",
+    "proposed_change": "In the refresh, replace the caption with \"Pick up the Da Hong Pao tiramisu milk tea with Cap at a participating CHAGEE shop.\" Confirm with store ops whether today's caption also needs this change.",
+    "reason": "The shipped caption offers matcha, while the availability note says shops can safely show only the Da Hong Pao with Cap.",
+    "reference": "\"Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\"",
+    "source_id": "ad-limit_650"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_101",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 24."
+   },
+   {
+    "source_id": "scope_1113",
+    "detail": "Eligible placement in Los Angeles. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_4213",
+    "detail": "ad_102 in Los Angeles: 161 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2068",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 21 of 357 over 3 days."
+   },
+   {
+    "source_id": "delivery_2005",
+    "detail": "ad_102 ran in Los Angeles on Jul 9 and spent $709.17."
+   },
+   {
+    "source_id": "ad-limit_650",
+    "detail": "ad_102 in Los Angeles is capped at $135 at the cutoff. In-force sign-off: only a single served Da Hong Pao with Cap cup; an ingredient inset is allowed; two served drinks or a matcha hero are not. It replaces the preliminary matcha comparison card request (ad-limit_649)."
+   },
+   {
+    "source_id": "outcome-report_4215",
+    "detail": "ad_101 in Los Angeles: 161 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2069",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 21 of 406 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_653",
+    "detail": "ad_101 in Los Angeles is capped at $135 at the cutoff. Applies the same sign-off to ad_101, whose image shows two served matcha drinks."
+   },
+   {
+    "source_id": "delivery_2006",
+    "detail": "ad_101 matched ad_102 at $4.40 per fulfilled order with 5.17% cancellation, but its image fails the sign-off."
+   }
+  ],
+  "rationale": "Put the full $135 into ad_102, the single Da Hong Pao cup image, in Los Angeles. It delivered 161 fulfilled orders at $4.40 each, with 5.88% cancellations (21 of 357), within the 8% limit. ad_101 matched on cost and cancelled less (5.17%), but shows two matcha drinks, which the pickup note bars. Carry the single cocoa-topped cup into the refresh. Nothing is left over. A revised availability note could change this; check that the caption's matcha mention is acceptable."
+ }
+}

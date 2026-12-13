@@ -1,0 +1,327 @@
+{
+ "case_id": "case_270",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.1,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 7382,
+     "cache_read": 45296,
+     "output": 1676,
+     "cost_usd": 0.050837600000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01NtvzMcJsjG6tjQnmgUB5ue",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NtvzMcJsjG6tjQnmgUB5ue",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_270\",\"campaign_id\":\"campaign_22\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-25\",\"decision_deadline\":\"2026-07-27\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_812\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_813\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_814\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01JL4gzuju7N3ukdP2D1jou4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JL4gzuju7N3ukdP2D1jou4",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1563\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_812\",\"delivery_date\":\"2026-07-12\",\"impressions\":57283,\"clicks\":2286,\"spend_usd\":936.88,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":3.99,\"reports\":[{\"report_id\":\"outcome-report_3289\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":413,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_3290\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1632\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":21,\"denominator\":413,\"window_days\":3,\"reported_on\":\"2026-07-16\",\"rate_pct\":5.08}]},{\"delivery_id\":\"delivery_1564\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_812\",\"delivery_date\":\"2026-07-12\",\"impressions\":82941,\"clicks\":3441,\"spend_usd\":936.88,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":4.15,\"reports\":[{\"report_id\":\"outcome-report_3291\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":1400,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_3292\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":49,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1633\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":77,\"denominator\":1400,\"window_days\":3,\"reported_on\":\"2026-07-17\",\"rate_pct\":5.5}]},{\"delivery_id\":\"delivery_1565\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_813\",\"delivery_date\":\"2026-07-12\",\"impressions\":50019,\"clicks\":2140,\"spend_usd\":936.88,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":4.28,\"reports\":[{\"report_id\":\"outcome-report_3293\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":406,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_3294\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":42,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1634\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":21,\"denominator\":406,\"window_days\":3,\"reported_on\":\"2026-07-18\",\"rate_pct\":5.17}]},{\"delivery_id\":\"delivery_1566\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_813\",\"delivery_date\":\"2026-07-12\",\"impressions\":84599,\"clicks\":3664,\"spend_usd\":936.88,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":4.33,\"reports\":[{\"report_id\":\"outcome-report_3295\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":1631,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_3296\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":133,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1635\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":91,\"denominator\":1631,\"window_days\":3,\"reported_on\":\"2026-07-15\",\"rate_pct\":5.58}]},{\"delivery_id\":\"delivery_1567\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_814\",\"delivery_date\":\"2026-07-12\",\"impressions\":102619,\"clicks\":3880,\"spend_usd\":2498.3,\"region\":\"Orange County\",\"eligible_scope\":false,\"click_through_rate_pct\":3.78,\"reports\":[{\"report_id\":\"outcome-report_3297\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":441,\"reported_on\":\"2026-07-14\"},{\"report_id\":\"outcome-report_3298\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":126,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1636\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":21,\"denominator\":441,\"window_days\":3,\"reported_on\":\"2026-07-16\",\"rate_pct\":4.76}]},{\"delivery_id\":\"delivery_1568\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_814\",\"delivery_date\":\"2026-07-12\",\"impressions\":63641,\"clicks\":1523,\"spend_usd\":1769.6,\"region\":\"Orange County\",\"eligible_scope\":false,\"click_through_rate_pct\":2.39,\"reports\":[{\"report_id\":\"outcome-report_3299\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":357,\"reported_on\":\"2026-07-13\"},{\"report_id\":\"outcome-report_3300\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":189,\"reported_on\":\"2026-07-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1637\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":14,\"denominator\":357,\"window_days\":3,\"reported_on\":\"2026-07-16\",\"rate_pct\":3.92}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_812\",\"delivery_ids\":[\"delivery_1563\"],\"spend_usd\":936.88,\"qualifying_outcomes\":105,\"cost_per_outcome\":8.9227,\"primary_value\":8.9227,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":413,\"secondary_rate_pct\":5.0847,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_812\",\"delivery_ids\":[\"delivery_1564\"],\"spend_usd\":936.88,\"qualifying_outcomes\":49,\"cost_per_outcome\":19.12,\"primary_value\":19.12,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":77,\"secondary_denominator\":1400,\"secondary_rate_pct\":5.5,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_813\",\"delivery_ids\":[\"delivery_1565\"],\"spend_usd\":936.88,\"qualifying_outcomes\":42,\"cost_per_outcome\":22.3067,\"primary_value\":22.3067,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":406,\"secondary_rate_pct\":5.1724,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_813\",\"delivery_ids\":[\"delivery_1566\"],\"spend_usd\":936.88,\"qualifying_outcomes\":133,\"cost_per_outcome\":7.0442,\"primary_value\":7.0442,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":91,\"secondary_denominator\":1631,\"secondary_rate_pct\":5.5794,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_018g7i2RiL7grfeQYq1yK9rW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018g7i2RiL7grfeQYq1yK9rW",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015d5Z1P2xYGAWBp2JGSUJC4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015d5Z1P2xYGAWBp2JGSUJC4",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_812\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_102 in scope_812 gets $135, bound by remaining budget\",\"ad_101 in scope_812 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_812\",\"spend_usd\":936.88,\"qualifying_outcomes\":105,\"cost_per_outcome\":8.9227,\"primary_value\":8.9227,\"secondary_rate_pct\":5.0847,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_812\",\"spend_usd\":936.88,\"qualifying_outcomes\":49,\"cost_per_outcome\":19.12,\"primary_value\":19.12,\"secondary_rate_pct\":5.5,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_813\",\"spend_usd\":936.88,\"qualifying_outcomes\":42,\"cost_per_outcome\":22.3067,\"primary_value\":22.3067,\"secondary_rate_pct\":5.1724,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_813\",\"spend_usd\":936.88,\"qualifying_outcomes\":133,\"cost_per_outcome\":7.0442,\"primary_value\":7.0442,\"secondary_rate_pct\":5.5794,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_013T2Mib1QGTRtsPRX3BNEE4",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3296",
+        "detail": "ad_101 on Los Angeles desktop had the lowest cost, 133 fulfilled orders at USD 7.04, but desktop (scope_813) has a USD 0 spend cap."
+       },
+       {
+        "source_id": "outcome-report_3292",
+        "detail": "ad_101 on Los Angeles mobile had 49 fulfilled orders at USD 19.12, despite 1,400 placed orders."
+       },
+       {
+        "source_id": "outcome-report_3294",
+        "detail": "ad_102 on desktop had 42 fulfilled orders at USD 22.31, so the ad ranking reverses between devices."
+       },
+       {
+        "source_id": "outcome-report_3300",
+        "detail": "Orange County Android is not an eligible placement, so its results do not justify spend."
+       }
+      ],
+      "rationale": "Put all USD 135 into ad_102 on Los Angeles mobile (scope_812): 105 fulfilled orders at USD 8.92 each, with 5.08% cancellations against an 8% limit. Device by ad is the breakdown that matters. ad_101 looks better with devices combined (USD 10.30 versus USD 12.75) and is cheapest on desktop (USD 7.04), but desktop's spend cap is zero and ad_101 costs USD 19.12 on mobile. Nothing is left over. A raised desktop cap would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013T2Mib1QGTRtsPRX3BNEE4",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['12.75']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BCeQ5AnWUb8g8R3iJUfar7",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3296",
+        "detail": "ad_101 on Los Angeles desktop had the lowest cost, 133 fulfilled orders at USD 7.04, but desktop (scope_813) has a USD 0 spend cap."
+       },
+       {
+        "source_id": "outcome-report_3292",
+        "detail": "ad_101 on Los Angeles mobile had 49 fulfilled orders at USD 19.12, despite 1,400 placed orders."
+       },
+       {
+        "source_id": "outcome-report_3294",
+        "detail": "ad_102 on desktop had 42 fulfilled orders at USD 22.31, so the ad ranking reverses between devices."
+       },
+       {
+        "source_id": "outcome-report_3300",
+        "detail": "Orange County Android is not an eligible placement, so its results do not justify spend."
+       }
+      ],
+      "rationale": "Put all USD 135 into ad_102 on Los Angeles mobile (scope_812): 105 fulfilled orders at USD 8.92 each, with 5.08% cancellations against an 8% limit. Device by ad is the breakdown that matters. ad_101 looks better with devices combined (USD 10.30 versus USD 12.75) and is cheapest on desktop (USD 7.04), but desktop's spend cap is zero and ad_101 costs USD 19.12 on mobile. Nothing is left over. A raised desktop cap would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BCeQ5AnWUb8g8R3iJUfar7",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_102 in scope_812 gets $135, bound by remaining budget",
+     "ad_101 in scope_812 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_270",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_812"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_812"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_812"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 49,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 19.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_813"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 42,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 22.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_813"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.58,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_270",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 25."
+   },
+   {
+    "source_id": "scope_812",
+    "detail": "Eligible placement in Los Angeles. Spend cap $135."
+   },
+   {
+    "source_id": "scope_813",
+    "detail": "Eligible placement in Los Angeles. Spend cap $0."
+   },
+   {
+    "source_id": "outcome-report_3290",
+    "detail": "ad_102 in Los Angeles: 105 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1632",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 21 of 413 over 3 days."
+   },
+   {
+    "source_id": "delivery_1563",
+    "detail": "ad_102 ran in Los Angeles on Jul 12 and spent $936.88."
+   },
+   {
+    "source_id": "outcome-report_3292",
+    "detail": "ad_101 in Los Angeles: 49 qualifying outcomes. ad_101 on Los Angeles mobile had 49 fulfilled orders at USD 19.12, despite 1,400 placed orders."
+   },
+   {
+    "source_id": "secondary-report_1633",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 77 of 1400 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3294",
+    "detail": "ad_102 in Los Angeles: 42 qualifying outcomes. ad_102 on desktop had 42 fulfilled orders at USD 22.31, so the ad ranking reverses between devices."
+   },
+   {
+    "source_id": "secondary-report_1634",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 21 of 406 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3296",
+    "detail": "ad_101 in Los Angeles: 133 qualifying outcomes. ad_101 on Los Angeles desktop had the lowest cost, 133 fulfilled orders at USD 7.04, but desktop (scope_813) has a USD 0 spend cap."
+   },
+   {
+    "source_id": "secondary-report_1635",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 91 of 1631 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3300",
+    "detail": "Orange County Android is not an eligible placement, so its results do not justify spend."
+   }
+  ],
+  "rationale": "Put all USD 135 into ad_102 on Los Angeles mobile (scope_812): 105 fulfilled orders at USD 8.92 each, with 5.08% cancellations against an 8% limit. Device by ad is the breakdown that matters. ad_101 looks better with devices combined (USD 10.30 versus USD 12.75) and is cheapest on desktop (USD 7.04), but desktop's spend cap is zero and ad_101 costs USD 19.12 on mobile. Nothing is left over. A raised desktop cap would change the plan."
+ }
+}

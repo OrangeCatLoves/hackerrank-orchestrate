@@ -1,0 +1,377 @@
+{
+ "case_id": "case_176",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 25.4,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 11448,
+     "cache_read": 50293,
+     "output": 2617,
+     "cost_usd": 0.07701130000000002
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01BHKuHq2eVCXZKGBHe6EU3H",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BHKuHq2eVCXZKGBHe6EU3H",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_176\",\"campaign_id\":\"campaign_09\",\"question\":\"Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2064 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"as_of\":\"2026-03-28\",\"decision_deadline\":\"2026-03-31\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1154\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1155\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_41\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_42\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_44\",\"brand\":\"Google Pixel\",\"source\":\"peer\",\"copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media\":[\"hilight-messaging-feature-preview-1961730711459941.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_012zUTzgf5Zgijy5uBcAtWKE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012zUTzgf5Zgijy5uBcAtWKE",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_fold8_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2061\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_1154\",\"delivery_date\":\"2026-03-17\",\"impressions\":91429,\"clicks\":2574,\"spend_usd\":1205.36,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.82,\"reports\":[{\"report_id\":\"outcome-report_4330\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":507,\"reported_on\":\"2026-03-18\"},{\"report_id\":\"outcome-report_4336\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2574,\"reported_on\":\"2026-03-18\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-03-11 through 2026-03-17.\"},{\"report_id\":\"outcome-report_4331\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":195,\"reported_on\":\"2026-03-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2116\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":39,\"denominator\":507,\"window_days\":7,\"reported_on\":\"2026-03-26\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_2062\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_1154\",\"delivery_date\":\"2026-03-17\",\"impressions\":97165,\"clicks\":2763,\"spend_usd\":1205.36,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.84,\"reports\":[{\"report_id\":\"outcome-report_4332\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":693,\"reported_on\":\"2026-03-20\"},{\"report_id\":\"outcome-report_4333\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":143,\"reported_on\":\"2026-03-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2117\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":55,\"denominator\":693,\"window_days\":7,\"reported_on\":\"2026-03-25\",\"rate_pct\":7.94}]},{\"delivery_id\":\"delivery_2063\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_1155\",\"delivery_date\":\"2026-02-17\",\"impressions\":92012,\"clicks\":2304,\"spend_usd\":1419.6,\"region\":\"Texas\",\"eligible_scope\":false,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_4334\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":624,\"reported_on\":\"2026-02-18\"},{\"report_id\":\"outcome-report_4335\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":325,\"reported_on\":\"2026-02-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2118\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":48,\"denominator\":624,\"window_days\":7,\"reported_on\":\"2026-02-25\",\"rate_pct\":7.69}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_1154\",\"delivery_ids\":[\"delivery_2061\"],\"spend_usd\":1205.36,\"qualifying_outcomes\":195,\"cost_per_outcome\":6.1813,\"primary_value\":6.1813,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":39,\"secondary_denominator\":507,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_1154\",\"delivery_ids\":[\"delivery_2062\"],\"spend_usd\":1205.36,\"qualifying_outcomes\":143,\"cost_per_outcome\":8.4291,\"primary_value\":8.4291,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":693,\"secondary_rate_pct\":7.9365,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0133h1119GG6Js1tsK54r3e7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0133h1119GG6Js1tsK54r3e7",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01VJTgvR9fkyJBJ6ELUcsYwQ",
+     "input": {
+      "delivery_id": "delivery_2064"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VJTgvR9fkyJBJ6ELUcsYwQ",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2064\",\"ad_id\":\"ad_44\",\"delivery_date\":\"2026-03-17\",\"impressions\":141135,\"clicks\":3045,\"interactions\":6210,\"spend_usd\":1531.2,\"source\":\"peer\",\"brand\":\"Google Pixel\",\"click_through_rate_pct\":2.16,\"interaction_rate_pct\":4.4,\"placement\":{\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4337\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":6210,\"reported_on\":\"2026-03-18\",\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-03-04 through 2026-03-17.\"},{\"report_id\":\"outcome-report_4338\",\"event\":\"completed_messaging_feature_demo\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-03-20\",\"measurement_definition\":\"Google Pixel campaign outcome. A verified completion of the messaging feature demo.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2061\",\"ad_id\":\"ad_41\",\"delivery_date\":\"2026-03-17\",\"impressions\":91429,\"clicks\":2574,\"interactions\":3692,\"spend_usd\":1205.36,\"source\":\"campaign\",\"brand\":\"Samsung\",\"click_through_rate_pct\":2.82,\"interaction_rate_pct\":4.04,\"placement\":{\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4330\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":507,\"reported_on\":\"2026-03-18\"},{\"report_id\":\"outcome-report_4336\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2574,\"reported_on\":\"2026-03-18\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-03-11 through 2026-03-17.\"},{\"report_id\":\"outcome-report_4331\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":195,\"reported_on\":\"2026-03-25\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2062\",\"ad_id\":\"ad_42\",\"delivery_date\":\"2026-03-17\",\"impressions\":97165,\"clicks\":2763,\"interactions\":3455,\"spend_usd\":1205.36,\"source\":\"campaign\",\"brand\":\"Samsung\",\"click_through_rate_pct\":2.84,\"interaction_rate_pct\":3.56,\"placement\":{\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4332\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":693,\"reported_on\":\"2026-03-20\"},{\"report_id\":\"outcome-report_4333\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":143,\"reported_on\":\"2026-03-25\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2061\":[],\"delivery_2062\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01NccL87bvGSE9DMRPpQseVS",
+     "input": {
+      "ad_id": "ad_44"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0165torXH6111ptwR4v1AGJf",
+     "input": {
+      "ad_id": "ad_41",
+      "delivery_id": "delivery_2061"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01AwvPyubkQbm87C2JArdjiJ",
+     "input": {
+      "ad_id": "ad_42",
+      "delivery_id": "delivery_2062"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NccL87bvGSE9DMRPpQseVS",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_44\", \"copy\": \"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\", \"cta\": \"Learn more\", \"note\": null}",
+      "hilight-messaging-feature-preview-1961730711459941.jpg: still image",
+      "[image, 22433 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0165torXH6111ptwR4v1AGJf",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_41\", \"copy\": \"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\", \"cta\": \"Learn More\", \"note\": null}",
+      "fold8-keep-group-chats-1127073049896464.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 79298 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AwvPyubkQbm87C2JArdjiJ",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_42\", \"copy\": \"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\", \"cta\": \"Learn More\", \"note\": null}",
+      "fold8-quick-share-2640137879781161.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 72992 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01KeoF4SxCcvT7zTEwAZNEFv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KeoF4SxCcvT7zTEwAZNEFv",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_41 in scope_1154 gets $160, bound by remaining budget\",\"ad_42 in scope_1154 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_1154\",\"spend_usd\":1205.36,\"qualifying_outcomes\":195,\"cost_per_outcome\":6.1813,\"primary_value\":6.1813,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_1154\",\"spend_usd\":1205.36,\"qualifying_outcomes\":143,\"cost_per_outcome\":8.4291,\"primary_value\":8.4291,\"secondary_rate_pct\":7.9365,\"meets_limit\":true,\"scope_cap_usd\":160.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016PszEmmrswGYNnWp87ZxRL",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_41",
+        "element": "End card at 00:14",
+        "proposed_change": "Test one added element: a single sent-message chat bubble above the phones on the end card, reading \"Still in the group chat.\" Keep the footage, ad copy, \"with RCS Messaging\" line, disclaimers and \"Learn More\" button unchanged. Use Samsung's own styling and no peer feature or offer.",
+        "reason": "The peer image uses one short chat bubble to make a messaging idea readable at a glance. This is an idea to test, not proof that it will raise retained orders.",
+        "reference": "Peer image detail: green chat bubble \"You're glowing\" with a 10:01 AM timestamp and double check marks, overlaid on the device. Target spot: ad_41 end card at about 00:14.",
+        "source_id": "ad_44"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_41",
+         "ad_41 with chat bubble"
+        ],
+        "varied": [
+         "Chat bubble on the end card"
+        ],
+        "held_fixed": [
+         "California iOS mobile Facebook feed audience",
+         "Video footage",
+         "Ad copy",
+         "Learn More button",
+         "Offer",
+         "Run dates",
+         "Equal spend per arm"
+        ],
+        "decision_rule": "Switch only if the bubble version has a lower cost per retained eligible switcher order, the difference is unlikely to be chance, and its return rate is 10% or less. Otherwise keep the current ad_41. Track outbound click rate as a diagnostic against ad_41's 2.82%, not as grounds to switch.",
+        "timing": "Not funded from this USD 160. Needs approval, a media quote and a sample size, and enough time for orders to pass the return window."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2064",
+        "detail": "Rejected as an engagement target. Its 4.4% interaction rate counts clicks and reactions over 2026-03-04 to 2026-03-17. The client's interaction counts carry no definition, and the client's click report covers 2026-03-11 to 2026-03-17. Its outcome is a messaging demo completion, not a retained order."
+       },
+       {
+        "source_id": "outcome-report_4336",
+        "detail": "ad_41's own outbound clicks (2,574 on 91,429 impressions, 2.82%) can serve as an internal engagement reference."
+       },
+       {
+        "source_id": "delivery_2062",
+        "detail": "ad_42 had more placed orders (693) but only 143 retained switcher orders, at USD 8.43 each, with a 7.94% return rate."
+       },
+       {
+        "source_id": "delivery_2063",
+        "detail": "Texas Android results fall outside the eligible scope and do not support spend."
+       }
+      ],
+      "rationale": "Put all USD 160 into ad_41 in California. It delivered 195 retained switcher orders at USD 6.18 each, with 7.69% returns, within the 10% limit. ad_42 cost USD 8.43 despite more placed orders. Don't set an engagement target from Google Pixel: its interaction measure and window don't match yours. Use ad_41's 2.82% outbound click rate instead. Nothing is left over. A better-performing, properly tested version could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016PszEmmrswGYNnWp87ZxRL",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_41 in scope_1154 gets $160, bound by remaining budget",
+     "ad_42 in scope_1154 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_44",
+     "ad_41",
+     "ad_42"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_176",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_1154"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_1154"
+    },
+    "spend_usd": 1205.36,
+    "qualifying_outcomes": 195,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_1154"
+    },
+    "spend_usd": 1205.36,
+    "qualifying_outcomes": 143,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "element": "End card at 00:14",
+    "proposed_change": "Test one added element: a single sent-message chat bubble above the phones on the end card, reading \"Still in the group chat.\" Keep the footage, ad copy, \"with RCS Messaging\" line, disclaimers and \"Learn More\" button unchanged. Use Samsung's own styling and no peer feature or offer.",
+    "reason": "The peer image uses one short chat bubble to make a messaging idea readable at a glance. This is an idea to test, not proof that it will raise retained orders.",
+    "reference": "Peer image detail: green chat bubble \"You're glowing\" with a 10:01 AM timestamp and double check marks, overlaid on the device. Target spot: ad_41 end card at about 00:14.",
+    "source_id": "ad_44"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_41",
+     "ad_41 with chat bubble"
+    ],
+    "varied": [
+     "Chat bubble on the end card"
+    ],
+    "held_fixed": [
+     "California iOS mobile Facebook feed audience",
+     "Video footage",
+     "Ad copy",
+     "Learn More button",
+     "Offer",
+     "Run dates",
+     "Equal spend per arm"
+    ],
+    "decision_rule": "Switch only if the bubble version has a lower cost per retained eligible switcher order, the difference is unlikely to be chance, and its return rate is 10% or less. Otherwise keep the current ad_41. Track outbound click rate as a diagnostic against ad_41's 2.82%, not as grounds to switch.",
+    "timing": "Not funded from this USD 160. Needs approval, a media quote and a sample size, and enough time for orders to pass the return window."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_176",
+    "detail": "Lower cost per retained eligible fold8 switcher order. The budget is $160, the eligible fold8 return rate must be <= 10% and the evidence cutoff is Mar 28."
+   },
+   {
+    "source_id": "scope_1154",
+    "detail": "Eligible placement in California. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_4331",
+    "detail": "ad_41 in California: 195 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2116",
+    "detail": "ad_41 in California: eligible fold8 return rate was 39 of 507 over 7 days."
+   },
+   {
+    "source_id": "delivery_2061",
+    "detail": "ad_41 ran in California on Mar 17 and spent $1,205.36."
+   },
+   {
+    "source_id": "outcome-report_4333",
+    "detail": "ad_42 in California: 143 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2117",
+    "detail": "ad_42 in California: eligible fold8 return rate was 55 of 693 over 7 days."
+   },
+   {
+    "source_id": "delivery_2064",
+    "detail": "Rejected as an engagement target. Its 4.4% interaction rate counts clicks and reactions over 2026-03-04 to 2026-03-17. The client's interaction counts carry no definition, and the client's click report covers 2026-03-11 to 2026-03-17. Its outcome is a messaging demo completion, not a retained order."
+   },
+   {
+    "source_id": "outcome-report_4336",
+    "detail": "ad_41's own outbound clicks (2,574 on 91,429 impressions, 2.82%) can serve as an internal engagement reference."
+   },
+   {
+    "source_id": "delivery_2062",
+    "detail": "ad_42 had more placed orders (693) but only 143 retained switcher orders, at USD 8.43 each, with a 7.94% return rate."
+   },
+   {
+    "source_id": "delivery_2063",
+    "detail": "Texas Android results fall outside the eligible scope and do not support spend."
+   }
+  ],
+  "rationale": "Put all USD 160 into ad_41 in California. It delivered 195 retained switcher orders at USD 6.18 each, with 7.69% returns, within the 10% limit. ad_42 cost USD 8.43 despite more placed orders. Don't set an engagement target from Google Pixel: its interaction measure and window don't match yours. Use ad_41's 2.82% outbound click rate instead. Nothing is left over. A better-performing, properly tested version could change the choice."
+ }
+}

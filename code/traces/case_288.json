@@ -1,0 +1,253 @@
+{
+ "case_id": "case_288",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7202,
+     "cache_read": 32146,
+     "output": 1506,
+     "cost_usd": 0.047098600000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01BZRugRyXHhcxzPNTEgB3Vx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BZRugRyXHhcxzPNTEgB3Vx",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_288\",\"campaign_id\":\"campaign_06\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_2155 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\",\"as_of\":\"2026-03-15\",\"decision_deadline\":\"2026-03-19\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"four_distinct_lines_active_and_ports_complete\",\"secondary_metric\":\"number_transfer_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# AT&T · Switch the whole household\\n\\n- **Campaign ID** `campaign_06`\\n\\n## What the campaign is about\\n\\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\\n\\n## Budget\\n\\n- **Total budget** USD 700.\\n- **Testing allowance** Up to USD 350 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1219\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Family plan shoppers comparing four-line costs\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1220\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Family plan shoppers comparing four-line costs\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1221\",\"country\":\"US\",\"region\":\"Houston\",\"audience\":\"Family plan shoppers comparing four-line costs\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_28\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"cta\":\"Shop Now\",\"media\":[\"bring-your-phone-still-1448495016928983.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_29\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\",\"cta\":\"Learn More\",\"media\":[\"bring-your-phone-video-1001434886017838.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01FFG72t34ZrSwLiKzwKsFEu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FFG72t34ZrSwLiKzwKsFEu",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"number_transfer_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2155\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_1219\",\"delivery_date\":\"2026-02-11\",\"impressions\":36880,\"clicks\":880,\"spend_usd\":535.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":false,\"click_through_rate_pct\":2.39,\"reports\":[{\"report_id\":\"outcome-report_4526\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":145,\"reported_on\":\"2026-02-12\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-02-05 through 2026-02-11.\"},{\"report_id\":\"outcome-report_4527\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":3710,\"reported_on\":\"2026-02-12\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2152\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_1220\",\"delivery_date\":\"2026-03-04\",\"impressions\":37375,\"clicks\":850,\"spend_usd\":566.5,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":2.27,\"reports\":[{\"report_id\":\"outcome-report_4519\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":225,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_4525\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":850,\"reported_on\":\"2026-03-05\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-02-26 through 2026-03-04.\"},{\"report_id\":\"outcome-report_4520\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-03-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2194\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":15,\"denominator\":225,\"window_days\":3,\"reported_on\":\"2026-03-10\",\"rate_pct\":6.67}]},{\"delivery_id\":\"delivery_2153\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_1220\",\"delivery_date\":\"2026-03-04\",\"impressions\":42114,\"clicks\":796,\"spend_usd\":566.5,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":1.89,\"reports\":[{\"report_id\":\"outcome-report_4521\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":300,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_4522\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":85,\"reported_on\":\"2026-03-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2195\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":20,\"denominator\":300,\"window_days\":3,\"reported_on\":\"2026-03-09\",\"rate_pct\":6.67}]},{\"delivery_id\":\"delivery_2154\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_1221\",\"delivery_date\":\"2026-02-04\",\"impressions\":40282,\"clicks\":777,\"spend_usd\":667.2,\"region\":\"Houston\",\"eligible_scope\":false,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_4523\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":224,\"reported_on\":\"2026-02-07\"},{\"report_id\":\"outcome-report_4524\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":155,\"reported_on\":\"2026-02-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2196\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":18,\"denominator\":224,\"window_days\":3,\"reported_on\":\"2026-02-09\",\"rate_pct\":8.04}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_1220\",\"delivery_ids\":[\"delivery_2152\"],\"spend_usd\":566.5,\"qualifying_outcomes\":105,\"cost_per_outcome\":5.3952,\"primary_value\":5.3952,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":15,\"secondary_denominator\":225,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_1220\",\"delivery_ids\":[\"delivery_2153\"],\"spend_usd\":566.5,\"qualifying_outcomes\":85,\"cost_per_outcome\":6.6647,\"primary_value\":6.6647,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":20,\"secondary_denominator\":300,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01VjEg9KDz2VVNkVVup2pxWW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VjEg9KDz2VVNkVVup2pxWW",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01PQXA2hjgovQjmqtkmQX5ft",
+     "input": {
+      "delivery_id": "delivery_2155"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PQXA2hjgovQjmqtkmQX5ft",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2155\",\"ad_id\":\"ad_28\",\"delivery_date\":\"2026-02-11\",\"impressions\":36880,\"clicks\":880,\"interactions\":1330,\"spend_usd\":535.0,\"source\":\"campaign\",\"brand\":\"AT&T\",\"click_through_rate_pct\":2.39,\"interaction_rate_pct\":3.61,\"placement\":{\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Family plan shoppers comparing four-line costs\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4526\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":145,\"reported_on\":\"2026-02-12\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-02-05 through 2026-02-11.\"},{\"report_id\":\"outcome-report_4527\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":3710,\"reported_on\":\"2026-02-12\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2152\",\"ad_id\":\"ad_28\",\"delivery_date\":\"2026-03-04\",\"impressions\":37375,\"clicks\":850,\"interactions\":1065,\"spend_usd\":566.5,\"source\":\"campaign\",\"brand\":\"AT&T\",\"click_through_rate_pct\":2.27,\"interaction_rate_pct\":2.85,\"placement\":{\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Family plan shoppers comparing four-line costs\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4519\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":225,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_4525\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":850,\"reported_on\":\"2026-03-05\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-02-26 through 2026-03-04.\"},{\"report_id\":\"outcome-report_4520\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-03-12\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2153\",\"ad_id\":\"ad_29\",\"delivery_date\":\"2026-03-04\",\"impressions\":42114,\"clicks\":796,\"interactions\":972,\"spend_usd\":566.5,\"source\":\"campaign\",\"brand\":\"AT&T\",\"click_through_rate_pct\":1.89,\"interaction_rate_pct\":2.31,\"placement\":{\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Family plan shoppers comparing four-line costs\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4521\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":300,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_4522\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":85,\"reported_on\":\"2026-03-12\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2152\":[],\"delivery_2153\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01LUNqnEvbgqM87Uo1sHHha8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LUNqnEvbgqM87Uo1sHHha8",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_28 in scope_1220 gets $145, bound by remaining budget\",\"ad_29 in scope_1220 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_1220\",\"spend_usd\":566.5,\"qualifying_outcomes\":105,\"cost_per_outcome\":5.3952,\"primary_value\":5.3952,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":145.0},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_1220\",\"spend_usd\":566.5,\"qualifying_outcomes\":85,\"cost_per_outcome\":6.6647,\"primary_value\":6.6647,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":145.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Ux3CtxwKN6Bqwy7CfKh967",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2155",
+        "detail": "Rejected as a benchmark for household cost or transfer failure: it has no qualifying household count and no failure report, only engaged and page sessions with an incomplete final day, and it sits in ineligible scope_1219."
+       },
+       {
+        "source_id": "outcome-report_4526",
+        "detail": "145 engaged sessions for 2026-02-05 to 2026-02-11 with a partial final day; this is not the client's success event."
+       },
+       {
+        "source_id": "delivery_2153",
+        "detail": "ad_29 passes at 6.67% transfer failure but cost USD 6.66 per qualifying household (85 households on USD 566.50), against USD 5.40 for ad_28."
+       },
+       {
+        "source_id": "delivery_2154",
+        "detail": "Houston Android delivery is in ineligible scope_1221, so its lower cost cannot justify spend."
+       }
+      ],
+      "rationale": "Put all USD 145 on ad_28 in Dallas–Fort Worth (scope_1220). It delivered 105 qualifying households at USD 5.40 each with 6.67% transfer failure, within the 10% limit. ad_29 cost USD 6.66. delivery_2155 is not a usable benchmark: it lacks household outcomes and failure data, and its sessions are partial. Houston looks cheaper but is ineligible. Nothing is left over. A higher scope cap, newly eligible placements or revised household counts could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Ux3CtxwKN6Bqwy7CfKh967",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_28 in scope_1220 gets $145, bound by remaining budget",
+     "ad_29 in scope_1220 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_288",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 85,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.66,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_288",
+    "detail": "Lower cost per four distinct lines active and ports complete. The budget is $145, the number transfer failure rate must be <= 10% and the evidence cutoff is Mar 15."
+   },
+   {
+    "source_id": "scope_1220",
+    "detail": "Eligible placement in Dallas–Fort Worth. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_4520",
+    "detail": "ad_28 in Dallas–Fort Worth: 105 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2194",
+    "detail": "ad_28 in Dallas–Fort Worth: number transfer failure rate was 15 of 225 over 3 days."
+   },
+   {
+    "source_id": "delivery_2152",
+    "detail": "ad_28 ran in Dallas–Fort Worth on Mar 4 and spent $566.50."
+   },
+   {
+    "source_id": "outcome-report_4522",
+    "detail": "ad_29 in Dallas–Fort Worth: 85 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2195",
+    "detail": "ad_29 in Dallas–Fort Worth: number transfer failure rate was 20 of 300 over 3 days."
+   },
+   {
+    "source_id": "delivery_2155",
+    "detail": "Rejected as a benchmark for household cost or transfer failure: it has no qualifying household count and no failure report, only engaged and page sessions with an incomplete final day, and it sits in ineligible scope_1219."
+   },
+   {
+    "source_id": "outcome-report_4526",
+    "detail": "145 engaged sessions for 2026-02-05 to 2026-02-11 with a partial final day; this is not the client's success event."
+   },
+   {
+    "source_id": "delivery_2153",
+    "detail": "ad_29 passes at 6.67% transfer failure but cost USD 6.66 per qualifying household (85 households on USD 566.50), against USD 5.40 for ad_28."
+   },
+   {
+    "source_id": "delivery_2154",
+    "detail": "Houston Android delivery is in ineligible scope_1221, so its lower cost cannot justify spend."
+   }
+  ],
+  "rationale": "Put all USD 145 on ad_28 in Dallas–Fort Worth (scope_1220). It delivered 105 qualifying households at USD 5.40 each with 6.67% transfer failure, within the 10% limit. ad_29 cost USD 6.66. delivery_2155 is not a usable benchmark: it lacks household outcomes and failure data, and its sessions are partial. Houston looks cheaper but is ineligible. Nothing is left over. A higher scope cap, newly eligible placements or revised household counts could change the plan."
+ }
+}

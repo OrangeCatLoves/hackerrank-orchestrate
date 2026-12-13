@@ -1,0 +1,394 @@
+{
+ "case_id": "case_52",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.6,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10376,
+     "cache_read": 49681,
+     "output": 2768,
+     "cost_usd": 0.0741721
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01MhUgnZxM6zyKuZqqbcyEtv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MhUgnZxM6zyKuZqqbcyEtv",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_52\",\"campaign_id\":\"campaign_16\",\"question\":\"Use the Nashik receipt pilot to reserve the next slot. The treatment looks better on the dashboard. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.\",\"as_of\":\"2026-05-22\",\"decision_deadline\":\"2026-05-24\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_eligible_in_store_purchase\",\"secondary_metric\":\"invalid_campaign_code_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amul · Bring people to a new Amul parlour\\n\\n- **Campaign ID** `campaign_16`\\n\\n## What the campaign is about\\n\\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified in-store purchase.\\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\\n\\n## Budget\\n\\n- **Total budget** USD 450.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_191\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Shoppers living near a participating Amul parlour\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_192\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Shoppers living near a participating Amul parlour\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_193\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Open prospecting outside the assigned eligibility cohort\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_703\",\"scope_id\":\"scope_191\",\"ad_id\":\"ad_71\",\"max_spend_usd\":150.0,\"effective_on\":\"2026-05-21\",\"reported_on\":\"2026-05-21\",\"reason\":\"For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_704\",\"scope_id\":\"scope_191\",\"ad_id\":\"ad_167\",\"max_spend_usd\":150.0,\"effective_on\":\"2026-05-21\",\"reported_on\":\"2026-05-21\",\"reason\":\"For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_167\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"Visit the Panchvati parlour in Nashik for this campaign.\\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"cta\":\"Learn more\",\"media\":[\"nashik-scooping-parlour-1931441694681199.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_71\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"cta\":\"Learn more\",\"media\":[\"nashik-scooping-parlour-1931441694681199.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_72\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\",\"cta\":\"Learn more\",\"media\":[\"parbhani-parlour-1705825387657865.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01HhDLVMXPgn8csu7Hyn5uBu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HhDLVMXPgn8csu7Hyn5uBu",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"invalid_campaign_code_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_621\",\"ad_id\":\"ad_71\",\"scope_id\":\"scope_191\",\"delivery_date\":\"2026-03-19\",\"impressions\":60183,\"clicks\":1992,\"spend_usd\":352.23,\"region\":\"Nashik\",\"eligible_scope\":true,\"click_through_rate_pct\":3.31,\"reports\":[{\"report_id\":\"outcome-report_1297\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":606,\"reported_on\":\"2026-03-20\"},{\"report_id\":\"outcome-report_1298\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_714\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":30,\"denominator\":327,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":9.17}]},{\"delivery_id\":\"delivery_622\",\"ad_id\":\"ad_167\",\"scope_id\":\"scope_191\",\"delivery_date\":\"2026-03-19\",\"impressions\":36109,\"clicks\":1428,\"spend_usd\":211.32,\"region\":\"Nashik\",\"eligible_scope\":true,\"click_through_rate_pct\":3.95,\"reports\":[{\"report_id\":\"outcome-report_1299\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":495,\"reported_on\":\"2026-03-20\"},{\"report_id\":\"outcome-report_1300\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_715\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":15,\"denominator\":180,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":8.33}]},{\"delivery_id\":\"delivery_624\",\"ad_id\":\"ad_72\",\"scope_id\":\"scope_192\",\"delivery_date\":\"2026-03-19\",\"impressions\":51550,\"clicks\":2376,\"spend_usd\":299.37,\"region\":\"Parbhani\",\"eligible_scope\":false,\"click_through_rate_pct\":4.61,\"reports\":[{\"report_id\":\"outcome-report_1303\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":928,\"reported_on\":\"2026-03-20\"},{\"report_id\":\"outcome-report_1304\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":96,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_717\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":33,\"denominator\":372,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":8.87}]},{\"delivery_id\":\"delivery_623\",\"ad_id\":\"ad_167\",\"scope_id\":\"scope_193\",\"delivery_date\":\"2026-03-19\",\"impressions\":24074,\"clicks\":1178,\"spend_usd\":140.91,\"region\":\"Nashik\",\"eligible_scope\":false,\"click_through_rate_pct\":4.89,\"reports\":[{\"report_id\":\"outcome-report_1301\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":330,\"reported_on\":\"2026-03-20\"},{\"report_id\":\"outcome-report_1302\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":57,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_716\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":12,\"denominator\":141,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":8.51}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_191\",\"delivery_ids\":[\"delivery_621\"],\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"cost_per_outcome\":7.3381,\"primary_value\":7.3381,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":327,\"secondary_rate_pct\":9.1743,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_167\",\"scope_id\":\"scope_191\",\"delivery_ids\":[\"delivery_622\"],\"spend_usd\":211.32,\"qualifying_outcomes\":24,\"cost_per_outcome\":8.805,\"primary_value\":8.805,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":15,\"secondary_denominator\":180,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LyT6KUCB6mbeuQVfiGP9gr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LyT6KUCB6mbeuQVfiGP9gr",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_52\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_191\",\"delivery_ids\":[\"delivery_621\"],\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"cost_per_outcome\":7.3381,\"primary_value\":7.3381,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":327,\"secondary_rate_pct\":9.1743,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1298\"],\"secondary_report_ids\":[\"secondary-report_714\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_621\",\"scope_id\":\"scope_191\",\"eligible_scope\":1,\"assignment_method\":\"Main control delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-05-22\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_167\",\"scope_id\":\"scope_191\",\"delivery_ids\":[\"delivery_622\"],\"spend_usd\":211.32,\"qualifying_outcomes\":24,\"cost_per_outcome\":8.805,\"primary_value\":8.805,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":15,\"secondary_denominator\":180,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1300\"],\"secondary_report_ids\":[\"secondary-report_715\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_167\",\"scope_id\":\"scope_193\",\"delivery_ids\":[\"delivery_623\"],\"spend_usd\":140.91,\"qualifying_outcomes\":57,\"cost_per_outcome\":2.4721,\"primary_value\":2.4721,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":141,\"secondary_rate_pct\":8.5106,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1302\"],\"secondary_report_ids\":[\"secondary-report_716\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_622\",\"scope_id\":\"scope_191\",\"eligible_scope\":1,\"assignment_method\":\"First treatment delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.\",\"changed_element\":\"The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-05-22\"},{\"delivery_id\":\"delivery_623\",\"scope_id\":\"scope_193\",\"eligible_scope\":0,\"assignment_method\":\"Refill delivery under the treatment label. Scope recorded separately from the main panel. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.\",\"changed_element\":\"The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-05-22\"}],\"pooled_if_the_notes_allow_it\":{\"ad_id\":\"ad_167\",\"scope_id\":\"scope_191\",\"delivery_ids\":[\"delivery_622\",\"delivery_623\"],\"spend_usd\":352.23,\"qualifying_outcomes\":81,\"cost_per_outcome\":4.3485,\"primary_value\":4.3485,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":27,\"secondary_denominator\":321,\"secondary_rate_pct\":8.4112,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1300\",\"outcome-report_1302\"],\"secondary_report_ids\":[\"secondary-report_715\",\"secondary-report_716\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.688,\"low\":1.181,\"high\":2.412,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01WPLqhY7QaYv1MUsamwkhKL",
+     "input": {
+      "ad_id": "ad_71",
+      "delivery_id": "delivery_621"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WPLqhY7QaYv1MUsamwkhKL",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_71\", \"copy\": \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\", \"cta\": \"Learn more\", \"note\": null}",
+      "nashik-scooping-parlour-1931441694681199.jpg: still image",
+      "[image, 42809 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01BQNBQh6g1TPSZVV8DQGBm1",
+     "input": {
+      "ad_id": "ad_167",
+      "delivery_id": "delivery_622"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BQNBQh6g1TPSZVV8DQGBm1",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_167\", \"copy\": \"Visit the Panchvati parlour in Nashik for this campaign.\\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\", \"cta\": \"Learn more\", \"note\": null}",
+      "nashik-scooping-parlour-1931441694681199.jpg: still image",
+      "[image, 42809 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01A5WagiPifw4gE6PdCLBK2V",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01A5WagiPifw4gE6PdCLBK2V",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_71 in scope_191 gets $150, bound by remaining budget\",\"ad_167 in scope_191 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_191\",\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"cost_per_outcome\":7.3381,\"primary_value\":7.3381,\"secondary_rate_pct\":9.1743,\"meets_limit\":true,\"scope_cap_usd\":150.0,\"ad_cap_usd\":150.0},{\"ad_id\":\"ad_167\",\"scope_id\":\"scope_191\",\"spend_usd\":211.32,\"qualifying_outcomes\":24,\"cost_per_outcome\":8.805,\"primary_value\":8.805,\"secondary_rate_pct\":8.3333,\"meets_limit\":true,\"scope_cap_usd\":150.0,\"ad_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_0169ZnpQFTyBX4bLiikzPFNe",
+     "input": {
+      "rationale": "Fund ad_71 in Nashik with USD 150: USD 7.34 per verified purchase (48), with 9.17% invalid codes. ad_167 cost USD 8.81 (24). Its dashboard lead (USD 4.35) comes from adding an ineligible open-prospecting refill, so no gain can be credited to the new opening line. Show only the top 76% of the storefront image, caption and \"Learn more\" unchanged. No money remains. A clean split test favouring the new line could change this.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_71",
+        "element": "Storefront artwork crop",
+        "proposed_change": "Ship only the top 76% of the image height, keeping the storefront and the headline \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.\" and removing the address. Keep the caption \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" and the \"Learn more\" CTA unchanged.",
+        "reason": "The full image shows a Sambhajinagar address, which the signed clearance excludes. Both historical arms ran uncropped, so past results do not measure the cropped render.",
+        "reference": "Bottom address lines: \"PLOT NO.-29 ... SAMBHAJINAGAR, MAHARASHTRA-431136\"",
+        "source_id": "ad-limit_703"
+       },
+       {
+        "ad_variant_id": "ad_167",
+        "element": "Storefront artwork crop, if this caption is ever funded",
+        "proposed_change": "Ship only the top 76% of the image height. Keep the supplied caption, beginning \"Visit the Panchvati parlour in Nashik for this campaign.\", and the \"Learn more\" CTA unchanged.",
+        "reason": "The same clearance applies to ad_167.",
+        "reference": "Bottom address lines showing Sambhajinagar",
+        "source_id": "ad-limit_704"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added first caption sentence: \"Visit the Panchvati parlour in Nashik for this campaign.\""
+        ],
+        "held_fixed": [
+         "Offer and CTA",
+         "Media and original body copy",
+         "Market, channel and delivery dates"
+        ],
+        "finding": "Main Nashik panel: arm_01 (ad_71) spent USD 352.23 for 48 purchases, USD 7.34 each, 9.17% invalid codes. arm_02 (ad_167) spent USD 211.32 for 24 purchases, USD 8.81 each, 8.33% invalid. Both meet the 10% limit. The ineligible refill (USD 140.91, 57 purchases, USD 2.47, 8.51%) cannot be pooled. The reported interval (ratio 1.69, 1.18 to 2.41) does not apply as evidence for the opening line. Repeat shoppers in the store-code batch and no signed cross-list key also mean the arms are not confirmed as disjoint."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current_caption",
+         "new_opening_line"
+        ],
+        "varied": [
+         "Added first sentence: \"Visit the Panchvati parlour in Nashik for this campaign.\""
+        ],
+        "held_fixed": [
+         "Top 76% image crop",
+         "Original body copy",
+         "Learn more CTA",
+         "Nashik eligible audience (scope_191), Facebook feed, Android, age 18-24",
+         "Same dates and equal spend per arm",
+         "Same purchase definition and 3-day invalid-code window"
+        ],
+        "decision_rule": "Switch to the new line only if its cost per verified purchase is lower with an interval that excludes no difference, and its invalid code rate is at or below 10%. If unclear, keep ad_71.",
+        "timing": "Not part of the USD 150 booking. No test price is quoted; it would need to fit the USD 220 testing allowance. Assign shoppers to one arm only using one shared de-duplicated shopper and receipt key, with no refills or open QR recruitment."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_52",
+        "detail": "Assignment notes: the store-code batch contains repeat shoppers, receipt counts reconcile within each delivery only, and no cross-list key is signed off."
+       },
+       {
+        "source_id": "delivery_623",
+        "detail": "Refill ran to open prospecting outside the eligibility cohort; it cannot support spend or be pooled with delivery_622."
+       },
+       {
+        "source_id": "delivery_622",
+        "detail": "ad_167 main panel: 24 purchases on USD 211.32, 15 of 180 codes invalid."
+       },
+       {
+        "source_id": "ad-limit_703",
+        "detail": "Signed clearance in force: top 76% render only, supplied caption and CTA unchanged."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0169ZnpQFTyBX4bLiikzPFNe",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_71 in scope_191 gets $150, bound by remaining budget",
+     "ad_167 in scope_191 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_71",
+     "ad_167"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_52",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_191"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_191"
+    },
+    "spend_usd": 352.23,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.34,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 9.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_167",
+    "scope": {
+     "scope_id": "scope_191"
+    },
+    "spend_usd": 211.32,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_71",
+    "element": "Storefront artwork crop",
+    "proposed_change": "Ship only the top 76% of the image height, keeping the storefront and the headline \"YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.\" and removing the address. Keep the caption \"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\" and the \"Learn more\" CTA unchanged.",
+    "reason": "The full image shows a Sambhajinagar address, which the signed clearance excludes. Both historical arms ran uncropped, so past results do not measure the cropped render.",
+    "reference": "Bottom address lines: \"PLOT NO.-29 ... SAMBHAJINAGAR, MAHARASHTRA-431136\"",
+    "source_id": "ad-limit_703"
+   },
+   {
+    "ad_variant_id": "ad_167",
+    "element": "Storefront artwork crop, if this caption is ever funded",
+    "proposed_change": "Ship only the top 76% of the image height. Keep the supplied caption, beginning \"Visit the Panchvati parlour in Nashik for this campaign.\", and the \"Learn more\" CTA unchanged.",
+    "reason": "The same clearance applies to ad_167.",
+    "reference": "Bottom address lines showing Sambhajinagar",
+    "source_id": "ad-limit_704"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_52",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added first caption sentence: \"Visit the Panchvati parlour in Nashik for this campaign.\""
+    ],
+    "held_fixed": [
+     "Offer and CTA",
+     "Media and original body copy",
+     "Market, channel and delivery dates"
+    ],
+    "finding": "Main Nashik panel: arm_01 (ad_71) spent USD 352.23 for 48 purchases, USD 7.34 each, 9.17% invalid codes. arm_02 (ad_167) spent USD 211.32 for 24 purchases, USD 8.81 each, 8.33% invalid. Both meet the 10% limit. The ineligible refill (USD 140.91, 57 purchases, USD 2.47, 8.51%) cannot be pooled. The reported interval (ratio 1.69, 1.18 to 2.41) does not apply as evidence for the opening line. Repeat shoppers in the store-code batch and no signed cross-list key also mean the arms are not confirmed as disjoint."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current_caption",
+     "new_opening_line"
+    ],
+    "varied": [
+     "Added first sentence: \"Visit the Panchvati parlour in Nashik for this campaign.\""
+    ],
+    "held_fixed": [
+     "Top 76% image crop",
+     "Original body copy",
+     "Learn more CTA",
+     "Nashik eligible audience (scope_191), Facebook feed, Android, age 18-24",
+     "Same dates and equal spend per arm",
+     "Same purchase definition and 3-day invalid-code window"
+    ],
+    "decision_rule": "Switch to the new line only if its cost per verified purchase is lower with an interval that excludes no difference, and its invalid code rate is at or below 10%. If unclear, keep ad_71.",
+    "timing": "Not part of the USD 150 booking. No test price is quoted; it would need to fit the USD 220 testing allowance. Assign shoppers to one arm only using one shared de-duplicated shopper and receipt key, with no refills or open QR recruitment."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_52",
+    "detail": "Lower cost per verified eligible in store purchase. The budget is $150, the invalid campaign code rate must be <= 10% and the evidence cutoff is May 22."
+   },
+   {
+    "source_id": "scope_191",
+    "detail": "Eligible placement in Nashik. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_1298",
+    "detail": "ad_71 in Nashik: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_714",
+    "detail": "ad_71 in Nashik: invalid campaign code rate was 30 of 327 over 3 days."
+   },
+   {
+    "source_id": "delivery_621",
+    "detail": "ad_71 ran in Nashik on Mar 19 and spent $352.23."
+   },
+   {
+    "source_id": "ad-limit_703",
+    "detail": "ad_71 in Nashik is capped at $150 at the cutoff. Signed clearance in force: top 76% render only, supplied caption and CTA unchanged."
+   },
+   {
+    "source_id": "outcome-report_1300",
+    "detail": "ad_167 in Nashik: 24 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_715",
+    "detail": "ad_167 in Nashik: invalid campaign code rate was 15 of 180 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_704",
+    "detail": "ad_167 in Nashik is capped at $150 at the cutoff."
+   },
+   {
+    "source_id": "ab-test_52",
+    "detail": "Assignment notes: the store-code batch contains repeat shoppers, receipt counts reconcile within each delivery only, and no cross-list key is signed off."
+   },
+   {
+    "source_id": "delivery_623",
+    "detail": "Refill ran to open prospecting outside the eligibility cohort; it cannot support spend or be pooled with delivery_622."
+   },
+   {
+    "source_id": "delivery_622",
+    "detail": "ad_167 main panel: 24 purchases on USD 211.32, 15 of 180 codes invalid."
+   }
+  ],
+  "rationale": "Fund ad_71 in Nashik with USD 150: USD 7.34 per verified purchase (48), with 9.17% invalid codes. ad_167 cost USD 8.81 (24). Its dashboard lead (USD 4.35) comes from adding an ineligible open-prospecting refill, so no gain can be credited to the new opening line. Show only the top 76% of the storefront image, caption and \"Learn more\" unchanged. No money remains. A clean split test favouring the new line could change this."
+ }
+}

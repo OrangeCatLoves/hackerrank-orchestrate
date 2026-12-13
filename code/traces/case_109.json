@@ -1,0 +1,300 @@
+{
+ "case_id": "case_109",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5890,
+     "cache_read": 30134,
+     "output": 1945,
+     "cost_usd": 0.04603940000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Lo4T6mw3tda6q4tVW5V2Bb",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Lo4T6mw3tda6q4tVW5V2Bb",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_109\",\"campaign_id\":\"campaign_13\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-07\",\"decision_deadline\":\"2026-04-10\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_366\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Small teams with a launch post saved in their workspace\",\"platform\":\"Fanout\",\"channel\":\"publishing_checklist\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_367\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Small teams with a launch post saved in their workspace\",\"platform\":\"Fanout\",\"channel\":\"publishing_checklist\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_79\",\"scope_id\":\"scope_366\",\"ad_id\":\"ad_61\",\"max_spend_usd\":67.0,\"effective_on\":\"2026-04-06\",\"reported_on\":\"2026-04-06\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_58\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_61\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01LuhMXVsdugiGUcJrWRwF8a",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LuhMXVsdugiGUcJrWRwF8a",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"two_channel_publication_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_871\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_366\",\"delivery_date\":\"2026-03-24\",\"impressions\":30946,\"clicks\":634,\"spend_usd\":271.52,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":2.05,\"reports\":[{\"report_id\":\"outcome-report_1758\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":378,\"reported_on\":\"2026-03-28\"},{\"report_id\":\"outcome-report_1761\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"reported_on\":\"2026-04-04\",\"settles_on\":\"2026-04-06\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_1762\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":0,\"reported_on\":\"2026-04-06\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"},{\"report_id\":\"outcome-report_1765\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-04-07\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_940\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":39,\"denominator\":378,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"rate_pct\":10.32}]},{\"delivery_id\":\"delivery_872\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_366\",\"delivery_date\":\"2026-03-24\",\"impressions\":38868,\"clicks\":1274,\"spend_usd\":322.44,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.28,\"reports\":[{\"report_id\":\"outcome-report_1759\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":356,\"reported_on\":\"2026-03-28\"},{\"report_id\":\"outcome-report_1760\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-03-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_941\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":36,\"denominator\":356,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"rate_pct\":10.11}]},{\"delivery_id\":\"delivery_873\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_367\",\"delivery_date\":\"2026-03-15\",\"impressions\":24959,\"clicks\":872,\"spend_usd\":135.76,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":3.49,\"reports\":[{\"report_id\":\"outcome-report_1763\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":228,\"reported_on\":\"2026-03-19\"},{\"report_id\":\"outcome-report_1764\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-03-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_942\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":20,\"denominator\":228,\"window_days\":3,\"reported_on\":\"2026-03-21\",\"rate_pct\":8.77}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_366\",\"delivery_ids\":[\"delivery_871\"],\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":39,\"secondary_denominator\":378,\"secondary_rate_pct\":10.3175,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_366\",\"delivery_ids\":[\"delivery_872\"],\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"cost_per_outcome\":7.3282,\"primary_value\":7.3282,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":356,\"secondary_rate_pct\":10.1124,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01GSUxVMbUyDDhq7anUsrxMv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GSUxVMbUyDDhq7anUsrxMv",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_017daYMQT7c1EbGCWD4S7oFf",
+     "input": {
+      "governing_reports": {
+       "delivery_871": "outcome-report_1762"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017daYMQT7c1EbGCWD4S7oFf",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"allocation_usd\":67}],\"unallocated_budget_usd\":68,\"steps\":[\"ad_61 in scope_366 gets $67, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_366\",\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"secondary_rate_pct\":10.3175,\"meets_limit\":true,\"blocked_because\":[\"zero settled qualifying outcomes, so no supported cost per outcome\"]},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_366\",\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"cost_per_outcome\":7.3282,\"primary_value\":7.3282,\"secondary_rate_pct\":10.1124,\"meets_limit\":true,\"ad_cap_usd\":67.0}],\"rules\":{\"governing_reports\":{\"delivery_871\":\"outcome-report_1762\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016YSUNBWyBJUhrBtit1eR1Z",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_58",
+        "element": "Opening-view line",
+        "proposed_change": "For the test version only, replace \"Open on the calendar\" with \"Open on the scheduled post preview\". Keep \"Schedule a test post\" as headline and button.",
+        "reason": "ad_58 has a settled count of zero. ad_61 uses the preview line and produced outcomes, but it also adds a checklist line, so the preview line is a hypothesis to test, not a proven cause.",
+        "reference": "Quoted copy: \"Open on the calendar\"",
+        "source_id": "ad_58"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_58",
+         "preview-line ad_58"
+        ],
+        "varied": [
+         "Opening-view line: \"Open on the calendar\" versus \"Open on the scheduled post preview\""
+        ],
+        "held_fixed": [
+         "US Eastern publishing checklist, desktop web, en-US, 18+",
+         "Small teams with a saved launch post",
+         "Headline and CTA \"Schedule a test post\"",
+         "Same dates and equal spend per arm",
+         "Randomly assigned, non-overlapping workspaces"
+        ],
+        "decision_rule": "Switch to the preview line only if it has a lower settled cost per first confirmed two-channel cross-post than the current ad_58 (any confirmed outcomes beat none) and its publication failure rate is 12% or less. If both arms record zero, or the gap could be chance, do not switch or scale either version.",
+        "timing": "Follow-up test, not funded by this plan. Price, sample size and dates need to be quoted and approved first. Read results only after outcomes settle."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1762",
+        "detail": "Final reconciled count for ad_58 in US Eastern is zero, which meets the account note's condition for a follow-up test."
+       },
+       {
+        "source_id": "outcome-report_1765",
+        "detail": "The dashboard zero is a placeholder and does not govern."
+       },
+       {
+        "source_id": "delivery_873",
+        "detail": "ad_58 recorded 8 outcomes in US Pacific, which is not an eligible scope, so it does not support spend."
+       },
+       {
+        "source_id": "ad-limit_79",
+        "detail": "ad_61 is capped at USD 67 in US Eastern."
+       }
+      ],
+      "rationale": "Commit USD 67 to ad_61 in US Eastern, its approved ceiling. It produced 44 confirmed cross-posts at USD 7.33 each, with a 10.11% failure rate against a 12% limit. ad_58 has a settled zero, so it gets no budget; its US Pacific results are outside the eligible market. USD 68 stays unallocated. Test a revised opening line for ad_58 once priced and approved. A higher ad_61 ceiling or qualifying test results could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016YSUNBWyBJUhrBtit1eR1Z",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_871": "outcome-report_1762"
+     }
+    },
+    "steps": [
+     "ad_61 in scope_366 gets $67, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_109",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "spend_usd": 271.52,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "spend_usd": 322.44,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "element": "Opening-view line",
+    "proposed_change": "For the test version only, replace \"Open on the calendar\" with \"Open on the scheduled post preview\". Keep \"Schedule a test post\" as headline and button.",
+    "reason": "ad_58 has a settled count of zero. ad_61 uses the preview line and produced outcomes, but it also adds a checklist line, so the preview line is a hypothesis to test, not a proven cause.",
+    "reference": "Quoted copy: \"Open on the calendar\"",
+    "source_id": "ad_58"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_58",
+     "preview-line ad_58"
+    ],
+    "varied": [
+     "Opening-view line: \"Open on the calendar\" versus \"Open on the scheduled post preview\""
+    ],
+    "held_fixed": [
+     "US Eastern publishing checklist, desktop web, en-US, 18+",
+     "Small teams with a saved launch post",
+     "Headline and CTA \"Schedule a test post\"",
+     "Same dates and equal spend per arm",
+     "Randomly assigned, non-overlapping workspaces"
+    ],
+    "decision_rule": "Switch to the preview line only if it has a lower settled cost per first confirmed two-channel cross-post than the current ad_58 (any confirmed outcomes beat none) and its publication failure rate is 12% or less. If both arms record zero, or the gap could be chance, do not switch or scale either version.",
+    "timing": "Follow-up test, not funded by this plan. Price, sample size and dates need to be quoted and approved first. Read results only after outcomes settle."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_109",
+    "detail": "Lower cost per first confirmed two channel cross post. The budget is $135, the two channel publication failure rate must be <= 12% and the evidence cutoff is Apr 7."
+   },
+   {
+    "source_id": "scope_366",
+    "detail": "Eligible placement in US Eastern. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_1762",
+    "detail": "ad_58 in US Eastern: 0 qualifying outcomes. Final reconciled count for ad_58 in US Eastern is zero, which meets the account note's condition for a follow-up test."
+   },
+   {
+    "source_id": "secondary-report_940",
+    "detail": "ad_58 in US Eastern: two channel publication failure rate was 39 of 378 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1760",
+    "detail": "ad_61 in US Eastern: 44 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_941",
+    "detail": "ad_61 in US Eastern: two channel publication failure rate was 36 of 356 over 3 days."
+   },
+   {
+    "source_id": "delivery_872",
+    "detail": "ad_61 ran in US Eastern on Mar 24 and spent $322.44."
+   },
+   {
+    "source_id": "ad-limit_79",
+    "detail": "ad_61 in US Eastern is capped at $67 at the cutoff. ad_61 is capped at USD 67 in US Eastern."
+   },
+   {
+    "source_id": "outcome-report_1765",
+    "detail": "The dashboard zero is a placeholder and does not govern."
+   },
+   {
+    "source_id": "delivery_873",
+    "detail": "ad_58 recorded 8 outcomes in US Pacific, which is not an eligible scope, so it does not support spend."
+   }
+  ],
+  "rationale": "Commit USD 67 to ad_61 in US Eastern, its approved ceiling. It produced 44 confirmed cross-posts at USD 7.33 each, with a 10.11% failure rate against a 12% limit. ad_58 has a settled zero, so it gets no budget; its US Pacific results are outside the eligible market. USD 68 stays unallocated. Test a revised opening line for ad_58 once priced and approved. A higher ad_61 ceiling or qualifying test results could change the plan."
+ }
+}

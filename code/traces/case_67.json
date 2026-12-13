@@ -1,0 +1,237 @@
+{
+ "case_id": "case_67",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5074,
+     "cache_read": 30069,
+     "output": 1272,
+     "cost_usd": 0.0360389
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_016rYGmTt1MDFytB12coPjSt",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016rYGmTt1MDFytB12coPjSt",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_67\",\"campaign_id\":\"campaign_26\",\"question\":\"The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\",\"as_of\":\"2026-06-19\",\"decision_deadline\":\"2026-06-22\",\"budget_usd\":155.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_coastal_collection_order\",\"outcome_value_usd\":42.0,\"secondary_metric\":\"coastal_collection_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Bose · Sell the Bose Coastal Collection before it sells out\\n\\n- **Campaign ID** `campaign_26`\\n\\n## What the campaign is about\\n\\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\\n\\n## Budget\\n\\n- **Total budget** USD 690.\\n- **Testing allowance** Up to USD 340 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\\n\",\"scopes\":[{\"scope_id\":\"scope_349\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Audio shoppers comparing available Coastal Collection colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_350\",\"country\":\"JP\",\"region\":\"Osaka\",\"audience\":\"Audio shoppers comparing available Coastal Collection colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_123\",\"brand\":\"Bose\",\"source\":\"campaign\",\"copy\":\"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"cta\":\"Shop Now\",\"media\":[\"coastal-sport-open-earbuds-2400310990780695.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_124\",\"brand\":\"Bose\",\"source\":\"campaign\",\"copy\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"cta\":\"Check availability\",\"media\":[\"coastal-quietcomfort-headphones-4530401040552792.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01D56KHszHpiCxGUN2RGCxvp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01D56KHszHpiCxGUN2RGCxvp",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"coastal_collection_return_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_843\",\"ad_id\":\"ad_123\",\"scope_id\":\"scope_349\",\"delivery_date\":\"2026-05-31\",\"impressions\":75144,\"clicks\":2093,\"spend_usd\":958.08,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":2.79,\"reports\":[{\"report_id\":\"outcome-report_1692\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":488,\"reported_on\":\"2026-06-02\"},{\"report_id\":\"outcome-report_1693\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":160,\"reported_on\":\"2026-06-08\"},{\"report_id\":\"outcome-report_1696\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-06-10\",\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include item returned, unfulfilled, or order tied to a different SKU.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_912\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":28,\"denominator\":488,\"window_days\":7,\"reported_on\":\"2026-06-07\",\"rate_pct\":5.74}]},{\"delivery_id\":\"delivery_844\",\"ad_id\":\"ad_124\",\"scope_id\":\"scope_349\",\"delivery_date\":\"2026-05-31\",\"impressions\":48637,\"clicks\":882,\"spend_usd\":958.08,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":1.81,\"reports\":[{\"report_id\":\"outcome-report_1694\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":190,\"reported_on\":\"2026-06-02\"},{\"report_id\":\"outcome-report_1695\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-06-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_913\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":12,\"denominator\":190,\"window_days\":7,\"reported_on\":\"2026-06-11\",\"rate_pct\":6.32}]},{\"delivery_id\":\"delivery_845\",\"ad_id\":\"ad_123\",\"scope_id\":\"scope_350\",\"delivery_date\":\"2026-05-31\",\"impressions\":62157,\"clicks\":1327,\"spend_usd\":958.08,\"region\":\"Osaka\",\"eligible_scope\":false,\"click_through_rate_pct\":2.13,\"reports\":[{\"report_id\":\"outcome-report_1697\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":256,\"reported_on\":\"2026-06-02\"},{\"report_id\":\"outcome-report_1698\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":200,\"reported_on\":\"2026-06-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_914\",\"metric\":\"coastal_collection_return_rate\",\"numerator\":14,\"denominator\":256,\"window_days\":7,\"reported_on\":\"2026-06-07\",\"rate_pct\":5.47}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_349\",\"delivery_ids\":[\"delivery_843\"],\"spend_usd\":958.08,\"qualifying_outcomes\":80,\"cost_per_outcome\":11.976,\"primary_value\":2401.92,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":488,\"secondary_rate_pct\":5.7377,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_349\",\"delivery_ids\":[\"delivery_844\"],\"spend_usd\":958.08,\"qualifying_outcomes\":112,\"cost_per_outcome\":8.5543,\"primary_value\":3745.92,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":190,\"secondary_rate_pct\":6.3158,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LAdTJnwgXrt4PYbcYbRCBG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LAdTJnwgXrt4PYbcYbRCBG",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01MGQYvcTcjeH5cH1wETvpCA",
+     "input": {
+      "governing_reports": {
+       "delivery_843": "outcome-report_1696"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MGQYvcTcjeH5cH1wETvpCA",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_349\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_124 in scope_349 gets $155, bound by remaining budget\",\"ad_123 in scope_349 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_349\",\"spend_usd\":958.08,\"qualifying_outcomes\":80,\"cost_per_outcome\":11.976,\"primary_value\":2401.92,\"secondary_rate_pct\":5.7377,\"meets_limit\":true,\"scope_cap_usd\":155.0},{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_349\",\"spend_usd\":958.08,\"qualifying_outcomes\":112,\"cost_per_outcome\":8.5543,\"primary_value\":3745.92,\"secondary_rate_pct\":6.3158,\"meets_limit\":true,\"scope_cap_usd\":155.0}],\"rules\":{\"governing_reports\":{\"delivery_843\":\"outcome-report_1696\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_0114LKmUn3eKL7aq51h6PuYv",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1696",
+        "detail": "Signed review replaces the earlier cumulative count of 160 for ad_123 with 80; it excludes returned, unfulfilled and different-SKU orders."
+       },
+       {
+        "source_id": "outcome-report_1692",
+        "detail": "ad_123 had 488 orders placed, a funnel count that is not the qualifying result of 80."
+       },
+       {
+        "source_id": "secondary-report_912",
+        "detail": "ad_123 recorded 28 returns in 488 orders (5.74%, 7-day window), so these returns alone do not explain the gap to 80."
+       },
+       {
+        "source_id": "outcome-report_1698",
+        "detail": "Osaka's 200 retained orders are from an ineligible market and do not support New York spend."
+       }
+      ],
+      "rationale": "Put all $155 into ad_124 in New York: 112 retained orders, $8.55 each, $3,745.92 net value, 6.32% returns. ad_123 drew more placed orders (488 against 190), but its signed review keeps only 80, replacing 160. Placed orders still include returned, unfulfilled and other-SKU orders; its 28 recorded returns explain only a small part. Osaka is ineligible. Nothing is left over. A later signed count or return result could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0114LKmUn3eKL7aq51h6PuYv",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_843": "outcome-report_1696"
+     }
+    },
+    "steps": [
+     "ad_124 in scope_349 gets $155, bound by remaining budget",
+     "ad_123 in scope_349 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_67",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "net_value",
+     "value": 2401.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.74,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "net_value",
+     "value": 3745.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 6.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_67",
+    "detail": "Maximize net value from retained eligible coastal collection order. The budget is $155, the coastal collection return rate must be <= 8% and the evidence cutoff is Jun 19."
+   },
+   {
+    "source_id": "scope_349",
+    "detail": "Eligible placement in New York. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_1696",
+    "detail": "ad_123 in New York: 80 qualifying outcomes. Signed review replaces the earlier cumulative count of 160 for ad_123 with 80; it excludes returned, unfulfilled and different-SKU orders."
+   },
+   {
+    "source_id": "secondary-report_912",
+    "detail": "ad_123 in New York: coastal collection return rate was 28 of 488 over 7 days. ad_123 recorded 28 returns in 488 orders (5.74%, 7-day window), so these returns alone do not explain the gap to 80."
+   },
+   {
+    "source_id": "outcome-report_1695",
+    "detail": "ad_124 in New York: 112 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_913",
+    "detail": "ad_124 in New York: coastal collection return rate was 12 of 190 over 7 days."
+   },
+   {
+    "source_id": "delivery_844",
+    "detail": "ad_124 ran in New York on May 31 and spent $958.08."
+   },
+   {
+    "source_id": "outcome-report_1692",
+    "detail": "ad_123 had 488 orders placed, a funnel count that is not the qualifying result of 80."
+   },
+   {
+    "source_id": "outcome-report_1698",
+    "detail": "Osaka's 200 retained orders are from an ineligible market and do not support New York spend."
+   }
+  ],
+  "rationale": "Put all $155 into ad_124 in New York: 112 retained orders, $8.55 each, $3,745.92 net value, 6.32% returns. ad_123 drew more placed orders (488 against 190), but its signed review keeps only 80, replacing 160. Placed orders still include returned, unfulfilled and other-SKU orders; its 28 recorded returns explain only a small part. Osaka is ineligible. Nothing is left over. A later signed count or return result could change this."
+ }
+}

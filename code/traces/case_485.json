@@ -1,0 +1,253 @@
+{
+ "case_id": "case_485",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6666,
+     "cache_read": 31594,
+     "output": 1299,
+     "cost_usd": 0.042829400000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01MVefRJQwA77r7EUaUfVyvC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MVefRJQwA77r7EUaUfVyvC",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_485\",\"campaign_id\":\"campaign_10\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2286 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\",\"as_of\":\"2026-08-23\",\"decision_deadline\":\"2026-08-26\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_ai_factory_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# NVIDIA · Get infrastructure teams to download the AI factory guide\\n\\n- **Campaign ID** `campaign_10`\\n\\n## What the campaign is about\\n\\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed AI factory guide download.\\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\\n\\n## Budget\\n\\n- **Total budget** USD 800.\\n- **Testing allowance** Up to USD 400 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1314\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center architects sizing DGX capacity\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1315\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center architects sizing DGX capacity\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1316\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Data center architects sizing DGX capacity\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_46\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media\":[\"ai-factory-build-1713723466935127.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_47\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"cta\":\"Download\",\"media\":[\"ai-factory-roi-1124811817134233.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01NicjWNnoG2sREshaBj9jHa",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NicjWNnoG2sREshaBj9jHa",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2286\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1314\",\"delivery_date\":\"2026-07-22\",\"impressions\":34520,\"clicks\":776,\"spend_usd\":362.44,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.25,\"reports\":[{\"report_id\":\"outcome-report_4801\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":776,\"reported_on\":\"2026-07-23\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-16 through 2026-07-22.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2283\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1315\",\"delivery_date\":\"2026-08-12\",\"impressions\":32568,\"clicks\":444,\"spend_usd\":383.76,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.36,\"reports\":[{\"report_id\":\"outcome-report_4794\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":147,\"reported_on\":\"2026-08-13\"},{\"report_id\":\"outcome-report_4800\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":444,\"reported_on\":\"2026-08-13\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-08-06 through 2026-08-12.\"},{\"report_id\":\"outcome-report_4795\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-08-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2305\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":6,\"denominator\":147,\"window_days\":3,\"reported_on\":\"2026-08-17\",\"rate_pct\":4.08}]},{\"delivery_id\":\"delivery_2284\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1315\",\"delivery_date\":\"2026-08-12\",\"impressions\":31386,\"clicks\":800,\"spend_usd\":383.76,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.55,\"reports\":[{\"report_id\":\"outcome-report_4796\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":196,\"reported_on\":\"2026-08-13\"},{\"report_id\":\"outcome-report_4797\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-08-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2306\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":12,\"denominator\":196,\"window_days\":3,\"reported_on\":\"2026-08-15\",\"rate_pct\":6.12}]},{\"delivery_id\":\"delivery_2285\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1316\",\"delivery_date\":\"2026-07-15\",\"impressions\":25648,\"clicks\":532,\"spend_usd\":452.0,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.07,\"reports\":[{\"report_id\":\"outcome-report_4798\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":254,\"reported_on\":\"2026-07-18\"},{\"report_id\":\"outcome-report_4799\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-07-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2307\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":14,\"denominator\":254,\"window_days\":3,\"reported_on\":\"2026-07-18\",\"rate_pct\":5.51}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1315\",\"delivery_ids\":[\"delivery_2283\"],\"spend_usd\":383.76,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.797,\"primary_value\":4.797,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":147,\"secondary_rate_pct\":4.0816,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1315\",\"delivery_ids\":[\"delivery_2284\"],\"spend_usd\":383.76,\"qualifying_outcomes\":64,\"cost_per_outcome\":5.9962,\"primary_value\":5.9962,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":196,\"secondary_rate_pct\":6.1224,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01GdXNf7nir8VppMKBUDF5qx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GdXNf7nir8VppMKBUDF5qx",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_019SbCVw7VToBN3cQeKm3hFZ",
+     "input": {
+      "delivery_id": "delivery_2286"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019SbCVw7VToBN3cQeKm3hFZ",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2286\",\"ad_id\":\"ad_46\",\"delivery_date\":\"2026-07-22\",\"impressions\":34520,\"clicks\":776,\"interactions\":968,\"spend_usd\":362.44,\"source\":\"campaign\",\"brand\":\"NVIDIA\",\"click_through_rate_pct\":2.25,\"interaction_rate_pct\":2.8,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center architects sizing DGX capacity\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4801\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":776,\"reported_on\":\"2026-07-23\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-16 through 2026-07-22.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2283\",\"ad_id\":\"ad_46\",\"delivery_date\":\"2026-08-12\",\"impressions\":32568,\"clicks\":444,\"interactions\":576,\"spend_usd\":383.76,\"source\":\"campaign\",\"brand\":\"NVIDIA\",\"click_through_rate_pct\":1.36,\"interaction_rate_pct\":1.77,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center architects sizing DGX capacity\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4794\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":147,\"reported_on\":\"2026-08-13\"},{\"report_id\":\"outcome-report_4800\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":444,\"reported_on\":\"2026-08-13\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-08-06 through 2026-08-12.\"},{\"report_id\":\"outcome-report_4795\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-08-15\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2284\",\"ad_id\":\"ad_47\",\"delivery_date\":\"2026-08-12\",\"impressions\":31386,\"clicks\":800,\"interactions\":1047,\"spend_usd\":383.76,\"source\":\"campaign\",\"brand\":\"NVIDIA\",\"click_through_rate_pct\":2.55,\"interaction_rate_pct\":3.34,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center architects sizing DGX capacity\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4796\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":196,\"reported_on\":\"2026-08-13\"},{\"report_id\":\"outcome-report_4797\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-08-15\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2283\":[],\"delivery_2284\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_019cV2jZV5Y74j4pQp8z3P6B",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019cV2jZV5Y74j4pQp8z3P6B",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1315\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_46 in scope_1315 gets $120, bound by remaining budget\",\"ad_47 in scope_1315 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1315\",\"spend_usd\":383.76,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.797,\"primary_value\":4.797,\"secondary_rate_pct\":4.0816,\"meets_limit\":true,\"scope_cap_usd\":120.0},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1315\",\"spend_usd\":383.76,\"qualifying_outcomes\":64,\"cost_per_outcome\":5.9962,\"primary_value\":5.9962,\"secondary_rate_pct\":6.1224,\"meets_limit\":true,\"scope_cap_usd\":120.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01VsefxdEsTZ6cCbWhvKhTc9",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2286",
+        "detail": "Rejected as a download or cost benchmark: it has no confirmed guide downloads and no failed-delivery rate. Its 2.25% click-through rate on 776 paid outbound clicks can serve only as an engagement target."
+       },
+       {
+        "source_id": "outcome-report_4801",
+        "detail": "Reference clicks are paid outbound clicks over seven days, 2026-07-16 to 2026-07-22."
+       },
+       {
+        "source_id": "outcome-report_4800",
+        "detail": "ad_46 in the eligible Northeast placement uses the same paid outbound click definition over seven days; its click-through rate was 1.36%."
+       },
+       {
+        "source_id": "delivery_2284",
+        "detail": "ad_47 qualified with 64 confirmed downloads on $383.76, $6.00 each, with 6.12% failed delivery, but costs more than ad_46."
+       }
+      ],
+      "rationale": "Put all $120 into ad_46 in Northeast. It delivered 80 confirmed guide downloads at $4.80 each, with 4.08% failed delivery against the 8% limit. ad_47 drew more clicks but cost $6.00 per download. delivery_2286 is no benchmark for downloads or cost: it records only clicks. Its 2.25% click-through rate, against ad_46's 1.36%, can serve only as an engagement target. Newer confirmed downloads or failure rates could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VsefxdEsTZ6cCbWhvKhTc9",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_46 in scope_1315 gets $120, bound by remaining budget",
+     "ad_47 in scope_1315 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_485",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_1315"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_1315"
+    },
+    "spend_usd": 383.76,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 4.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_1315"
+    },
+    "spend_usd": 383.76,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_485",
+    "detail": "Lower cost per unique confirmed ai factory guide download. The budget is $120, the failed guide delivery rate must be <= 8% and the evidence cutoff is Aug 23."
+   },
+   {
+    "source_id": "scope_1315",
+    "detail": "Eligible placement in Northeast. Spend cap $120."
+   },
+   {
+    "source_id": "outcome-report_4795",
+    "detail": "ad_46 in Northeast: 80 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2305",
+    "detail": "ad_46 in Northeast: failed guide delivery rate was 6 of 147 over 3 days."
+   },
+   {
+    "source_id": "delivery_2283",
+    "detail": "ad_46 ran in Northeast on Aug 12 and spent $383.76."
+   },
+   {
+    "source_id": "outcome-report_4797",
+    "detail": "ad_47 in Northeast: 64 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2306",
+    "detail": "ad_47 in Northeast: failed guide delivery rate was 12 of 196 over 3 days."
+   },
+   {
+    "source_id": "delivery_2286",
+    "detail": "Rejected as a download or cost benchmark: it has no confirmed guide downloads and no failed-delivery rate. Its 2.25% click-through rate on 776 paid outbound clicks can serve only as an engagement target."
+   },
+   {
+    "source_id": "outcome-report_4801",
+    "detail": "Reference clicks are paid outbound clicks over seven days, 2026-07-16 to 2026-07-22."
+   },
+   {
+    "source_id": "outcome-report_4800",
+    "detail": "ad_46 in the eligible Northeast placement uses the same paid outbound click definition over seven days; its click-through rate was 1.36%."
+   },
+   {
+    "source_id": "delivery_2284",
+    "detail": "ad_47 qualified with 64 confirmed downloads on $383.76, $6.00 each, with 6.12% failed delivery, but costs more than ad_46."
+   }
+  ],
+  "rationale": "Put all $120 into ad_46 in Northeast. It delivered 80 confirmed guide downloads at $4.80 each, with 4.08% failed delivery against the 8% limit. ad_47 drew more clicks but cost $6.00 per download. delivery_2286 is no benchmark for downloads or cost: it records only clicks. Its 2.25% click-through rate, against ad_46's 1.36%, can serve only as an engagement target. Newer confirmed downloads or failure rates could change the plan."
+ }
+}

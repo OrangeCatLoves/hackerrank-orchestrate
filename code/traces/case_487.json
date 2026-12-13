@@ -1,0 +1,220 @@
+{
+ "case_id": "case_487",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4290,
+     "cache_read": 28895,
+     "output": 1005,
+     "cost_usd": 0.0301155
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01UvCLoySn4Xh3pkfXvmuiQk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UvCLoySn4Xh3pkfXvmuiQk",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_487\",\"campaign_id\":\"campaign_01\",\"question\":\"Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\",\"as_of\":\"2026-01-27\",\"decision_deadline\":\"2026-01-30\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_kit_request\",\"secondary_metric\":\"kit_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# IKEA · Get the free wall-anchoring kit\\n\\n- **Campaign ID** `campaign_01`\\n\\n## What the campaign is about\\n\\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_576\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"Dresser owners who opened the model checker\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_114\",\"scope_id\":\"scope_576\",\"ad_id\":\"ad_05\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-01-26\",\"reported_on\":\"2026-01-26\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_01\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_05\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01PDVXFfAGLD7EBnpgaqPjEs",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PDVXFfAGLD7EBnpgaqPjEs",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"kit_eligibility_rejection_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1190\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_576\",\"delivery_date\":\"2026-01-16\",\"impressions\":7204,\"clicks\":254,\"spend_usd\":89.35,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":3.53,\"reports\":[{\"report_id\":\"outcome-report_2488\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":105,\"reported_on\":\"2026-01-17\"},{\"report_id\":\"outcome-report_2491\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"reported_on\":\"2026-01-24\",\"settles_on\":\"2026-01-31\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1259\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":10,\"denominator\":105,\"window_days\":3,\"reported_on\":\"2026-01-21\",\"rate_pct\":9.52}]},{\"delivery_id\":\"delivery_1191\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_576\",\"delivery_date\":\"2026-01-16\",\"impressions\":9420,\"clicks\":303,\"spend_usd\":89.35,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":3.22,\"reports\":[{\"report_id\":\"outcome-report_2489\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":81,\"reported_on\":\"2026-01-17\"},{\"report_id\":\"outcome-report_2490\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-01-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1260\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":8,\"denominator\":81,\"window_days\":3,\"reported_on\":\"2026-01-21\",\"rate_pct\":9.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_576\",\"delivery_ids\":[\"delivery_1190\"],\"spend_usd\":89.35,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":10,\"secondary_denominator\":105,\"secondary_rate_pct\":9.5238,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-01-31\"},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_576\",\"delivery_ids\":[\"delivery_1191\"],\"spend_usd\":89.35,\"qualifying_outcomes\":11,\"cost_per_outcome\":8.1227,\"primary_value\":8.1227,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":81,\"secondary_rate_pct\":9.8765,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_014nqcTw5wM4nVsgQUeD4BbG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014nqcTw5wM4nVsgQUeD4BbG",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01TcjUoMnbGazYV2tDN2SFiN",
+     "input": {
+      "min_confirmed_outcomes": 9
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TcjUoMnbGazYV2tDN2SFiN",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_576\"},\"allocation_usd\":60}],\"unallocated_budget_usd\":60,\"steps\":[\"ad_05 in scope_576 gets $60, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_576\",\"spend_usd\":89.35,\"secondary_rate_pct\":9.5238,\"meets_limit\":true,\"blocked_because\":[\"qualifying outcomes pending until 2026-01-31\"]},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_576\",\"spend_usd\":89.35,\"qualifying_outcomes\":11,\"cost_per_outcome\":8.1227,\"primary_value\":8.1227,\"secondary_rate_pct\":9.8765,\"meets_limit\":true,\"ad_cap_usd\":60.0}],\"rules\":{\"min_confirmed_outcomes\":9}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Jx1hzwpvrUCtjp9yjbUTRF",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2491",
+        "detail": "ad_01 confirmed requests are still under qualification review and settle on 2026-01-31, after the 2026-01-30 deadline."
+       },
+       {
+        "source_id": "ad-limit_114",
+        "detail": "The in-force ceiling limits ad_05 to USD 60."
+       }
+      ],
+      "rationale": "Commit $60, not $120, to ad_05 in New York City. It has 11 confirmed requests at $8.12 each and a 9.88% rejection rate, within the 12% limit. Its approved ceiling is $60. ad_01 cannot be funded: its confirmed count is pending until January 31, after the January 30 deadline. Hold the remaining $60. A higher ad_05 ceiling or a confirmed ad_01 result could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Jx1hzwpvrUCtjp9yjbUTRF",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "min_confirmed_outcomes": 9
+    },
+    "steps": [
+     "ad_05 in scope_576 gets $60, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_487",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_576"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_576"
+    },
+    "spend_usd": 89.35,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_576"
+    },
+    "spend_usd": 89.35,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_487",
+    "detail": "Lower cost per confirmed eligible kit request. The budget is $120, the kit eligibility rejection rate must be <= 12% and the evidence cutoff is Jan 27."
+   },
+   {
+    "source_id": "scope_576",
+    "detail": "Eligible placement in New York City. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2491",
+    "detail": "ad_01 in New York City: qualifying outcomes pending, expected Jan 31. ad_01 confirmed requests are still under qualification review and settle on 2026-01-31, after the 2026-01-30 deadline."
+   },
+   {
+    "source_id": "secondary-report_1259",
+    "detail": "ad_01 in New York City: kit eligibility rejection rate was 10 of 105 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2490",
+    "detail": "ad_05 in New York City: 11 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1260",
+    "detail": "ad_05 in New York City: kit eligibility rejection rate was 8 of 81 over 3 days."
+   },
+   {
+    "source_id": "delivery_1191",
+    "detail": "ad_05 ran in New York City on Jan 16 and spent $89.35."
+   },
+   {
+    "source_id": "ad-limit_114",
+    "detail": "ad_05 in New York City is capped at $60 at the cutoff. The in-force ceiling limits ad_05 to USD 60."
+   }
+  ],
+  "rationale": "Commit $60, not $120, to ad_05 in New York City. It has 11 confirmed requests at $8.12 each and a 9.88% rejection rate, within the 12% limit. Its approved ceiling is $60. ad_01 cannot be funded: its confirmed count is pending until January 31, after the January 30 deadline. Hold the remaining $60. A higher ad_05 ceiling or a confirmed ad_01 result could change this."
+ }
+}

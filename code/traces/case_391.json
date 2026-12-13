@@ -1,0 +1,452 @@
+{
+ "case_id": "case_391",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 34.7,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 14560,
+     "cache_read": 54338,
+     "output": 3986,
+     "cost_usd": 0.10355379999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_015RFTtrbfVwCsKJ6cXditHg",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015RFTtrbfVwCsKJ6cXditHg",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_391\",\"campaign_id\":\"campaign_18\",\"question\":\"The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-07-03\",\"decision_deadline\":\"2026-07-07\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1275\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"Shoppers checking available slots for a first grocery order\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1276\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Shoppers checking available slots for a first grocery order\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_935\",\"scope_id\":\"scope_1275\",\"ad_id\":\"ad_221\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_937\",\"scope_id\":\"scope_1275\",\"ad_id\":\"ad_220\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_939\",\"scope_id\":\"scope_1275\",\"ad_id\":\"ad_221\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-07-02\",\"reported_on\":\"2026-07-02\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_940\",\"scope_id\":\"scope_1275\",\"ad_id\":\"ad_220\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-07-02\",\"reported_on\":\"2026-07-02\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_220\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_221\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_83\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Q3PCkbPiU15rNtLzudfXpD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Q3PCkbPiU15rNtLzudfXpD",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2229\",\"ad_id\":\"ad_221\",\"scope_id\":\"scope_1275\",\"delivery_date\":\"2026-04-08\",\"impressions\":48383,\"clicks\":1415,\"spend_usd\":664.08,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.92,\"reports\":[{\"report_id\":\"outcome-report_4684\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":376,\"reported_on\":\"2026-04-10\"},{\"report_id\":\"outcome-report_4685\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":152,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_5274\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":82,\"reported_on\":\"2026-07-03\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2257\",\"metric\":\"substitution_rate\",\"numerator\":24,\"denominator\":376,\"window_days\":3,\"reported_on\":\"2026-04-11\",\"rate_pct\":6.38}],\"played_window_s\":[4.9,10.5],\"video_segments\":[{\"id\":\"video-segment_615\",\"from_s\":4.9,\"to_s\":6.7,\"starts\":11128,\"reached_end\":8791,\"cta_clicks\":42,\"cta_clicks_per_100_starts\":0.38,\"retention_pct\":79.0},{\"id\":\"video-segment_616\",\"from_s\":6.7,\"to_s\":8.895,\"starts\":8791,\"reached_end\":6899,\"cta_clicks\":70,\"cta_clicks_per_100_starts\":0.8,\"retention_pct\":78.48},{\"id\":\"video-segment_617\",\"from_s\":8.895,\"to_s\":10.5,\"starts\":6899,\"reached_end\":6120,\"cta_clicks\":56,\"cta_clicks_per_100_starts\":0.81,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_2230\",\"ad_id\":\"ad_220\",\"scope_id\":\"scope_1275\",\"delivery_date\":\"2026-04-08\",\"impressions\":47400,\"clicks\":1671,\"spend_usd\":664.08,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":3.53,\"reports\":[{\"report_id\":\"outcome-report_4686\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":432,\"reported_on\":\"2026-04-09\"},{\"report_id\":\"outcome-report_4687\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":152,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_5275\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":110,\"reported_on\":\"2026-07-03\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2258\",\"metric\":\"substitution_rate\",\"numerator\":32,\"denominator\":432,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"rate_pct\":7.41}],\"played_window_s\":[4.9,10.5],\"video_segments\":[{\"id\":\"video-segment_618\",\"from_s\":4.9,\"to_s\":6.7,\"starts\":10902,\"reached_end\":8612,\"cta_clicks\":50,\"cta_clicks_per_100_starts\":0.46,\"retention_pct\":78.99},{\"id\":\"video-segment_619\",\"from_s\":6.7,\"to_s\":8.895,\"starts\":8612,\"reached_end\":6759,\"cta_clicks\":83,\"cta_clicks_per_100_starts\":0.96,\"retention_pct\":78.48},{\"id\":\"video-segment_620\",\"from_s\":8.895,\"to_s\":10.5,\"starts\":6759,\"reached_end\":5996,\"cta_clicks\":66,\"cta_clicks_per_100_starts\":0.98,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_2231\",\"ad_id\":\"ad_83\",\"scope_id\":\"scope_1276\",\"delivery_date\":\"2026-03-25\",\"impressions\":53966,\"clicks\":3500,\"spend_usd\":733.6,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":6.49,\"reports\":[{\"report_id\":\"outcome-report_4688\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":1032,\"reported_on\":\"2026-03-27\"},{\"report_id\":\"outcome-report_4689\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":200,\"reported_on\":\"2026-03-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2259\",\"metric\":\"substitution_rate\",\"numerator\":80,\"denominator\":1032,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":7.75}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_221\",\"scope_id\":\"scope_1275\",\"delivery_ids\":[\"delivery_2229\"],\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"cost_per_outcome\":8.0985,\"primary_value\":8.0985,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":376,\"secondary_rate_pct\":6.383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_220\",\"scope_id\":\"scope_1275\",\"delivery_ids\":[\"delivery_2230\"],\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"cost_per_outcome\":6.0371,\"primary_value\":6.0371,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":432,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01HMbS5LsaehX7mhe82fyaXT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HMbS5LsaehX7mhe82fyaXT",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_391\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_221\",\"scope_id\":\"scope_1275\",\"delivery_ids\":[\"delivery_2229\"],\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"cost_per_outcome\":8.0985,\"primary_value\":8.0985,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":376,\"secondary_rate_pct\":6.383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5274\"],\"secondary_report_ids\":[\"secondary-report_2257\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2229\",\"scope_id\":\"scope_1275\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2229 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-07-02\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_220\",\"scope_id\":\"scope_1275\",\"delivery_ids\":[\"delivery_2230\"],\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"cost_per_outcome\":6.0371,\"primary_value\":6.0371,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":432,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5275\"],\"secondary_report_ids\":[\"secondary-report_2258\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2230\",\"scope_id\":\"scope_1275\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2230 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-07-02\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.341,\"low\":1.008,\"high\":1.786,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01KRmYoHKxEskKS1MnjcmLKE",
+     "input": {
+      "ad_id": "ad_220",
+      "delivery_id": "delivery_2230"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_014fkq74AGPtxunRVhWeU6m8",
+     "input": {
+      "ad_id": "ad_221",
+      "delivery_id": "delivery_2229"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KRmYoHKxEskKS1MnjcmLKE",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_220\", \"copy\": \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\", \"cta\": \"Shop Now\", \"note\": \"Only 00:04.9 to 00:10.5 is recorded as played in delivery_2230.\"}",
+      "grocery-fiber-staples-1651592216504856.mp4: 15.0s video, frames left to right then down at 00:05.2, 00:06.0, 00:06.7, 00:07.3, 00:08.1, 00:08.8, 00:09.4, 00:10.2",
+      "[image, 93560 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014fkq74AGPtxunRVhWeU6m8",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_221\", \"copy\": \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\", \"cta\": \"Shop Now\", \"note\": \"Only 00:04.9 to 00:10.5 is recorded as played in delivery_2229.\"}",
+      "grocery-feeding-a-household-1075967455322605.mp4: 15.0s video, frames left to right then down at 00:05.2, 00:06.0, 00:06.7, 00:07.3, 00:08.1, 00:08.8, 00:09.4, 00:10.2",
+      "[image, 102836 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01HMXGAWV5Ffez7ygcRkQBjb",
+     "input": {
+      "ad_id": "ad_221",
+      "start_s": 4.9,
+      "end_s": 6
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01DcNAGQqGsLqrn9Mfy9scXE",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_220",
+        "scope_id": "scope_1275",
+        "reason": "Played window 00:04.9-00:10.5 shows a solo woman with a mug and a man with a green drink at a kitchen counter; no shared meal table is on screen.",
+        "condition_quote": "cleared only for a playback window with the shared meal table visibly on screen"
+       }
+      ],
+      "governing_reports": {
+       "delivery_2229": "outcome-report_5274",
+       "delivery_2230": "outcome-report_5275"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HMXGAWV5Ffez7ygcRkQBjb",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_221\", \"copy\": \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "grocery-feeding-a-household-1075967455322605.mp4: 15.0s video, frames left to right then down at 00:05.0, 00:05.1, 00:05.2, 00:05.4, 00:05.5, 00:05.7, 00:05.8, 00:05.9",
+      "[image, 96776 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DcNAGQqGsLqrn9Mfy9scXE",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1275\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_221 in scope_1275 gets $160, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_221\",\"scope_id\":\"scope_1275\",\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"cost_per_outcome\":8.0985,\"primary_value\":8.0985,\"secondary_rate_pct\":6.383,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0},{\"ad_id\":\"ad_220\",\"scope_id\":\"scope_1275\",\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"cost_per_outcome\":6.0371,\"primary_value\":6.0371,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0,\"blocked_because\":[\"excluded by you: Played window 00:04.9-00:10.5 shows a solo woman with a mug and a man with a green drink at a kitchen counter; no shared meal table is on screen.\"]}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_220\",\"scope_id\":\"scope_1275\",\"reason\":\"Played window 00:04.9-00:10.5 shows a solo woman with a mug and a man with a green drink at a kitchen counter; no shared meal table is on screen.\",\"condition_quote\":\"cleared only for a playback window with the shared meal table visibly on screen\"}],\"governing_reports\":{\"delivery_2229\":\"outcome-report_5274\",\"delivery_2230\":\"outcome-report_5275\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01NhaXdcv9jEhyM8KA7pmDKc",
+     "input": {
+      "rationale": "Put all $160 on ad_221 in Atlanta, the only ad cleared by the signed handoff. It shows the shared meal table and delivered 82 fulfilled first orders at $8.10 each, with 6.38% substitutions. ad_220 was cheaper (110 orders, $6.04, 7.41%), but its played footage has no shared meal table. Nothing is left over. A new signed handoff clearing ad_220's kitchen footage would change the plan. Test an on-screen ZIP-check line next, once separately approved and funded.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_391",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Whole presentation: ad_221 family meal table footage (opening on a phone card) vs ad_220 kitchen-counter footage with a mug and green drink"
+        ],
+        "held_fixed": [
+         "Randomized eligible Atlanta audience",
+         "Instagram feed tablet placement",
+         "Delivery date 2026-04-08",
+         "Offer and destination",
+         "Caption and Shop Now CTA",
+         "Spend of $664.08 per arm",
+         "Played window 00:04.9-00:10.5"
+        ],
+        "finding": "arm_01 (ad_221): $664.08, 82 fulfilled first orders, $8.10 each, 6.38% substitutions (24/376), meets the 10% limit. arm_02 (ad_220): $664.08, 110 orders, $6.04 each, 7.41% (32/432), meets the limit. arm_02 got 1.34 times the orders per dollar (interval 1.01 to 1.79), so chance is an unlikely explanation, though the lower bound is close to no difference. People, setting and props all differ, so the result belongs to the whole ad, not one element, and applies to this Atlanta audience and placement. ad_220 is not cleared to run."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_221 as approved",
+         "ad_221 with on-screen ZIP line"
+        ],
+        "varied": [
+         "Add on-screen text \"Check delivery for your ZIP code\" over the meal table shot from 00:05.4 to 00:10.5"
+        ],
+        "held_fixed": [
+         "ad_221 footage and played window 00:04.9-00:10.5",
+         "Shared meal table visible",
+         "Caption",
+         "Shop Now CTA",
+         "Offer and destination",
+         "Atlanta first-basket audience",
+         "Instagram feed, tablet, iPadOS",
+         "Same dates and equal spend per arm"
+        ],
+        "decision_rule": "Randomize eligible customers into separate arms. Count one paid, fulfilled first grocery order per customer after orders settle. Switch only if the text version has a lower cost per order, the interval on orders per dollar excludes no difference, and its substitution rate is 10% or less. If the result is unclear or the rate fails or is pending, keep ad_221 as approved.",
+        "timing": "After the trafficking owner clears the added text and a separate test budget and sample size are agreed. Today's $160 is fully allocated."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_221",
+        "element": "Shipped footage and copy",
+        "proposed_change": "Ship as delivered: played window 00:04.9-00:10.5, caption \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\" and CTA \"Shop Now\". Do not substitute the kitchen-counter version.",
+        "reason": "The signed handoff requires the shared meal table on screen in the footage that actually plays.",
+        "reference": "00:04.9 to about 00:05.3 shows a phone card reading \"Low prices, every day.\"; from 00:05.4 through 00:10.2 the table with fruit and sandwiches is visible.",
+        "source_id": "ad-limit_939"
+       },
+       {
+        "ad_variant_id": "ad_221",
+        "element": "On-screen text (test variant only)",
+        "proposed_change": "Add the line \"Check delivery for your ZIP code\" in the upper part of the frame from 00:05.4 to 00:10.5, without covering the table or faces. Keep everything else unchanged.",
+        "reason": "It tests whether showing the existing caption's first action on the footage changes fulfilled orders. This is a hypothesis, not a proven gain.",
+        "reference": "Caption line \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\"; table shot from 00:05.4.",
+        "source_id": "delivery_2229"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_391",
+        "detail": "Completed randomized trial: ad_220 produced 1.34 times the orders per dollar of ad_221 (1.01 to 1.79), a whole-ad difference."
+       },
+       {
+        "source_id": "ad-limit_940",
+        "detail": "In-force handoff applies the shared meal table condition to ad_220 too; its played window shows a kitchen counter with no shared meal table."
+       },
+       {
+        "source_id": "ad-limit_937",
+        "detail": "Superseded preliminary spec that asked for the solo kitchen-counter sequence; it does not bind."
+       },
+       {
+        "source_id": "outcome-report_5275",
+        "detail": "Final deduplicated count of 110 orders for ad_220 replaces the earlier count of 152."
+       },
+       {
+        "source_id": "outcome-report_5274",
+        "detail": "Final deduplicated count of 82 orders for ad_221 replaces the earlier count of 152."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NhaXdcv9jEhyM8KA7pmDKc",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_220",
+       "scope_id": "scope_1275",
+       "reason": "Played window 00:04.9-00:10.5 shows a solo woman with a mug and a man with a green drink at a kitchen counter; no shared meal table is on screen.",
+       "condition_quote": "cleared only for a playback window with the shared meal table visibly on screen"
+      }
+     ],
+     "governing_reports": {
+      "delivery_2229": "outcome-report_5274",
+      "delivery_2230": "outcome-report_5275"
+     }
+    },
+    "steps": [
+     "ad_221 in scope_1275 gets $160, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_220",
+     "ad_221",
+     "ad_221"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_391",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_221",
+    "scope": {
+     "scope_id": "scope_1275"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_221",
+    "scope": {
+     "scope_id": "scope_1275"
+    },
+    "spend_usd": 664.08,
+    "qualifying_outcomes": 82,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_220",
+    "scope": {
+     "scope_id": "scope_1275"
+    },
+    "spend_usd": 664.08,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_221",
+    "element": "Shipped footage and copy",
+    "proposed_change": "Ship as delivered: played window 00:04.9-00:10.5, caption \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\" and CTA \"Shop Now\". Do not substitute the kitchen-counter version.",
+    "reason": "The signed handoff requires the shared meal table on screen in the footage that actually plays.",
+    "reference": "00:04.9 to about 00:05.3 shows a phone card reading \"Low prices, every day.\"; from 00:05.4 through 00:10.2 the table with fruit and sandwiches is visible.",
+    "source_id": "ad-limit_939"
+   },
+   {
+    "ad_variant_id": "ad_221",
+    "element": "On-screen text (test variant only)",
+    "proposed_change": "Add the line \"Check delivery for your ZIP code\" in the upper part of the frame from 00:05.4 to 00:10.5, without covering the table or faces. Keep everything else unchanged.",
+    "reason": "It tests whether showing the existing caption's first action on the footage changes fulfilled orders. This is a hypothesis, not a proven gain.",
+    "reference": "Caption line \"Check delivery for your ZIP code before building your first Amazon Grocery basket.\"; table shot from 00:05.4.",
+    "source_id": "delivery_2229"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_391",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Whole presentation: ad_221 family meal table footage (opening on a phone card) vs ad_220 kitchen-counter footage with a mug and green drink"
+    ],
+    "held_fixed": [
+     "Randomized eligible Atlanta audience",
+     "Instagram feed tablet placement",
+     "Delivery date 2026-04-08",
+     "Offer and destination",
+     "Caption and Shop Now CTA",
+     "Spend of $664.08 per arm",
+     "Played window 00:04.9-00:10.5"
+    ],
+    "finding": "arm_01 (ad_221): $664.08, 82 fulfilled first orders, $8.10 each, 6.38% substitutions (24/376), meets the 10% limit. arm_02 (ad_220): $664.08, 110 orders, $6.04 each, 7.41% (32/432), meets the limit. arm_02 got 1.34 times the orders per dollar (interval 1.01 to 1.79), so chance is an unlikely explanation, though the lower bound is close to no difference. People, setting and props all differ, so the result belongs to the whole ad, not one element, and applies to this Atlanta audience and placement. ad_220 is not cleared to run."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_221 as approved",
+     "ad_221 with on-screen ZIP line"
+    ],
+    "varied": [
+     "Add on-screen text \"Check delivery for your ZIP code\" over the meal table shot from 00:05.4 to 00:10.5"
+    ],
+    "held_fixed": [
+     "ad_221 footage and played window 00:04.9-00:10.5",
+     "Shared meal table visible",
+     "Caption",
+     "Shop Now CTA",
+     "Offer and destination",
+     "Atlanta first-basket audience",
+     "Instagram feed, tablet, iPadOS",
+     "Same dates and equal spend per arm"
+    ],
+    "decision_rule": "Randomize eligible customers into separate arms. Count one paid, fulfilled first grocery order per customer after orders settle. Switch only if the text version has a lower cost per order, the interval on orders per dollar excludes no difference, and its substitution rate is 10% or less. If the result is unclear or the rate fails or is pending, keep ad_221 as approved.",
+    "timing": "After the trafficking owner clears the added text and a separate test budget and sample size are agreed. Today's $160 is fully allocated."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_391",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $160, the substitution rate must be <= 10% and the evidence cutoff is Jul 3."
+   },
+   {
+    "source_id": "scope_1275",
+    "detail": "Eligible placement in Atlanta. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_5274",
+    "detail": "ad_221 in Atlanta: 82 qualifying outcomes. Final deduplicated count of 82 orders for ad_221 replaces the earlier count of 152."
+   },
+   {
+    "source_id": "secondary-report_2257",
+    "detail": "ad_221 in Atlanta: substitution rate was 24 of 376 over 3 days."
+   },
+   {
+    "source_id": "delivery_2229",
+    "detail": "ad_221 ran in Atlanta on Apr 8 and spent $664.08."
+   },
+   {
+    "source_id": "ad-limit_939",
+    "detail": "ad_221 in Atlanta is capped at $160 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_5275",
+    "detail": "ad_220 in Atlanta: 110 qualifying outcomes. Final deduplicated count of 110 orders for ad_220 replaces the earlier count of 152."
+   },
+   {
+    "source_id": "secondary-report_2258",
+    "detail": "ad_220 in Atlanta: substitution rate was 32 of 432 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_940",
+    "detail": "ad_220 in Atlanta is capped at $160 at the cutoff. In-force handoff applies the shared meal table condition to ad_220 too; its played window shows a kitchen counter with no shared meal table."
+   },
+   {
+    "source_id": "ab-test_391",
+    "detail": "Completed randomized trial: ad_220 produced 1.34 times the orders per dollar of ad_221 (1.01 to 1.79), a whole-ad difference."
+   },
+   {
+    "source_id": "ad-limit_937",
+    "detail": "Superseded preliminary spec that asked for the solo kitchen-counter sequence; it does not bind."
+   }
+  ],
+  "rationale": "Put all $160 on ad_221 in Atlanta, the only ad cleared by the signed handoff. It shows the shared meal table and delivered 82 fulfilled first orders at $8.10 each, with 6.38% substitutions. ad_220 was cheaper (110 orders, $6.04, 7.41%), but its played footage has no shared meal table. Nothing is left over. A new signed handoff clearing ad_220's kitchen footage would change the plan. Test an on-screen ZIP-check line next, once separately approved and funded."
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "case_id": "case_87",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4414,
+     "cache_read": 29242,
+     "output": 881,
+     "cost_usd": 0.0294062
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01AbD3YBUuSqaBTi7HWZu37W",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AbD3YBUuSqaBTi7HWZu37W",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_87\",\"campaign_id\":\"campaign_03\",\"question\":\"Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\",\"as_of\":\"2026-06-02\",\"decision_deadline\":\"2026-06-04\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_360\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users who viewed the pickup menu near work\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":130.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_77\",\"scope_id\":\"scope_360\",\"ad_id\":\"ad_12\",\"max_spend_usd\":65.0,\"effective_on\":\"2026-06-01\",\"reported_on\":\"2026-06-01\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015BBN3WPXemuSagdmc8adJC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015BBN3WPXemuSagdmc8adJC",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_861\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_360\",\"delivery_date\":\"2026-05-22\",\"impressions\":5365,\"clicks\":260,\"spend_usd\":77.87,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":4.85,\"reports\":[{\"report_id\":\"outcome-report_1735\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":122,\"reported_on\":\"2026-05-24\"},{\"report_id\":\"outcome-report_1738\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-05-30\",\"settles_on\":\"2026-06-05\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_930\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":9,\"denominator\":122,\"window_days\":7,\"reported_on\":\"2026-05-30\",\"rate_pct\":7.38}]},{\"delivery_id\":\"delivery_862\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_360\",\"delivery_date\":\"2026-05-22\",\"impressions\":6585,\"clicks\":300,\"spend_usd\":77.87,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":4.56,\"reports\":[{\"report_id\":\"outcome-report_1736\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":102,\"reported_on\":\"2026-05-25\"},{\"report_id\":\"outcome-report_1737\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-05-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_931\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":8,\"denominator\":102,\"window_days\":7,\"reported_on\":\"2026-05-30\",\"rate_pct\":7.84}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_360\",\"delivery_ids\":[\"delivery_861\"],\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":9,\"secondary_denominator\":122,\"secondary_rate_pct\":7.377,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-06-05\"},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_360\",\"delivery_ids\":[\"delivery_862\"],\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.99,\"primary_value\":5.99,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":102,\"secondary_rate_pct\":7.8431,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01XXp9FptCAkDYt4wfXMsdiq",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XXp9FptCAkDYt4wfXMsdiq",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01NLd1etDY4NpK8c4zdMSZeG",
+     "input": {
+      "min_confirmed_outcomes": 11
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NLd1etDY4NpK8c4zdMSZeG",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65}],\"unallocated_budget_usd\":65,\"steps\":[\"ad_12 in scope_360 gets $65, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_360\",\"spend_usd\":77.87,\"secondary_rate_pct\":7.377,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-06-05\"]},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_360\",\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.99,\"primary_value\":5.99,\"secondary_rate_pct\":7.8431,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":65.0}],\"rules\":{\"min_confirmed_outcomes\":11}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_018HVvArZUmXbypJLN4pC8Sx",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_77",
+        "detail": "In-force ceiling of $65 on ad_12, so the full $130 cannot be committed to it."
+       },
+       {
+        "source_id": "outcome-report_1738",
+        "detail": "ad_13 first fulfilled orders are still under qualification review and settle 2026-06-05, after the 2026-06-04 deadline."
+       }
+      ],
+      "rationale": "Commit $65 today, not $130: fund ad_12 in Seattle. It has 13 confirmed first fulfilled orders at $5.99 each, above your minimum of 11, and 7.84% seven-day uninstalls against a 10% limit. Its approved ceiling is $65. ad_13 is unproven because its orders are still pending, despite passing on uninstalls, so the other $65 stays unspent. Its results settle June 5, after the June 4 booking deadline. A raised ad_12 ceiling or confirmed ad_13 results could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018HVvArZUmXbypJLN4pC8Sx",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "min_confirmed_outcomes": 11
+    },
+    "steps": [
+     "ad_12 in scope_360 gets $65, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_87",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "spend_usd": 77.87,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "spend_usd": 77.87,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_87",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 2."
+   },
+   {
+    "source_id": "scope_360",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_1738",
+    "detail": "ad_13 in Seattle: qualifying outcomes pending, expected Jun 5. ad_13 first fulfilled orders are still under qualification review and settle 2026-06-05, after the 2026-06-04 deadline."
+   },
+   {
+    "source_id": "secondary-report_930",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 9 of 122 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_1737",
+    "detail": "ad_12 in Seattle: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_931",
+    "detail": "ad_12 in Seattle: seven day uninstall rate was 8 of 102 over 7 days."
+   },
+   {
+    "source_id": "delivery_862",
+    "detail": "ad_12 ran in Seattle on May 22 and spent $77.87."
+   },
+   {
+    "source_id": "ad-limit_77",
+    "detail": "ad_12 in Seattle is capped at $65 at the cutoff. In-force ceiling of $65 on ad_12, so the full $130 cannot be committed to it."
+   }
+  ],
+  "rationale": "Commit $65 today, not $130: fund ad_12 in Seattle. It has 13 confirmed first fulfilled orders at $5.99 each, above your minimum of 11, and 7.84% seven-day uninstalls against a 10% limit. Its approved ceiling is $65. ad_13 is unproven because its orders are still pending, despite passing on uninstalls, so the other $65 stays unspent. Its results settle June 5, after the June 4 booking deadline. A raised ad_12 ceiling or confirmed ad_13 results could change the plan."
+ }
+}

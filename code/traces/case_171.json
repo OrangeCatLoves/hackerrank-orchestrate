@@ -1,0 +1,373 @@
+{
+ "case_id": "case_171",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 24.4,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 9112,
+     "cache_read": 45303,
+     "output": 2368,
+     "cost_usd": 0.0646783
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01W4LBMU5LUnVkHDLYePimP2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W4LBMU5LUnVkHDLYePimP2",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_171\",\"campaign_id\":\"campaign_15\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use weekend retailer availability multipack video. Count each paid order for the featured multipack once it is fulfilled.\",\"as_of\":\"2026-12-18\",\"decision_deadline\":\"2026-12-21\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_featured_multipack_order\",\"secondary_metric\":\"stock_related_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Red Bull · Get Red Bull into the festive shop\\n\\n- **Campaign ID** `campaign_15`\\n\\n## What the campaign is about\\n\\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified multipack order.\\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\\n\\n## Budget\\n\\n- **Total budget** USD 720.\\n- **Testing allowance** Up to USD 360 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1151\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Adults planning drinks for a holiday gathering\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1152\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Adults planning drinks for a holiday gathering\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_67\",\"brand\":\"Red Bull\",\"source\":\"campaign\",\"copy\":\"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media\":[\"festive-plans-1-1141689365129194.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_68\",\"brand\":\"Red Bull\",\"source\":\"campaign\",\"copy\":\"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\",\"cta\":\"Learn more\",\"media\":[\"festive-plans-2-4732549503647523.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_70\",\"brand\":\"Red Bull\",\"source\":\"campaign\",\"copy\":\"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\",\"cta\":\"Learn more\",\"media\":[\"festive-plans-2-4732549503647523.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01RSqYgFHRnAFst5YctD5DYx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RSqYgFHRnAFst5YctD5DYx",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"stock_related_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2058\",\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1151\",\"delivery_date\":\"2026-12-04\",\"impressions\":41100,\"clicks\":1745,\"spend_usd\":546.98,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":4.25,\"reports\":[{\"report_id\":\"outcome-report_4324\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":420,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_4325\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2113\",\"metric\":\"stock_related_cancellation_rate\",\"numerator\":21,\"denominator\":420,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"rate_pct\":5.0}]},{\"delivery_id\":\"delivery_2059\",\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1151\",\"delivery_date\":\"2026-12-04\",\"impressions\":40784,\"clicks\":1469,\"spend_usd\":546.98,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":3.6,\"reports\":[{\"report_id\":\"outcome-report_4326\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":350,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_4327\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2114\",\"metric\":\"stock_related_cancellation_rate\",\"numerator\":21,\"denominator\":350,\"window_days\":3,\"reported_on\":\"2026-12-08\",\"rate_pct\":6.0}]},{\"delivery_id\":\"delivery_2060\",\"ad_id\":\"ad_70\",\"scope_id\":\"scope_1152\",\"delivery_date\":\"2026-11-20\",\"impressions\":60491,\"clicks\":4209,\"spend_usd\":649.53,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":6.96,\"reports\":[{\"report_id\":\"outcome-report_4328\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":847,\"reported_on\":\"2026-11-21\"},{\"report_id\":\"outcome-report_4329\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":161,\"reported_on\":\"2026-11-25\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2115\",\"metric\":\"stock_related_cancellation_rate\",\"numerator\":49,\"denominator\":847,\"window_days\":3,\"reported_on\":\"2026-11-25\",\"rate_pct\":5.79}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1151\",\"delivery_ids\":[\"delivery_2058\"],\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"cost_per_outcome\":4.5965,\"primary_value\":4.5965,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":420,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1151\",\"delivery_ids\":[\"delivery_2059\"],\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"cost_per_outcome\":4.5965,\"primary_value\":4.5965,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":350,\"secondary_rate_pct\":6.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0144adpFmdHBu3V7ADeCZ3aZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0144adpFmdHBu3V7ADeCZ3aZ",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01JDm3xoGH5kGiRHpuaVRprv",
+     "input": {
+      "ad_id": "ad_67",
+      "delivery_id": "delivery_2058"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_018KtLn8MzwJCtVfbJ4Gtvy8",
+     "input": {
+      "ad_id": "ad_68",
+      "delivery_id": "delivery_2059"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JDm3xoGH5kGiRHpuaVRprv",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_67\", \"copy\": \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\", \"cta\": \"Learn more\", \"note\": null}",
+      "festive-plans-1-1141689365129194.mp4: 6.0s video, frames left to right then down at 00:00.4, 00:01.1, 00:01.9, 00:02.6, 00:03.4, 00:04.1, 00:04.9, 00:05.6",
+      "[image, 158228 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018KtLn8MzwJCtVfbJ4Gtvy8",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_68\", \"copy\": \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\", \"cta\": \"Learn more\", \"note\": null}",
+      "festive-plans-2-4732549503647523.mp4: 6.0s video, frames left to right then down at 00:00.4, 00:01.1, 00:01.9, 00:02.6, 00:03.4, 00:04.1, 00:04.9, 00:05.6",
+      "[image, 124697 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01L6ZkmDLmfqLiTmmUTfmdP1",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1151",
+        "reason": "Its copy is about holiday get-togethers and a participating retailer. It is not the weekend retailer availability multipack video.",
+        "condition_quote": "Placement approval requires the shipped creative to use weekend retailer availability multipack video."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L6ZkmDLmfqLiTmmUTfmdP1",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1151\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_68 in scope_1151 gets $145, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1151\",\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"cost_per_outcome\":4.5965,\"primary_value\":4.5965,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":145.0,\"blocked_because\":[\"excluded by you: Its copy is about holiday get-togethers and a participating retailer. It is not the weekend retailer availability multipack video.\"]},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1151\",\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"cost_per_outcome\":4.5965,\"primary_value\":4.5965,\"secondary_rate_pct\":6.0,\"meets_limit\":true,\"scope_cap_usd\":145.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1151\",\"reason\":\"Its copy is about holiday get-togethers and a participating retailer. It is not the weekend retailer availability multipack video.\",\"condition_quote\":\"Placement approval requires the shipped creative to use weekend retailer availability multipack video.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01W4BS8saA33g9UrvfVv7eo6",
+     "input": {
+      "rationale": "Fund ad_68 with all USD 145 in Greater London. It is the weekend retailer-availability ad, at USD 4.60 per fulfilled order (119 orders) and 6% stock cancellations, within 8%. ad_67 matched its cost with 5% cancellations but lacks the weekend message. West Midlands is ineligible. Moving availability ahead of the montage is untested; an approved, funded A/B test could change the creative.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_68",
+        "element": "Caption",
+        "proposed_change": "Keep this line visible and unchanged in the shipped ad: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" Ship it with the existing video and the \"Learn more\" button.",
+        "reason": "It carries the weekend, retailer availability and multipack message that placement approval requires.",
+        "reference": "Caption: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\"",
+        "source_id": "ad_68"
+       },
+       {
+        "ad_variant_id": "ad_68",
+        "element": "Opening of video (test only, not for this launch)",
+        "proposed_change": "Make a test version that overlays \"Check your retailer for the featured Red Bull multipack\" from 00:00 to 00:02 over the dancing scene. Keep the montage, end card, caption and button the same.",
+        "reason": "The video's frames show no retailer availability message; the only on-screen line seen is the brand slogan near the end. Whether an earlier message earns more fulfilled orders is untested.",
+        "reference": "00:00.4–00:01.9 dancing party and reindeer; end card from about 00:04.9 reads \"Red Bull gives you wiiings.\"",
+        "source_id": "ad_68"
+       },
+       {
+        "ad_variant_id": "ad_68",
+        "element": "Product shot",
+        "proposed_change": "Confirm with the client which pack is featured. The end card shows two single cans on a sleigh, not a multipack; if approval needs the pack on screen, a new end card is required before launch.",
+        "reason": "The multipack is named in the caption but is not pictured in the sampled frames.",
+        "reference": "00:04.9–00:05.6 two single cans (Zero and Pink Edition) on a sleigh",
+        "source_id": "ad_68"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current_video",
+         "availability_first"
+        ],
+        "varied": [
+         "On-screen retailer availability line at 00:00–00:02"
+        ],
+        "held_fixed": [
+         "Greater London scope_1151 audience and placement",
+         "Caption and Learn more button",
+         "Montage and end card",
+         "Offer",
+         "Run dates",
+         "Spend per arm"
+        ],
+        "decision_rule": "Switch only if availability_first has a lower cost per fulfilled multipack order, the difference is larger than chance would explain, and stock-related cancellations are 8% or less. If unclear, keep the current video.",
+        "timing": "Not in today's allocation: all USD 145 is committed and no completed comparison exists. It needs separate approval, funding and a sample size set before launch."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_67",
+        "detail": "Same USD 4.60 cost per order and 5% cancellations, but its caption is about holiday get-togethers, not a weekend pickup."
+       },
+       {
+        "source_id": "delivery_2060",
+        "detail": "ad_70 ran in the ineligible West Midlands tablet placement, so its results cannot justify spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W4BS8saA33g9UrvfVv7eo6",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_67",
+       "scope_id": "scope_1151",
+       "reason": "Its copy is about holiday get-togethers and a participating retailer. It is not the weekend retailer availability multipack video.",
+       "condition_quote": "Placement approval requires the shipped creative to use weekend retailer availability multipack video."
+      }
+     ]
+    },
+    "steps": [
+     "ad_68 in scope_1151 gets $145, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_67",
+     "ad_68"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_171",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1151"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1151"
+    },
+    "spend_usd": 546.98,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1151"
+    },
+    "spend_usd": 546.98,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_68",
+    "element": "Caption",
+    "proposed_change": "Keep this line visible and unchanged in the shipped ad: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\" Ship it with the existing video and the \"Learn more\" button.",
+    "reason": "It carries the weekend, retailer availability and multipack message that placement approval requires.",
+    "reference": "Caption: \"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\"",
+    "source_id": "ad_68"
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "element": "Opening of video (test only, not for this launch)",
+    "proposed_change": "Make a test version that overlays \"Check your retailer for the featured Red Bull multipack\" from 00:00 to 00:02 over the dancing scene. Keep the montage, end card, caption and button the same.",
+    "reason": "The video's frames show no retailer availability message; the only on-screen line seen is the brand slogan near the end. Whether an earlier message earns more fulfilled orders is untested.",
+    "reference": "00:00.4–00:01.9 dancing party and reindeer; end card from about 00:04.9 reads \"Red Bull gives you wiiings.\"",
+    "source_id": "ad_68"
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "element": "Product shot",
+    "proposed_change": "Confirm with the client which pack is featured. The end card shows two single cans on a sleigh, not a multipack; if approval needs the pack on screen, a new end card is required before launch.",
+    "reason": "The multipack is named in the caption but is not pictured in the sampled frames.",
+    "reference": "00:04.9–00:05.6 two single cans (Zero and Pink Edition) on a sleigh",
+    "source_id": "ad_68"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current_video",
+     "availability_first"
+    ],
+    "varied": [
+     "On-screen retailer availability line at 00:00–00:02"
+    ],
+    "held_fixed": [
+     "Greater London scope_1151 audience and placement",
+     "Caption and Learn more button",
+     "Montage and end card",
+     "Offer",
+     "Run dates",
+     "Spend per arm"
+    ],
+    "decision_rule": "Switch only if availability_first has a lower cost per fulfilled multipack order, the difference is larger than chance would explain, and stock-related cancellations are 8% or less. If unclear, keep the current video.",
+    "timing": "Not in today's allocation: all USD 145 is committed and no completed comparison exists. It needs separate approval, funding and a sample size set before launch."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_171",
+    "detail": "Lower cost per fulfilled featured multipack order. The budget is $145, the stock related cancellation rate must be <= 8% and the evidence cutoff is Dec 18."
+   },
+   {
+    "source_id": "scope_1151",
+    "detail": "Eligible placement in Greater London. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_4325",
+    "detail": "ad_67 in Greater London: 119 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2113",
+    "detail": "ad_67 in Greater London: stock related cancellation rate was 21 of 420 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4327",
+    "detail": "ad_68 in Greater London: 119 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2114",
+    "detail": "ad_68 in Greater London: stock related cancellation rate was 21 of 350 over 3 days."
+   },
+   {
+    "source_id": "delivery_2059",
+    "detail": "ad_68 ran in Greater London on Dec 4 and spent $546.98."
+   },
+   {
+    "source_id": "ad_67",
+    "detail": "Same USD 4.60 cost per order and 5% cancellations, but its caption is about holiday get-togethers, not a weekend pickup."
+   },
+   {
+    "source_id": "delivery_2060",
+    "detail": "ad_70 ran in the ineligible West Midlands tablet placement, so its results cannot justify spend."
+   }
+  ],
+  "rationale": "Fund ad_68 with all USD 145 in Greater London. It is the weekend retailer-availability ad, at USD 4.60 per fulfilled order (119 orders) and 6% stock cancellations, within 8%. ad_67 matched its cost with 5% cancellations but lacks the weekend message. West Midlands is ineligible. Moving availability ahead of the montage is untested; an approved, funded A/B test could change the creative."
+ }
+}

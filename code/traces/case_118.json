@@ -1,0 +1,220 @@
+{
+ "case_id": "case_118",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4215,
+     "cache_read": 28904,
+     "output": 954,
+     "cost_usd": 0.0293064
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01SBKi6JFeFZ5EmVJWpKpo23",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SBKi6JFeFZ5EmVJWpKpo23",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_118\",\"campaign_id\":\"campaign_08\",\"question\":\"Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.\",\"as_of\":\"2026-11-04\",\"decision_deadline\":\"2026-11-08\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_eligible_trade_in_estimate\",\"secondary_metric\":\"invalid_estimate_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Apple · Get more shoppers to price a phone trade-in\\n\\n- **Campaign ID** `campaign_08`\\n\\n## What the campaign is about\\n\\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed eligible trade-in estimate.\\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\\n\\n## Budget\\n\\n- **Total budget** USD 780.\\n- **Testing allowance** Up to USD 390 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\\n\",\"scopes\":[{\"scope_id\":\"scope_376\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"iPhone shoppers who opened a trade-in quote\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_81\",\"scope_id\":\"scope_376\",\"ad_id\":\"ad_38\",\"max_spend_usd\":77.0,\"effective_on\":\"2026-11-03\",\"reported_on\":\"2026-11-03\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_37\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media\":[\"android-trade-in-1059952120380116.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_38\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\",\"cta\":\"Shop Now\",\"media\":[\"iphone-trade-in-1446205074020714.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01YQQHT6iVf5jTrxTR6rBJ44",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YQQHT6iVf5jTrxTR6rBJ44",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"invalid_estimate_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_885\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_376\",\"delivery_date\":\"2026-10-24\",\"impressions\":8456,\"clicks\":261,\"spend_usd\":103.95,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.09,\"reports\":[{\"report_id\":\"outcome-report_1790\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":97,\"reported_on\":\"2026-10-27\"},{\"report_id\":\"outcome-report_1793\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"reported_on\":\"2026-11-01\",\"settles_on\":\"2026-11-09\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_954\",\"metric\":\"invalid_estimate_rate\",\"numerator\":6,\"denominator\":97,\"window_days\":3,\"reported_on\":\"2026-10-27\",\"rate_pct\":6.19}]},{\"delivery_id\":\"delivery_886\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_376\",\"delivery_date\":\"2026-10-24\",\"impressions\":8840,\"clicks\":234,\"spend_usd\":103.95,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.65,\"reports\":[{\"report_id\":\"outcome-report_1791\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":91,\"reported_on\":\"2026-10-26\"},{\"report_id\":\"outcome-report_1792\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-10-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_955\",\"metric\":\"invalid_estimate_rate\",\"numerator\":5,\"denominator\":91,\"window_days\":3,\"reported_on\":\"2026-10-27\",\"rate_pct\":5.49}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_376\",\"delivery_ids\":[\"delivery_885\"],\"spend_usd\":103.95,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":6,\"secondary_denominator\":97,\"secondary_rate_pct\":6.1856,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-11-09\"},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_376\",\"delivery_ids\":[\"delivery_886\"],\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"cost_per_outcome\":10.395,\"primary_value\":10.395,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":91,\"secondary_rate_pct\":5.4945,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01KRYCaNkTaNqu7n7DMakSFw",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KRYCaNkTaNqu7n7DMakSFw",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01YMovW7YGnqZqXsToR5z7u8",
+     "input": {
+      "min_confirmed_outcomes": 8
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YMovW7YGnqZqXsToR5z7u8",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"allocation_usd\":77}],\"unallocated_budget_usd\":78,\"steps\":[\"ad_38 in scope_376 gets $77, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_376\",\"spend_usd\":103.95,\"secondary_rate_pct\":6.1856,\"meets_limit\":true,\"blocked_because\":[\"qualifying outcomes pending until 2026-11-09\"]},{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_376\",\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"cost_per_outcome\":10.395,\"primary_value\":10.395,\"secondary_rate_pct\":5.4945,\"meets_limit\":true,\"ad_cap_usd\":77.0}],\"rules\":{\"min_confirmed_outcomes\":8}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Ji1rXJdkpj7pWDUpeDs5mY",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1793",
+        "detail": "ad_37's completed-estimate count is pending, with settlement on 2026-11-09, after the 2026-11-08 deadline. It cannot support spend."
+       },
+       {
+        "source_id": "ad-limit_81",
+        "detail": "The in-force ceiling for ad_38 is $77, so $78 of the $155 stays unallocated."
+       }
+      ],
+      "rationale": "Commit $77, not the full $155, to ad_38 in California. It recorded 10 completed eligible estimates on $103.95 ($10.40 each), with a 5.49% invalid rate against the 8% limit. ad_37's completed count is still pending until November 9, after your deadline. The remaining $78 stays unspent because ad_38 is capped at $77. A higher approved cap, or a confirmed ad_37 result of at least 8 that passes the limit, could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Ji1rXJdkpj7pWDUpeDs5mY",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "min_confirmed_outcomes": 8
+    },
+    "steps": [
+     "ad_38 in scope_376 gets $77, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_118",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_376"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_376"
+    },
+    "spend_usd": 103.95,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 6.19,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_376"
+    },
+    "spend_usd": 103.95,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.39,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 5.49,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_118",
+    "detail": "Lower cost per first completed eligible trade in estimate. The budget is $155, the invalid estimate rate must be <= 8% and the evidence cutoff is Nov 4."
+   },
+   {
+    "source_id": "scope_376",
+    "detail": "Eligible placement in California. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_1793",
+    "detail": "ad_37 in California: qualifying outcomes pending, expected Nov 9. ad_37's completed-estimate count is pending, with settlement on 2026-11-09, after the 2026-11-08 deadline. It cannot support spend."
+   },
+   {
+    "source_id": "secondary-report_954",
+    "detail": "ad_37 in California: invalid estimate rate was 6 of 97 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1792",
+    "detail": "ad_38 in California: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_955",
+    "detail": "ad_38 in California: invalid estimate rate was 5 of 91 over 3 days."
+   },
+   {
+    "source_id": "delivery_886",
+    "detail": "ad_38 ran in California on Oct 24 and spent $103.95."
+   },
+   {
+    "source_id": "ad-limit_81",
+    "detail": "ad_38 in California is capped at $77 at the cutoff. The in-force ceiling for ad_38 is $77, so $78 of the $155 stays unallocated."
+   }
+  ],
+  "rationale": "Commit $77, not the full $155, to ad_38 in California. It recorded 10 completed eligible estimates on $103.95 ($10.40 each), with a 5.49% invalid rate against the 8% limit. ad_37's completed count is still pending until November 9, after your deadline. The remaining $78 stays unspent because ad_38 is capped at $77. A higher approved cap, or a confirmed ad_37 result of at least 8 that passes the limit, could change the plan."
+ }
+}

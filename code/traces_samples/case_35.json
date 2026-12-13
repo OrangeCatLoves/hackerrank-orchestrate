@@ -1,0 +1,236 @@
+{
+ "case_id": "case_35",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4895,
+     "cache_read": 29618,
+     "output": 1168,
+     "cost_usd": 0.0342378
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01X33kgm6fARkcKC2XAevLib",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01X33kgm6fARkcKC2XAevLib",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_35\",\"campaign_id\":\"campaign_17\",\"question\":\"The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.\",\"as_of\":\"2026-04-15\",\"decision_deadline\":\"2026-04-19\",\"budget_usd\":70.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"secondary_metric\":\"dealer_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":18.0},\"campaign_brief\":\"# Renault · Get small fleets to a Kangoo test drive\\n\\n- **Campaign ID** `campaign_17`\\n\\n## What the campaign is about\\n\\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended eligible test drive.\\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\\n\\n## Budget\\n\\n- **Total budget** USD 810.\\n- **Testing allowance** Up to USD 420 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\\n\",\"scopes\":[{\"scope_id\":\"scope_126\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"eligible owner-operators and small fleets\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":70.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_07\",\"scope_id\":\"scope_126\",\"ad_id\":\"ad_75\",\"max_spend_usd\":0.0,\"effective_on\":\"2026-04-15\",\"reported_on\":\"2026-04-15\",\"reason\":\"The dealer on this route has no remaining eligible appointments.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_08\",\"scope_id\":\"scope_126\",\"ad_id\":\"ad_76\",\"max_spend_usd\":50.0,\"effective_on\":\"2026-04-15\",\"reported_on\":\"2026-04-15\",\"reason\":\"The dealer can support $50 of additional spend in this window.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_75\",\"brand\":\"Renault\",\"source\":\"campaign\",\"copy\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"cta\":\"Learn More\",\"media\":[\"discover-kangoo-28046608111677272.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_76\",\"brand\":\"Renault\",\"source\":\"campaign\",\"copy\":\"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\",\"cta\":\"Book Now\",\"media\":[\"kangoo-electric-test-drive-958576530566999.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_77\",\"brand\":\"Ford Pro UK\",\"source\":\"peer\",\"copy\":\"Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\",\"cta\":\"Book Now\",\"media\":[\"ranger-72-hour-test-drive-1346224535237521.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_78\",\"brand\":\"Ford Pro UK\",\"source\":\"peer\",\"copy\":\"The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today\",\"cta\":\"Learn More\",\"media\":[\"e-transit-custom-grant-1446723580690528.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01K2N1A5WC2HNbaNDBoAKRmm",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01K2N1A5WC2HNbaNDBoAKRmm",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"dealer_no_show_rate <= 18%\",\"deliveries\":[{\"delivery_id\":\"delivery_521\",\"ad_id\":\"ad_75\",\"scope_id\":\"scope_126\",\"delivery_date\":\"2026-04-05\",\"impressions\":6000,\"clicks\":150,\"spend_usd\":45.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_1042\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-04-13\"},{\"report_id\":\"outcome-report_1041\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":20,\"reported_on\":\"2026-04-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_582\",\"metric\":\"dealer_no_show_rate\",\"numerator\":2,\"denominator\":20,\"window_days\":4,\"reported_on\":\"2026-04-15\",\"rate_pct\":10.0}]},{\"delivery_id\":\"delivery_522\",\"ad_id\":\"ad_76\",\"scope_id\":\"scope_126\",\"delivery_date\":\"2026-04-05\",\"impressions\":6000,\"clicks\":150,\"spend_usd\":60.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_1044\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-04-13\"},{\"report_id\":\"outcome-report_1043\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":20,\"reported_on\":\"2026-04-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_583\",\"metric\":\"dealer_no_show_rate\",\"numerator\":2,\"denominator\":20,\"window_days\":4,\"reported_on\":\"2026-04-15\",\"rate_pct\":10.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_126\",\"delivery_ids\":[\"delivery_521\"],\"spend_usd\":45.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":20,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_126\",\"delivery_ids\":[\"delivery_522\"],\"spend_usd\":60.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":20,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01WMJhsWQoxKzbDPmdEgzUut",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WMJhsWQoxKzbDPmdEgzUut",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01TAyyNV4vgAK6Yf9n26WNVC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TAyyNV4vgAK6Yf9n26WNVC",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_126\"},\"allocation_usd\":50}],\"unallocated_budget_usd\":20,\"steps\":[\"ad_76 in scope_126 gets $50, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_126\",\"spend_usd\":45.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"secondary_rate_pct\":10.0,\"meets_limit\":true,\"scope_cap_usd\":70.0,\"ad_cap_usd\":0.0,\"blocked_because\":[\"ad cap is $0 (ad-limit_07)\"]},{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_126\",\"spend_usd\":60.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"secondary_rate_pct\":10.0,\"meets_limit\":true,\"scope_cap_usd\":70.0,\"ad_cap_usd\":50.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_012u961EBH37EC1QPsSw6SZf",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_07",
+        "detail": "ad_75 is capped at $0 because its dealer has no remaining eligible appointments."
+       },
+       {
+        "source_id": "ad-limit_08",
+        "detail": "ad_76's dealer can support only $50 of additional spend in this window."
+       },
+       {
+        "source_id": "outcome-report_1042",
+        "detail": "ad_75: 15 attended eligible drives on $45 spend, $3.00 each."
+       },
+       {
+        "source_id": "outcome-report_1044",
+        "detail": "ad_76: 12 attended eligible drives on $60 spend, $5.00 each."
+       },
+       {
+        "source_id": "secondary-report_582",
+        "detail": "ad_75 dealer no-show rate 2 of 20, 10%, within the 18% limit."
+       },
+       {
+        "source_id": "secondary-report_583",
+        "detail": "ad_76 dealer no-show rate 2 of 20, 10%, within the 18% limit."
+       }
+      ],
+      "rationale": "Put $50 on ad_76 in the West Midlands and leave $20 unspent, because its dealer can take no more. Ask to reopen the ad_75 dealer route first. Historically, ad_75 cost $3.00 per attended drive ($45 for 15), against $5.00 for ad_76 ($60 for 12). Both had 10% no-shows, within the 18% limit. ad_75 cannot be funded today because it has no eligible appointments. A new signed limit restoring them would change the plan; past cost does not guarantee future results."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012u961EBH37EC1QPsSw6SZf",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_76 in scope_126 gets $50, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_35",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 20,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "spend_usd": 45.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_35",
+    "detail": "Lower cost per attended eligible kangoo e tech test drive. The budget is $70, the dealer no show rate must be <= 18% and the evidence cutoff is Apr 15."
+   },
+   {
+    "source_id": "scope_126",
+    "detail": "Eligible placement in West Midlands. Spend cap $70."
+   },
+   {
+    "source_id": "outcome-report_1042",
+    "detail": "ad_75 in West Midlands: 15 qualifying outcomes. ad_75: 15 attended eligible drives on $45 spend, $3.00 each."
+   },
+   {
+    "source_id": "secondary-report_582",
+    "detail": "ad_75 in West Midlands: dealer no show rate was 2 of 20 over 4 days. ad_75 dealer no-show rate 2 of 20, 10%, within the 18% limit."
+   },
+   {
+    "source_id": "ad-limit_07",
+    "detail": "ad_75 in West Midlands is capped at $0 at the cutoff. ad_75 is capped at $0 because its dealer has no remaining eligible appointments."
+   },
+   {
+    "source_id": "outcome-report_1044",
+    "detail": "ad_76 in West Midlands: 12 qualifying outcomes. ad_76: 12 attended eligible drives on $60 spend, $5.00 each."
+   },
+   {
+    "source_id": "secondary-report_583",
+    "detail": "ad_76 in West Midlands: dealer no show rate was 2 of 20 over 4 days. ad_76 dealer no-show rate 2 of 20, 10%, within the 18% limit."
+   },
+   {
+    "source_id": "delivery_522",
+    "detail": "ad_76 ran in West Midlands on Apr 5 and spent $60."
+   },
+   {
+    "source_id": "ad-limit_08",
+    "detail": "ad_76 in West Midlands is capped at $50 at the cutoff. ad_76's dealer can support only $50 of additional spend in this window."
+   }
+  ],
+  "rationale": "Put $50 on ad_76 in the West Midlands and leave $20 unspent, because its dealer can take no more. Ask to reopen the ad_75 dealer route first. Historically, ad_75 cost $3.00 per attended drive ($45 for 15), against $5.00 for ad_76 ($60 for 12). Both had 10% no-shows, within the 18% limit. ad_75 cannot be funded today because it has no eligible appointments. A new signed limit restoring them would change the plan; past cost does not guarantee future results."
+ }
+}

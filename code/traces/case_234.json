@@ -1,0 +1,303 @@
+{
+ "case_id": "case_234",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6328,
+     "cache_read": 32483,
+     "output": 1057,
+     "cost_usd": 0.039146299999999995
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01EdB1EDZhXETW9M6moFQU2r",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EdB1EDZhXETW9M6moFQU2r",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_234\",\"campaign_id\":\"campaign_24\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for verified first published working projects? Explain which breakdown matters. Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-07\",\"decision_deadline\":\"2026-02-10\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_787\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_788\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_789\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_019z9egFaDHAvZgZ3mLBapuk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019z9egFaDHAvZgZ3mLBapuk",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"post_publish_verification_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1522\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_787\",\"delivery_date\":\"2025-11-26\",\"impressions\":86035,\"clicks\":1840,\"spend_usd\":1207.7,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.14,\"reports\":[{\"report_id\":\"outcome-report_3200\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":620,\"reported_on\":\"2025-11-29\"},{\"report_id\":\"outcome-report_3201\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":190,\"reported_on\":\"2025-11-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1591\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":40,\"denominator\":620,\"window_days\":3,\"reported_on\":\"2025-12-02\",\"rate_pct\":6.45}]},{\"delivery_id\":\"delivery_1523\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_787\",\"delivery_date\":\"2025-11-26\",\"impressions\":92535,\"clicks\":2430,\"spend_usd\":1207.7,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.63,\"reports\":[{\"report_id\":\"outcome-report_3202\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":945,\"reported_on\":\"2025-11-27\"},{\"report_id\":\"outcome-report_3203\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":110,\"reported_on\":\"2025-11-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1592\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":72,\"denominator\":945,\"window_days\":3,\"reported_on\":\"2025-12-01\",\"rate_pct\":7.62}]},{\"delivery_id\":\"delivery_1524\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_788\",\"delivery_date\":\"2025-11-26\",\"impressions\":86467,\"clicks\":2380,\"spend_usd\":1207.7,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.75,\"reports\":[{\"report_id\":\"outcome-report_3204\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":890,\"reported_on\":\"2025-11-27\"},{\"report_id\":\"outcome-report_3205\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2025-11-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1593\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":70,\"denominator\":890,\"window_days\":3,\"reported_on\":\"2025-12-03\",\"rate_pct\":7.87}]},{\"delivery_id\":\"delivery_1525\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_788\",\"delivery_date\":\"2025-11-26\",\"impressions\":84370,\"clicks\":2740,\"spend_usd\":1207.7,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.25,\"reports\":[{\"report_id\":\"outcome-report_3206\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":450,\"reported_on\":\"2025-11-27\"},{\"report_id\":\"outcome-report_3207\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":230,\"reported_on\":\"2025-11-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1594\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":30,\"denominator\":450,\"window_days\":3,\"reported_on\":\"2025-11-29\",\"rate_pct\":6.67}]},{\"delivery_id\":\"delivery_1526\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_789\",\"delivery_date\":\"2025-11-26\",\"impressions\":187366,\"clicks\":4770,\"spend_usd\":3220.4,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.55,\"reports\":[{\"report_id\":\"outcome-report_3208\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":1460,\"reported_on\":\"2025-11-29\"},{\"report_id\":\"outcome-report_3209\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":220,\"reported_on\":\"2025-11-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1595\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":120,\"denominator\":1460,\"window_days\":3,\"reported_on\":\"2025-12-03\",\"rate_pct\":8.22}]},{\"delivery_id\":\"delivery_1527\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_789\",\"delivery_date\":\"2025-11-26\",\"impressions\":135688,\"clicks\":2720,\"spend_usd\":2281.1,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.0,\"reports\":[{\"report_id\":\"outcome-report_3210\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":340,\"reported_on\":\"2025-11-27\"},{\"report_id\":\"outcome-report_3211\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":310,\"reported_on\":\"2025-11-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1596\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":20,\"denominator\":340,\"window_days\":3,\"reported_on\":\"2025-11-30\",\"rate_pct\":5.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_787\",\"delivery_ids\":[\"delivery_1522\"],\"spend_usd\":1207.7,\"qualifying_outcomes\":190,\"cost_per_outcome\":6.3563,\"primary_value\":6.3563,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":620,\"secondary_rate_pct\":6.4516,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_787\",\"delivery_ids\":[\"delivery_1523\"],\"spend_usd\":1207.7,\"qualifying_outcomes\":110,\"cost_per_outcome\":10.9791,\"primary_value\":10.9791,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":72,\"secondary_denominator\":945,\"secondary_rate_pct\":7.619,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_788\",\"delivery_ids\":[\"delivery_1524\"],\"spend_usd\":1207.7,\"qualifying_outcomes\":100,\"cost_per_outcome\":12.077,\"primary_value\":12.077,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":70,\"secondary_denominator\":890,\"secondary_rate_pct\":7.8652,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_788\",\"delivery_ids\":[\"delivery_1525\"],\"spend_usd\":1207.7,\"qualifying_outcomes\":230,\"cost_per_outcome\":5.2509,\"primary_value\":5.2509,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":450,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_015Q5FbuSA6x3YLwCgCjdHfY",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015Q5FbuSA6x3YLwCgCjdHfY",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01XgzuATeopftJfvfmLE9PqR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XgzuATeopftJfvfmLE9PqR",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_788\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_114 in scope_788 gets $145, bound by remaining budget\",\"ad_113 in scope_788 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_787\",\"spend_usd\":1207.7,\"qualifying_outcomes\":190,\"cost_per_outcome\":6.3563,\"primary_value\":6.3563,\"secondary_rate_pct\":6.4516,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_787\",\"spend_usd\":1207.7,\"qualifying_outcomes\":110,\"cost_per_outcome\":10.9791,\"primary_value\":10.9791,\"secondary_rate_pct\":7.619,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_788\",\"spend_usd\":1207.7,\"qualifying_outcomes\":100,\"cost_per_outcome\":12.077,\"primary_value\":12.077,\"secondary_rate_pct\":7.8652,\"meets_limit\":true,\"scope_cap_usd\":145.0},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_788\",\"spend_usd\":1207.7,\"qualifying_outcomes\":230,\"cost_per_outcome\":5.2509,\"primary_value\":5.2509,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":145.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01MY7XiSQxY86n6idHRffrBZ",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1522",
+        "detail": "Northeast mobile iOS, ad_113: 190 verified projects on $1,207.70, $6.36 each. That placement's spend limit is $0."
+       },
+       {
+        "source_id": "delivery_1523",
+        "detail": "Northeast mobile iOS, ad_114: 110 verified projects on $1,207.70, $10.98 each, so the ranking reverses between mobile and desktop."
+       },
+       {
+        "source_id": "delivery_1524",
+        "detail": "Northeast desktop, ad_113: 100 verified projects, $12.08 each, 7.87% verification failure."
+       },
+       {
+        "source_id": "delivery_1527",
+        "detail": "West Coast mobile Android, ad_114: 310 verified projects on $2,281.10. This placement is not eligible."
+       }
+      ],
+      "rationale": "Put all $145 behind ad_114 on Northeast desktop, leaving nothing over. It delivered verified first projects at $5.25 each, with 6.67% verification failure against a 10% limit; ad_113 there cost $12.08. Device is the breakdown that matters: on mobile iOS ad_113 led ($6.36 versus $10.98), but that placement's limit is $0. West Coast is ineligible. A changed mobile limit or newer desktop results could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MY7XiSQxY86n6idHRffrBZ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_114 in scope_788 gets $145, bound by remaining budget",
+     "ad_113 in scope_788 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_234",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_788"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_787"
+    },
+    "spend_usd": 1207.7,
+    "qualifying_outcomes": 190,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_787"
+    },
+    "spend_usd": 1207.7,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.98,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.62,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_788"
+    },
+    "spend_usd": 1207.7,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.87,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_788"
+    },
+    "spend_usd": 1207.7,
+    "qualifying_outcomes": 230,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_234",
+    "detail": "Lower cost per verified first published working project. The budget is $145, the post publish verification failure rate must be <= 10% and the evidence cutoff is Feb 7."
+   },
+   {
+    "source_id": "scope_787",
+    "detail": "Eligible placement in Northeast. Spend cap $0."
+   },
+   {
+    "source_id": "scope_788",
+    "detail": "Eligible placement in Northeast. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_3201",
+    "detail": "ad_113 in Northeast: 190 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1591",
+    "detail": "ad_113 in Northeast: post publish verification failure rate was 40 of 620 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3203",
+    "detail": "ad_114 in Northeast: 110 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1592",
+    "detail": "ad_114 in Northeast: post publish verification failure rate was 72 of 945 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3205",
+    "detail": "ad_113 in Northeast: 100 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1593",
+    "detail": "ad_113 in Northeast: post publish verification failure rate was 70 of 890 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_3207",
+    "detail": "ad_114 in Northeast: 230 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1594",
+    "detail": "ad_114 in Northeast: post publish verification failure rate was 30 of 450 over 3 days."
+   },
+   {
+    "source_id": "delivery_1525",
+    "detail": "ad_114 ran in Northeast on Nov 26 and spent $1,207.70."
+   },
+   {
+    "source_id": "delivery_1522",
+    "detail": "Northeast mobile iOS, ad_113: 190 verified projects on $1,207.70, $6.36 each. That placement's spend limit is $0."
+   },
+   {
+    "source_id": "delivery_1523",
+    "detail": "Northeast mobile iOS, ad_114: 110 verified projects on $1,207.70, $10.98 each, so the ranking reverses between mobile and desktop."
+   },
+   {
+    "source_id": "delivery_1524",
+    "detail": "Northeast desktop, ad_113: 100 verified projects, $12.08 each, 7.87% verification failure."
+   },
+   {
+    "source_id": "delivery_1527",
+    "detail": "West Coast mobile Android, ad_114: 310 verified projects on $2,281.10. This placement is not eligible."
+   }
+  ],
+  "rationale": "Put all $145 behind ad_114 on Northeast desktop, leaving nothing over. It delivered verified first projects at $5.25 each, with 6.67% verification failure against a 10% limit; ad_113 there cost $12.08. Device is the breakdown that matters: on mobile iOS ad_113 led ($6.36 versus $10.98), but that placement's limit is $0. West Coast is ineligible. A changed mobile limit or newer desktop results could change the plan."
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "case_id": "case_219",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 20.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8681,
+     "cache_read": 35289,
+     "output": 2424,
+     "cost_usd": 0.0625089
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Uf6uw2VY1k43USEJ1zUadL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Uf6uw2VY1k43USEJ1zUadL",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_219\",\"campaign_id\":\"campaign_03\",\"question\":\"Seattle needs one version of the Starbucks pickup ad for the next booking. Review the two delivery blocks behind the reported caption lift. Can we credit the new opening and promote it, or does the next test need a different assignment? Count the first paid app order from an attributed new install only when a participating store fulfills it.\",\"as_of\":\"2026-06-05\",\"decision_deadline\":\"2026-06-07\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_137\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users browsing pickup at nearby Starbucks stores\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_138\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"iPhone users browsing pickup at nearby Starbucks stores\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_139\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"Open prospecting outside the assigned eligibility cohort\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_146\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Choose a pickup time in the Starbucks app before you leave.\\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01X5bFqYRsDF1mDigpVL5Pb3",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01X5bFqYRsDF1mDigpVL5Pb3",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_539\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_137\",\"delivery_date\":\"2025-12-04\",\"impressions\":65041,\"clicks\":3190,\"spend_usd\":880.16,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":4.9,\"reports\":[{\"report_id\":\"outcome-report_1133\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":1030,\"reported_on\":\"2025-12-07\"},{\"report_id\":\"outcome-report_1134\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2025-12-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_629\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":88,\"denominator\":1008,\"window_days\":7,\"reported_on\":\"2025-12-14\",\"rate_pct\":8.73}]},{\"delivery_id\":\"delivery_540\",\"ad_id\":\"ad_146\",\"scope_id\":\"scope_137\",\"delivery_date\":\"2025-12-04\",\"impressions\":39023,\"clicks\":2222,\"spend_usd\":528.08,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":5.69,\"reports\":[{\"report_id\":\"outcome-report_1135\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":843,\"reported_on\":\"2025-12-05\"},{\"report_id\":\"outcome-report_1136\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2025-12-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_630\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":32,\"denominator\":400,\"window_days\":7,\"reported_on\":\"2025-12-14\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_542\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_138\",\"delivery_date\":\"2025-12-04\",\"impressions\":59268,\"clicks\":2934,\"spend_usd\":748.0,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":4.95,\"reports\":[{\"report_id\":\"outcome-report_1139\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":960,\"reported_on\":\"2025-12-05\"},{\"report_id\":\"outcome-report_1140\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":232,\"reported_on\":\"2025-12-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_632\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":88,\"denominator\":960,\"window_days\":7,\"reported_on\":\"2025-12-14\",\"rate_pct\":9.17}]},{\"delivery_id\":\"delivery_541\",\"ad_id\":\"ad_146\",\"scope_id\":\"scope_139\",\"delivery_date\":\"2025-12-04\",\"impressions\":26018,\"clicks\":1935,\"spend_usd\":352.08,\"region\":\"Seattle\",\"eligible_scope\":false,\"click_through_rate_pct\":7.44,\"reports\":[{\"report_id\":\"outcome-report_1137\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":592,\"reported_on\":\"2025-12-06\"},{\"report_id\":\"outcome-report_1138\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":144,\"reported_on\":\"2025-12-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_631\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":32,\"denominator\":320,\"window_days\":7,\"reported_on\":\"2025-12-14\",\"rate_pct\":10.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_137\",\"delivery_ids\":[\"delivery_539\"],\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"cost_per_outcome\":8.4631,\"primary_value\":8.4631,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":88,\"secondary_denominator\":1008,\"secondary_rate_pct\":8.7302,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_146\",\"scope_id\":\"scope_137\",\"delivery_ids\":[\"delivery_540\"],\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"cost_per_outcome\":11.0017,\"primary_value\":11.0017,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":400,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Px56nd2pMm2VwKkw2sLnCj",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Px56nd2pMm2VwKkw2sLnCj",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_219\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_137\",\"delivery_ids\":[\"delivery_539\"],\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"cost_per_outcome\":8.4631,\"primary_value\":8.4631,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":88,\"secondary_denominator\":1008,\"secondary_rate_pct\":8.7302,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1134\"],\"secondary_report_ids\":[\"secondary-report_629\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_539\",\"scope_id\":\"scope_137\",\"eligible_scope\":1,\"assignment_method\":\"Main control delivery. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-06-05\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_146\",\"scope_id\":\"scope_137\",\"delivery_ids\":[\"delivery_540\"],\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"cost_per_outcome\":11.0017,\"primary_value\":11.0017,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":400,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1136\"],\"secondary_report_ids\":[\"secondary-report_630\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_146\",\"scope_id\":\"scope_139\",\"delivery_ids\":[\"delivery_541\"],\"spend_usd\":352.08,\"qualifying_outcomes\":144,\"cost_per_outcome\":2.445,\"primary_value\":2.445,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":320,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1138\"],\"secondary_report_ids\":[\"secondary-report_631\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_540\",\"scope_id\":\"scope_137\",\"eligible_scope\":1,\"assignment_method\":\"First treatment delivery. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.\",\"changed_element\":\"The caption adds “Choose a pickup time in the Starbucks app before you leave.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-06-05\"},{\"delivery_id\":\"delivery_541\",\"scope_id\":\"scope_139\",\"eligible_scope\":0,\"assignment_method\":\"Refill delivery under the treatment label. Scope recorded separately from the main panel. After the first treatment block, automatic audience expansion replenished the edit from the general Seattle install pool. The late delivery never used the first-install assignment roster. The retained part of the treatment was also paced to the high-intent pickup audience after assignment.\",\"changed_element\":\"The caption adds “Choose a pickup time in the Starbucks app before you leave.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-06-05\"}],\"pooled_if_the_notes_allow_it\":{\"ad_id\":\"ad_146\",\"scope_id\":\"scope_137\",\"delivery_ids\":[\"delivery_540\",\"delivery_541\"],\"spend_usd\":880.16,\"qualifying_outcomes\":192,\"cost_per_outcome\":4.5842,\"primary_value\":4.5842,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":720,\"secondary_rate_pct\":8.8889,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1136\",\"outcome-report_1138\"],\"secondary_report_ids\":[\"secondary-report_630\",\"secondary-report_631\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.846,\"low\":1.454,\"high\":2.344,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01GNTm6jXQ31tsnPg1pLGyfT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GNTm6jXQ31tsnPg1pLGyfT",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_13 in scope_137 gets $130, bound by remaining budget\",\"ad_146 in scope_137 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_137\",\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"cost_per_outcome\":8.4631,\"primary_value\":8.4631,\"secondary_rate_pct\":8.7302,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_146\",\"scope_id\":\"scope_137\",\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"cost_per_outcome\":11.0017,\"primary_value\":11.0017,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01RokKptqpnEqzSPV9YXBAwV",
+     "input": {
+      "rationale": "Put the full $130 into ad_13 in Seattle: $8.46 per first fulfilled order and 8.73% uninstall, against ad_146's $11.00 and 8.00%. Do not credit or promote the new opening. The reported lift ($4.58 per order) pools a refill from the general install pool, and the retained treatment block was also paced to high-intent users. Retest with a fresh, locked assignment; a clean ad_146 win within the uninstall limit would change this.",
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening sentence in caption",
+         "Assignment: treatment paced to the high-intent pickup audience after assignment",
+         "Assignment: refill from the general Seattle install pool outside the roster"
+        ],
+        "held_fixed": [
+         "Offer and CTA",
+         "Media and original body copy",
+         "Market, channel and delivery dates"
+        ],
+        "finding": "arm_01 (ad_13): $880.16, 104 orders, $8.46 each, uninstall 8.73% (meets 10%). arm_02 retained Seattle block (ad_146, delivery_540): $528.08, 48 orders, $11.00 each, uninstall 8.00% (meets). Its refill (delivery_541, ineligible): $352.08, 144 orders, $2.45 each, 10.00% (meets). The pooled 1.85x outcomes per dollar (interval 1.45 to 2.34) includes the refill and cannot be credited to the caption. The interval does not correct for the assignment fault. Even the retained block is not a clean comparison because of post-assignment pacing."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Original caption (ad_13)",
+         "New opening (ad_146)"
+        ],
+        "varied": [
+         "The added sentence \"Choose a pickup time in the Starbucks app before you leave.\""
+        ],
+        "held_fixed": [
+         "Seattle iPhone pickup-browsing audience, ages 25-34, Facebook feed",
+         "One first-install roster randomized before delivery into disjoint arms",
+         "No refill, audience expansion or arm-specific pacing",
+         "Same video, original body copy, offer and Install Now CTA",
+         "Same dates and equal spend per arm"
+        ],
+        "decision_rule": "Switch to ad_146 only if its cost per first fulfilled order is lower than ad_13's, the interval on orders per dollar excludes no difference, and its seven-day uninstall rate is 10% or less. If the result is unclear or the limit fails, keep ad_13.",
+        "timing": "Read only after the 24-hour install, 48-hour order and seven-day uninstall windows have settled. Price, sample size and dates still need to be set; it does not change today's $130."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_219",
+        "detail": "Assignment notes: the refill never used the first-install roster, and the retained treatment was paced to the high-intent pickup audience after assignment."
+       },
+       {
+        "source_id": "delivery_541",
+        "detail": "Ineligible open-prospecting refill (144 orders on $352.08) drives the pooled caption lift and cannot justify spend."
+       },
+       {
+        "source_id": "delivery_540",
+        "detail": "Eligible treatment block: $11.00 per order; its uninstall report covers 400 of 843 attributed installs."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RokKptqpnEqzSPV9YXBAwV",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_13 in scope_137 gets $130, bound by remaining budget",
+     "ad_146 in scope_137 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_219",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "spend_usd": 880.16,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.73,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_146",
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "spend_usd": 528.08,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_219",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening sentence in caption",
+     "Assignment: treatment paced to the high-intent pickup audience after assignment",
+     "Assignment: refill from the general Seattle install pool outside the roster"
+    ],
+    "held_fixed": [
+     "Offer and CTA",
+     "Media and original body copy",
+     "Market, channel and delivery dates"
+    ],
+    "finding": "arm_01 (ad_13): $880.16, 104 orders, $8.46 each, uninstall 8.73% (meets 10%). arm_02 retained Seattle block (ad_146, delivery_540): $528.08, 48 orders, $11.00 each, uninstall 8.00% (meets). Its refill (delivery_541, ineligible): $352.08, 144 orders, $2.45 each, 10.00% (meets). The pooled 1.85x outcomes per dollar (interval 1.45 to 2.34) includes the refill and cannot be credited to the caption. The interval does not correct for the assignment fault. Even the retained block is not a clean comparison because of post-assignment pacing."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Original caption (ad_13)",
+     "New opening (ad_146)"
+    ],
+    "varied": [
+     "The added sentence \"Choose a pickup time in the Starbucks app before you leave.\""
+    ],
+    "held_fixed": [
+     "Seattle iPhone pickup-browsing audience, ages 25-34, Facebook feed",
+     "One first-install roster randomized before delivery into disjoint arms",
+     "No refill, audience expansion or arm-specific pacing",
+     "Same video, original body copy, offer and Install Now CTA",
+     "Same dates and equal spend per arm"
+    ],
+    "decision_rule": "Switch to ad_146 only if its cost per first fulfilled order is lower than ad_13's, the interval on orders per dollar excludes no difference, and its seven-day uninstall rate is 10% or less. If the result is unclear or the limit fails, keep ad_13.",
+    "timing": "Read only after the 24-hour install, 48-hour order and seven-day uninstall windows have settled. Price, sample size and dates still need to be set; it does not change today's $130."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_219",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 5."
+   },
+   {
+    "source_id": "scope_137",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_1134",
+    "detail": "ad_13 in Seattle: 104 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_629",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 88 of 1008 over 7 days."
+   },
+   {
+    "source_id": "delivery_539",
+    "detail": "ad_13 ran in Seattle on Dec 4 and spent $880.16."
+   },
+   {
+    "source_id": "outcome-report_1136",
+    "detail": "ad_146 in Seattle: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_630",
+    "detail": "ad_146 in Seattle: seven day uninstall rate was 32 of 400 over 7 days."
+   },
+   {
+    "source_id": "ab-test_219",
+    "detail": "Assignment notes: the refill never used the first-install roster, and the retained treatment was paced to the high-intent pickup audience after assignment."
+   },
+   {
+    "source_id": "delivery_541",
+    "detail": "Ineligible open-prospecting refill (144 orders on $352.08) drives the pooled caption lift and cannot justify spend."
+   },
+   {
+    "source_id": "delivery_540",
+    "detail": "Eligible treatment block: $11.00 per order; its uninstall report covers 400 of 843 attributed installs."
+   }
+  ],
+  "rationale": "Put the full $130 into ad_13 in Seattle: $8.46 per first fulfilled order and 8.73% uninstall, against ad_146's $11.00 and 8.00%. Do not credit or promote the new opening. The reported lift ($4.58 per order) pools a refill from the general install pool, and the retained treatment block was also paced to high-intent users. Retest with a fresh, locked assignment; a clean ad_146 win within the uninstall limit would change this."
+ }
+}

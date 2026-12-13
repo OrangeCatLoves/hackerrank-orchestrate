@@ -1,0 +1,336 @@
+{
+ "case_id": "case_570",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.1,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 7692,
+     "cache_read": 56614,
+     "output": 2539,
+     "cost_usd": 0.06184340000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_019mGru28CfhSKKShX8Rr2bN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019mGru28CfhSKKShX8Rr2bN",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_570\",\"campaign_id\":\"campaign_03\",\"question\":\"Can we fill Seattle’s pickup placement without commissioning a new asset? Confirm which current version meets the signed placement note, even if the other version has more creative evidence. Suggest one wording change if we test this placement later. Count one first fulfilled paid app order per attributed new install.\",\"as_of\":\"2026-06-04\",\"decision_deadline\":\"2026-06-06\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1335\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users looking for coffee they can order ahead\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1336\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"iPhone users looking for coffee they can order ahead\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_631\",\"scope_id\":\"scope_1335\",\"ad_id\":\"ad_12\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-05-31\",\"reported_on\":\"2026-05-31\",\"reason\":\"The preliminary quote assumed a motion placement that would show the app selector.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_634\",\"scope_id\":\"scope_1335\",\"ad_id\":\"ad_13\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-05-31\",\"reported_on\":\"2026-05-31\",\"reason\":\"The preliminary quote assumed a motion placement that would show the app selector.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_632\",\"scope_id\":\"scope_1335\",\"ad_id\":\"ad_12\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-03\",\"reported_on\":\"2026-06-03\",\"reason\":\"Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_635\",\"scope_id\":\"scope_1335\",\"ad_id\":\"ad_13\",\"max_spend_usd\":130.0,\"effective_on\":\"2026-06-03\",\"reported_on\":\"2026-06-03\",\"reason\":\"Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_146\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"Choose a pickup time in the Starbucks app before you leave.\\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01DPWyHVGtUEjTyoHQEYTumX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DPWyHVGtUEjTyoHQEYTumX",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2312\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1335\",\"delivery_date\":\"2026-04-19\",\"impressions\":53830,\"clicks\":1345,\"spend_usd\":732.08,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_4856\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":306,\"reported_on\":\"2026-04-20\"},{\"report_id\":\"outcome-report_4857\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-04-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2329\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":24,\"denominator\":306,\"window_days\":7,\"reported_on\":\"2026-04-27\",\"rate_pct\":7.84}],\"played_window_s\":[0.0,10.005],\"video_segments\":[{\"id\":\"video-segment_460\",\"from_s\":0.0,\"to_s\":3.0,\"starts\":12736,\"reached_end\":7911,\"cta_clicks\":54,\"cta_clicks_per_100_starts\":0.42,\"retention_pct\":62.12},{\"id\":\"video-segment_461\",\"from_s\":3.0,\"to_s\":4.0,\"starts\":7911,\"reached_end\":7231,\"cta_clicks\":83,\"cta_clicks_per_100_starts\":1.05,\"retention_pct\":91.4},{\"id\":\"video-segment_462\",\"from_s\":4.0,\"to_s\":7.8,\"starts\":7231,\"reached_end\":4583,\"cta_clicks\":149,\"cta_clicks_per_100_starts\":2.06,\"retention_pct\":63.38},{\"id\":\"video-segment_499\",\"from_s\":7.8,\"to_s\":10.005,\"starts\":4583,\"reached_end\":3907,\"cta_clicks\":40,\"cta_clicks_per_100_starts\":0.87,\"retention_pct\":85.25}]},{\"delivery_id\":\"delivery_2313\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1335\",\"delivery_date\":\"2026-04-19\",\"impressions\":56746,\"clicks\":1266,\"spend_usd\":732.08,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.23,\"reports\":[{\"report_id\":\"outcome-report_4858\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-04-21\"},{\"report_id\":\"outcome-report_4859\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-04-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2330\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":21,\"denominator\":322,\"window_days\":7,\"reported_on\":\"2026-04-26\",\"rate_pct\":6.52}]},{\"delivery_id\":\"delivery_2314\",\"ad_id\":\"ad_146\",\"scope_id\":\"scope_1336\",\"delivery_date\":\"2026-04-05\",\"impressions\":61124,\"clicks\":2515,\"spend_usd\":827.84,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":4.11,\"reports\":[{\"report_id\":\"outcome-report_4860\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":600,\"reported_on\":\"2026-04-06\"},{\"report_id\":\"outcome-report_4861\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":152,\"reported_on\":\"2026-04-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2331\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":44,\"denominator\":600,\"window_days\":7,\"reported_on\":\"2026-04-16\",\"rate_pct\":7.33}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1335\",\"delivery_ids\":[\"delivery_2312\"],\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"cost_per_outcome\":7.0392,\"primary_value\":7.0392,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":306,\"secondary_rate_pct\":7.8431,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1335\",\"delivery_ids\":[\"delivery_2313\"],\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"cost_per_outcome\":7.0392,\"primary_value\":7.0392,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":322,\"secondary_rate_pct\":6.5217,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01BdwodVTacEtwFiFxD6uYv1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BdwodVTacEtwFiFxD6uYv1",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01GMdDwUHtnNqgA6U2K1GExp",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_1335",
+        "reason": "Ships with an attached video, which the caption-only placement does not allow.",
+        "condition_quote": "send no attached image or video"
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GMdDwUHtnNqgA6U2K1GExp",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1335\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_12 in scope_1335 gets $130, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1335\",\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"cost_per_outcome\":7.0392,\"primary_value\":7.0392,\"secondary_rate_pct\":7.8431,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":130.0,\"blocked_because\":[\"excluded by you: Ships with an attached video, which the caption-only placement does not allow.\"]},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1335\",\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"cost_per_outcome\":7.0392,\"primary_value\":7.0392,\"secondary_rate_pct\":6.5217,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":130.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1335\",\"reason\":\"Ships with an attached video, which the caption-only placement does not allow.\",\"condition_quote\":\"send no attached image or video\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01F1phTkUq3N82EnYSWQNYiW",
+     "input": {
+      "rationale": "Yes: put the full $130 into ad_12 in Seattle, using its existing caption and Install Now with nothing attached. It recorded 104 first orders on $732.08 ($7.04 each) and 6.52% seven-day uninstalls, within the 10% limit. ad_13 has video footage evidence and the same cost, but its attached video breaks the signed caption-only note. A revised placement note allowing video would reopen that choice.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_12",
+        "element": "Caption opening line",
+        "proposed_change": "In a later test only, replace \"On a tight break?\" with \"Want to order before you leave?\" Keep the rest of the caption, Install Now and the caption-only format unchanged. This is an untested hypothesis.",
+        "reason": "It leads with ordering ahead, echoing the client's own \"before you leave\" wording in ad_146. No record shows it earns more orders.",
+        "reference": "\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\"",
+        "source_id": "ad_12"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_632",
+        "detail": "In-force note requires a caption-only placement with the pickup-time promise, Install Now and no attached image or video; ad_12 meets it."
+       },
+       {
+        "source_id": "ad-limit_635",
+        "detail": "The same in-force sign-off applies to ad_13, which ships with a video and so fails."
+       },
+       {
+        "source_id": "delivery_2312",
+        "detail": "ad_13 also cost $7.04 per first order, with 7.84% uninstalls; its video segment data does not clear it for this placement."
+       },
+       {
+        "source_id": "ad_146",
+        "detail": "Source of the \"before you leave\" wording only; its Boston results are outside the eligible scope and it carries a video."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01F1phTkUq3N82EnYSWQNYiW",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"a visual recommendation needs inspect_creative first\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01PzqKUZRtEY7NDu7LKR9pPa",
+     "input": {
+      "ad_id": "ad_12",
+      "delivery_id": "delivery_2313"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PzqKUZRtEY7NDu7LKR9pPa",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_12\", \"copy\": \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": \"This ad has no media file. Judge the copy.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01EuA7tAYtGHZCRmSrVzAB7x",
+     "input": {
+      "rationale": "Yes: put the full $130 into ad_12 in Seattle, using its existing caption and Install Now with nothing attached. It recorded 104 first orders on $732.08 ($7.04 each) and 6.52% seven-day uninstalls, within the 10% limit. ad_13 has video footage evidence and the same cost, but its attached video breaks the signed caption-only note. A revised placement note allowing video would reopen that choice.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_12",
+        "element": "Caption opening line",
+        "proposed_change": "In a later test only, replace \"On a tight break?\" with \"Want to order before you leave?\" Keep the rest of the caption, Install Now and the caption-only format unchanged. This is an untested hypothesis.",
+        "reason": "It leads with ordering ahead, echoing the client's own \"before you leave\" wording in ad_146. No record shows it earns more orders.",
+        "reference": "\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\"",
+        "source_id": "ad_12"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_632",
+        "detail": "In-force note requires a caption-only placement with the pickup-time promise, Install Now and no attached image or video; ad_12 meets it."
+       },
+       {
+        "source_id": "ad-limit_635",
+        "detail": "The same in-force sign-off applies to ad_13, which ships with a video and so fails."
+       },
+       {
+        "source_id": "delivery_2312",
+        "detail": "ad_13 also cost $7.04 per first order, with 7.84% uninstalls; its video segment data does not clear it for this placement."
+       },
+       {
+        "source_id": "ad_146",
+        "detail": "Source of the \"before you leave\" wording only; its Boston results are outside the eligible scope and it carries a video."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EuA7tAYtGHZCRmSrVzAB7x",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "Plan for case_570 has been accepted; I'm closing out now.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_13",
+       "scope_id": "scope_1335",
+       "reason": "Ships with an attached video, which the caption-only placement does not allow.",
+       "condition_quote": "send no attached image or video"
+      }
+     ]
+    },
+    "steps": [
+     "ad_12 in scope_1335 gets $130, bound by remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": [
+     "ad_12"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_570",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_1335"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_1335"
+    },
+    "spend_usd": 732.08,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_1335"
+    },
+    "spend_usd": 732.08,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_12",
+    "element": "Caption opening line",
+    "proposed_change": "In a later test only, replace \"On a tight break?\" with \"Want to order before you leave?\" Keep the rest of the caption, Install Now and the caption-only format unchanged. This is an untested hypothesis.",
+    "reason": "It leads with ordering ahead, echoing the client's own \"before you leave\" wording in ad_146. No record shows it earns more orders.",
+    "reference": "\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\"",
+    "source_id": "ad_12"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_570",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 4."
+   },
+   {
+    "source_id": "scope_1335",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4857",
+    "detail": "ad_13 in Seattle: 104 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2329",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 24 of 306 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_635",
+    "detail": "ad_13 in Seattle is capped at $130 at the cutoff. The same in-force sign-off applies to ad_13, which ships with a video and so fails."
+   },
+   {
+    "source_id": "outcome-report_4859",
+    "detail": "ad_12 in Seattle: 104 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2330",
+    "detail": "ad_12 in Seattle: seven day uninstall rate was 21 of 322 over 7 days."
+   },
+   {
+    "source_id": "delivery_2313",
+    "detail": "ad_12 ran in Seattle on Apr 19 and spent $732.08."
+   },
+   {
+    "source_id": "ad-limit_632",
+    "detail": "ad_12 in Seattle is capped at $130 at the cutoff. In-force note requires a caption-only placement with the pickup-time promise, Install Now and no attached image or video; ad_12 meets it."
+   },
+   {
+    "source_id": "delivery_2312",
+    "detail": "ad_13 also cost $7.04 per first order, with 7.84% uninstalls; its video segment data does not clear it for this placement."
+   },
+   {
+    "source_id": "ad_146",
+    "detail": "Source of the \"before you leave\" wording only; its Boston results are outside the eligible scope and it carries a video."
+   }
+  ],
+  "rationale": "Yes: put the full $130 into ad_12 in Seattle, using its existing caption and Install Now with nothing attached. It recorded 104 first orders on $732.08 ($7.04 each) and 6.52% seven-day uninstalls, within the 10% limit. ad_13 has video footage evidence and the same cost, but its attached video breaks the signed caption-only note. A revised placement note allowing video would reopen that choice."
+ }
+}

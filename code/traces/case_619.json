@@ -1,0 +1,228 @@
+{
+ "case_id": "case_619",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4256,
+     "cache_read": 28900,
+     "output": 949,
+     "cost_usd": 0.02942
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01XfNJz2GvkdRHXxL5371x5p",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XfNJz2GvkdRHXxL5371x5p",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_619\",\"campaign_id\":\"campaign_18\",\"question\":\"Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-01\",\"decision_deadline\":\"2026-07-05\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_647\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New grocery customers who opened the delivery postcode checker\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_127\",\"scope_id\":\"scope_647\",\"ad_id\":\"ad_82\",\"max_spend_usd\":80.0,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_81\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_82\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01R5xEp4q3t9mYxwdUa4VYfc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01R5xEp4q3t9mYxwdUa4VYfc",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1300\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_647\",\"delivery_date\":\"2026-06-20\",\"impressions\":9064,\"clicks\":213,\"spend_usd\":106.89,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.35,\"reports\":[{\"report_id\":\"outcome-report_2734\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":114,\"reported_on\":\"2026-06-23\"},{\"report_id\":\"outcome-report_2737\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-06-28\",\"settles_on\":\"2026-07-06\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1369\",\"metric\":\"substitution_rate\",\"numerator\":9,\"denominator\":114,\"window_days\":3,\"reported_on\":\"2026-06-26\",\"rate_pct\":7.89}]},{\"delivery_id\":\"delivery_1301\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_647\",\"delivery_date\":\"2026-06-20\",\"impressions\":10056,\"clicks\":232,\"spend_usd\":106.89,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.31,\"reports\":[{\"report_id\":\"outcome-report_2735\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":93,\"reported_on\":\"2026-06-22\"},{\"report_id\":\"outcome-report_2736\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-06-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1370\",\"metric\":\"substitution_rate\",\"numerator\":7,\"denominator\":93,\"window_days\":3,\"reported_on\":\"2026-06-24\",\"rate_pct\":7.53}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_647\",\"delivery_ids\":[\"delivery_1300\"],\"spend_usd\":106.89,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":9,\"secondary_denominator\":114,\"secondary_rate_pct\":7.8947,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-07-06\"},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_647\",\"delivery_ids\":[\"delivery_1301\"],\"spend_usd\":106.89,\"qualifying_outcomes\":12,\"cost_per_outcome\":8.9075,\"primary_value\":8.9075,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":7,\"secondary_denominator\":93,\"secondary_rate_pct\":7.5269,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Pz6LNtHhycDtrg6us7s6Gq",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Pz6LNtHhycDtrg6us7s6Gq",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01K7QvPw6rCDXKT9RkFVmMJm",
+     "input": {
+      "min_confirmed_outcomes": 10
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01K7QvPw6rCDXKT9RkFVmMJm",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_647\"},\"allocation_usd\":80}],\"unallocated_budget_usd\":80,\"steps\":[\"ad_82 in scope_647 gets $80, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_647\",\"spend_usd\":106.89,\"secondary_rate_pct\":7.8947,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-07-06\"]},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_647\",\"spend_usd\":106.89,\"qualifying_outcomes\":12,\"cost_per_outcome\":8.9075,\"primary_value\":8.9075,\"secondary_rate_pct\":7.5269,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":80.0}],\"rules\":{\"min_confirmed_outcomes\":10}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BYnyfeMsYmfDMTynN6VoeX",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_127",
+        "detail": "In-force ceiling of $80 on ad_82 in Atlanta."
+       },
+       {
+        "source_id": "outcome-report_2737",
+        "detail": "ad_81's fulfilled-order count is still under review and settles 2026-07-06, after the 2026-07-05 deadline."
+       },
+       {
+        "source_id": "outcome-report_2734",
+        "detail": "ad_81's 114 cart starts are funnel activity, not fulfilled orders, and cannot justify spend."
+       }
+      ],
+      "rationale": "Commit $80 of the $160 to ad_82 in Atlanta and hold $80. ad_82 delivered 12 fulfilled first orders at $8.91 each, with 7.53% substitutions against a 10% limit. Its current ceiling is $80. ad_81 has more cart starts, but its fulfilled orders are still pending until July 6, after the July 5 deadline. A raised ad_82 ceiling, or at least 10 confirmed ad_81 orders, could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BYnyfeMsYmfDMTynN6VoeX",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "min_confirmed_outcomes": 10
+    },
+    "steps": [
+     "ad_82 in scope_647 gets $80, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_619",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_647"
+    },
+    "allocation_usd": 80
+   }
+  ],
+  "unallocated_budget_usd": 80,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_647"
+    },
+    "spend_usd": 106.89,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_647"
+    },
+    "spend_usd": 106.89,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.91,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_619",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $160, the substitution rate must be <= 10% and the evidence cutoff is Jul 1."
+   },
+   {
+    "source_id": "scope_647",
+    "detail": "Eligible placement in Atlanta. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_2737",
+    "detail": "ad_81 in Atlanta: qualifying outcomes pending, expected Jul 6. ad_81's fulfilled-order count is still under review and settles 2026-07-06, after the 2026-07-05 deadline."
+   },
+   {
+    "source_id": "secondary-report_1369",
+    "detail": "ad_81 in Atlanta: substitution rate was 9 of 114 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2736",
+    "detail": "ad_82 in Atlanta: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1370",
+    "detail": "ad_82 in Atlanta: substitution rate was 7 of 93 over 3 days."
+   },
+   {
+    "source_id": "delivery_1301",
+    "detail": "ad_82 ran in Atlanta on Jun 20 and spent $106.89."
+   },
+   {
+    "source_id": "ad-limit_127",
+    "detail": "ad_82 in Atlanta is capped at $80 at the cutoff. In-force ceiling of $80 on ad_82 in Atlanta."
+   },
+   {
+    "source_id": "outcome-report_2734",
+    "detail": "ad_81's 114 cart starts are funnel activity, not fulfilled orders, and cannot justify spend."
+   }
+  ],
+  "rationale": "Commit $80 of the $160 to ad_82 in Atlanta and hold $80. ad_82 delivered 12 fulfilled first orders at $8.91 each, with 7.53% substitutions against a 10% limit. Its current ceiling is $80. ad_81 has more cart starts, but its fulfilled orders are still pending until July 6, after the July 5 deadline. A raised ad_82 ceiling, or at least 10 confirmed ad_81 orders, could change the plan."
+ }
+}

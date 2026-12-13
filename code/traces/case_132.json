@@ -1,0 +1,385 @@
+{
+ "case_id": "case_132",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.9,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 8154,
+     "cache_read": 43613,
+     "output": 2530,
+     "cost_usd": 0.0622973
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01PP3rupWHFxiq2iEqThA55x",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PP3rupWHFxiq2iEqThA55x",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_132\",\"campaign_id\":\"campaign_02\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use Apple Watch close-up. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\",\"as_of\":\"2026-12-18\",\"decision_deadline\":\"2026-12-21\",\"budget_usd\":125.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"net_fulfilled_featured_apple_unit\",\"secondary_metric\":\"late_gift_fulfillment_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":6.0},\"campaign_brief\":\"# Target · Sell more Apple gifts\\n\\n- **Campaign ID** `campaign_02`\\n\\n## What the campaign is about\\n\\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\\n\\n## Success criteria\\n\\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\\n\\n## Budget\\n\\n- **Total budget** USD 650.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\\n\",\"scopes\":[{\"scope_id\":\"scope_1127\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Shoppers comparing featured Apple gifts for December delivery\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1128\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Shoppers comparing featured Apple gifts for December delivery\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_09\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"apple-watch-series-12-1413050974101019.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_10\",\"brand\":\"Best Buy\",\"source\":\"peer\",\"copy\":\"When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\",\"cta\":\"Shop Now\",\"media\":[\"garmin-holiday-smartwatch-gift-2496253980905304.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_11\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"airpods-max-sound-waves-3648227128660176.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_145\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Check holiday pickup availability for this Apple Watch before you order.\\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"apple-watch-series-12-1413050974101019.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_0183di1yhXse9JAkj2ys9KLb",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0183di1yhXse9JAkj2ys9KLb",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_fulfillment_rate <= 6%\",\"deliveries\":[{\"delivery_id\":\"delivery_2025\",\"ad_id\":\"ad_09\",\"scope_id\":\"scope_1127\",\"delivery_date\":\"2026-12-07\",\"impressions\":87969,\"clicks\":1773,\"spend_usd\":790.8,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":2.02,\"reports\":[{\"report_id\":\"outcome-report_4254\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_4255\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":170,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2086\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":20,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_2026\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1127\",\"delivery_date\":\"2026-12-07\",\"impressions\":59325,\"clicks\":1068,\"spend_usd\":790.8,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":1.8,\"reports\":[{\"report_id\":\"outcome-report_4256\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":306,\"reported_on\":\"2026-12-09\"},{\"report_id\":\"outcome-report_4257\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":170,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2087\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":9,\"denominator\":306,\"window_days\":3,\"reported_on\":\"2026-12-10\",\"rate_pct\":2.94}]},{\"delivery_id\":\"delivery_2027\",\"ad_id\":\"ad_145\",\"scope_id\":\"scope_1128\",\"delivery_date\":\"2026-11-23\",\"impressions\":82603,\"clicks\":2995,\"spend_usd\":916.2,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":3.63,\"reports\":[{\"report_id\":\"outcome-report_4258\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":729,\"reported_on\":\"2026-11-26\"},{\"report_id\":\"outcome-report_4259\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":230,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2088\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":27,\"denominator\":729,\"window_days\":3,\"reported_on\":\"2026-11-27\",\"rate_pct\":3.7}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_1127\",\"delivery_ids\":[\"delivery_2025\"],\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"cost_per_outcome\":4.6518,\"primary_value\":170,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":20,\"secondary_denominator\":480,\"secondary_rate_pct\":4.1667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1127\",\"delivery_ids\":[\"delivery_2026\"],\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"cost_per_outcome\":4.6518,\"primary_value\":170,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":9,\"secondary_denominator\":306,\"secondary_rate_pct\":2.9412,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01TUN4Cockm7DwVQWJyXTTWn",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TUN4Cockm7DwVQWJyXTTWn",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0186BLgKB4H8MPjkMzHuna52",
+     "input": {
+      "ad_id": "ad_09",
+      "delivery_id": "delivery_2025"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0186BLgKB4H8MPjkMzHuna52",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_09\", \"copy\": \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apple-watch-series-12-1413050974101019.jpg: still image",
+      "[image, 21998 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01EszFVZ21v7qHsF6sCzvnDn",
+     "input": {
+      "ad_id": "ad_11",
+      "delivery_id": "delivery_2026"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EszFVZ21v7qHsF6sCzvnDn",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_11\", \"copy\": \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\", \"cta\": \"Shop Now\", \"note\": null}",
+      "airpods-max-sound-waves-3648227128660176.jpg: still image",
+      "[image, 11234 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01GwnFfgQw6rqgXs2XtqTrV9",
+     "input": {
+      "ad_id": "ad_145",
+      "delivery_id": "delivery_2027"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GwnFfgQw6rqgXs2XtqTrV9",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_145\", \"copy\": \"Check holiday pickup availability for this Apple Watch before you order.\\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apple-watch-series-12-1413050974101019.jpg: still image",
+      "[image, 21998 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012Y5XD99Sc47maz9ixasuhT",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1127",
+        "reason": "Shipped image shows AirPods Max 2 headphones only, with no Apple Watch.",
+        "condition_quote": "Placement approval requires the shipped creative to use Apple Watch close-up."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012Y5XD99Sc47maz9ixasuhT",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1127\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_09 in scope_1127 gets $125, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_1127\",\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"cost_per_outcome\":4.6518,\"primary_value\":170,\"secondary_rate_pct\":4.1667,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1127\",\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"cost_per_outcome\":4.6518,\"primary_value\":170,\"secondary_rate_pct\":2.9412,\"meets_limit\":true,\"scope_cap_usd\":125.0,\"blocked_because\":[\"excluded by you: Shipped image shows AirPods Max 2 headphones only, with no Apple Watch.\"]}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1127\",\"reason\":\"Shipped image shows AirPods Max 2 headphones only, with no Apple Watch.\",\"condition_quote\":\"Placement approval requires the shipped creative to use Apple Watch close-up.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_015rEpbhTRMzip8aCvG7o9Jr",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_09",
+        "element": "Apple Watch close-up",
+        "proposed_change": "Keep the close-up of both Apple Watch Series 12 units large and uncropped: the front screen with its heart rate reading, the green-lit rear sensor and the mesh bands. Ship this render, with no AirPods or other product in its place.",
+        "reason": "Placement approval requires an Apple Watch close-up.",
+        "reference": "Still image, centre: two watches, front screen reading \"62\" bpm and rear sensor lit green.",
+        "source_id": "ad_09"
+       },
+       {
+        "ad_variant_id": "ad_09",
+        "element": "Headline, product lockup, disclosure and CTA",
+        "proposed_change": "Keep \"The most accurate heart rate sensing in a wearable.\" with its footnote legible, the \"New\" badge, the \"Apple Watch Series 12\" lockup, the Target Circle Card offer with \"Restrictions apply\" in the copy, and the \"Shop Now\" button. Do not add a pickup line as the lead.",
+        "reason": "This is the creative that ran in the Twin Cities. The footnote supports the accuracy claim.",
+        "reference": "Image headline \"The most accurate heart rate sensing in a wearable.\" and the footnote below \"WATCH SERIES 12\".",
+        "source_id": "ad_09"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current copy",
+         "pickup lead"
+        ],
+        "varied": [
+         "Opening copy line: \"Check holiday pickup availability for this Apple Watch before you order.\""
+        ],
+        "held_fixed": [
+         "Apple Watch image",
+         "Twin Cities scope_1127 audience and placement",
+         "Target Circle Card offer",
+         "Shop Now CTA",
+         "same dates",
+         "equal spend per arm"
+        ],
+        "decision_rule": "Lead with pickup only if it lowers cost per net fulfilled featured Apple unit, the difference is clear of chance, and its late gift fulfillment rate is 6% or less. Otherwise keep ad_09.",
+        "timing": "Not funded from this $125. It needs separately approved budget, a price and a sample size before it can run."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_145",
+        "detail": "The pickup-led copy uses the same image as ad_09 but has delivered only in Chicago, which is not eligible, on different dates. It cannot show that pickup messaging works in the Twin Cities."
+       },
+       {
+        "source_id": "delivery_2027",
+        "detail": "Chicago delivery of ad_145 on 2026-11-23; ineligible scope, so it does not justify spend."
+       },
+       {
+        "source_id": "delivery_2026",
+        "detail": "ad_11 matched ad_09 at 170 net units on $790.80 and had a lower late rate (2.94%), but its image shows AirPods Max 2, not an Apple Watch."
+       }
+      ],
+      "rationale": "Fund ad_09 with the full $125 in the Twin Cities, keeping the Apple Watch close-up. It delivered 170 net fulfilled units on $790.80 ($4.65 each), with 4.17% late against a 6% limit. ad_11 matched that cost but shows no Apple Watch. Do not lead with pickup availability yet: ad_145 ran only in ineligible Chicago. A Twin Cities copy test could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015rEpbhTRMzip8aCvG7o9Jr",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_11",
+       "scope_id": "scope_1127",
+       "reason": "Shipped image shows AirPods Max 2 headphones only, with no Apple Watch.",
+       "condition_quote": "Placement approval requires the shipped creative to use Apple Watch close-up."
+      }
+     ]
+    },
+    "steps": [
+     "ad_09 in scope_1127 gets $125, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_09",
+     "ad_11",
+     "ad_145"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_132",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1127"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1127"
+    },
+    "spend_usd": 790.8,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 170,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1127"
+    },
+    "spend_usd": 790.8,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 170,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "element": "Apple Watch close-up",
+    "proposed_change": "Keep the close-up of both Apple Watch Series 12 units large and uncropped: the front screen with its heart rate reading, the green-lit rear sensor and the mesh bands. Ship this render, with no AirPods or other product in its place.",
+    "reason": "Placement approval requires an Apple Watch close-up.",
+    "reference": "Still image, centre: two watches, front screen reading \"62\" bpm and rear sensor lit green.",
+    "source_id": "ad_09"
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "element": "Headline, product lockup, disclosure and CTA",
+    "proposed_change": "Keep \"The most accurate heart rate sensing in a wearable.\" with its footnote legible, the \"New\" badge, the \"Apple Watch Series 12\" lockup, the Target Circle Card offer with \"Restrictions apply\" in the copy, and the \"Shop Now\" button. Do not add a pickup line as the lead.",
+    "reason": "This is the creative that ran in the Twin Cities. The footnote supports the accuracy claim.",
+    "reference": "Image headline \"The most accurate heart rate sensing in a wearable.\" and the footnote below \"WATCH SERIES 12\".",
+    "source_id": "ad_09"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current copy",
+     "pickup lead"
+    ],
+    "varied": [
+     "Opening copy line: \"Check holiday pickup availability for this Apple Watch before you order.\""
+    ],
+    "held_fixed": [
+     "Apple Watch image",
+     "Twin Cities scope_1127 audience and placement",
+     "Target Circle Card offer",
+     "Shop Now CTA",
+     "same dates",
+     "equal spend per arm"
+    ],
+    "decision_rule": "Lead with pickup only if it lowers cost per net fulfilled featured Apple unit, the difference is clear of chance, and its late gift fulfillment rate is 6% or less. Otherwise keep ad_09.",
+    "timing": "Not funded from this $125. It needs separately approved budget, a price and a sample size before it can run."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_132",
+    "detail": "Maximize confirmed net fulfilled featured apple unit. The budget is $125, the late gift fulfillment rate must be <= 6% and the evidence cutoff is Dec 18."
+   },
+   {
+    "source_id": "scope_1127",
+    "detail": "Eligible placement in Twin Cities. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_4255",
+    "detail": "ad_09 in Twin Cities: 170 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2086",
+    "detail": "ad_09 in Twin Cities: late gift fulfillment rate was 20 of 480 over 3 days."
+   },
+   {
+    "source_id": "delivery_2025",
+    "detail": "ad_09 ran in Twin Cities on Dec 7 and spent $790.80."
+   },
+   {
+    "source_id": "outcome-report_4257",
+    "detail": "ad_11 in Twin Cities: 170 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2087",
+    "detail": "ad_11 in Twin Cities: late gift fulfillment rate was 9 of 306 over 3 days."
+   },
+   {
+    "source_id": "ad_145",
+    "detail": "The pickup-led copy uses the same image as ad_09 but has delivered only in Chicago, which is not eligible, on different dates. It cannot show that pickup messaging works in the Twin Cities."
+   },
+   {
+    "source_id": "delivery_2027",
+    "detail": "Chicago delivery of ad_145 on 2026-11-23; ineligible scope, so it does not justify spend."
+   },
+   {
+    "source_id": "delivery_2026",
+    "detail": "ad_11 matched ad_09 at 170 net units on $790.80 and had a lower late rate (2.94%), but its image shows AirPods Max 2, not an Apple Watch."
+   }
+  ],
+  "rationale": "Fund ad_09 with the full $125 in the Twin Cities, keeping the Apple Watch close-up. It delivered 170 net fulfilled units on $790.80 ($4.65 each), with 4.17% late against a 6% limit. ad_11 matched that cost but shows no Apple Watch. Do not lead with pickup availability yet: ad_145 ran only in ineligible Chicago. A Twin Cities copy test could change this."
+ }
+}

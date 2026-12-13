@@ -1,0 +1,270 @@
+{
+ "case_id": "case_307",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5623,
+     "cache_read": 31168,
+     "output": 1156,
+     "cost_usd": 0.0371848
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01VBwqiX5HhzudKUQkDFAsqU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VBwqiX5HhzudKUQkDFAsqU",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_307\",\"campaign_id\":\"campaign_09\",\"question\":\"The California Fold8 client is measured on retained switcher households this time. Choose one of the two current fixed media bookings and estimate the number of kept orders it can deliver. Credit the first paid and fulfilled eligible Fold8 switcher order per household after its return window closes. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\",\"as_of\":\"2026-03-26\",\"decision_deadline\":\"2026-03-29\",\"budget_usd\":160.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_480\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Phone switchers checking whether their chats and photos will transfer\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_481\",\"country\":\"KR\",\"region\":\"Seoul\",\"audience\":\"Phone switchers checking whether their chats and photos will transfer\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_717\",\"scope_id\":\"scope_480\",\"ad_id\":\"ad_41\",\"max_spend_usd\":81.0,\"effective_on\":\"2026-03-23\",\"reported_on\":\"2026-03-23\",\"reason\":\"Earlier provisional booking quote. The signed quote supersedes it.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_716\",\"scope_id\":\"scope_480\",\"ad_id\":\"ad_41\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-03-25\",\"reported_on\":\"2026-03-25\",\"reason\":\"Signed indivisible booking for the next flight: $75 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_718\",\"scope_id\":\"scope_480\",\"ad_id\":\"ad_42\",\"max_spend_usd\":151.0,\"effective_on\":\"2026-03-25\",\"reported_on\":\"2026-03-25\",\"reason\":\"Signed indivisible booking for the next flight: $151 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_41\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_42\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_44\",\"brand\":\"Google Pixel\",\"source\":\"peer\",\"copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media\":[\"hilight-messaging-feature-preview-1961730711459941.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01SWLK9e7hpE3NCPLkA4q6xw",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SWLK9e7hpE3NCPLkA4q6xw",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_fold8_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1045\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_480\",\"delivery_date\":\"2026-03-12\",\"impressions\":98907,\"clicks\":2633,\"spend_usd\":1041.5,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.66,\"reports\":[{\"report_id\":\"outcome-report_2160\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":1062,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_2161\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":190,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1114\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":81,\"denominator\":1062,\"window_days\":7,\"reported_on\":\"2026-03-22\",\"rate_pct\":7.63}]},{\"delivery_id\":\"delivery_1046\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_480\",\"delivery_date\":\"2026-03-12\",\"impressions\":94006,\"clicks\":3290,\"spend_usd\":1041.5,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.5,\"reports\":[{\"report_id\":\"outcome-report_2162\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":810,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_2163\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":130,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1115\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":60,\"denominator\":810,\"window_days\":7,\"reported_on\":\"2026-03-22\",\"rate_pct\":7.41}]},{\"delivery_id\":\"delivery_1047\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_481\",\"delivery_date\":\"2026-03-12\",\"impressions\":104060,\"clicks\":1977,\"spend_usd\":1041.5,\"region\":\"Seoul\",\"eligible_scope\":false,\"click_through_rate_pct\":1.9,\"reports\":[{\"report_id\":\"outcome-report_2165\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":741,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_2166\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":240,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1116\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":52,\"denominator\":741,\"window_days\":7,\"reported_on\":\"2026-03-22\",\"rate_pct\":7.02}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_480\",\"delivery_ids\":[\"delivery_1045\"],\"spend_usd\":1041.5,\"qualifying_outcomes\":190,\"cost_per_outcome\":5.4816,\"primary_value\":190,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":81,\"secondary_denominator\":1062,\"secondary_rate_pct\":7.6271,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_480\",\"delivery_ids\":[\"delivery_1046\"],\"spend_usd\":1041.5,\"qualifying_outcomes\":130,\"cost_per_outcome\":8.0115,\"primary_value\":130,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":60,\"secondary_denominator\":810,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01L4RnjmHY627EDj9htwbURJ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L4RnjmHY627EDj9htwbURJ",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01P3tqzWuY6QthCFJqvPWh4P",
+     "input": {
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_480",
+        "price_usd": 75
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_480",
+        "price_usd": 151
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01P3tqzWuY6QthCFJqvPWh4P",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_480\"},\"allocation_usd\":151}],\"unallocated_budget_usd\":9,\"steps\":[\"ad_42 in scope_480 has the best whole-block projection\"],\"candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_480\",\"spend_usd\":1041.5,\"qualifying_outcomes\":190,\"cost_per_outcome\":5.4816,\"primary_value\":190,\"secondary_rate_pct\":7.6271,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":75.0,\"projection\":{\"price_usd\":75,\"projected_outcomes\":13,\"objective_value\":13}},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_480\",\"spend_usd\":1041.5,\"qualifying_outcomes\":130,\"cost_per_outcome\":8.0115,\"primary_value\":130,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":151.0,\"projection\":{\"price_usd\":151,\"projected_outcomes\":18,\"objective_value\":18}}],\"rules\":{\"fixed_blocks\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_480\",\"price_usd\":75},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_480\",\"price_usd\":151}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016w4pF5yXuFSQPiSUWNVWm7",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2161",
+        "detail": "ad_41 recorded 190 retained orders on $1,041.50. Its $75 block projects 13.68, rounded down to 13."
+       },
+       {
+        "source_id": "ad-limit_716",
+        "detail": "Signed $75 indivisible block for ad_41, in force."
+       },
+       {
+        "source_id": "ad-limit_717",
+        "detail": "The $81 quote for ad_41 is superseded and not used."
+       },
+       {
+        "source_id": "delivery_1047",
+        "detail": "Seoul is not an eligible market, so its 240 retained orders do not justify spend."
+       }
+      ],
+      "rationale": "Book the ad_42 block in California for $151, projected at 18 kept orders (historically 130 on $1,041.50, 7.41% returns against a 10% limit). ad_41 is cheaper per order ($5.48 versus $8.01), but its $75 block projects only 13, and only one block can be booked. The remaining $9 stays unspent because partial blocks are not allowed. These are projections from one past flight, not guarantees. A changed signed quote or newer settled results could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016w4pF5yXuFSQPiSUWNVWm7",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "fixed_blocks": [
+      {
+       "ad_id": "ad_41",
+       "scope_id": "scope_480",
+       "price_usd": 75
+      },
+      {
+       "ad_id": "ad_42",
+       "scope_id": "scope_480",
+       "price_usd": 151
+      }
+     ]
+    },
+    "steps": [
+     "ad_42 in scope_480 has the best whole-block projection"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_307",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_480"
+    },
+    "allocation_usd": 151
+   }
+  ],
+  "unallocated_budget_usd": 9,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_480"
+    },
+    "spend_usd": 1041.5,
+    "qualifying_outcomes": 190,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 13,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 75,
+     "projected_outcomes": 13
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.63,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_480"
+    },
+    "spend_usd": 1041.5,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 18,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 151,
+     "projected_outcomes": 18
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_307",
+    "detail": "Maximize confirmed retained eligible fold8 switcher order. The budget is $160, the eligible fold8 return rate must be <= 10% and the evidence cutoff is Mar 26."
+   },
+   {
+    "source_id": "scope_480",
+    "detail": "Eligible placement in California. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_2161",
+    "detail": "ad_41 in California: 190 qualifying outcomes. ad_41 recorded 190 retained orders on $1,041.50. Its $75 block projects 13.68, rounded down to 13."
+   },
+   {
+    "source_id": "secondary-report_1114",
+    "detail": "ad_41 in California: eligible fold8 return rate was 81 of 1062 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_716",
+    "detail": "ad_41 in California is capped at $75 at the cutoff. Signed $75 indivisible block for ad_41, in force."
+   },
+   {
+    "source_id": "outcome-report_2163",
+    "detail": "ad_42 in California: 130 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1115",
+    "detail": "ad_42 in California: eligible fold8 return rate was 60 of 810 over 7 days."
+   },
+   {
+    "source_id": "delivery_1046",
+    "detail": "ad_42 ran in California on Mar 12 and spent $1,041.50."
+   },
+   {
+    "source_id": "ad-limit_718",
+    "detail": "ad_42 in California is capped at $151 at the cutoff."
+   },
+   {
+    "source_id": "ad-limit_717",
+    "detail": "The $81 quote for ad_41 is superseded and not used."
+   },
+   {
+    "source_id": "delivery_1047",
+    "detail": "Seoul is not an eligible market, so its 240 retained orders do not justify spend."
+   }
+  ],
+  "rationale": "Book the ad_42 block in California for $151, projected at 18 kept orders (historically 130 on $1,041.50, 7.41% returns against a 10% limit). ad_41 is cheaper per order ($5.48 versus $8.01), but its $75 block projects only 13, and only one block can be booked. The remaining $9 stays unspent because partial blocks are not allowed. These are projections from one past flight, not guarantees. A changed signed quote or newer settled results could change the choice."
+ }
+}

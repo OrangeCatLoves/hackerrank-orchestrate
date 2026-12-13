@@ -1,0 +1,288 @@
+{
+ "case_id": "case_34",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 8819,
+     "cache_read": 41944,
+     "output": 2508,
+     "cost_usd": 0.0645704
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01DzXkCQBp3bz5dQUj9A4WdH",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DzXkCQBp3bz5dQUj9A4WdH",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_34\",\"campaign_id\":\"campaign_03\",\"question\":\"Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.\",\"as_of\":\"2026-06-15\",\"decision_deadline\":\"2026-06-17\",\"budget_usd\":0.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_125\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"new eligible iPhone customers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":0.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01UJLhsZXH6A9qBuTwddWnCV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UJLhsZXH6A9qBuTwddWnCV",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_520\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_125\",\"delivery_date\":\"2026-06-05\",\"impressions\":6000,\"clicks\":150,\"spend_usd\":54.0,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_1039\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-06-13\"},{\"report_id\":\"outcome-report_1040\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":9,\"reported_on\":\"2026-06-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_581\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":3,\"denominator\":42,\"window_days\":7,\"reported_on\":\"2026-06-15\",\"rate_pct\":7.14}],\"played_window_s\":[0.0,10.005],\"video_segments\":[{\"id\":\"video-segment_443\",\"from_s\":0.0,\"to_s\":3.0,\"starts\":980,\"reached_end\":598,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":0.71,\"retention_pct\":61.02},{\"id\":\"video-segment_444\",\"from_s\":3.0,\"to_s\":4.0,\"starts\":598,\"reached_end\":549,\"cta_clicks\":11,\"cta_clicks_per_100_starts\":1.84,\"retention_pct\":91.81},{\"id\":\"video-segment_473\",\"from_s\":4.0,\"to_s\":7.8,\"starts\":549,\"reached_end\":301,\"cta_clicks\":29,\"cta_clicks_per_100_starts\":5.28,\"retention_pct\":54.83},{\"id\":\"video-segment_474\",\"from_s\":7.8,\"to_s\":10.005,\"starts\":301,\"reached_end\":244,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.99,\"retention_pct\":81.06}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_125\",\"delivery_ids\":[\"delivery_520\"],\"spend_usd\":54.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":6.0,\"primary_value\":6.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":42,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_016VMhigDm82newfSpGpXTaM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016VMhigDm82newfSpGpXTaM",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01YBwLRgPzo3aeKDzzUsuJtY",
+     "input": {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_520"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YBwLRgPzo3aeKDzzUsuJtY",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_13\", \"copy\": \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": \"Only 00:00.0 to 00:10.0 is recorded as played in delivery_520.\"}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 145214 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01C8diDkpi88aLNKuYHboWDy",
+     "input": {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_520",
+      "start_s": 3,
+      "end_s": 5
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01C8diDkpi88aLNKuYHboWDy",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_13\", \"copy\": \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": null}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:03.1, 00:03.4, 00:03.6, 00:03.9, 00:04.1, 00:04.4, 00:04.6, 00:04.9",
+      "[image, 134636 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01AhXGe4cxUURkY16mLeMzUh",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AhXGe4cxUURkY16mLeMzUh",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[],\"unallocated_budget_usd\":0,\"steps\":[],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_125\",\"spend_usd\":54.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":6.0,\"primary_value\":6.0,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Lacq7HGyxBPipYEPwNCVfH",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_13",
+        "element": "Opening, 00:00–00:03",
+        "proposed_change": "Replace the 'Coffee break? We’ve got you.' opening with the existing pickup-time selector, visible from 00:00 under the line \"Pick the time that works for you\". Keep everything from 00:03 onward, the 10-second length, the caption and the Install Now button unchanged.",
+        "reason": "CTA clicks were 0.71 per 100 playback starts in 00:00–00:03 (7 of 980) and 5.28 in 00:04–00:07.8 (29 of 549). Later viewers are those who stayed, so this is a hypothesis to test, not proof of more orders.",
+        "reference": "00:00–00:03 opening 'Coffee break? We’ve got you.'; selector 'Pickup time, 3–6 mins or schedule' seen from about 00:04.6",
+        "source_id": "delivery_520"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current opening",
+         "Selector opening"
+        ],
+        "varied": [
+         "Visual and headline at 00:00–00:03"
+        ],
+        "held_fixed": [
+         "Footage from 00:03 onward and 10-second length",
+         "Caption and Install Now button",
+         "Seattle new eligible iPhone customers, adults",
+         "Facebook feed",
+         "Same dates and equal spend per arm",
+         "Attribution and fulfilment windows"
+        ],
+        "decision_rule": "Switch only if the selector opening has a lower cost per first fulfilled paid order from new customers who installed after clicking, the uncertainty interval on the difference excludes no change, and its seven-day uninstall rate is 10% or less. If the result is unclear or uninstalls are pending or above 10%, keep the current opening.",
+        "timing": "Needs new budget and Seattle spend authorization. Randomly split people into non-overlapping arms. Read out at least 8 days after the last click, once every order window (24 hours to install, then 48 hours to order) and seven-day uninstall window has closed."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "video-segment_443",
+        "detail": "Opening 00:00–00:03: 7 CTA clicks on 980 starts, 0.71 per 100."
+       },
+       {
+        "source_id": "video-segment_473",
+        "detail": "Selector segment 00:04–00:07.8: 29 CTA clicks on 549 starts, 5.28 per 100."
+       },
+       {
+        "source_id": "outcome-report_1040",
+        "detail": "9 first fulfilled attributed app orders on $54 spend, $6.00 each."
+       },
+       {
+        "source_id": "secondary-report_581",
+        "detail": "Seven-day uninstalls 3 of 42, 7.14%, within the 10% limit."
+       }
+      ],
+      "rationale": "Allocate $0: Seattle's Starbucks spend is already assigned. In ad_13, CTA clicks per 100 playback starts were 0.71 at the opening and 5.28 in the selector segment. Test moving the selector into 00:00–00:03. Judge it on cost per fulfilled first order, with seven-day uninstalls at 10% or less. The current ad delivered 9 orders at $6.00 each and 7.14% uninstalls. Later viewers self-selected, so the click gap does not prove the edit will add orders."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Lacq7HGyxBPipYEPwNCVfH",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [],
+    "submissions": 1,
+    "inspected": [
+     "ad_13",
+     "ad_13"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_34",
+  "allocations_json": [],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_125"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "Opening, 00:00–00:03",
+    "proposed_change": "Replace the 'Coffee break? We’ve got you.' opening with the existing pickup-time selector, visible from 00:00 under the line \"Pick the time that works for you\". Keep everything from 00:03 onward, the 10-second length, the caption and the Install Now button unchanged.",
+    "reason": "CTA clicks were 0.71 per 100 playback starts in 00:00–00:03 (7 of 980) and 5.28 in 00:04–00:07.8 (29 of 549). Later viewers are those who stayed, so this is a hypothesis to test, not proof of more orders.",
+    "reference": "00:00–00:03 opening 'Coffee break? We’ve got you.'; selector 'Pickup time, 3–6 mins or schedule' seen from about 00:04.6",
+    "source_id": "delivery_520"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current opening",
+     "Selector opening"
+    ],
+    "varied": [
+     "Visual and headline at 00:00–00:03"
+    ],
+    "held_fixed": [
+     "Footage from 00:03 onward and 10-second length",
+     "Caption and Install Now button",
+     "Seattle new eligible iPhone customers, adults",
+     "Facebook feed",
+     "Same dates and equal spend per arm",
+     "Attribution and fulfilment windows"
+    ],
+    "decision_rule": "Switch only if the selector opening has a lower cost per first fulfilled paid order from new customers who installed after clicking, the uncertainty interval on the difference excludes no change, and its seven-day uninstall rate is 10% or less. If the result is unclear or uninstalls are pending or above 10%, keep the current opening.",
+    "timing": "Needs new budget and Seattle spend authorization. Randomly split people into non-overlapping arms. Read out at least 8 days after the last click, once every order window (24 hours to install, then 48 hours to order) and seven-day uninstall window has closed."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_34",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $0, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 15."
+   },
+   {
+    "source_id": "scope_125",
+    "detail": "Eligible placement in Seattle. Spend cap $0."
+   },
+   {
+    "source_id": "outcome-report_1040",
+    "detail": "ad_13 in Seattle: 9 qualifying outcomes. 9 first fulfilled attributed app orders on $54 spend, $6.00 each."
+   },
+   {
+    "source_id": "secondary-report_581",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 3 of 42 over 7 days. Seven-day uninstalls 3 of 42, 7.14%, within the 10% limit."
+   },
+   {
+    "source_id": "video-segment_443",
+    "detail": "Opening 00:00–00:03: 7 CTA clicks on 980 starts, 0.71 per 100."
+   },
+   {
+    "source_id": "video-segment_473",
+    "detail": "Selector segment 00:04–00:07.8: 29 CTA clicks on 549 starts, 5.28 per 100."
+   }
+  ],
+  "rationale": "Allocate $0: Seattle's Starbucks spend is already assigned. In ad_13, CTA clicks per 100 playback starts were 0.71 at the opening and 5.28 in the selector segment. Test moving the selector into 00:00–00:03. Judge it on cost per fulfilled first order, with seven-day uninstalls at 10% or less. The current ad delivered 9 orders at $6.00 each and 7.14% uninstalls. Later viewers self-selected, so the click gap does not prove the edit will add orders."
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "case_id": "case_348",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4735,
+     "cache_read": 29497,
+     "output": 1052,
+     "cost_usd": 0.0324257
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_016TxgvWyp3xVkir7z1b6xMx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016TxgvWyp3xVkir7z1b6xMx",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_348\",\"campaign_id\":\"campaign_07\",\"question\":\"Can we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-13\",\"decision_deadline\":\"2026-05-15\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_506\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"iPhone owners comparing case sizes for their model\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_105\",\"scope_id\":\"scope_506\",\"ad_id\":\"ad_34\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-05-12\",\"reported_on\":\"2026-05-12\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Y6foqVSZadhDDhVpaYZuKj",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Y6foqVSZadhDDhVpaYZuKj",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_case_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1084\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_506\",\"delivery_date\":\"2026-05-02\",\"impressions\":25413,\"clicks\":727,\"spend_usd\":135.61,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.86,\"reports\":[{\"report_id\":\"outcome-report_2250\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":108,\"reported_on\":\"2026-05-05\"},{\"report_id\":\"outcome-report_2253\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-05-10\",\"settles_on\":\"2026-05-12\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2254\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-05-13\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1153\",\"metric\":\"eligible_case_return_rate\",\"numerator\":8,\"denominator\":108,\"window_days\":7,\"reported_on\":\"2026-05-10\",\"rate_pct\":7.41}]},{\"delivery_id\":\"delivery_1085\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_506\",\"delivery_date\":\"2026-05-02\",\"impressions\":20854,\"clicks\":460,\"spend_usd\":135.61,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.21,\"reports\":[{\"report_id\":\"outcome-report_2251\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":100,\"reported_on\":\"2026-05-04\"},{\"report_id\":\"outcome-report_2252\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-05-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1154\",\"metric\":\"eligible_case_return_rate\",\"numerator\":8,\"denominator\":100,\"window_days\":7,\"reported_on\":\"2026-05-10\",\"rate_pct\":8.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_506\",\"delivery_ids\":[\"delivery_1084\"],\"spend_usd\":135.61,\"qualifying_outcomes\":22,\"cost_per_outcome\":6.1641,\"primary_value\":6.1641,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":108,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_506\",\"delivery_ids\":[\"delivery_1085\"],\"spend_usd\":135.61,\"qualifying_outcomes\":13,\"cost_per_outcome\":10.4315,\"primary_value\":10.4315,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":100,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01ArNEdMisfSAPQewzHKL1nE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ArNEdMisfSAPQewzHKL1nE",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01XZM2hzCfFCtwZo8ZhQKP63",
+     "input": {
+      "governing_reports": {
+       "delivery_1084": "outcome-report_2254"
+      },
+      "min_confirmed_outcomes": 11
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XZM2hzCfFCtwZo8ZhQKP63",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_506\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_33 in scope_506 gets $150, bound by remaining budget\",\"ad_34 in scope_506 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_506\",\"spend_usd\":135.61,\"qualifying_outcomes\":22,\"cost_per_outcome\":6.1641,\"primary_value\":6.1641,\"secondary_rate_pct\":7.4074,\"meets_limit\":true},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_506\",\"spend_usd\":135.61,\"qualifying_outcomes\":13,\"cost_per_outcome\":10.4315,\"primary_value\":10.4315,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"ad_cap_usd\":75.0}],\"rules\":{\"governing_reports\":{\"delivery_1084\":\"outcome-report_2254\"},\"min_confirmed_outcomes\":11}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01TT8NdMZF6VMbf6urjRiEBn",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2254",
+        "detail": "Final reconciled count of 22 retained orders for ad_33; replaces the still-open review in outcome-report_2253."
+       },
+       {
+        "source_id": "outcome-report_2252",
+        "detail": "ad_34 has 13 retained orders on $135.61, or $10.43 each, against $6.16 for ad_33."
+       },
+       {
+        "source_id": "ad-limit_105",
+        "detail": "ad_34 is capped at $75; it receives nothing because ad_33 is cheaper per retained order."
+       }
+      ],
+      "rationale": "Yes, commit all $150 to ad_33 in Mumbai by May 15. It delivered 22 retained orders at $6.16 each, above your 11-order minimum, with a 7.41% return rate within the 10% limit. ad_34 also qualifies but cost $10.43 per retained order, and is capped at $75. No money is left over. Delhi NCR gets nothing because only Mumbai is an eligible placement here. A newer final count, return rate or spend limit before booking could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TT8NdMZF6VMbf6urjRiEBn",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1084": "outcome-report_2254"
+     },
+     "min_confirmed_outcomes": 11
+    },
+    "steps": [
+     "ad_33 in scope_506 gets $150, bound by remaining budget",
+     "ad_34 in scope_506 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_348",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_506"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_506"
+    },
+    "spend_usd": 135.61,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_506"
+    },
+    "spend_usd": 135.61,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_348",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $150, the eligible case return rate must be <= 10% and the evidence cutoff is May 13."
+   },
+   {
+    "source_id": "scope_506",
+    "detail": "Eligible placement in Mumbai. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2254",
+    "detail": "ad_33 in Mumbai: 22 qualifying outcomes. Final reconciled count of 22 retained orders for ad_33; replaces the still-open review in outcome-report_2253."
+   },
+   {
+    "source_id": "secondary-report_1153",
+    "detail": "ad_33 in Mumbai: eligible case return rate was 8 of 108 over 7 days."
+   },
+   {
+    "source_id": "delivery_1084",
+    "detail": "ad_33 ran in Mumbai on May 2 and spent $135.61."
+   },
+   {
+    "source_id": "outcome-report_2252",
+    "detail": "ad_34 in Mumbai: 13 qualifying outcomes. ad_34 has 13 retained orders on $135.61, or $10.43 each, against $6.16 for ad_33."
+   },
+   {
+    "source_id": "secondary-report_1154",
+    "detail": "ad_34 in Mumbai: eligible case return rate was 8 of 100 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_105",
+    "detail": "ad_34 in Mumbai is capped at $75 at the cutoff. ad_34 is capped at $75; it receives nothing because ad_33 is cheaper per retained order."
+   }
+  ],
+  "rationale": "Yes, commit all $150 to ad_33 in Mumbai by May 15. It delivered 22 retained orders at $6.16 each, above your 11-order minimum, with a 7.41% return rate within the 10% limit. ad_34 also qualifies but cost $10.43 per retained order, and is capped at $75. No money is left over. Delhi NCR gets nothing because only Mumbai is an eligible placement here. A newer final count, return rate or spend limit before booking could change this."
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "case_id": "case_32",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8403,
+     "cache_read": 32630,
+     "output": 2595,
+     "cost_usd": 0.06284100000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_019CY4gjEj7HP2qdjqr4P4jT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019CY4gjEj7HP2qdjqr4P4jT",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_32\",\"campaign_id\":\"campaign_22\",\"question\":\"CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.\",\"as_of\":\"2026-07-12\",\"decision_deadline\":\"2026-07-14\",\"budget_usd\":40.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_123\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":40.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01EQ3xUSzTKcWjkiAedj3eKV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EQ3xUSzTKcWjkiAedj3eKV",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_517\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_123\",\"delivery_date\":\"2026-07-02\",\"impressions\":6000,\"clicks\":150,\"spend_usd\":36.0,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_1033\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":100,\"reported_on\":\"2026-07-10\"},{\"report_id\":\"outcome-report_1034\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-07-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_578\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":2,\"denominator\":100,\"window_days\":3,\"reported_on\":\"2026-07-12\",\"rate_pct\":2.0}]},{\"delivery_id\":\"delivery_518\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_123\",\"delivery_date\":\"2026-07-02\",\"impressions\":6000,\"clicks\":150,\"spend_usd\":36.0,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_1035\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":100,\"reported_on\":\"2026-07-10\"},{\"report_id\":\"outcome-report_1036\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-07-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_579\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":3,\"denominator\":100,\"window_days\":3,\"reported_on\":\"2026-07-12\",\"rate_pct\":3.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_123\",\"delivery_ids\":[\"delivery_517\"],\"spend_usd\":36.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":2.0,\"primary_value\":2.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":100,\"secondary_rate_pct\":2.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_123\",\"delivery_ids\":[\"delivery_518\"],\"spend_usd\":36.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":100,\"secondary_rate_pct\":3.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_012r2AksAAYUr5nB1zmEtDad",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012r2AksAAYUr5nB1zmEtDad",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_32\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_123\",\"delivery_ids\":[\"delivery_517\"],\"spend_usd\":36.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":2.0,\"primary_value\":2.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":2,\"secondary_denominator\":100,\"secondary_rate_pct\":2.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1034\"],\"secondary_report_ids\":[\"secondary-report_578\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_517\",\"scope_id\":\"scope_123\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.\",\"changed_element\":\"This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. The product image changed in both cup composition and featured flavor.\",\"held_fixed\":\"Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.\",\"reported_on\":\"2026-07-12\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_123\",\"delivery_ids\":[\"delivery_518\"],\"spend_usd\":36.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":100,\"secondary_rate_pct\":3.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1036\"],\"secondary_report_ids\":[\"secondary-report_579\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_518\",\"scope_id\":\"scope_123\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.\",\"changed_element\":\"This is the CHAGEE treatment in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. The product image changed in both cup composition and featured flavor.\",\"held_fixed\":\"Both arms shared audience, placement, caption, and total arm spend. The CHAGEE treatment ran on Facebook feed in Los Angeles on 2026-07-02.\",\"reported_on\":\"2026-07-12\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":0.667,\"low\":0.321,\"high\":1.384,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01HmYfDRDDMfSYDq3bs29Cn1",
+     "input": {
+      "ad_id": "ad_101",
+      "delivery_id": "delivery_518"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HmYfDRDDMfSYDq3bs29Cn1",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_101\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-02.jpg: still image",
+      "[image, 34673 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01EyvXHRGrmELFo6n1PJdKsM",
+     "input": {
+      "ad_id": "ad_102",
+      "delivery_id": "delivery_517"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EyvXHRGrmELFo6n1PJdKsM",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_102\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-01.jpg: still image",
+      "[image, 33947 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01XKgEgeuU3NBqztgzAAuqpa",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XKgEgeuU3NBqztgzAAuqpa",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_123\"},\"allocation_usd\":40}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_102 in scope_123 gets $40, bound by remaining budget\",\"ad_101 in scope_123 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_123\",\"spend_usd\":36.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":2.0,\"primary_value\":2.0,\"secondary_rate_pct\":2.0,\"meets_limit\":true,\"scope_cap_usd\":40.0},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_123\",\"spend_usd\":36.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"secondary_rate_pct\":3.0,\"meets_limit\":true,\"scope_cap_usd\":40.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_012jeVjV9kQSE9PuDZzofVFG",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_102",
+        "element": "Still image for the current $40",
+        "proposed_change": "Run the existing single-cup Da Hong Pao still unchanged, with the current caption and no CTA label.",
+        "reason": "It had the lower cost per fulfilled order in the finished test. This supports the whole still, not its framing.",
+        "reference": "One capped CHAGEE cup, with the lettering \"tea'ramisu Da Hong Pao Milk tea with Cap\".",
+        "source_id": "delivery_517"
+       },
+       {
+        "ad_variant_id": "ad_102",
+        "element": "Framing test variant",
+        "proposed_change": "Make a two-cup version of this still: show two identical capped Da Hong Pao cups side by side inside the main photo frame. Keep the flavor, cup design, background, logo, handwritten labels, product name, caption and no CTA the same. Resize the cups only as far as needed to fit both.",
+        "reason": "The finished test changed cup composition and flavor together. A version that differs only in cup count can test framing.",
+        "reference": "ad_102 shows one Da Hong Pao cup; ad_101 shows two matcha cups labelled \"1\" and \"2\".",
+        "source_id": "delivery_518"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_32",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "cup composition (one cup in arm_01, two cups in arm_02)",
+         "featured flavor (Da Hong Pao in arm_01, matcha in arm_02)"
+        ],
+        "held_fixed": [
+         "audience",
+         "Los Angeles Facebook feed placement",
+         "caption",
+         "no CTA label",
+         "spend of $36 per arm",
+         "delivery date 2026-07-02"
+        ],
+        "finding": "At $36 each, arm_01 (ad_102) had 18 fulfilled paid orders at $2.00 each and arm_02 (ad_101) had 12 at $3.00 each, a difference of 6. Cancellation was 2% and 3%, both within 8%. The arm_02 to arm_01 ratio of orders per dollar is 0.667, with an interval of 0.32 to 1.38, so the gap could be chance. It cannot be credited to framing, because flavor changed too."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "one cup",
+         "two cups"
+        ],
+        "varied": [
+         "number of cups shown (one or two identical Da Hong Pao cups)"
+        ],
+        "held_fixed": [
+         "Da Hong Pao flavor",
+         "cup design and toppings",
+         "background, logo and labels",
+         "caption",
+         "no CTA label",
+         "adults in participating shops' pickup areas",
+         "Los Angeles Facebook feed, mobile iOS",
+         "equal spend per arm",
+         "same dates",
+         "randomized, non-overlapping audience split"
+        ],
+        "decision_rule": "Count fulfilled paid featured-drink orders, each paid order once. Move to two cups only if its cost per order is lower, the interval for the difference excludes no difference, and its paid pickup cancellation rate is 8% or lower. If one cup wins on the same terms, keep it and report a framing effect for this flavor and audience. If the result is unclear, keep ad_102 and make no framing claim.",
+        "timing": "Run after the two-cup still is produced and approved, with a sample size and budget agreed before launch, within the $240 testing allowance. It does not change today's $40."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_32",
+        "detail": "Cup composition and featured flavor both changed; the interval of 0.32 to 1.38 includes no difference."
+       },
+       {
+        "source_id": "delivery_518",
+        "detail": "ad_101, two matcha cups: 12 fulfilled paid orders on $36 ($3.00 each), 3% cancellation."
+       }
+      ],
+      "rationale": "Put the $40 on ad_102, the single-cup Da Hong Pao still, in Los Angeles. At $36 each, it delivered 18 fulfilled paid orders against 12 for ad_101, six more ($2.00 versus $3.00 each), with 2% cancellation. The gap could be chance, and flavor changed along with cup count, so framing is not proven the cause. Test one cup against two using the same flavor."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012jeVjV9kQSE9PuDZzofVFG",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_102 in scope_123 gets $40, bound by remaining budget",
+     "ad_101 in scope_123 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_101",
+     "ad_102"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_32",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_123"
+    },
+    "allocation_usd": 40
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_123"
+    },
+    "spend_usd": 36.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 2.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_123"
+    },
+    "spend_usd": 36.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 3.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "element": "Still image for the current $40",
+    "proposed_change": "Run the existing single-cup Da Hong Pao still unchanged, with the current caption and no CTA label.",
+    "reason": "It had the lower cost per fulfilled order in the finished test. This supports the whole still, not its framing.",
+    "reference": "One capped CHAGEE cup, with the lettering \"tea'ramisu Da Hong Pao Milk tea with Cap\".",
+    "source_id": "delivery_517"
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "element": "Framing test variant",
+    "proposed_change": "Make a two-cup version of this still: show two identical capped Da Hong Pao cups side by side inside the main photo frame. Keep the flavor, cup design, background, logo, handwritten labels, product name, caption and no CTA the same. Resize the cups only as far as needed to fit both.",
+    "reason": "The finished test changed cup composition and flavor together. A version that differs only in cup count can test framing.",
+    "reference": "ad_102 shows one Da Hong Pao cup; ad_101 shows two matcha cups labelled \"1\" and \"2\".",
+    "source_id": "delivery_518"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_32",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "cup composition (one cup in arm_01, two cups in arm_02)",
+     "featured flavor (Da Hong Pao in arm_01, matcha in arm_02)"
+    ],
+    "held_fixed": [
+     "audience",
+     "Los Angeles Facebook feed placement",
+     "caption",
+     "no CTA label",
+     "spend of $36 per arm",
+     "delivery date 2026-07-02"
+    ],
+    "finding": "At $36 each, arm_01 (ad_102) had 18 fulfilled paid orders at $2.00 each and arm_02 (ad_101) had 12 at $3.00 each, a difference of 6. Cancellation was 2% and 3%, both within 8%. The arm_02 to arm_01 ratio of orders per dollar is 0.667, with an interval of 0.32 to 1.38, so the gap could be chance. It cannot be credited to framing, because flavor changed too."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "one cup",
+     "two cups"
+    ],
+    "varied": [
+     "number of cups shown (one or two identical Da Hong Pao cups)"
+    ],
+    "held_fixed": [
+     "Da Hong Pao flavor",
+     "cup design and toppings",
+     "background, logo and labels",
+     "caption",
+     "no CTA label",
+     "adults in participating shops' pickup areas",
+     "Los Angeles Facebook feed, mobile iOS",
+     "equal spend per arm",
+     "same dates",
+     "randomized, non-overlapping audience split"
+    ],
+    "decision_rule": "Count fulfilled paid featured-drink orders, each paid order once. Move to two cups only if its cost per order is lower, the interval for the difference excludes no difference, and its paid pickup cancellation rate is 8% or lower. If one cup wins on the same terms, keep it and report a framing effect for this flavor and audience. If the result is unclear, keep ad_102 and make no framing claim.",
+    "timing": "Run after the two-cup still is produced and approved, with a sample size and budget agreed before launch, within the $240 testing allowance. It does not change today's $40."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_32",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $40, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 12."
+   },
+   {
+    "source_id": "scope_123",
+    "detail": "Eligible placement in Los Angeles. Spend cap $40."
+   },
+   {
+    "source_id": "outcome-report_1034",
+    "detail": "ad_102 in Los Angeles: 18 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_578",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 2 of 100 over 3 days."
+   },
+   {
+    "source_id": "delivery_517",
+    "detail": "ad_102 ran in Los Angeles on Jul 2 and spent $36."
+   },
+   {
+    "source_id": "outcome-report_1036",
+    "detail": "ad_101 in Los Angeles: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_579",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 3 of 100 over 3 days."
+   },
+   {
+    "source_id": "ab-test_32",
+    "detail": "Cup composition and featured flavor both changed; the interval of 0.32 to 1.38 includes no difference."
+   },
+   {
+    "source_id": "delivery_518",
+    "detail": "ad_101, two matcha cups: 12 fulfilled paid orders on $36 ($3.00 each), 3% cancellation."
+   }
+  ],
+  "rationale": "Put the $40 on ad_102, the single-cup Da Hong Pao still, in Los Angeles. At $36 each, it delivered 18 fulfilled paid orders against 12 for ad_101, six more ($2.00 versus $3.00 each), with 2% cancellation. The gap could be chance, and flavor changed along with cup count, so framing is not proven the cause. Test one cup against two using the same flavor."
+ }
+}

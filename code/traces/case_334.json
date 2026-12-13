@@ -1,0 +1,276 @@
+{
+ "case_id": "case_334",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5838,
+     "cache_read": 31403,
+     "output": 1169,
+     "cost_usd": 0.038198300000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01XN2Nm4SFX9Sm1k4mPDDKN8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XN2Nm4SFX9Sm1k4mPDDKN8",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_334\",\"campaign_id\":\"campaign_04\",\"question\":\"The latest performance deck credits one creative for confirmed free-gift claims. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\",\"as_of\":\"2026-12-10\",\"decision_deadline\":\"2026-12-12\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"secondary_metric\":\"rejected_eligible_area_claim_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\",\"scopes\":[{\"scope_id\":\"scope_850\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Gift shoppers who opened the Secret Santa poster map\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":67.0},{\"scope_id\":\"scope_851\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Gift shoppers who opened the Secret Santa poster map\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_280\",\"scope_id\":\"scope_850\",\"ad_id\":\"ad_21\",\"max_spend_usd\":67.0,\"effective_on\":\"2026-12-09\",\"reported_on\":\"2026-12-09\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_281\",\"scope_id\":\"scope_850\",\"ad_id\":\"ad_23\",\"max_spend_usd\":67.0,\"effective_on\":\"2026-12-09\",\"reported_on\":\"2026-12-09\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_20\",\"brand\":\"Lindt\",\"source\":\"peer\",\"copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\",\"cta\":\"Shop Now\",\"media\":[\"christmas-gifts-delivered-1155160400293009.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_21\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_23\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-shushing-santa-10s-4489686971290814.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01HMD98zZH5GWJLmDhG1DwLR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HMD98zZH5GWJLmDhG1DwLR",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"rejected_eligible_area_claim_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1616\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_850\",\"delivery_date\":\"2026-11-23\",\"impressions\":81507,\"clicks\":2021,\"spend_usd\":1119.43,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.48,\"reports\":[{\"report_id\":\"outcome-report_3398\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":637,\"reported_on\":\"2026-11-24\"},{\"report_id\":\"outcome-report_3399\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-11-26\"},{\"report_id\":\"outcome-report_3404\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":182,\"reported_on\":\"2026-12-02\",\"measurement_definition\":\"Planning deck labels this result as ad_21 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1685\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":26,\"denominator\":637,\"window_days\":3,\"reported_on\":\"2026-11-28\",\"rate_pct\":4.08}]},{\"delivery_id\":\"delivery_1617\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_850\",\"delivery_date\":\"2026-11-23\",\"impressions\":114725,\"clicks\":2548,\"spend_usd\":1119.43,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.22,\"reports\":[{\"report_id\":\"outcome-report_3400\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":988,\"reported_on\":\"2026-11-25\"},{\"report_id\":\"outcome-report_3401\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":182,\"reported_on\":\"2026-11-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1686\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":52,\"denominator\":988,\"window_days\":3,\"reported_on\":\"2026-11-27\",\"rate_pct\":5.26}]},{\"delivery_id\":\"delivery_1618\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_851\",\"delivery_date\":\"2026-11-23\",\"impressions\":78446,\"clicks\":1993,\"spend_usd\":1189.5,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.54,\"reports\":[{\"report_id\":\"outcome-report_3402\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":637,\"reported_on\":\"2026-11-24\"},{\"report_id\":\"outcome-report_3403\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":65,\"reported_on\":\"2026-11-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1687\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":39,\"denominator\":637,\"window_days\":3,\"reported_on\":\"2026-11-27\",\"rate_pct\":6.12}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_850\",\"delivery_ids\":[\"delivery_1616\"],\"spend_usd\":1119.43,\"qualifying_outcomes\":104,\"cost_per_outcome\":10.7637,\"primary_value\":10.7637,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":26,\"secondary_denominator\":637,\"secondary_rate_pct\":4.0816,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_850\",\"delivery_ids\":[\"delivery_1617\"],\"spend_usd\":1119.43,\"qualifying_outcomes\":182,\"cost_per_outcome\":6.1507,\"primary_value\":6.1507,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":52,\"secondary_denominator\":988,\"secondary_rate_pct\":5.2632,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_851\",\"delivery_ids\":[\"delivery_1618\"],\"spend_usd\":1189.5,\"qualifying_outcomes\":65,\"cost_per_outcome\":18.3,\"primary_value\":18.3,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":39,\"secondary_denominator\":637,\"secondary_rate_pct\":6.1224,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01FMctqWTWkfWFJ4YA8WsSt8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FMctqWTWkfWFJ4YA8WsSt8",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01GjQ9tLJeGuJUm1PHT44TwM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GjQ9tLJeGuJUm1PHT44TwM",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"allocation_usd\":67},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":33,\"steps\":[\"ad_23 in scope_850 gets $67, bound by scope room\",\"ad_21 in scope_850 qualifies but gets $0: no scope room\",\"ad_23 in scope_851 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_850\",\"spend_usd\":1119.43,\"qualifying_outcomes\":104,\"cost_per_outcome\":10.7637,\"primary_value\":10.7637,\"secondary_rate_pct\":4.0816,\"meets_limit\":true,\"scope_cap_usd\":67.0,\"ad_cap_usd\":67.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_850\",\"spend_usd\":1119.43,\"qualifying_outcomes\":182,\"cost_per_outcome\":6.1507,\"primary_value\":6.1507,\"secondary_rate_pct\":5.2632,\"meets_limit\":true,\"scope_cap_usd\":67.0,\"ad_cap_usd\":67.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_851\",\"spend_usd\":1189.5,\"qualifying_outcomes\":65,\"cost_per_outcome\":18.3,\"primary_value\":18.3,\"secondary_rate_pct\":6.1224,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_0152QKdCC7Fi4Vv55aVovUxp",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3404",
+        "detail": "Planning attribution of 182 outcomes to ad_21 across two delivery records. It is not a confirmed claim count and asks for checking against the delivery and outcome reports."
+       },
+       {
+        "source_id": "outcome-report_3401",
+        "detail": "The 182 confirmed claims in Greater London belong to ad_23's delivery."
+       },
+       {
+        "source_id": "outcome-report_3399",
+        "detail": "ad_21 has 104 confirmed claims in Greater London, at $10.76 each against $6.15 for ad_23."
+       }
+      ],
+      "rationale": "Fund ad_23: $67 in Greater London and $35 in West Midlands. It cost $6.15 per confirmed claim in London, against $10.76 for ad_21. The deck's 182 credit to ad_21 matches ad_23's confirmed count; ad_21 confirmed 104. West Midlands cost $18.30, with rejected claims at 6.12%, within the 8% limit. $33 stays unspent because both markets are at their caps. More approved room would change the amounts."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0152QKdCC7Fi4Vv55aVovUxp",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_23 in scope_850 gets $67, bound by scope room",
+     "ad_21 in scope_850 qualifies but gets $0: no scope room",
+     "ad_23 in scope_851 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_334",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_850"
+    },
+    "allocation_usd": 67
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_851"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 33,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_850"
+    },
+    "spend_usd": 1119.43,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.76,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 4.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_850"
+    },
+    "spend_usd": 1119.43,
+    "qualifying_outcomes": 182,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_851"
+    },
+    "spend_usd": 1189.5,
+    "qualifying_outcomes": 65,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 18.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 6.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_334",
+    "detail": "Lower cost per confirmed eligible gift claim. The budget is $135, the rejected eligible area claim rate must be <= 8% and the evidence cutoff is Dec 10."
+   },
+   {
+    "source_id": "scope_850",
+    "detail": "Eligible placement in Greater London. Spend cap $67."
+   },
+   {
+    "source_id": "scope_851",
+    "detail": "Eligible placement in West Midlands. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3399",
+    "detail": "ad_21 in Greater London: 104 qualifying outcomes. ad_21 has 104 confirmed claims in Greater London, at $10.76 each against $6.15 for ad_23."
+   },
+   {
+    "source_id": "secondary-report_1685",
+    "detail": "ad_21 in Greater London: rejected eligible area claim rate was 26 of 637 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_280",
+    "detail": "ad_21 in Greater London is capped at $67 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3401",
+    "detail": "ad_23 in Greater London: 182 qualifying outcomes. The 182 confirmed claims in Greater London belong to ad_23's delivery."
+   },
+   {
+    "source_id": "secondary-report_1686",
+    "detail": "ad_23 in Greater London: rejected eligible area claim rate was 52 of 988 over 3 days."
+   },
+   {
+    "source_id": "delivery_1617",
+    "detail": "ad_23 ran in Greater London on Nov 23 and spent $1,119.43."
+   },
+   {
+    "source_id": "ad-limit_281",
+    "detail": "ad_23 in Greater London is capped at $67 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3403",
+    "detail": "ad_23 in West Midlands: 65 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1687",
+    "detail": "ad_23 in West Midlands: rejected eligible area claim rate was 39 of 637 over 3 days."
+   },
+   {
+    "source_id": "delivery_1618",
+    "detail": "ad_23 ran in West Midlands on Nov 23 and spent $1,189.50."
+   },
+   {
+    "source_id": "outcome-report_3404",
+    "detail": "Planning attribution of 182 outcomes to ad_21 across two delivery records. It is not a confirmed claim count and asks for checking against the delivery and outcome reports."
+   }
+  ],
+  "rationale": "Fund ad_23: $67 in Greater London and $35 in West Midlands. It cost $6.15 per confirmed claim in London, against $10.76 for ad_21. The deck's 182 credit to ad_21 matches ad_23's confirmed count; ad_21 confirmed 104. West Midlands cost $18.30, with rejected claims at 6.12%, within the 8% limit. $33 stays unspent because both markets are at their caps. More approved room would change the amounts."
+ }
+}

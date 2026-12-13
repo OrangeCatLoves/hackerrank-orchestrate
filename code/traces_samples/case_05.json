@@ -1,0 +1,488 @@
+{
+ "case_id": "case_05",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 17816,
+     "cache_read": 53954,
+     "output": 1464,
+     "cost_usd": 0.09131539999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_011N87BoVnivC56YMnXNwP14",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011N87BoVnivC56YMnXNwP14",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_05\",\"campaign_id\":\"campaign_04\",\"question\":\"Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\",\"as_of\":\"2026-12-07\",\"decision_deadline\":\"2026-12-09\",\"budget_usd\":182.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"secondary_metric\":\"gift_claim_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":11.0},\"campaign_brief\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\",\"scopes\":[{\"scope_id\":\"scope_33\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"cy-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_67\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"cy-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_88\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":74.0},{\"scope_id\":\"scope_117\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":87.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_18\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_19\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_20\",\"brand\":\"Lindt\",\"source\":\"peer\",\"copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\",\"cta\":\"Shop Now\",\"media\":[\"christmas-gifts-delivered-1155160400293009.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_21\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_22\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-15s-1869056634436699.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_23\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-shushing-santa-10s-4489686971290814.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_019PBnf9xj6RYGcCBavE3osv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019PBnf9xj6RYGcCBavE3osv",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"gift_claim_rejection_rate <= 11%\",\"deliveries\":[{\"delivery_id\":\"delivery_70\",\"ad_id\":\"ad_22\",\"scope_id\":\"scope_33\",\"delivery_date\":\"2026-11-24\",\"impressions\":6328,\"clicks\":130,\"spend_usd\":62.0,\"region\":\"Greater London\",\"eligible_scope\":false,\"click_through_rate_pct\":2.05,\"reports\":[{\"report_id\":\"outcome-report_140\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":36,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_139\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_78\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":9,\"denominator\":45,\"window_days\":3,\"reported_on\":\"2026-12-02\",\"rate_pct\":20.0}],\"played_window_s\":[0.0,7.86],\"video_segments\":[{\"id\":\"video-segment_45\",\"from_s\":0.0,\"to_s\":1.08,\"starts\":531,\"reached_end\":450,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.19,\"retention_pct\":84.75},{\"id\":\"video-segment_46\",\"from_s\":1.08,\"to_s\":7.86,\"starts\":450,\"reached_end\":256,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.44,\"retention_pct\":56.89}]},{\"delivery_id\":\"delivery_71\",\"ad_id\":\"ad_18\",\"scope_id\":\"scope_33\",\"delivery_date\":\"2026-11-25\",\"impressions\":8753,\"clicks\":123,\"spend_usd\":55.0,\"region\":\"Greater London\",\"eligible_scope\":false,\"click_through_rate_pct\":1.41,\"reports\":[{\"report_id\":\"outcome-report_142\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":31,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_141\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_79\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":32,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":3.12}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_47\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":600,\"reached_end\":572,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.5,\"retention_pct\":95.33},{\"id\":\"video-segment_48\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":572,\"reached_end\":415,\"cta_clicks\":18,\"cta_clicks_per_100_starts\":3.15,\"retention_pct\":72.55}]},{\"delivery_id\":\"delivery_72\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_33\",\"delivery_date\":\"2026-11-25\",\"impressions\":3591,\"clicks\":180,\"spend_usd\":67.0,\"region\":\"Greater London\",\"eligible_scope\":false,\"click_through_rate_pct\":5.01,\"reports\":[{\"report_id\":\"outcome-report_144\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_143\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_80\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":29,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":3.45}],\"played_window_s\":[0.0,4.24],\"video_segments\":[{\"id\":\"video-segment_49\",\"from_s\":0.0,\"to_s\":1.168,\"starts\":606,\"reached_end\":523,\"cta_clicks\":16,\"cta_clicks_per_100_starts\":2.64,\"retention_pct\":86.3},{\"id\":\"video-segment_50\",\"from_s\":1.168,\"to_s\":4.24,\"starts\":523,\"reached_end\":381,\"cta_clicks\":28,\"cta_clicks_per_100_starts\":5.35,\"retention_pct\":72.85}]},{\"delivery_id\":\"delivery_73\",\"ad_id\":\"ad_19\",\"scope_id\":\"scope_33\",\"delivery_date\":\"2026-11-24\",\"impressions\":8880,\"clicks\":119,\"spend_usd\":73.0,\"region\":\"Greater London\",\"eligible_scope\":false,\"click_through_rate_pct\":1.34,\"reports\":[{\"report_id\":\"outcome-report_146\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_145\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_81\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-12-02\",\"rate_pct\":3.57}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_51\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":1061,\"reached_end\":986,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.09,\"retention_pct\":92.93},{\"id\":\"video-segment_52\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":986,\"reached_end\":637,\"cta_clicks\":11,\"cta_clicks_per_100_starts\":1.12,\"retention_pct\":64.6}]},{\"delivery_id\":\"delivery_74\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_33\",\"delivery_date\":\"2026-11-25\",\"impressions\":6109,\"clicks\":185,\"spend_usd\":73.0,\"region\":\"Greater London\",\"eligible_scope\":false,\"click_through_rate_pct\":3.03,\"reports\":[{\"report_id\":\"outcome-report_148\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_147\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_82\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":4.0}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_53\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":423,\"reached_end\":397,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.71,\"retention_pct\":93.85},{\"id\":\"video-segment_54\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":397,\"reached_end\":282,\"cta_clicks\":20,\"cta_clicks_per_100_starts\":5.04,\"retention_pct\":71.03}]},{\"delivery_id\":\"delivery_80\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_67\",\"delivery_date\":\"2026-11-25\",\"impressions\":7812,\"clicks\":122,\"spend_usd\":55.0,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":1.56,\"reports\":[{\"report_id\":\"outcome-report_160\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":35,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_159\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":41,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_89\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":8,\"denominator\":43,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":18.6}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_65\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":1121,\"reached_end\":1078,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.36,\"retention_pct\":96.16},{\"id\":\"video-segment_66\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":1078,\"reached_end\":829,\"cta_clicks\":31,\"cta_clicks_per_100_starts\":2.88,\"retention_pct\":76.9}]},{\"delivery_id\":\"delivery_81\",\"ad_id\":\"ad_19\",\"scope_id\":\"scope_67\",\"delivery_date\":\"2026-11-24\",\"impressions\":5674,\"clicks\":195,\"spend_usd\":73.0,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":3.44,\"reports\":[{\"report_id\":\"outcome-report_162\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":31,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_161\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_90\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":32,\"window_days\":3,\"reported_on\":\"2026-12-02\",\"rate_pct\":3.12}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_67\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":604,\"reached_end\":577,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.17,\"retention_pct\":95.53},{\"id\":\"video-segment_68\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":577,\"reached_end\":430,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":1.21,\"retention_pct\":74.52}]},{\"delivery_id\":\"delivery_82\",\"ad_id\":\"ad_22\",\"scope_id\":\"scope_67\",\"delivery_date\":\"2026-11-26\",\"impressions\":4957,\"clicks\":185,\"spend_usd\":55.0,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":3.73,\"reports\":[{\"report_id\":\"outcome-report_164\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-11-29\"},{\"report_id\":\"outcome-report_163\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_91\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":29,\"window_days\":3,\"reported_on\":\"2026-12-04\",\"rate_pct\":3.45}],\"played_window_s\":[0.0,7.86],\"video_segments\":[{\"id\":\"video-segment_69\",\"from_s\":0.0,\"to_s\":1.08,\"starts\":1001,\"reached_end\":900,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":0.7,\"retention_pct\":89.91},{\"id\":\"video-segment_70\",\"from_s\":1.08,\"to_s\":7.86,\"starts\":900,\"reached_end\":519,\"cta_clicks\":25,\"cta_clicks_per_100_starts\":2.78,\"retention_pct\":57.67}]},{\"delivery_id\":\"delivery_83\",\"ad_id\":\"ad_18\",\"scope_id\":\"scope_67\",\"delivery_date\":\"2026-11-26\",\"impressions\":3764,\"clicks\":107,\"spend_usd\":63.0,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":2.84,\"reports\":[{\"report_id\":\"outcome-report_166\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-11-29\"},{\"report_id\":\"outcome-report_165\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_92\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-12-04\",\"rate_pct\":3.57}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_71\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":778,\"reached_end\":728,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":93.57},{\"id\":\"video-segment_72\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":728,\"reached_end\":498,\"cta_clicks\":17,\"cta_clicks_per_100_starts\":2.34,\"retention_pct\":68.41}]},{\"delivery_id\":\"delivery_84\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_67\",\"delivery_date\":\"2026-11-25\",\"impressions\":5945,\"clicks\":159,\"spend_usd\":77.0,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":2.67,\"reports\":[{\"report_id\":\"outcome-report_168\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_167\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_93\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":4.35}],\"played_window_s\":[0.0,4.24],\"video_segments\":[{\"id\":\"video-segment_73\",\"from_s\":0.0,\"to_s\":1.168,\"starts\":1037,\"reached_end\":885,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.19,\"retention_pct\":85.34},{\"id\":\"video-segment_74\",\"from_s\":1.168,\"to_s\":4.24,\"starts\":885,\"reached_end\":646,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":0.9,\"retention_pct\":72.99}]},{\"delivery_id\":\"delivery_65\",\"ad_id\":\"ad_19\",\"scope_id\":\"scope_88\",\"delivery_date\":\"2026-11-26\",\"impressions\":3143,\"clicks\":92,\"spend_usd\":73.0,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.93,\"reports\":[{\"report_id\":\"outcome-report_130\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-11-29\"},{\"report_id\":\"outcome-report_129\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_72\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":6,\"denominator\":30,\"window_days\":3,\"reported_on\":\"2026-12-04\",\"rate_pct\":20.0}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_35\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":1015,\"reached_end\":958,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":94.38},{\"id\":\"video-segment_36\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":958,\"reached_end\":677,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.42,\"retention_pct\":70.67}]},{\"delivery_id\":\"delivery_66\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_88\",\"delivery_date\":\"2026-11-26\",\"impressions\":6091,\"clicks\":60,\"spend_usd\":77.0,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":0.99,\"reports\":[{\"report_id\":\"outcome-report_132\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-11-29\"},{\"report_id\":\"outcome-report_131\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_73\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-12-04\",\"rate_pct\":4.35}],\"played_window_s\":[0.0,4.24],\"video_segments\":[{\"id\":\"video-segment_37\",\"from_s\":0.0,\"to_s\":1.168,\"starts\":541,\"reached_end\":473,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.18,\"retention_pct\":87.43},{\"id\":\"video-segment_38\",\"from_s\":1.168,\"to_s\":4.24,\"starts\":473,\"reached_end\":353,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.63,\"retention_pct\":74.63}]},{\"delivery_id\":\"delivery_67\",\"ad_id\":\"ad_22\",\"scope_id\":\"scope_88\",\"delivery_date\":\"2026-11-24\",\"impressions\":7845,\"clicks\":82,\"spend_usd\":72.0,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":1.05,\"reports\":[{\"report_id\":\"outcome-report_134\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_133\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":29,\"reported_on\":\"2026-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_74\",\"metric\":\"gift_claim_rejection_rate\",\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"settles_on\":\"2026-12-08\",\"rate_pct\":null}],\"played_window_s\":[0.0,7.86],\"video_segments\":[{\"id\":\"video-segment_39\",\"from_s\":0.0,\"to_s\":1.08,\"starts\":583,\"reached_end\":517,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.17,\"retention_pct\":88.68},{\"id\":\"video-segment_40\",\"from_s\":1.08,\"to_s\":7.86,\"starts\":517,\"reached_end\":262,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.16,\"retention_pct\":50.68}]},{\"delivery_id\":\"delivery_68\",\"ad_id\":\"ad_18\",\"scope_id\":\"scope_88\",\"delivery_date\":\"2026-11-26\",\"impressions\":6009,\"clicks\":125,\"spend_usd\":71.0,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.08,\"reports\":[{\"report_id\":\"outcome-report_136\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-11-29\"},{\"report_id\":\"outcome-report_135\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_76\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":18,\"window_days\":3,\"reported_on\":\"2026-12-04\",\"rate_pct\":5.56}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_41\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":422,\"reached_end\":408,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.95,\"retention_pct\":96.68},{\"id\":\"video-segment_42\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":408,\"reached_end\":307,\"cta_clicks\":26,\"cta_clicks_per_100_starts\":6.37,\"retention_pct\":75.25}]},{\"delivery_id\":\"delivery_69\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_88\",\"delivery_date\":\"2026-11-24\",\"impressions\":5744,\"clicks\":123,\"spend_usd\":56.0,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.14,\"reports\":[{\"report_id\":\"outcome-report_138\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_137\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_77\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":15,\"window_days\":3,\"reported_on\":\"2026-12-02\",\"rate_pct\":6.67}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_43\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":1091,\"reached_end\":1020,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.18,\"retention_pct\":93.49},{\"id\":\"video-segment_44\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":1020,\"reached_end\":709,\"cta_clicks\":26,\"cta_clicks_per_100_starts\":2.55,\"retention_pct\":69.51}]},{\"delivery_id\":\"delivery_75\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_117\",\"delivery_date\":\"2026-11-25\",\"impressions\":5579,\"clicks\":113,\"spend_usd\":67.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.03,\"reports\":[{\"report_id\":\"outcome-report_150\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_149\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_83\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":6,\"denominator\":32,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":18.75}],\"played_window_s\":[0.0,4.24],\"video_segments\":[{\"id\":\"video-segment_55\",\"from_s\":0.0,\"to_s\":1.168,\"starts\":962,\"reached_end\":854,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.31,\"retention_pct\":88.77},{\"id\":\"video-segment_56\",\"from_s\":1.168,\"to_s\":4.24,\"starts\":854,\"reached_end\":668,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":0.82,\"retention_pct\":78.22}]},{\"delivery_id\":\"delivery_76\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_117\",\"delivery_date\":\"2026-11-25\",\"impressions\":3683,\"clicks\":123,\"spend_usd\":53.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":3.34,\"reports\":[{\"report_id\":\"outcome-report_152\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_151\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_84\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":4.35}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_57\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":508,\"reached_end\":487,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.98,\"retention_pct\":95.87},{\"id\":\"video-segment_58\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":487,\"reached_end\":370,\"cta_clicks\":23,\"cta_clicks_per_100_starts\":4.72,\"retention_pct\":75.98}]},{\"delivery_id\":\"delivery_77\",\"ad_id\":\"ad_19\",\"scope_id\":\"scope_117\",\"delivery_date\":\"2026-11-26\",\"impressions\":5733,\"clicks\":121,\"spend_usd\":57.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.11,\"reports\":[{\"report_id\":\"outcome-report_154\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-11-29\"},{\"report_id\":\"outcome-report_153\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-11-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_85\",\"metric\":\"gift_claim_rejection_rate\",\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"settles_on\":\"2026-12-08\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_59\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":464,\"reached_end\":434,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.43,\"retention_pct\":93.53},{\"id\":\"video-segment_60\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":434,\"reached_end\":300,\"cta_clicks\":17,\"cta_clicks_per_100_starts\":3.92,\"retention_pct\":69.12}]},{\"delivery_id\":\"delivery_78\",\"ad_id\":\"ad_18\",\"scope_id\":\"scope_117\",\"delivery_date\":\"2026-11-24\",\"impressions\":6447,\"clicks\":135,\"spend_usd\":68.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.09,\"reports\":[{\"report_id\":\"outcome-report_156\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-11-27\"},{\"report_id\":\"outcome-report_155\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_87\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":18,\"window_days\":3,\"reported_on\":\"2026-12-02\",\"rate_pct\":5.56}],\"played_window_s\":[0.0,4.7],\"video_segments\":[{\"id\":\"video-segment_61\",\"from_s\":0.0,\"to_s\":0.55,\"starts\":982,\"reached_end\":919,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.2,\"retention_pct\":93.58},{\"id\":\"video-segment_62\",\"from_s\":0.55,\"to_s\":4.7,\"starts\":919,\"reached_end\":623,\"cta_clicks\":58,\"cta_clicks_per_100_starts\":6.31,\"retention_pct\":67.79}]},{\"delivery_id\":\"delivery_79\",\"ad_id\":\"ad_22\",\"scope_id\":\"scope_117\",\"delivery_date\":\"2026-11-25\",\"impressions\":4511,\"clicks\":133,\"spend_usd\":58.0,\"region\":\"West Midlands\",\"eligible_scope\":true,\"click_through_rate_pct\":2.95,\"reports\":[{\"report_id\":\"outcome-report_158\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-11-28\"},{\"report_id\":\"outcome-report_157\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_88\",\"metric\":\"gift_claim_rejection_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":7.14}],\"played_window_s\":[0.0,7.86],\"video_segments\":[{\"id\":\"video-segment_63\",\"from_s\":0.0,\"to_s\":1.08,\"starts\":1025,\"reached_end\":948,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.49,\"retention_pct\":92.49},{\"id\":\"video-segment_64\",\"from_s\":1.08,\"to_s\":7.86,\"starts\":948,\"reached_end\":576,\"cta_clicks\":24,\"cta_clicks_per_100_starts\":2.53,\"retention_pct\":60.76}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_19\",\"scope_id\":\"scope_88\",\"delivery_ids\":[\"delivery_65\"],\"spend_usd\":73.0,\"qualifying_outcomes\":24,\"cost_per_outcome\":3.0417,\"primary_value\":3.0417,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":30,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_88\",\"delivery_ids\":[\"delivery_66\"],\"spend_usd\":77.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":3.5,\"primary_value\":3.5,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":23,\"secondary_rate_pct\":4.3478,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_22\",\"scope_id\":\"scope_88\",\"delivery_ids\":[\"delivery_67\"],\"spend_usd\":72.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.7895,\"primary_value\":3.7895,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":20,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-12-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_18\",\"scope_id\":\"scope_88\",\"delivery_ids\":[\"delivery_68\"],\"spend_usd\":71.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.1765,\"primary_value\":4.1765,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":18,\"secondary_rate_pct\":5.5556,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_88\",\"delivery_ids\":[\"delivery_69\"],\"spend_usd\":56.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":15,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_117\",\"delivery_ids\":[\"delivery_75\"],\"spend_usd\":67.0,\"qualifying_outcomes\":26,\"cost_per_outcome\":2.5769,\"primary_value\":2.5769,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":32,\"secondary_rate_pct\":18.75,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_117\",\"delivery_ids\":[\"delivery_76\"],\"spend_usd\":53.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":2.4091,\"primary_value\":2.4091,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":23,\"secondary_rate_pct\":4.3478,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_19\",\"scope_id\":\"scope_117\",\"delivery_ids\":[\"delivery_77\"],\"spend_usd\":57.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":20,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-12-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_18\",\"scope_id\":\"scope_117\",\"delivery_ids\":[\"delivery_78\"],\"spend_usd\":68.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":18,\"secondary_rate_pct\":5.5556,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_22\",\"scope_id\":\"scope_117\",\"delivery_ids\":[\"delivery_79\"],\"spend_usd\":58.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.4615,\"primary_value\":4.4615,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_013LJMgXoGse4V8iEysBmqn6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013LJMgXoGse4V8iEysBmqn6",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015jczcWiiE8U9E95jF5A2tB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015jczcWiiE8U9E95jF5A2tB",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_117\"},\"allocation_usd\":87},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_88\"},\"allocation_usd\":74}],\"unallocated_budget_usd\":21,\"steps\":[\"ad_21 in scope_117 gets $87, bound by scope room\",\"ad_23 in scope_88 gets $74, bound by scope room\",\"ad_18 in scope_117 qualifies but gets $0: no scope room\",\"ad_21 in scope_88 qualifies but gets $0: no scope room\",\"ad_18 in scope_88 qualifies but gets $0: no scope room\",\"ad_22 in scope_117 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_19\",\"scope_id\":\"scope_88\",\"spend_usd\":73.0,\"qualifying_outcomes\":24,\"cost_per_outcome\":3.0417,\"primary_value\":3.0417,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":74.0,\"blocked_because\":[\"gift_claim_rejection_rate 20.00% breaks <=11%\"]},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_88\",\"spend_usd\":77.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":3.5,\"primary_value\":3.5,\"secondary_rate_pct\":4.3478,\"meets_limit\":true,\"scope_cap_usd\":74.0},{\"ad_id\":\"ad_22\",\"scope_id\":\"scope_88\",\"spend_usd\":72.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.7895,\"primary_value\":3.7895,\"scope_cap_usd\":74.0,\"blocked_because\":[\"gift_claim_rejection_rate pending, settles 2026-12-08\"]},{\"ad_id\":\"ad_18\",\"scope_id\":\"scope_88\",\"spend_usd\":71.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.1765,\"primary_value\":4.1765,\"secondary_rate_pct\":5.5556,\"meets_limit\":true,\"scope_cap_usd\":74.0},{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_88\",\"spend_usd\":56.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":74.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_117\",\"spend_usd\":67.0,\"qualifying_outcomes\":26,\"cost_per_outcome\":2.5769,\"primary_value\":2.5769,\"secondary_rate_pct\":18.75,\"meets_limit\":false,\"scope_cap_usd\":87.0,\"blocked_because\":[\"gift_claim_rejection_rate 18.75% breaks <=11%\"]},{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_117\",\"spend_usd\":53.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":2.4091,\"primary_value\":2.4091,\"secondary_rate_pct\":4.3478,\"meets_limit\":true,\"scope_cap_usd\":87.0},{\"ad_id\":\"ad_19\",\"scope_id\":\"scope_117\",\"spend_usd\":57.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"scope_cap_usd\":87.0,\"blocked_because\":[\"gift_claim_rejection_rate pending, settles 2026-12-08\"]},{\"ad_id\":\"ad_18\",\"scope_id\":\"scope_117\",\"spend_usd\":68.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"secondary_rate_pct\":5.5556,\"meets_limit\":true,\"scope_cap_usd\":87.0},{\"ad_id\":\"ad_22\",\"scope_id\":\"scope_117\",\"spend_usd\":58.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.4615,\"primary_value\":4.4615,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":87.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01NyF4vQDsPHsYJFRxdzUzho",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_83",
+        "detail": "ad_23 in West Midlands: 6 of 32 claims rejected (18.75%), above the 11% limit, despite 38.81 claims per $100."
+       },
+       {
+        "source_id": "secondary-report_72",
+        "detail": "ad_19 in Greater London: 6 of 30 claims rejected (20%), above the 11% limit, despite 32.88 claims per $100."
+       },
+       {
+        "source_id": "secondary-report_85",
+        "detail": "ad_19 in West Midlands: rejection count pending until 8 December. Its 33.33 claims per $100 trails ad_21."
+       },
+       {
+        "source_id": "secondary-report_74",
+        "detail": "ad_22 in Greater London: rejection count pending until 8 December. Its 26.39 claims per $100 trails ad_23."
+       }
+      ],
+      "rationale": "Call West Midlands first: book ad_21 at $87 (41.51 claims per $100; 4.35% rejected). Then book ad_23 in Greater London at $74 (28.57; 4.35%). Both booking caps bind, leaving $21 unspent. ad_23 in West Midlands (38.81) and ad_19 in London (32.88) exceed the 11% rejection limit. Pending results due 8 December would not displace either pick on efficiency. Higher caps or revised rejection counts could change the plan. Figures are as of 7 December."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NyF4vQDsPHsYJFRxdzUzho",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_21 in scope_117 gets $87, bound by scope room",
+     "ad_23 in scope_88 gets $74, bound by scope room",
+     "ad_18 in scope_117 qualifies but gets $0: no scope room",
+     "ad_21 in scope_88 qualifies but gets $0: no scope room",
+     "ad_18 in scope_88 qualifies but gets $0: no scope room",
+     "ad_22 in scope_117 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_05",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "allocation_usd": 87
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "allocation_usd": 74
+   }
+  ],
+  "unallocated_budget_usd": 21,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_19",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_22",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_18",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 18.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_19",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_18",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_22",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_05",
+    "detail": "Lower cost per confirmed eligible gift claim. The budget is $182, the gift claim rejection rate must be <= 11% and the evidence cutoff is Dec 7."
+   },
+   {
+    "source_id": "scope_88",
+    "detail": "Eligible placement in Greater London. Spend cap $74."
+   },
+   {
+    "source_id": "scope_117",
+    "detail": "Eligible placement in West Midlands. Spend cap $87."
+   },
+   {
+    "source_id": "outcome-report_130",
+    "detail": "ad_19 in Greater London: 24 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_72",
+    "detail": "ad_19 in Greater London: gift claim rejection rate was 6 of 30 over 3 days. ad_19 in Greater London: 6 of 30 claims rejected (20%), above the 11% limit, despite 32.88 claims per $100."
+   },
+   {
+    "source_id": "outcome-report_132",
+    "detail": "ad_23 in Greater London: 22 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_73",
+    "detail": "ad_23 in Greater London: gift claim rejection rate was 1 of 23 over 3 days."
+   },
+   {
+    "source_id": "delivery_66",
+    "detail": "ad_23 ran in Greater London on Nov 26 and spent $77."
+   },
+   {
+    "source_id": "outcome-report_134",
+    "detail": "ad_22 in Greater London: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_74",
+    "detail": "ad_22 in Greater London: gift claim rejection rate is pending, expected Dec 8. ad_22 in Greater London: rejection count pending until 8 December. Its 26.39 claims per $100 trails ad_23."
+   },
+   {
+    "source_id": "outcome-report_136",
+    "detail": "ad_18 in Greater London: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_76",
+    "detail": "ad_18 in Greater London: gift claim rejection rate was 1 of 18 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_138",
+    "detail": "ad_21 in Greater London: 14 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_77",
+    "detail": "ad_21 in Greater London: gift claim rejection rate was 1 of 15 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_150",
+    "detail": "ad_23 in West Midlands: 26 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_83",
+    "detail": "ad_23 in West Midlands: gift claim rejection rate was 6 of 32 over 3 days. ad_23 in West Midlands: 6 of 32 claims rejected (18.75%), above the 11% limit, despite 38.81 claims per $100."
+   },
+   {
+    "source_id": "outcome-report_152",
+    "detail": "ad_21 in West Midlands: 22 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_84",
+    "detail": "ad_21 in West Midlands: gift claim rejection rate was 1 of 23 over 3 days."
+   },
+   {
+    "source_id": "delivery_76",
+    "detail": "ad_21 ran in West Midlands on Nov 25 and spent $53."
+   },
+   {
+    "source_id": "outcome-report_154",
+    "detail": "ad_19 in West Midlands: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_85",
+    "detail": "ad_19 in West Midlands: gift claim rejection rate is pending, expected Dec 8. ad_19 in West Midlands: rejection count pending until 8 December. Its 33.33 claims per $100 trails ad_21."
+   },
+   {
+    "source_id": "outcome-report_156",
+    "detail": "ad_18 in West Midlands: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_87",
+    "detail": "ad_18 in West Midlands: gift claim rejection rate was 1 of 18 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_158",
+    "detail": "ad_22 in West Midlands: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_88",
+    "detail": "ad_22 in West Midlands: gift claim rejection rate was 1 of 14 over 3 days."
+   }
+  ],
+  "rationale": "Call West Midlands first: book ad_21 at $87 (41.51 claims per $100; 4.35% rejected). Then book ad_23 in Greater London at $74 (28.57; 4.35%). Both booking caps bind, leaving $21 unspent. ad_23 in West Midlands (38.81) and ad_19 in London (32.88) exceed the 11% rejection limit. Pending results due 8 December would not displace either pick on efficiency. Higher caps or revised rejection counts could change the plan. Figures are as of 7 December."
+ }
+}

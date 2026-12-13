@@ -1,0 +1,422 @@
+{
+ "case_id": "case_24",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 15074,
+     "cache_read": 48802,
+     "output": 1471,
+     "cost_usd": 0.07990219999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01StZykPVQEffMA4zLDC2PRX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01StZykPVQEffMA4zLDC2PRX",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_24\",\"campaign_id\":\"campaign_23\",\"question\":\"The Stripe handoff shows zero misroutes for one cohort and a blank for another. Decide where to buy the next US Eastern and US Pacific traffic for completed test-mode checkouts. Identify a concrete example of each reporting state and explain how the two states affect today's approval. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\",\"as_of\":\"2026-10-08\",\"decision_deadline\":\"2026-10-11\",\"budget_usd\":177.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_assigned_test_mode_checkout\",\"secondary_metric\":\"test_checkout_misrouting_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":4.0},\"campaign_brief\":\"# Stripe · Get merchants to complete their first Payment Link checkout\\n\\n- **Campaign ID** `campaign_23`\\n\\n## What the campaign is about\\n\\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed test checkout.\\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\\n\",\"scopes\":[{\"scope_id\":\"scope_19\",\"country\":\"IE\",\"region\":\"Dublin\",\"audience\":\"small hospitality businesses assessing payment links\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-IE\",\"age_band\":\"25–59\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_38\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"eligible small merchants in the test exercise\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":84.0},{\"scope_id\":\"scope_66\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"eligible small merchants in the test exercise\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":98.0},{\"scope_id\":\"scope_83\",\"country\":\"NL\",\"region\":\"Amsterdam\",\"audience\":\"subscription business operators testing self-serve checkout\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en\",\"age_band\":\"25–54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_107\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\",\"cta\":\"Sign Up\",\"media\":[\"share-a-payment-link-1683921193299585.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_108\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\",\"cta\":\"Sign Up\",\"media\":[\"get-paid-without-code-956203527035969.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_109\",\"brand\":\"Square\",\"source\":\"peer\",\"copy\":\"Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\",\"cta\":\"Learn More\",\"media\":[\"stored-card-invoice-workflow-1035355455972728.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_110\",\"brand\":\"Square\",\"source\":\"peer\",\"copy\":\"Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\",\"cta\":\"See details\",\"media\":[\"merchant-payment-setup-1430259711995845.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_111\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Create a payment link and share with your customers across multiple channels. Get started with Stripe\",\"cta\":\"Sign Up\",\"media\":[\"share-a-payment-link-1683921193299585.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_112\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Get paid today with no code, no website. Launch today\",\"cta\":\"Sign Up\",\"media\":[\"get-paid-without-code-956203527035969.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Hc6QpQK5EKd4EYhuixAfsB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Hc6QpQK5EKd4EYhuixAfsB",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"test_checkout_misrouting_rate <= 4%\",\"deliveries\":[{\"delivery_id\":\"delivery_401\",\"ad_id\":\"ad_112\",\"scope_id\":\"scope_19\",\"delivery_date\":\"2026-09-27\",\"impressions\":5206,\"clicks\":114,\"spend_usd\":60.0,\"region\":\"Dublin\",\"eligible_scope\":false,\"click_through_rate_pct\":2.19,\"reports\":[{\"report_id\":\"outcome-report_801\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-09-30\"},{\"report_id\":\"outcome-report_802\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":29,\"reported_on\":\"2026-09-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_448\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":7,\"denominator\":36,\"window_days\":3,\"reported_on\":\"2026-10-05\",\"rate_pct\":19.44}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_259\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":539,\"reached_end\":354,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.11,\"retention_pct\":65.68},{\"id\":\"video-segment_260\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":354,\"reached_end\":296,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":1.98,\"retention_pct\":83.62}]},{\"delivery_id\":\"delivery_402\",\"ad_id\":\"ad_107\",\"scope_id\":\"scope_19\",\"delivery_date\":\"2026-09-25\",\"impressions\":7753,\"clicks\":194,\"spend_usd\":59.0,\"region\":\"Dublin\",\"eligible_scope\":false,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_803\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-09-28\"},{\"report_id\":\"outcome-report_804\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_449\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":29,\"window_days\":3,\"reported_on\":\"2026-10-03\",\"rate_pct\":3.45}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_261\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":721,\"reached_end\":310,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.69,\"retention_pct\":43.0},{\"id\":\"video-segment_262\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":310,\"reached_end\":250,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.32,\"retention_pct\":80.65}]},{\"delivery_id\":\"delivery_403\",\"ad_id\":\"ad_108\",\"scope_id\":\"scope_19\",\"delivery_date\":\"2026-09-26\",\"impressions\":4093,\"clicks\":163,\"spend_usd\":69.0,\"region\":\"Dublin\",\"eligible_scope\":false,\"click_through_rate_pct\":3.98,\"reports\":[{\"report_id\":\"outcome-report_805\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_806\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_450\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":3.85}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_263\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":890,\"reached_end\":619,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":69.55},{\"id\":\"video-segment_264\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":619,\"reached_end\":542,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":87.56}]},{\"delivery_id\":\"delivery_404\",\"ad_id\":\"ad_111\",\"scope_id\":\"scope_19\",\"delivery_date\":\"2026-09-26\",\"impressions\":7607,\"clicks\":97,\"spend_usd\":51.0,\"region\":\"Dublin\",\"eligible_scope\":false,\"click_through_rate_pct\":1.28,\"reports\":[{\"report_id\":\"outcome-report_807\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_808\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_451\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_265\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":539,\"reached_end\":345,\"cta_clicks\":11,\"cta_clicks_per_100_starts\":2.04,\"retention_pct\":64.01},{\"id\":\"video-segment_266\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":345,\"reached_end\":308,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.58,\"retention_pct\":89.28}]},{\"delivery_id\":\"delivery_389\",\"ad_id\":\"ad_108\",\"scope_id\":\"scope_38\",\"delivery_date\":\"2026-09-26\",\"impressions\":3794,\"clicks\":106,\"spend_usd\":80.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":2.79,\"reports\":[{\"report_id\":\"outcome-report_777\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_778\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_434\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":4,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":17.39}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_235\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":848,\"reached_end\":517,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":1.77,\"retention_pct\":60.97},{\"id\":\"video-segment_236\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":517,\"reached_end\":450,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.58,\"retention_pct\":87.04}]},{\"delivery_id\":\"delivery_390\",\"ad_id\":\"ad_107\",\"scope_id\":\"scope_38\",\"delivery_date\":\"2026-09-26\",\"impressions\":2953,\"clicks\":104,\"spend_usd\":51.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.52,\"reports\":[{\"report_id\":\"outcome-report_779\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_780\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_435\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":0,\"denominator\":30,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":0.0}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_237\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":1092,\"reached_end\":533,\"cta_clicks\":52,\"cta_clicks_per_100_starts\":4.76,\"retention_pct\":48.81},{\"id\":\"video-segment_238\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":533,\"reached_end\":432,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.56,\"retention_pct\":81.05}]},{\"delivery_id\":\"delivery_391\",\"ad_id\":\"ad_112\",\"scope_id\":\"scope_38\",\"delivery_date\":\"2026-09-25\",\"impressions\":4559,\"clicks\":151,\"spend_usd\":82.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.31,\"reports\":[{\"report_id\":\"outcome-report_781\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-09-28\"},{\"report_id\":\"outcome-report_782\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_436\",\"metric\":\"test_checkout_misrouting_rate\",\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-10-08\",\"settles_on\":\"2026-10-09\",\"rate_pct\":null}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_239\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":456,\"reached_end\":261,\"cta_clicks\":11,\"cta_clicks_per_100_starts\":2.41,\"retention_pct\":57.24},{\"id\":\"video-segment_240\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":261,\"reached_end\":203,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":2.3,\"retention_pct\":77.78}]},{\"delivery_id\":\"delivery_392\",\"ad_id\":\"ad_111\",\"scope_id\":\"scope_38\",\"delivery_date\":\"2026-09-25\",\"impressions\":5164,\"clicks\":63,\"spend_usd\":73.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.22,\"reports\":[{\"report_id\":\"outcome-report_783\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-09-28\"},{\"report_id\":\"outcome-report_784\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_438\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":12,\"window_days\":3,\"reported_on\":\"2026-10-03\",\"rate_pct\":8.33}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_241\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":427,\"reached_end\":243,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.41,\"retention_pct\":56.91},{\"id\":\"video-segment_242\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":243,\"reached_end\":202,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.41,\"retention_pct\":83.13}]},{\"delivery_id\":\"delivery_397\",\"ad_id\":\"ad_111\",\"scope_id\":\"scope_66\",\"delivery_date\":\"2026-09-27\",\"impressions\":6339,\"clicks\":125,\"spend_usd\":52.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":1.97,\"reports\":[{\"report_id\":\"outcome-report_793\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-09-30\"},{\"report_id\":\"outcome-report_794\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-09-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_443\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":5,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-10-05\",\"rate_pct\":20.0}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_251\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":926,\"reached_end\":407,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":0.97,\"retention_pct\":43.95},{\"id\":\"video-segment_252\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":407,\"reached_end\":334,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.74,\"retention_pct\":82.06}]},{\"delivery_id\":\"delivery_398\",\"ad_id\":\"ad_108\",\"scope_id\":\"scope_66\",\"delivery_date\":\"2026-09-26\",\"impressions\":5254,\"clicks\":147,\"spend_usd\":82.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":2.8,\"reports\":[{\"report_id\":\"outcome-report_795\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_796\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_444\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":3.57}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_253\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":1022,\"reached_end\":689,\"cta_clicks\":63,\"cta_clicks_per_100_starts\":6.16,\"retention_pct\":67.42},{\"id\":\"video-segment_254\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":689,\"reached_end\":561,\"cta_clicks\":24,\"cta_clicks_per_100_starts\":3.48,\"retention_pct\":81.42}]},{\"delivery_id\":\"delivery_399\",\"ad_id\":\"ad_107\",\"scope_id\":\"scope_66\",\"delivery_date\":\"2026-09-26\",\"impressions\":2916,\"clicks\":83,\"spend_usd\":71.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":2.85,\"reports\":[{\"report_id\":\"outcome-report_797\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_798\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_445\",\"metric\":\"test_checkout_misrouting_rate\",\"denominator\":15,\"window_days\":3,\"reported_on\":\"2026-10-08\",\"settles_on\":\"2026-10-09\",\"rate_pct\":null}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_255\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":1091,\"reached_end\":522,\"cta_clicks\":13,\"cta_clicks_per_100_starts\":1.19,\"retention_pct\":47.85},{\"id\":\"video-segment_256\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":522,\"reached_end\":450,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":86.21}]},{\"delivery_id\":\"delivery_400\",\"ad_id\":\"ad_112\",\"scope_id\":\"scope_66\",\"delivery_date\":\"2026-09-25\",\"impressions\":8893,\"clicks\":154,\"spend_usd\":74.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":1.73,\"reports\":[{\"report_id\":\"outcome-report_799\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-09-28\"},{\"report_id\":\"outcome-report_800\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_447\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":12,\"window_days\":3,\"reported_on\":\"2026-10-03\",\"rate_pct\":8.33}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_257\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":1142,\"reached_end\":872,\"cta_clicks\":35,\"cta_clicks_per_100_starts\":3.06,\"retention_pct\":76.36},{\"id\":\"video-segment_258\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":872,\"reached_end\":773,\"cta_clicks\":49,\"cta_clicks_per_100_starts\":5.62,\"retention_pct\":88.65}]},{\"delivery_id\":\"delivery_393\",\"ad_id\":\"ad_108\",\"scope_id\":\"scope_83\",\"delivery_date\":\"2026-09-25\",\"impressions\":4745,\"clicks\":129,\"spend_usd\":80.0,\"region\":\"Amsterdam\",\"eligible_scope\":false,\"click_through_rate_pct\":2.72,\"reports\":[{\"report_id\":\"outcome-report_785\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-09-28\"},{\"report_id\":\"outcome-report_786\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_439\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":7,\"denominator\":37,\"window_days\":3,\"reported_on\":\"2026-10-03\",\"rate_pct\":18.92}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_243\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":590,\"reached_end\":445,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.85,\"retention_pct\":75.42},{\"id\":\"video-segment_244\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":445,\"reached_end\":389,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.22,\"retention_pct\":87.42}]},{\"delivery_id\":\"delivery_394\",\"ad_id\":\"ad_107\",\"scope_id\":\"scope_83\",\"delivery_date\":\"2026-09-26\",\"impressions\":4760,\"clicks\":99,\"spend_usd\":67.0,\"region\":\"Amsterdam\",\"eligible_scope\":false,\"click_through_rate_pct\":2.08,\"reports\":[{\"report_id\":\"outcome-report_787\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_788\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_440\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":3.57}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_245\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":1026,\"reached_end\":655,\"cta_clicks\":10,\"cta_clicks_per_100_starts\":0.97,\"retention_pct\":63.84},{\"id\":\"video-segment_246\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":655,\"reached_end\":566,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.46,\"retention_pct\":86.41}]},{\"delivery_id\":\"delivery_395\",\"ad_id\":\"ad_112\",\"scope_id\":\"scope_83\",\"delivery_date\":\"2026-09-27\",\"impressions\":3767,\"clicks\":163,\"spend_usd\":66.0,\"region\":\"Amsterdam\",\"eligible_scope\":false,\"click_through_rate_pct\":4.33,\"reports\":[{\"report_id\":\"outcome-report_789\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-09-30\"},{\"report_id\":\"outcome-report_790\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-09-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_441\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-10-05\",\"rate_pct\":4.0}],\"played_window_s\":[0.0,6.3],\"video_segments\":[{\"id\":\"video-segment_247\",\"from_s\":0.0,\"to_s\":3.95,\"starts\":702,\"reached_end\":505,\"cta_clicks\":37,\"cta_clicks_per_100_starts\":5.27,\"retention_pct\":71.94},{\"id\":\"video-segment_248\",\"from_s\":3.95,\"to_s\":6.3,\"starts\":505,\"reached_end\":418,\"cta_clicks\":25,\"cta_clicks_per_100_starts\":4.95,\"retention_pct\":82.77}]},{\"delivery_id\":\"delivery_396\",\"ad_id\":\"ad_111\",\"scope_id\":\"scope_83\",\"delivery_date\":\"2026-09-26\",\"impressions\":6558,\"clicks\":160,\"spend_usd\":78.0,\"region\":\"Amsterdam\",\"eligible_scope\":false,\"click_through_rate_pct\":2.44,\"reports\":[{\"report_id\":\"outcome-report_791\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-09-29\"},{\"report_id\":\"outcome-report_792\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_442\",\"metric\":\"test_checkout_misrouting_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-10-04\",\"rate_pct\":4.35}],\"played_window_s\":[0.0,8.133],\"video_segments\":[{\"id\":\"video-segment_249\",\"from_s\":0.0,\"to_s\":6.173,\"starts\":691,\"reached_end\":339,\"cta_clicks\":29,\"cta_clicks_per_100_starts\":4.2,\"retention_pct\":49.06},{\"id\":\"video-segment_250\",\"from_s\":6.173,\"to_s\":8.133,\"starts\":339,\"reached_end\":291,\"cta_clicks\":14,\"cta_clicks_per_100_starts\":4.13,\"retention_pct\":85.84}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_38\",\"delivery_ids\":[\"delivery_389\"],\"spend_usd\":80.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":4.2105,\"primary_value\":4.2105,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":23,\"secondary_rate_pct\":17.3913,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_38\",\"delivery_ids\":[\"delivery_390\"],\"spend_usd\":51.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":30,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_112\",\"scope_id\":\"scope_38\",\"delivery_ids\":[\"delivery_391\"],\"spend_usd\":82.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":6.3077,\"primary_value\":6.3077,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":14,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-10-09\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_111\",\"scope_id\":\"scope_38\",\"delivery_ids\":[\"delivery_392\"],\"spend_usd\":73.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":6.6364,\"primary_value\":6.6364,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":12,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_111\",\"scope_id\":\"scope_66\",\"delivery_ids\":[\"delivery_397\"],\"spend_usd\":52.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.6,\"primary_value\":2.6,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":25,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_66\",\"delivery_ids\":[\"delivery_398\"],\"spend_usd\":82.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.8235,\"primary_value\":4.8235,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":28,\"secondary_rate_pct\":3.5714,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_66\",\"delivery_ids\":[\"delivery_399\"],\"spend_usd\":71.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.0714,\"primary_value\":5.0714,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":15,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-10-09\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_112\",\"scope_id\":\"scope_66\",\"delivery_ids\":[\"delivery_400\"],\"spend_usd\":74.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":6.7273,\"primary_value\":6.7273,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":12,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01RbSZyNaiLSJNfWVCG67exP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RbSZyNaiLSJNfWVCG67exP",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01MTRmWtHgGS5etjc64AHBR9",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MTRmWtHgGS5etjc64AHBR9",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_38\"},\"allocation_usd\":84},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_66\"},\"allocation_usd\":93}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_107 in scope_38 gets $84, bound by scope room\",\"ad_108 in scope_66 gets $93, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_38\",\"spend_usd\":80.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":4.2105,\"primary_value\":4.2105,\"secondary_rate_pct\":17.3913,\"meets_limit\":false,\"scope_cap_usd\":84.0,\"blocked_because\":[\"test_checkout_misrouting_rate 17.39% breaks <=4%\"]},{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_38\",\"spend_usd\":51.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.0,\"primary_value\":3.0,\"secondary_rate_pct\":0.0,\"meets_limit\":true,\"scope_cap_usd\":84.0},{\"ad_id\":\"ad_112\",\"scope_id\":\"scope_38\",\"spend_usd\":82.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":6.3077,\"primary_value\":6.3077,\"scope_cap_usd\":84.0,\"blocked_because\":[\"test_checkout_misrouting_rate pending, settles 2026-10-09\"]},{\"ad_id\":\"ad_111\",\"scope_id\":\"scope_38\",\"spend_usd\":73.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":6.6364,\"primary_value\":6.6364,\"secondary_rate_pct\":8.3333,\"meets_limit\":false,\"scope_cap_usd\":84.0,\"blocked_because\":[\"test_checkout_misrouting_rate 8.33% breaks <=4%\"]},{\"ad_id\":\"ad_111\",\"scope_id\":\"scope_66\",\"spend_usd\":52.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.6,\"primary_value\":2.6,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":98.0,\"blocked_because\":[\"test_checkout_misrouting_rate 20.00% breaks <=4%\"]},{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_66\",\"spend_usd\":82.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.8235,\"primary_value\":4.8235,\"secondary_rate_pct\":3.5714,\"meets_limit\":true,\"scope_cap_usd\":98.0},{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_66\",\"spend_usd\":71.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.0714,\"primary_value\":5.0714,\"scope_cap_usd\":98.0,\"blocked_because\":[\"test_checkout_misrouting_rate pending, settles 2026-10-09\"]},{\"ad_id\":\"ad_112\",\"scope_id\":\"scope_66\",\"spend_usd\":74.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":6.7273,\"primary_value\":6.7273,\"secondary_rate_pct\":8.3333,\"meets_limit\":false,\"scope_cap_usd\":98.0,\"blocked_because\":[\"test_checkout_misrouting_rate 8.33% breaks <=4%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01SebpeBRAvWKodYxcabStjm",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "rationale": "Fund ad_107 in US Eastern with $84 (its cap) and ad_108 in US Pacific with $93. ad_107 Eastern: $3.00 per checkout, measured zero misroutes (0 of 30). ad_108 Pacific: $4.82, 3.57%. A blank, as for ad_107 Pacific, is pending, not zero, so it cannot be approved today. ad_111 Pacific was cheaper ($2.60) but misrouted 20%. Pending results settle October 9; even if they pass, their higher costs would not change this split.",
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_435",
+        "detail": "Measured zero example: ad_107 in US Eastern had 0 misroutes out of 30, which passes the 4% limit."
+       },
+       {
+        "source_id": "secondary-report_445",
+        "detail": "Blank example: ad_107 in US Pacific has no numerator yet (denominator 15) and settles 2026-10-09. Its $5.07 cost per checkout is above ad_108's $4.82."
+       },
+       {
+        "source_id": "secondary-report_436",
+        "detail": "ad_112 in US Eastern is also pending until 2026-10-09. Its $6.31 cost per checkout is above ad_107's $3.00."
+       },
+       {
+        "source_id": "secondary-report_443",
+        "detail": "ad_111 in US Pacific, the cheapest at $2.60 per checkout, misrouted 5 of 25 (20%) and fails the limit."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SebpeBRAvWKodYxcabStjm",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_107 in scope_38 gets $84, bound by scope room",
+     "ad_108 in scope_66 gets $93, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_24",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_38"
+    },
+    "allocation_usd": 84
+   },
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_66"
+    },
+    "allocation_usd": 93
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_38"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_38"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_112",
+    "scope": {
+     "scope_id": "scope_38"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_111",
+    "scope": {
+     "scope_id": "scope_38"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_111",
+    "scope": {
+     "scope_id": "scope_66"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_66"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.82,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": 3.57,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_66"
+    },
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.07,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_112",
+    "scope": {
+     "scope_id": "scope_66"
+    },
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "test_checkout_misrouting_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 4.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_24",
+    "detail": "Lower cost per first completed assigned test mode checkout. The budget is $177, the test checkout misrouting rate must be <= 4% and the evidence cutoff is Oct 8."
+   },
+   {
+    "source_id": "scope_38",
+    "detail": "Eligible placement in US Eastern. Spend cap $84."
+   },
+   {
+    "source_id": "scope_66",
+    "detail": "Eligible placement in US Pacific. Spend cap $98."
+   },
+   {
+    "source_id": "outcome-report_778",
+    "detail": "ad_108 in US Eastern: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_434",
+    "detail": "ad_108 in US Eastern: test checkout misrouting rate was 4 of 23 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_780",
+    "detail": "ad_107 in US Eastern: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_435",
+    "detail": "ad_107 in US Eastern: test checkout misrouting rate was 0 of 30 over 3 days. Measured zero example: ad_107 in US Eastern had 0 misroutes out of 30, which passes the 4% limit."
+   },
+   {
+    "source_id": "delivery_390",
+    "detail": "ad_107 ran in US Eastern on Sep 26 and spent $51."
+   },
+   {
+    "source_id": "outcome-report_782",
+    "detail": "ad_112 in US Eastern: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_436",
+    "detail": "ad_112 in US Eastern: test checkout misrouting rate is pending, expected Oct 9. ad_112 in US Eastern is also pending until 2026-10-09. Its $6.31 cost per checkout is above ad_107's $3.00."
+   },
+   {
+    "source_id": "outcome-report_784",
+    "detail": "ad_111 in US Eastern: 11 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_438",
+    "detail": "ad_111 in US Eastern: test checkout misrouting rate was 1 of 12 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_794",
+    "detail": "ad_111 in US Pacific: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_443",
+    "detail": "ad_111 in US Pacific: test checkout misrouting rate was 5 of 25 over 3 days. ad_111 in US Pacific, the cheapest at $2.60 per checkout, misrouted 5 of 25 (20%) and fails the limit."
+   },
+   {
+    "source_id": "outcome-report_796",
+    "detail": "ad_108 in US Pacific: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_444",
+    "detail": "ad_108 in US Pacific: test checkout misrouting rate was 1 of 28 over 3 days."
+   },
+   {
+    "source_id": "delivery_398",
+    "detail": "ad_108 ran in US Pacific on Sep 26 and spent $82."
+   },
+   {
+    "source_id": "outcome-report_798",
+    "detail": "ad_107 in US Pacific: 14 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_445",
+    "detail": "ad_107 in US Pacific: test checkout misrouting rate is pending, expected Oct 9. Blank example: ad_107 in US Pacific has no numerator yet (denominator 15) and settles 2026-10-09. Its $5.07 cost per checkout is above ad_108's $4.82."
+   },
+   {
+    "source_id": "outcome-report_800",
+    "detail": "ad_112 in US Pacific: 11 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_447",
+    "detail": "ad_112 in US Pacific: test checkout misrouting rate was 1 of 12 over 3 days."
+   }
+  ],
+  "rationale": "Fund ad_107 in US Eastern with $84 (its cap) and ad_108 in US Pacific with $93. ad_107 Eastern: $3.00 per checkout, measured zero misroutes (0 of 30). ad_108 Pacific: $4.82, 3.57%. A blank, as for ad_107 Pacific, is pending, not zero, so it cannot be approved today. ad_111 Pacific was cheaper ($2.60) but misrouted 20%. Pending results settle October 9; even if they pass, their higher costs would not change this split."
+ }
+}

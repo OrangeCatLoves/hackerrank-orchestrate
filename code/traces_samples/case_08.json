@@ -1,0 +1,468 @@
+{
+ "case_id": "case_08",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 15720,
+     "cache_read": 49622,
+     "output": 1609,
+     "cost_usd": 0.08394819999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01XHGqyttnoW9ubzWUDBVV1H",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XHGqyttnoW9ubzWUDBVV1H",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_08\",\"campaign_id\":\"campaign_07\",\"question\":\"Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-07\",\"decision_deadline\":\"2026-05-08\",\"budget_usd\":131.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"compatible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":9.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_05\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"shoppers with compatible iPhones\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_24\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"shoppers with compatible iPhones\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_51\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"shoppers with compatible iPhones\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_119\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"shoppers with compatible iPhones\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":82.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_32\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.\",\"cta\":\"Shop now\",\"media\":[\"stack-leatherette-camera-control-1737526587462512.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_35\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.\",\"cta\":\"Shop now\",\"media\":[\"stack-leatherette-camera-control-1737526587462512.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_36\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":null,\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01GaDb43ra9FBWXiiVmrnntn",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GaDb43ra9FBWXiiVmrnntn",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"compatible_case_return_rate <= 9%\",\"deliveries\":[{\"delivery_id\":\"delivery_122\",\"ad_id\":\"ad_32\",\"scope_id\":\"scope_05\",\"delivery_date\":\"2026-04-25\",\"impressions\":6259,\"clicks\":193,\"spend_usd\":65.0,\"region\":\"Mumbai\",\"eligible_scope\":false,\"click_through_rate_pct\":3.08,\"reports\":[{\"report_id\":\"outcome-report_243\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_244\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_136\",\"metric\":\"compatible_case_return_rate\",\"numerator\":7,\"denominator\":35,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":20.0}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_95\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":860,\"reached_end\":616,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.58,\"retention_pct\":71.63},{\"id\":\"video-segment_96\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":616,\"reached_end\":400,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":1.46,\"retention_pct\":64.94}]},{\"delivery_id\":\"delivery_123\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_05\",\"delivery_date\":\"2026-04-24\",\"impressions\":4236,\"clicks\":187,\"spend_usd\":66.0,\"region\":\"Mumbai\",\"eligible_scope\":false,\"click_through_rate_pct\":4.41,\"reports\":[{\"report_id\":\"outcome-report_245\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_246\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_137\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":7,\"reported_on\":\"2026-05-02\",\"rate_pct\":3.85}]},{\"delivery_id\":\"delivery_124\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_05\",\"delivery_date\":\"2026-04-26\",\"impressions\":7445,\"clicks\":113,\"spend_usd\":82.0,\"region\":\"Mumbai\",\"eligible_scope\":false,\"click_through_rate_pct\":1.52,\"reports\":[{\"report_id\":\"outcome-report_247\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_248\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_138\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":4.35}]},{\"delivery_id\":\"delivery_125\",\"ad_id\":\"ad_36\",\"scope_id\":\"scope_05\",\"delivery_date\":\"2026-04-25\",\"impressions\":6540,\"clicks\":136,\"spend_usd\":78.0,\"region\":\"Mumbai\",\"eligible_scope\":false,\"click_through_rate_pct\":2.08,\"reports\":[{\"report_id\":\"outcome-report_249\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_250\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_139\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":4.76}]},{\"delivery_id\":\"delivery_126\",\"ad_id\":\"ad_35\",\"scope_id\":\"scope_05\",\"delivery_date\":\"2026-04-26\",\"impressions\":8666,\"clicks\":153,\"spend_usd\":67.0,\"region\":\"Mumbai\",\"eligible_scope\":false,\"click_through_rate_pct\":1.77,\"reports\":[{\"report_id\":\"outcome-report_251\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_252\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_140\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":17,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":5.88}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_97\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":1120,\"reached_end\":839,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":0.62,\"retention_pct\":74.91},{\"id\":\"video-segment_98\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":839,\"reached_end\":558,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":1.79,\"retention_pct\":66.51}]},{\"delivery_id\":\"delivery_127\",\"ad_id\":\"ad_36\",\"scope_id\":\"scope_24\",\"delivery_date\":\"2026-04-26\",\"impressions\":7662,\"clicks\":110,\"spend_usd\":50.0,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":1.44,\"reports\":[{\"report_id\":\"outcome-report_253\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_254\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_141\",\"metric\":\"compatible_case_return_rate\",\"numerator\":5,\"denominator\":25,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":20.0}]},{\"delivery_id\":\"delivery_128\",\"ad_id\":\"ad_35\",\"scope_id\":\"scope_24\",\"delivery_date\":\"2026-04-25\",\"impressions\":3813,\"clicks\":87,\"spend_usd\":70.0,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":2.28,\"reports\":[{\"report_id\":\"outcome-report_255\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_256\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_142\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":16,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":6.25}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_99\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":875,\"reached_end\":633,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.34,\"retention_pct\":72.34},{\"id\":\"video-segment_100\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":633,\"reached_end\":462,\"cta_clicks\":11,\"cta_clicks_per_100_starts\":1.74,\"retention_pct\":72.99}]},{\"delivery_id\":\"delivery_129\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_24\",\"delivery_date\":\"2026-04-25\",\"impressions\":3236,\"clicks\":85,\"spend_usd\":64.0,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":2.63,\"reports\":[{\"report_id\":\"outcome-report_257\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_258\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_143\",\"metric\":\"compatible_case_return_rate\",\"denominator\":13,\"window_days\":7,\"reported_on\":\"2026-05-07\",\"settles_on\":\"2026-05-08\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_130\",\"ad_id\":\"ad_32\",\"scope_id\":\"scope_24\",\"delivery_date\":\"2026-04-25\",\"impressions\":8000,\"clicks\":119,\"spend_usd\":70.0,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":1.49,\"reports\":[{\"report_id\":\"outcome-report_259\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_260\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_145\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":11,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":9.09}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_101\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":973,\"reached_end\":734,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":1.54,\"retention_pct\":75.44},{\"id\":\"video-segment_102\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":734,\"reached_end\":519,\"cta_clicks\":19,\"cta_clicks_per_100_starts\":2.59,\"retention_pct\":70.71}]},{\"delivery_id\":\"delivery_131\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_24\",\"delivery_date\":\"2026-04-24\",\"impressions\":7614,\"clicks\":60,\"spend_usd\":59.0,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":0.79,\"reports\":[{\"report_id\":\"outcome-report_261\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":41,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_262\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":7,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_146\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":8,\"window_days\":7,\"reported_on\":\"2026-05-02\",\"rate_pct\":12.5}]},{\"delivery_id\":\"delivery_132\",\"ad_id\":\"ad_35\",\"scope_id\":\"scope_51\",\"delivery_date\":\"2026-04-25\",\"impressions\":7800,\"clicks\":106,\"spend_usd\":71.0,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":1.36,\"reports\":[{\"report_id\":\"outcome-report_263\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_264\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_147\",\"metric\":\"compatible_case_return_rate\",\"numerator\":7,\"denominator\":37,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":18.92}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_103\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":987,\"reached_end\":709,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.1,\"retention_pct\":71.83},{\"id\":\"video-segment_104\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":709,\"reached_end\":475,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.71,\"retention_pct\":67.0}]},{\"delivery_id\":\"delivery_133\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_51\",\"delivery_date\":\"2026-04-24\",\"impressions\":6536,\"clicks\":171,\"spend_usd\":73.0,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":2.62,\"reports\":[{\"report_id\":\"outcome-report_265\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_266\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_148\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":7,\"reported_on\":\"2026-05-02\",\"rate_pct\":3.85}]},{\"delivery_id\":\"delivery_134\",\"ad_id\":\"ad_36\",\"scope_id\":\"scope_51\",\"delivery_date\":\"2026-04-25\",\"impressions\":5497,\"clicks\":143,\"spend_usd\":52.0,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":2.6,\"reports\":[{\"report_id\":\"outcome-report_267\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_268\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_149\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":24,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_135\",\"ad_id\":\"ad_32\",\"scope_id\":\"scope_51\",\"delivery_date\":\"2026-04-24\",\"impressions\":2938,\"clicks\":173,\"spend_usd\":69.0,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":5.89,\"reports\":[{\"report_id\":\"outcome-report_269\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_270\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_150\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":7,\"reported_on\":\"2026-05-02\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_105\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":989,\"reached_end\":773,\"cta_clicks\":14,\"cta_clicks_per_100_starts\":1.42,\"retention_pct\":78.16},{\"id\":\"video-segment_106\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":773,\"reached_end\":560,\"cta_clicks\":21,\"cta_clicks_per_100_starts\":2.72,\"retention_pct\":72.45}]},{\"delivery_id\":\"delivery_136\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_51\",\"delivery_date\":\"2026-04-26\",\"impressions\":8755,\"clicks\":168,\"spend_usd\":66.0,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":1.92,\"reports\":[{\"report_id\":\"outcome-report_271\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_272\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_151\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":19,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":5.26}]},{\"delivery_id\":\"delivery_117\",\"ad_id\":\"ad_35\",\"scope_id\":\"scope_119\",\"delivery_date\":\"2026-04-25\",\"impressions\":3554,\"clicks\":70,\"spend_usd\":64.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":1.97,\"reports\":[{\"report_id\":\"outcome-report_233\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-05-02\"},{\"report_id\":\"outcome-report_234\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_130\",\"metric\":\"compatible_case_return_rate\",\"numerator\":5,\"denominator\":25,\"window_days\":7,\"reported_on\":\"2026-05-03\",\"rate_pct\":20.0}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_91\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":1083,\"reached_end\":826,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.18,\"retention_pct\":76.27},{\"id\":\"video-segment_92\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":826,\"reached_end\":662,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.36,\"retention_pct\":80.15}]},{\"delivery_id\":\"delivery_118\",\"ad_id\":\"ad_36\",\"scope_id\":\"scope_119\",\"delivery_date\":\"2026-04-26\",\"impressions\":5623,\"clicks\":121,\"spend_usd\":51.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.15,\"reports\":[{\"report_id\":\"outcome-report_235\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_236\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_131\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":16,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":6.25}]},{\"delivery_id\":\"delivery_119\",\"ad_id\":\"ad_32\",\"scope_id\":\"scope_119\",\"delivery_date\":\"2026-04-24\",\"impressions\":7957,\"clicks\":149,\"spend_usd\":77.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":1.87,\"reports\":[{\"report_id\":\"outcome-report_237\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_238\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_132\",\"metric\":\"compatible_case_return_rate\",\"denominator\":13,\"window_days\":7,\"reported_on\":\"2026-05-07\",\"settles_on\":\"2026-05-08\",\"rate_pct\":null}],\"played_window_s\":[0.0,5.367],\"video_segments\":[{\"id\":\"video-segment_93\",\"from_s\":0.0,\"to_s\":2.067,\"starts\":424,\"reached_end\":307,\"cta_clicks\":10,\"cta_clicks_per_100_starts\":2.36,\"retention_pct\":72.41},{\"id\":\"video-segment_94\",\"from_s\":2.067,\"to_s\":5.367,\"starts\":307,\"reached_end\":221,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":1.3,\"retention_pct\":71.99}]},{\"delivery_id\":\"delivery_120\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_119\",\"delivery_date\":\"2026-04-26\",\"impressions\":5502,\"clicks\":144,\"spend_usd\":61.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.62,\"reports\":[{\"report_id\":\"outcome-report_239\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_240\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_134\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":11,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":9.09}]},{\"delivery_id\":\"delivery_121\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_119\",\"delivery_date\":\"2026-04-26\",\"impressions\":8526,\"clicks\":133,\"spend_usd\":70.0,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":1.56,\"reports\":[{\"report_id\":\"outcome-report_241\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-05-03\"},{\"report_id\":\"outcome-report_242\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-05-03\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_135\",\"metric\":\"compatible_case_return_rate\",\"numerator\":1,\"denominator\":9,\"window_days\":7,\"reported_on\":\"2026-05-04\",\"rate_pct\":11.11}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_36\",\"scope_id\":\"scope_24\",\"delivery_ids\":[\"delivery_127\"],\"spend_usd\":50.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.5,\"primary_value\":2.5,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":25,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_35\",\"scope_id\":\"scope_24\",\"delivery_ids\":[\"delivery_128\"],\"spend_usd\":70.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.6667,\"primary_value\":4.6667,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":16,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_24\",\"delivery_ids\":[\"delivery_129\"],\"spend_usd\":64.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":5.3333,\"primary_value\":5.3333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":13,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-05-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_32\",\"scope_id\":\"scope_24\",\"delivery_ids\":[\"delivery_130\"],\"spend_usd\":70.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.0,\"primary_value\":7.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":11,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_24\",\"delivery_ids\":[\"delivery_131\"],\"spend_usd\":59.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":8.4286,\"primary_value\":8.4286,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":8,\"secondary_rate_pct\":12.5,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_35\",\"scope_id\":\"scope_119\",\"delivery_ids\":[\"delivery_117\"],\"spend_usd\":64.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.2,\"primary_value\":3.2,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":25,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_36\",\"scope_id\":\"scope_119\",\"delivery_ids\":[\"delivery_118\"],\"spend_usd\":51.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.4,\"primary_value\":3.4,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":16,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_32\",\"scope_id\":\"scope_119\",\"delivery_ids\":[\"delivery_119\"],\"spend_usd\":77.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.4167,\"primary_value\":6.4167,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":13,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-05-08\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_119\",\"delivery_ids\":[\"delivery_120\"],\"spend_usd\":61.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":6.1,\"primary_value\":6.1,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":11,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_119\",\"delivery_ids\":[\"delivery_121\"],\"spend_usd\":70.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":8.75,\"primary_value\":8.75,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":9,\"secondary_rate_pct\":11.1111,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01WHS7JQ2RNudK5GPWtBieJj",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WHS7JQ2RNudK5GPWtBieJj",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01YBau5DuuJNCoyevy5jL4hL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YBau5DuuJNCoyevy5jL4hL",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_36\",\"scope\":{\"scope_id\":\"scope_119\"},\"allocation_usd\":82}],\"unallocated_budget_usd\":49,\"steps\":[\"ad_36 in scope_119 gets $82, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_36\",\"scope_id\":\"scope_24\",\"spend_usd\":50.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":2.5,\"primary_value\":2.5,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"compatible_case_return_rate 20.00% breaks <=9%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_35\",\"scope_id\":\"scope_24\",\"spend_usd\":70.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.6667,\"primary_value\":4.6667,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_24\",\"spend_usd\":64.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":5.3333,\"primary_value\":5.3333,\"scope_cap_usd\":0.0,\"blocked_because\":[\"compatible_case_return_rate pending, settles 2026-05-08\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_32\",\"scope_id\":\"scope_24\",\"spend_usd\":70.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.0,\"primary_value\":7.0,\"secondary_rate_pct\":9.0909,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"compatible_case_return_rate 9.09% breaks <=9%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_24\",\"spend_usd\":59.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":8.4286,\"primary_value\":8.4286,\"secondary_rate_pct\":12.5,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"compatible_case_return_rate 12.50% breaks <=9%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_35\",\"scope_id\":\"scope_119\",\"spend_usd\":64.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.2,\"primary_value\":3.2,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":82.0,\"blocked_because\":[\"compatible_case_return_rate 20.00% breaks <=9%\"]},{\"ad_id\":\"ad_36\",\"scope_id\":\"scope_119\",\"spend_usd\":51.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":3.4,\"primary_value\":3.4,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":82.0},{\"ad_id\":\"ad_32\",\"scope_id\":\"scope_119\",\"spend_usd\":77.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.4167,\"primary_value\":6.4167,\"scope_cap_usd\":82.0,\"blocked_because\":[\"compatible_case_return_rate pending, settles 2026-05-08\"]},{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_119\",\"spend_usd\":61.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":6.1,\"primary_value\":6.1,\"secondary_rate_pct\":9.0909,\"meets_limit\":false,\"scope_cap_usd\":82.0,\"blocked_because\":[\"compatible_case_return_rate 9.09% breaks <=9%\"]},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_119\",\"spend_usd\":70.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":8.75,\"primary_value\":8.75,\"secondary_rate_pct\":11.1111,\"meets_limit\":false,\"scope_cap_usd\":82.0,\"blocked_because\":[\"compatible_case_return_rate 11.11% breaks <=9%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01EoN6JDK6ygCPE7fg1LCmpJ",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_131",
+        "detail": "ad_36 Mumbai return rate is 1 of 16 (6.25%). One more return in the same cohort gives 2 of 16 (12.5%), above the 9% limit."
+       },
+       {
+        "source_id": "secondary-report_130",
+        "detail": "ad_35 Mumbai is cheaper at $3.20 per retained order but returns 5 of 25 (20%), so it fails the limit."
+       },
+       {
+        "source_id": "secondary-report_132",
+        "detail": "ad_32 Mumbai return rate is pending until 2026-05-08. Its cost is $6.42 per retained order."
+       }
+      ],
+      "rationale": "Fund ad_36 in Mumbai with $82: $3.40 per retained order, 6.25% returns (1 of 16). ad_35 is cheaper at $3.20 but returns 20%. One more ad_36 return makes 2 of 16, or 12.5%, above 9%: release should then be refused and all $131 held. The remaining $49 is unallocated and uncommitted; Mumbai is capped at $82 and Delhi NCR Facebook at $0. ad_32's pending return result, due 8 May, could offer a fallback at $6.42 per order."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EoN6JDK6ygCPE7fg1LCmpJ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_36 in scope_119 gets $82, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_08",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_36",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "allocation_usd": 82
+   }
+  ],
+  "unallocated_budget_usd": 49,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_36",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_35",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_32",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_35",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_36",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_32",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.42,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.75,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_08",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $131, the compatible case return rate must be <= 9% and the evidence cutoff is May 7."
+   },
+   {
+    "source_id": "scope_24",
+    "detail": "Eligible placement in Delhi NCR. Spend cap $0."
+   },
+   {
+    "source_id": "scope_119",
+    "detail": "Eligible placement in Mumbai. Spend cap $82."
+   },
+   {
+    "source_id": "outcome-report_254",
+    "detail": "ad_36 in Delhi NCR: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_141",
+    "detail": "ad_36 in Delhi NCR: compatible case return rate was 5 of 25 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_256",
+    "detail": "ad_35 in Delhi NCR: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_142",
+    "detail": "ad_35 in Delhi NCR: compatible case return rate was 1 of 16 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_258",
+    "detail": "ad_34 in Delhi NCR: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_143",
+    "detail": "ad_34 in Delhi NCR: compatible case return rate is pending, expected May 8."
+   },
+   {
+    "source_id": "outcome-report_260",
+    "detail": "ad_32 in Delhi NCR: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_145",
+    "detail": "ad_32 in Delhi NCR: compatible case return rate was 1 of 11 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_262",
+    "detail": "ad_33 in Delhi NCR: 7 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_146",
+    "detail": "ad_33 in Delhi NCR: compatible case return rate was 1 of 8 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_234",
+    "detail": "ad_35 in Mumbai: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_130",
+    "detail": "ad_35 in Mumbai: compatible case return rate was 5 of 25 over 7 days. ad_35 Mumbai is cheaper at $3.20 per retained order but returns 5 of 25 (20%), so it fails the limit."
+   },
+   {
+    "source_id": "outcome-report_236",
+    "detail": "ad_36 in Mumbai: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_131",
+    "detail": "ad_36 in Mumbai: compatible case return rate was 1 of 16 over 7 days. ad_36 Mumbai return rate is 1 of 16 (6.25%). One more return in the same cohort gives 2 of 16 (12.5%), above the 9% limit."
+   },
+   {
+    "source_id": "delivery_118",
+    "detail": "ad_36 ran in Mumbai on Apr 26 and spent $51."
+   },
+   {
+    "source_id": "outcome-report_238",
+    "detail": "ad_32 in Mumbai: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_132",
+    "detail": "ad_32 in Mumbai: compatible case return rate is pending, expected May 8. ad_32 Mumbai return rate is pending until 2026-05-08. Its cost is $6.42 per retained order."
+   },
+   {
+    "source_id": "outcome-report_240",
+    "detail": "ad_33 in Mumbai: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_134",
+    "detail": "ad_33 in Mumbai: compatible case return rate was 1 of 11 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_242",
+    "detail": "ad_34 in Mumbai: 8 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_135",
+    "detail": "ad_34 in Mumbai: compatible case return rate was 1 of 9 over 7 days."
+   }
+  ],
+  "rationale": "Fund ad_36 in Mumbai with $82: $3.40 per retained order, 6.25% returns (1 of 16). ad_35 is cheaper at $3.20 but returns 20%. One more ad_36 return makes 2 of 16, or 12.5%, above 9%: release should then be refused and all $131 held. The remaining $49 is unallocated and uncommitted; Mumbai is capped at $82 and Delhi NCR Facebook at $0. ad_32's pending return result, due 8 May, could offer a fallback at $6.42 per order."
+ }
+}

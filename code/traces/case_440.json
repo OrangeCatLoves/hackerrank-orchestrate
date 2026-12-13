@@ -1,0 +1,274 @@
+{
+ "case_id": "case_440",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5652,
+     "cache_read": 31062,
+     "output": 1235,
+     "cost_usd": 0.038080199999999995
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01XmG2NQkgjMRzhX1ZSkY8NJ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XmG2NQkgjMRzhX1ZSkY8NJ",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_440\",\"campaign_id\":\"campaign_06\",\"question\":\"The Dallas–Fort Worth AT&T team has competing activation windows and wants the higher completed-household count for this booking. Use the fixed quotes from the live account note and check the transfer failure rate. Count one eligible household after four lines are active and required number transfers settle within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\",\"as_of\":\"2026-03-13\",\"decision_deadline\":\"2026-03-17\",\"budget_usd\":145.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"four_distinct_lines_active_and_ports_complete\",\"secondary_metric\":\"number_transfer_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# AT&T · Switch the whole household\\n\\n- **Campaign ID** `campaign_06`\\n\\n## What the campaign is about\\n\\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\\n\\n## Budget\\n\\n- **Total budget** USD 700.\\n- **Testing allowance** Up to USD 350 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_556\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Shoppers checking whether all four phones can switch together\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_557\",\"country\":\"MX\",\"region\":\"Monterrey\",\"audience\":\"Shoppers checking whether all four phones can switch together\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_711\",\"scope_id\":\"scope_556\",\"ad_id\":\"ad_28\",\"max_spend_usd\":71.0,\"effective_on\":\"2026-03-10\",\"reported_on\":\"2026-03-10\",\"reason\":\"Earlier provisional booking quote. The signed quote supersedes it.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_710\",\"scope_id\":\"scope_556\",\"ad_id\":\"ad_28\",\"max_spend_usd\":65.0,\"effective_on\":\"2026-03-12\",\"reported_on\":\"2026-03-12\",\"reason\":\"Signed indivisible booking for the next flight: $65 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_712\",\"scope_id\":\"scope_556\",\"ad_id\":\"ad_29\",\"max_spend_usd\":138.0,\"effective_on\":\"2026-03-12\",\"reported_on\":\"2026-03-12\",\"reason\":\"Signed indivisible booking for the next flight: $138 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_28\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"cta\":\"Shop Now\",\"media\":[\"bring-your-phone-still-1448495016928983.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_29\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\",\"cta\":\"Learn More\",\"media\":[\"bring-your-phone-video-1001434886017838.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01YCuPQGEzMFbqJzYGrH3ZbW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YCuPQGEzMFbqJzYGrH3ZbW",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"number_transfer_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1160\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_556\",\"delivery_date\":\"2026-02-27\",\"impressions\":35305,\"clicks\":1439,\"spend_usd\":447.08,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":4.08,\"reports\":[{\"report_id\":\"outcome-report_2423\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":468,\"reported_on\":\"2026-03-03\"},{\"report_id\":\"outcome-report_2424\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-03-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1229\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":36,\"denominator\":468,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_1161\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_556\",\"delivery_date\":\"2026-02-27\",\"impressions\":32624,\"clicks\":1121,\"spend_usd\":447.08,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":3.44,\"reports\":[{\"report_id\":\"outcome-report_2425\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":268,\"reported_on\":\"2026-03-03\"},{\"report_id\":\"outcome-report_2426\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-03-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1230\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":20,\"denominator\":268,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":7.46}]},{\"delivery_id\":\"delivery_1162\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_557\",\"delivery_date\":\"2026-02-27\",\"impressions\":37156,\"clicks\":946,\"spend_usd\":447.08,\"region\":\"Monterrey\",\"eligible_scope\":false,\"click_through_rate_pct\":2.55,\"reports\":[{\"report_id\":\"outcome-report_2428\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":372,\"reported_on\":\"2026-03-03\"},{\"report_id\":\"outcome-report_2429\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-03-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1231\",\"metric\":\"number_transfer_failure_rate\",\"numerator\":27,\"denominator\":372,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":7.26}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_556\",\"delivery_ids\":[\"delivery_1160\"],\"spend_usd\":447.08,\"qualifying_outcomes\":88,\"cost_per_outcome\":5.0805,\"primary_value\":88,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":468,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_556\",\"delivery_ids\":[\"delivery_1161\"],\"spend_usd\":447.08,\"qualifying_outcomes\":64,\"cost_per_outcome\":6.9856,\"primary_value\":64,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":20,\"secondary_denominator\":268,\"secondary_rate_pct\":7.4627,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01DY3eEXYZ7fyHw55sMGCEsp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DY3eEXYZ7fyHw55sMGCEsp",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_0131EyPFGaz3eGbd7niLaRcH",
+     "input": {
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_556",
+        "price_usd": 65
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_556",
+        "price_usd": 138
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0131EyPFGaz3eGbd7niLaRcH",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_556\"},\"allocation_usd\":138}],\"unallocated_budget_usd\":7,\"steps\":[\"ad_29 in scope_556 has the best whole-block projection\"],\"candidates\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_556\",\"spend_usd\":447.08,\"qualifying_outcomes\":88,\"cost_per_outcome\":5.0805,\"primary_value\":88,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"ad_cap_usd\":65.0,\"projection\":{\"price_usd\":65,\"projected_outcomes\":12,\"objective_value\":12}},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_556\",\"spend_usd\":447.08,\"qualifying_outcomes\":64,\"cost_per_outcome\":6.9856,\"primary_value\":64,\"secondary_rate_pct\":7.4627,\"meets_limit\":true,\"ad_cap_usd\":138.0,\"projection\":{\"price_usd\":138,\"projected_outcomes\":19,\"objective_value\":19}}],\"rules\":{\"fixed_blocks\":[{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_556\",\"price_usd\":65},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_556\",\"price_usd\":138}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01KZBXSt1GFS5pjfM9d8Yxrk",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_710",
+        "detail": "Signed indivisible $65 block for ad_28 projects 12 households (65 / 447.08 x 88, rounded down)."
+       },
+       {
+        "source_id": "ad-limit_712",
+        "detail": "Signed indivisible $138 block for ad_29 projects 19 households (138 / 447.08 x 64, rounded down)."
+       },
+       {
+        "source_id": "ad-limit_711",
+        "detail": "The earlier $71 provisional quote for ad_28 is superseded and was not used."
+       },
+       {
+        "source_id": "outcome-report_2424",
+        "detail": "ad_28 had 88 qualifying households on $447.08 in Dallas–Fort Worth; transfer failure was 36 of 468, or 7.69%."
+       },
+       {
+        "source_id": "outcome-report_2429",
+        "detail": "The Monterrey result of 108 households is outside the eligible scope and does not support this booking."
+       }
+      ],
+      "rationale": "Book ad_29's $138 block in Dallas–Fort Worth. It projects 19 households, against 12 for ad_28's $65 block. ad_28 is cheaper per household ($5.42 versus $7.26) but delivers fewer. ad_29's transfer failure rate was 7.46%, within the 10% limit. Only one whole block can be booked, so $7 stays unspent. A changed signed quote or new settled results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KZBXSt1GFS5pjfM9d8Yxrk",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "fixed_blocks": [
+      {
+       "ad_id": "ad_28",
+       "scope_id": "scope_556",
+       "price_usd": 65
+      },
+      {
+       "ad_id": "ad_29",
+       "scope_id": "scope_556",
+       "price_usd": 138
+      }
+     ]
+    },
+    "steps": [
+     "ad_29 in scope_556 has the best whole-block projection"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_440",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "allocation_usd": 138
+   }
+  ],
+  "unallocated_budget_usd": 7,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 12,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 65,
+     "projected_outcomes": 12
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 19,
+     "unit": "count",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 138,
+     "projected_outcomes": 19
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_440",
+    "detail": "Maximize confirmed four distinct lines active and ports complete. The budget is $145, the number transfer failure rate must be <= 10% and the evidence cutoff is Mar 13."
+   },
+   {
+    "source_id": "scope_556",
+    "detail": "Eligible placement in Dallas–Fort Worth. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2424",
+    "detail": "ad_28 in Dallas–Fort Worth: 88 qualifying outcomes. ad_28 had 88 qualifying households on $447.08 in Dallas–Fort Worth; transfer failure was 36 of 468, or 7.69%."
+   },
+   {
+    "source_id": "secondary-report_1229",
+    "detail": "ad_28 in Dallas–Fort Worth: number transfer failure rate was 36 of 468 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_710",
+    "detail": "ad_28 in Dallas–Fort Worth is capped at $65 at the cutoff. Signed indivisible $65 block for ad_28 projects 12 households (65 / 447.08 x 88, rounded down)."
+   },
+   {
+    "source_id": "outcome-report_2426",
+    "detail": "ad_29 in Dallas–Fort Worth: 64 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1230",
+    "detail": "ad_29 in Dallas–Fort Worth: number transfer failure rate was 20 of 268 over 3 days."
+   },
+   {
+    "source_id": "delivery_1161",
+    "detail": "ad_29 ran in Dallas–Fort Worth on Feb 27 and spent $447.08."
+   },
+   {
+    "source_id": "ad-limit_712",
+    "detail": "ad_29 in Dallas–Fort Worth is capped at $138 at the cutoff. Signed indivisible $138 block for ad_29 projects 19 households (138 / 447.08 x 64, rounded down)."
+   },
+   {
+    "source_id": "ad-limit_711",
+    "detail": "The earlier $71 provisional quote for ad_28 is superseded and was not used."
+   },
+   {
+    "source_id": "outcome-report_2429",
+    "detail": "The Monterrey result of 108 households is outside the eligible scope and does not support this booking."
+   }
+  ],
+  "rationale": "Book ad_29's $138 block in Dallas–Fort Worth. It projects 19 households, against 12 for ad_28's $65 block. ad_28 is cheaper per household ($5.42 versus $7.26) but delivers fewer. ad_29's transfer failure rate was 7.46%, within the 10% limit. Only one whole block can be booked, so $7 stays unspent. A changed signed quote or new settled results could change this."
+ }
+}

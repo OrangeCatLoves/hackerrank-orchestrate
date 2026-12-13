@@ -1,0 +1,276 @@
+{
+ "case_id": "case_505",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5660,
+     "cache_read": 31393,
+     "output": 966,
+     "cost_usd": 0.035455299999999995
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01H9uLwDJNnropMvCzY9MswW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H9uLwDJNnropMvCzY9MswW",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_505\",\"campaign_id\":\"campaign_25\",\"question\":\"The latest performance deck credits one creative for retained Soundgear Clips orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-15\",\"decision_deadline\":\"2026-07-18\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_975\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"JBL shoppers who opened the clips fit guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":75.0},{\"scope_id\":\"scope_976\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"JBL shoppers who opened the clips fit guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_396\",\"scope_id\":\"scope_975\",\"ad_id\":\"ad_118\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-07-14\",\"reported_on\":\"2026-07-14\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_397\",\"scope_id\":\"scope_975\",\"ad_id\":\"ad_117\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-07-14\",\"reported_on\":\"2026-07-14\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_117\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-getaway-1148597707925628.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_118\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-training-1022795287549995.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_119\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_122\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01W1LDydPsMkUuJWHHJzme5c",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W1LDydPsMkUuJWHHJzme5c",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_soundgear_clips_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1800\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_975\",\"delivery_date\":\"2026-07-01\",\"impressions\":54430,\"clicks\":1127,\"spend_usd\":587.07,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.07,\"reports\":[{\"report_id\":\"outcome-report_3780\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":255,\"reported_on\":\"2026-07-02\"},{\"report_id\":\"outcome-report_3781\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-07-08\"},{\"report_id\":\"outcome-report_3786\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":162,\"reported_on\":\"2026-07-10\",\"measurement_definition\":\"Planning deck labels this result as ad_118 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1869\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":17,\"denominator\":255,\"window_days\":7,\"reported_on\":\"2026-07-09\",\"rate_pct\":6.67}]},{\"delivery_id\":\"delivery_1801\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_975\",\"delivery_date\":\"2026-07-01\",\"impressions\":52224,\"clicks\":1765,\"spend_usd\":587.07,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.38,\"reports\":[{\"report_id\":\"outcome-report_3782\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":435,\"reported_on\":\"2026-07-03\"},{\"report_id\":\"outcome-report_3783\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-07-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1870\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":33,\"denominator\":435,\"window_days\":7,\"reported_on\":\"2026-07-09\",\"rate_pct\":7.59}]},{\"delivery_id\":\"delivery_1802\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_976\",\"delivery_date\":\"2026-07-01\",\"impressions\":58570,\"clicks\":2436,\"spend_usd\":623.7,\"region\":\"Florida\",\"eligible_scope\":true,\"click_through_rate_pct\":4.16,\"reports\":[{\"report_id\":\"outcome-report_3784\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":604,\"reported_on\":\"2026-07-03\"},{\"report_id\":\"outcome-report_3785\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":81,\"reported_on\":\"2026-07-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1871\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":44,\"denominator\":604,\"window_days\":7,\"reported_on\":\"2026-07-08\",\"rate_pct\":7.28}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_975\",\"delivery_ids\":[\"delivery_1800\"],\"spend_usd\":587.07,\"qualifying_outcomes\":108,\"cost_per_outcome\":5.4358,\"primary_value\":5.4358,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":17,\"secondary_denominator\":255,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_975\",\"delivery_ids\":[\"delivery_1801\"],\"spend_usd\":587.07,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.6239,\"primary_value\":3.6239,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":435,\"secondary_rate_pct\":7.5862,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_976\",\"delivery_ids\":[\"delivery_1802\"],\"spend_usd\":623.7,\"qualifying_outcomes\":81,\"cost_per_outcome\":7.7,\"primary_value\":7.7,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":44,\"secondary_denominator\":604,\"secondary_rate_pct\":7.2848,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_018Had72QrTGdKsh7Hj3wDNf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018Had72QrTGdKsh7Hj3wDNf",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012pYxbpJwkdX7xQZVmW6WoC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012pYxbpJwkdX7xQZVmW6WoC",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_975\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_976\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":40,\"steps\":[\"ad_117 in scope_975 gets $75, bound by scope room\",\"ad_118 in scope_975 qualifies but gets $0: no scope room\",\"ad_118 in scope_976 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_975\",\"spend_usd\":587.07,\"qualifying_outcomes\":108,\"cost_per_outcome\":5.4358,\"primary_value\":5.4358,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":75.0,\"ad_cap_usd\":75.0},{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_975\",\"spend_usd\":587.07,\"qualifying_outcomes\":162,\"cost_per_outcome\":3.6239,\"primary_value\":3.6239,\"secondary_rate_pct\":7.5862,\"meets_limit\":true,\"scope_cap_usd\":75.0,\"ad_cap_usd\":75.0},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_976\",\"spend_usd\":623.7,\"qualifying_outcomes\":81,\"cost_per_outcome\":7.7,\"primary_value\":7.7,\"secondary_rate_pct\":7.2848,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01DJnGKpSaSjNqFdhk5uXiZZ",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3786",
+        "detail": "The deck credits ad_118 with 162 across two delivery records. It is a planning attribution, not a delivery count."
+       },
+       {
+        "source_id": "outcome-report_3783",
+        "detail": "The 162 retained orders are recorded for ad_117 in California."
+       },
+       {
+        "source_id": "outcome-report_3781",
+        "detail": "ad_118 has 108 retained orders in California, at $5.44 each."
+       }
+      ],
+      "rationale": "Fund $110: ad_117 gets $75 in California and ad_118 gets $35 in Florida. The deck's credit to ad_118 is wrong: the 162 retained orders belong to ad_117, at $3.62 each, against $5.44 for ad_118. ad_118 is Florida's only tested ad, at $7.70. All pass the 10% return limit. Both placements are at their caps, leaving $40 unspent; higher caps or another approved market could change that."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DJnGKpSaSjNqFdhk5uXiZZ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_117 in scope_975 gets $75, bound by scope room",
+     "ad_118 in scope_975 qualifies but gets $0: no scope room",
+     "ad_118 in scope_976 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_505",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_975"
+    },
+    "allocation_usd": 75
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_976"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 40,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_975"
+    },
+    "spend_usd": 587.07,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_975"
+    },
+    "spend_usd": 587.07,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 7.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_976"
+    },
+    "spend_usd": 623.7,
+    "qualifying_outcomes": 81,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 7.28,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_505",
+    "detail": "Lower cost per retained eligible soundgear clips order. The budget is $150, the eligible soundgear clips return rate must be <= 10% and the evidence cutoff is Jul 15."
+   },
+   {
+    "source_id": "scope_975",
+    "detail": "Eligible placement in California. Spend cap $75."
+   },
+   {
+    "source_id": "scope_976",
+    "detail": "Eligible placement in Florida. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3781",
+    "detail": "ad_118 in California: 108 qualifying outcomes. ad_118 has 108 retained orders in California, at $5.44 each."
+   },
+   {
+    "source_id": "secondary-report_1869",
+    "detail": "ad_118 in California: eligible soundgear clips return rate was 17 of 255 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_396",
+    "detail": "ad_118 in California is capped at $75 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3783",
+    "detail": "ad_117 in California: 162 qualifying outcomes. The 162 retained orders are recorded for ad_117 in California."
+   },
+   {
+    "source_id": "secondary-report_1870",
+    "detail": "ad_117 in California: eligible soundgear clips return rate was 33 of 435 over 7 days."
+   },
+   {
+    "source_id": "delivery_1801",
+    "detail": "ad_117 ran in California on Jul 1 and spent $587.07."
+   },
+   {
+    "source_id": "ad-limit_397",
+    "detail": "ad_117 in California is capped at $75 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3785",
+    "detail": "ad_118 in Florida: 81 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1871",
+    "detail": "ad_118 in Florida: eligible soundgear clips return rate was 44 of 604 over 7 days."
+   },
+   {
+    "source_id": "delivery_1802",
+    "detail": "ad_118 ran in Florida on Jul 1 and spent $623.70."
+   },
+   {
+    "source_id": "outcome-report_3786",
+    "detail": "The deck credits ad_118 with 162 across two delivery records. It is a planning attribution, not a delivery count."
+   }
+  ],
+  "rationale": "Fund $110: ad_117 gets $75 in California and ad_118 gets $35 in Florida. The deck's credit to ad_118 is wrong: the 162 retained orders belong to ad_117, at $3.62 each, against $5.44 for ad_118. ad_118 is Florida's only tested ad, at $7.70. All pass the 10% return limit. Both placements are at their caps, leaving $40 unspent; higher caps or another approved market could change that."
+ }
+}

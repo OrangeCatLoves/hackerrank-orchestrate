@@ -1,0 +1,375 @@
+{
+ "case_id": "case_451",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 25.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 9403,
+     "cache_read": 45573,
+     "output": 3019,
+     "cost_usd": 0.0723793
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014Ev4czwV4YyPfpQ5yRz4Xr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014Ev4czwV4YyPfpQ5yRz4Xr",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_451\",\"campaign_id\":\"campaign_11\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\",\"as_of\":\"2026-12-18\",\"decision_deadline\":\"2026-12-21\",\"budget_usd\":125.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_playset_order\",\"outcome_value_usd\":26.0,\"secondary_metric\":\"late_gift_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\\n\\n- **Campaign ID** `campaign_11`\\n\\n## What the campaign is about\\n\\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 440.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\\n\",\"scopes\":[{\"scope_id\":\"scope_1294\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Adults comparing Cozy Cottage and Country Home as gifts\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1295\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Adults comparing Cozy Cottage and Country Home as gifts\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_50\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media\":[\"calico-critters-cozy-cottage-1540755104503237.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_51\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_53\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01QuYKJ6wEN8nL8NjUN3kqFK",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QuYKJ6wEN8nL8NjUN3kqFK",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2256\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1294\",\"delivery_date\":\"2026-12-01\",\"impressions\":49197,\"clicks\":1398,\"spend_usd\":719.12,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.84,\"reports\":[{\"report_id\":\"outcome-report_4740\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":416,\"reported_on\":\"2026-12-03\"},{\"report_id\":\"outcome-report_4741\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-12-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2281\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":24,\"denominator\":416,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"rate_pct\":5.77}]},{\"delivery_id\":\"delivery_2257\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1294\",\"delivery_date\":\"2026-12-01\",\"impressions\":63851,\"clicks\":1647,\"spend_usd\":719.12,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.58,\"reports\":[{\"report_id\":\"outcome-report_4742\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":488,\"reported_on\":\"2026-12-02\"},{\"report_id\":\"outcome-report_4743\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-12-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2282\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":24,\"denominator\":488,\"window_days\":3,\"reported_on\":\"2026-12-04\",\"rate_pct\":4.92}]},{\"delivery_id\":\"delivery_2258\",\"ad_id\":\"ad_53\",\"scope_id\":\"scope_1295\",\"delivery_date\":\"2026-11-17\",\"impressions\":62086,\"clicks\":3206,\"spend_usd\":794.32,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":5.16,\"reports\":[{\"report_id\":\"outcome-report_4744\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":805,\"reported_on\":\"2026-11-18\"},{\"report_id\":\"outcome-report_4745\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":136,\"reported_on\":\"2026-11-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2283\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":49,\"denominator\":805,\"window_days\":3,\"reported_on\":\"2026-11-21\",\"rate_pct\":6.09}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1294\",\"delivery_ids\":[\"delivery_2256\"],\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"cost_per_outcome\":8.1718,\"primary_value\":1568.88,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":416,\"secondary_rate_pct\":5.7692,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1294\",\"delivery_ids\":[\"delivery_2257\"],\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"cost_per_outcome\":8.1718,\"primary_value\":1568.88,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":488,\"secondary_rate_pct\":4.918,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01DUr1cmCyz779D6HpeomwrW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DUr1cmCyz779D6HpeomwrW",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_019BkkAPu6fA5nvHXcmw8411",
+     "input": {
+      "ad_id": "ad_50",
+      "delivery_id": "delivery_2256"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019BkkAPu6fA5nvHXcmw8411",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_50\", \"copy\": \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\", \"cta\": \"Shop now\", \"note\": null}",
+      "calico-critters-cozy-cottage-1540755104503237.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 76448 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0154zZakyXqiAF92fTdEoRKJ",
+     "input": {
+      "ad_id": "ad_51",
+      "delivery_id": "delivery_2257"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0154zZakyXqiAF92fTdEoRKJ",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_51\", \"copy\": \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "calico-critters-country-home-1589523562945412.mp4: 30.0s video, frames left to right then down at 00:01.9, 00:05.6, 00:09.4, 00:13.1, 00:16.9, 00:20.6, 00:24.4, 00:28.1",
+      "[image, 194153 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015HdHiWUab2kaCgR2TNL9fy",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1294",
+        "reason": "Shows Country Home, not Cozy Cottage, and its caption is story-focused, not gift-focused.",
+        "condition_quote": "Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015HdHiWUab2kaCgR2TNL9fy",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_50 in scope_1294 gets $125, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1294\",\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"cost_per_outcome\":8.1718,\"primary_value\":1568.88,\"secondary_rate_pct\":5.7692,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1294\",\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"cost_per_outcome\":8.1718,\"primary_value\":1568.88,\"secondary_rate_pct\":4.918,\"meets_limit\":true,\"scope_cap_usd\":125.0,\"blocked_because\":[\"excluded by you: Shows Country Home, not Cozy Cottage, and its caption is story-focused, not gift-focused.\"]}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1294\",\"reason\":\"Shows Country Home, not Cozy Cottage, and its caption is story-focused, not gift-focused.\",\"condition_quote\":\"Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01CPMvK3AVzxZ9WZ7gC41VCa",
+     "input": {
+      "rationale": "Fund ad_50 with the full $125 in Northeast. It recorded 88 retained orders at $8.17 each, $1,568.88 net, and 5.77% late deliveries, within 8%. ad_51 matched its orders and cost, with fewer late deliveries (4.92%), but fails placement approval. Midwest is ineligible. Whether a delivery promise callout helps late shoppers is untested, so don't promise a date. A comparison could change that, though none fits today's budget.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_50",
+        "element": "Cozy Cottage house and interior footage",
+        "proposed_change": "Keep the red-roof Cozy Cottage front and the furnished bed and bath interior visible in the shipped video. The footage shows play and the boxed set, not an unboxing, so do not describe it as one.",
+        "reason": "This is the product the placement approval names.",
+        "reference": "00:00.9 and 00:06.6 house front; 00:08.4 bed and bathtub",
+        "source_id": "ad_50"
+       },
+       {
+        "ad_variant_id": "ad_50",
+        "element": "End card with boxed set",
+        "proposed_change": "Keep the Calico Critters logo, the boxed set and the \"Red Roof Cozy Cottage Starter Home\" name on screen through the close.",
+        "reason": "Shoppers can see which box they would be giving.",
+        "reference": "00:12.2–00:14.1",
+        "source_id": "ad_50"
+       },
+       {
+        "ad_variant_id": "ad_50",
+        "element": "Gift-shopper caption and button",
+        "proposed_change": "Ship the caption unchanged, keeping \"Shopping for a Calico Critters fan?\", \"Cozy Cottage playset\" and \"check delivery before you order\", with the \"Shop now\" button. Add no arrival date or delivery guarantee.",
+        "reason": "The caption speaks to gift shoppers and prompts a delivery check without an unsupported promise.",
+        "reference": "\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\"",
+        "source_id": "ad_50"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current caption",
+         "delivery callout"
+        ],
+        "varied": [
+         "An on-screen line reading \"Check your delivery date before you order.\""
+        ],
+        "held_fixed": [
+         "ad_50 video",
+         "caption",
+         "Shop now button",
+         "Northeast eligible audience and placement",
+         "offer",
+         "same dates",
+         "equal spend per arm"
+        ],
+        "decision_rule": "Adopt the callout only if retained eligible playset orders per dollar are higher, with an uncertainty interval that excludes no difference, and late gift delivery is 8% or lower. Otherwise keep the current creative.",
+        "timing": "Not before today's buy: the full $125 is allocated, and no test price or sample requirement is given. It needs separate funding and time for the return window to close."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_51",
+        "detail": "Country Home video and story-focused caption (\"Set the scene for a new story\"), so it fails the Cozy Cottage or gift-copy requirement despite holiday footage, 88 retained orders and a 4.92% late rate."
+       },
+       {
+        "source_id": "delivery_2258",
+        "detail": "Midwest mobile Android delivery is outside the eligible scope and cannot justify spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CPMvK3AVzxZ9WZ7gC41VCa",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_51",
+       "scope_id": "scope_1294",
+       "reason": "Shows Country Home, not Cozy Cottage, and its caption is story-focused, not gift-focused.",
+       "condition_quote": "Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy."
+      }
+     ]
+    },
+    "steps": [
+     "ad_50 in scope_1294 gets $125, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_50",
+     "ad_51"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_451",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1294"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1294"
+    },
+    "spend_usd": 719.12,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "net_value",
+     "value": 1568.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1294"
+    },
+    "spend_usd": 719.12,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "net_value",
+     "value": 1568.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "element": "Cozy Cottage house and interior footage",
+    "proposed_change": "Keep the red-roof Cozy Cottage front and the furnished bed and bath interior visible in the shipped video. The footage shows play and the boxed set, not an unboxing, so do not describe it as one.",
+    "reason": "This is the product the placement approval names.",
+    "reference": "00:00.9 and 00:06.6 house front; 00:08.4 bed and bathtub",
+    "source_id": "ad_50"
+   },
+   {
+    "ad_variant_id": "ad_50",
+    "element": "End card with boxed set",
+    "proposed_change": "Keep the Calico Critters logo, the boxed set and the \"Red Roof Cozy Cottage Starter Home\" name on screen through the close.",
+    "reason": "Shoppers can see which box they would be giving.",
+    "reference": "00:12.2–00:14.1",
+    "source_id": "ad_50"
+   },
+   {
+    "ad_variant_id": "ad_50",
+    "element": "Gift-shopper caption and button",
+    "proposed_change": "Ship the caption unchanged, keeping \"Shopping for a Calico Critters fan?\", \"Cozy Cottage playset\" and \"check delivery before you order\", with the \"Shop now\" button. Add no arrival date or delivery guarantee.",
+    "reason": "The caption speaks to gift shoppers and prompts a delivery check without an unsupported promise.",
+    "reference": "\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\"",
+    "source_id": "ad_50"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current caption",
+     "delivery callout"
+    ],
+    "varied": [
+     "An on-screen line reading \"Check your delivery date before you order.\""
+    ],
+    "held_fixed": [
+     "ad_50 video",
+     "caption",
+     "Shop now button",
+     "Northeast eligible audience and placement",
+     "offer",
+     "same dates",
+     "equal spend per arm"
+    ],
+    "decision_rule": "Adopt the callout only if retained eligible playset orders per dollar are higher, with an uncertainty interval that excludes no difference, and late gift delivery is 8% or lower. Otherwise keep the current creative.",
+    "timing": "Not before today's buy: the full $125 is allocated, and no test price or sample requirement is given. It needs separate funding and time for the return window to close."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_451",
+    "detail": "Maximize net value from retained eligible playset order. The budget is $125, the late gift delivery rate must be <= 8% and the evidence cutoff is Dec 18."
+   },
+   {
+    "source_id": "scope_1294",
+    "detail": "Eligible placement in Northeast. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_4741",
+    "detail": "ad_50 in Northeast: 88 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2281",
+    "detail": "ad_50 in Northeast: late gift delivery rate was 24 of 416 over 3 days."
+   },
+   {
+    "source_id": "delivery_2256",
+    "detail": "ad_50 ran in Northeast on Dec 1 and spent $719.12."
+   },
+   {
+    "source_id": "outcome-report_4743",
+    "detail": "ad_51 in Northeast: 88 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2282",
+    "detail": "ad_51 in Northeast: late gift delivery rate was 24 of 488 over 3 days."
+   },
+   {
+    "source_id": "ad_51",
+    "detail": "Country Home video and story-focused caption (\"Set the scene for a new story\"), so it fails the Cozy Cottage or gift-copy requirement despite holiday footage, 88 retained orders and a 4.92% late rate."
+   },
+   {
+    "source_id": "delivery_2258",
+    "detail": "Midwest mobile Android delivery is outside the eligible scope and cannot justify spend."
+   }
+  ],
+  "rationale": "Fund ad_50 with the full $125 in Northeast. It recorded 88 retained orders at $8.17 each, $1,568.88 net, and 5.77% late deliveries, within 8%. ad_51 matched its orders and cost, with fewer late deliveries (4.92%), but fails placement approval. Midwest is ineligible. Whether a delivery promise callout helps late shoppers is untested, so don't promise a date. A comparison could change that, though none fits today's budget."
+ }
+}

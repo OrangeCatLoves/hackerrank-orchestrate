@@ -1,0 +1,272 @@
+{
+ "case_id": "case_265",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 11095,
+     "cache_read": 25866,
+     "output": 1129,
+     "cost_usd": 0.0582726
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_013vxcnra2jkYKMqMyE2vadX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013vxcnra2jkYKMqMyE2vadX",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_265\",\"campaign_id\":\"campaign_07\",\"question\":\"The latest performance deck credits one creative for retained eligible case orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-14\",\"decision_deadline\":\"2026-05-16\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_808\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"iPhone owners who opened the Stack case fit guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":75.0},{\"scope_id\":\"scope_809\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"iPhone owners who opened the Stack case fit guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_238\",\"scope_id\":\"scope_808\",\"ad_id\":\"ad_34\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-05-13\",\"reported_on\":\"2026-05-13\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_239\",\"scope_id\":\"scope_808\",\"ad_id\":\"ad_33\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-05-13\",\"reported_on\":\"2026-05-13\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01EA9TSjFtk3LvKnFYoJJvyB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EA9TSjFtk3LvKnFYoJJvyB",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_case_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1557\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_808\",\"delivery_date\":\"2025-11-20\",\"impressions\":81510,\"clicks\":2178,\"spend_usd\":554.58,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.67,\"reports\":[{\"report_id\":\"outcome-report_3275\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":423,\"reported_on\":\"2025-11-23\"},{\"report_id\":\"outcome-report_3276\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":126,\"reported_on\":\"2025-11-27\"},{\"report_id\":\"outcome-report_3281\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":180,\"reported_on\":\"2025-11-29\",\"measurement_definition\":\"Planning deck labels this result as ad_34 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1626\",\"metric\":\"eligible_case_return_rate\",\"numerator\":36,\"denominator\":423,\"window_days\":7,\"reported_on\":\"2025-11-30\",\"rate_pct\":8.51}]},{\"delivery_id\":\"delivery_1558\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_808\",\"delivery_date\":\"2025-11-20\",\"impressions\":159884,\"clicks\":5857,\"spend_usd\":554.58,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":3.66,\"reports\":[{\"report_id\":\"outcome-report_3277\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":1431,\"reported_on\":\"2025-11-22\"},{\"report_id\":\"outcome-report_3278\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":180,\"reported_on\":\"2025-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1627\",\"metric\":\"eligible_case_return_rate\",\"numerator\":108,\"denominator\":1431,\"window_days\":7,\"reported_on\":\"2025-11-29\",\"rate_pct\":7.55}]},{\"delivery_id\":\"delivery_1559\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_809\",\"delivery_date\":\"2025-11-20\",\"impressions\":116825,\"clicks\":6197,\"spend_usd\":589.23,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":5.3,\"reports\":[{\"report_id\":\"outcome-report_3279\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":2088,\"reported_on\":\"2025-11-21\"},{\"report_id\":\"outcome-report_3280\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":99,\"reported_on\":\"2025-11-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1628\",\"metric\":\"eligible_case_return_rate\",\"numerator\":162,\"denominator\":2088,\"window_days\":7,\"reported_on\":\"2025-11-30\",\"rate_pct\":7.76}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_808\",\"delivery_ids\":[\"delivery_1557\"],\"spend_usd\":554.58,\"qualifying_outcomes\":126,\"cost_per_outcome\":4.4014,\"primary_value\":4.4014,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":423,\"secondary_rate_pct\":8.5106,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_808\",\"delivery_ids\":[\"delivery_1558\"],\"spend_usd\":554.58,\"qualifying_outcomes\":180,\"cost_per_outcome\":3.081,\"primary_value\":3.081,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":108,\"secondary_denominator\":1431,\"secondary_rate_pct\":7.5472,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_809\",\"delivery_ids\":[\"delivery_1559\"],\"spend_usd\":589.23,\"qualifying_outcomes\":99,\"cost_per_outcome\":5.9518,\"primary_value\":5.9518,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":162,\"secondary_denominator\":2088,\"secondary_rate_pct\":7.7586,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_014ta4r7EEAS9zSGtHnnmHU2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014ta4r7EEAS9zSGtHnnmHU2",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01H4ZJYB2wtEbXA33rN9yE65",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H4ZJYB2wtEbXA33rN9yE65",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_808\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_809\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":40,\"steps\":[\"ad_33 in scope_808 gets $75, bound by scope room\",\"ad_34 in scope_808 qualifies but gets $0: no scope room\",\"ad_34 in scope_809 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_808\",\"spend_usd\":554.58,\"qualifying_outcomes\":126,\"cost_per_outcome\":4.4014,\"primary_value\":4.4014,\"secondary_rate_pct\":8.5106,\"meets_limit\":true,\"scope_cap_usd\":75.0,\"ad_cap_usd\":75.0},{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_808\",\"spend_usd\":554.58,\"qualifying_outcomes\":180,\"cost_per_outcome\":3.081,\"primary_value\":3.081,\"secondary_rate_pct\":7.5472,\"meets_limit\":true,\"scope_cap_usd\":75.0,\"ad_cap_usd\":75.0},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_809\",\"spend_usd\":589.23,\"qualifying_outcomes\":99,\"cost_per_outcome\":5.9518,\"primary_value\":5.9518,\"secondary_rate_pct\":7.7586,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01EMKAj5ckZx4amCf7RKYbFv",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3281",
+        "detail": "The planning deck credits ad_34 with 180 outcomes across two delivery records. It is a planning attribution and does not match ad_34's retained orders of 126 in Mumbai and 99 in Delhi NCR."
+       },
+       {
+        "source_id": "outcome-report_3278",
+        "detail": "The 180 retained eligible orders in Mumbai belong to ad_33's delivery."
+       }
+      ],
+      "rationale": "Fund ad_33 in Mumbai with $75 and ad_34 in Delhi NCR with $35. Mumbai cost per retained order was $3.08 for ad_33 versus $4.40 for ad_34; Delhi's ad_34 cost $5.95. All three pass the 10% return limit. The deck's 180 credit to ad_34 is wrong: 180 is ad_33's Mumbai count. $40 stays unspent because both markets are at their caps. Higher caps or new delivery results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EMKAj5ckZx4amCf7RKYbFv",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_33 in scope_808 gets $75, bound by scope room",
+     "ad_34 in scope_808 qualifies but gets $0: no scope room",
+     "ad_34 in scope_809 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_265",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_808"
+    },
+    "allocation_usd": 75
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_809"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 40,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_808"
+    },
+    "spend_usd": 554.58,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 8.51,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_808"
+    },
+    "spend_usd": 554.58,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_809"
+    },
+    "spend_usd": 589.23,
+    "qualifying_outcomes": 99,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_265",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $150, the eligible case return rate must be <= 10% and the evidence cutoff is May 14."
+   },
+   {
+    "source_id": "scope_808",
+    "detail": "Eligible placement in Mumbai. Spend cap $75."
+   },
+   {
+    "source_id": "scope_809",
+    "detail": "Eligible placement in Delhi NCR. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3276",
+    "detail": "ad_34 in Mumbai: 126 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1626",
+    "detail": "ad_34 in Mumbai: eligible case return rate was 36 of 423 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_238",
+    "detail": "ad_34 in Mumbai is capped at $75 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3278",
+    "detail": "ad_33 in Mumbai: 180 qualifying outcomes. The 180 retained eligible orders in Mumbai belong to ad_33's delivery."
+   },
+   {
+    "source_id": "secondary-report_1627",
+    "detail": "ad_33 in Mumbai: eligible case return rate was 108 of 1431 over 7 days."
+   },
+   {
+    "source_id": "delivery_1558",
+    "detail": "ad_33 ran in Mumbai on Nov 20 and spent $554.58."
+   },
+   {
+    "source_id": "ad-limit_239",
+    "detail": "ad_33 in Mumbai is capped at $75 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3280",
+    "detail": "ad_34 in Delhi NCR: 99 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1628",
+    "detail": "ad_34 in Delhi NCR: eligible case return rate was 162 of 2088 over 7 days."
+   },
+   {
+    "source_id": "delivery_1559",
+    "detail": "ad_34 ran in Delhi NCR on Nov 20 and spent $589.23."
+   },
+   {
+    "source_id": "outcome-report_3281",
+    "detail": "The planning deck credits ad_34 with 180 outcomes across two delivery records. It is a planning attribution and does not match ad_34's retained orders of 126 in Mumbai and 99 in Delhi NCR."
+   }
+  ],
+  "rationale": "Fund ad_33 in Mumbai with $75 and ad_34 in Delhi NCR with $35. Mumbai cost per retained order was $3.08 for ad_33 versus $4.40 for ad_34; Delhi's ad_34 cost $5.95. All three pass the 10% return limit. The deck's 180 credit to ad_34 is wrong: 180 is ad_33's Mumbai count. $40 stays unspent because both markets are at their caps. Higher caps or new delivery results could change this."
+ }
+}

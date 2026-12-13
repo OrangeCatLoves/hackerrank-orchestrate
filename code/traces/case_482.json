@@ -1,0 +1,349 @@
+{
+ "case_id": "case_482",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7811,
+     "cache_read": 32100,
+     "output": 2376,
+     "cost_usd": 0.05823
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_0191ngcfq75UHxuRDMT2YaEZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0191ngcfq75UHxuRDMT2YaEZ",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_482\",\"campaign_id\":\"campaign_22\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-22\",\"decision_deadline\":\"2026-07-24\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\",\"scopes\":[{\"scope_id\":\"scope_574\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_575\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Nearby tea shoppers who checked the pickup menu\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_113\",\"scope_id\":\"scope_574\",\"ad_id\":\"ad_101\",\"max_spend_usd\":67.0,\"effective_on\":\"2026-07-21\",\"reported_on\":\"2026-07-21\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_101\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-02.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"source\":\"campaign\",\"copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media\":[\"tiramisu-teas-1-1714832280077078-01.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"source\":\"peer\",\"copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media\":[\"mint-series-drinks-preview-1803877917548951.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01H4AedactYQfdeMMyunkjRr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H4AedactYQfdeMMyunkjRr",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"paid_pickup_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_1187\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_574\",\"delivery_date\":\"2026-07-07\",\"impressions\":28926,\"clicks\":616,\"spend_usd\":454.72,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":2.13,\"reports\":[{\"report_id\":\"outcome-report_2480\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":324,\"reported_on\":\"2026-07-12\"},{\"report_id\":\"outcome-report_2483\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-07-19\",\"settles_on\":\"2026-07-21\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2484\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":0,\"reported_on\":\"2026-07-21\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"},{\"report_id\":\"outcome-report_2487\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-07-22\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1256\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":18,\"denominator\":324,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"rate_pct\":5.56}]},{\"delivery_id\":\"delivery_1188\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_574\",\"delivery_date\":\"2026-07-07\",\"impressions\":43700,\"clicks\":655,\"spend_usd\":540.0,\"region\":\"Los Angeles\",\"eligible_scope\":true,\"click_through_rate_pct\":1.5,\"reports\":[{\"report_id\":\"outcome-report_2481\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":303,\"reported_on\":\"2026-07-12\"},{\"report_id\":\"outcome-report_2482\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1257\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":18,\"denominator\":303,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"rate_pct\":5.94}]},{\"delivery_id\":\"delivery_1189\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_575\",\"delivery_date\":\"2026-06-28\",\"impressions\":26641,\"clicks\":699,\"spend_usd\":227.36,\"region\":\"Orange County\",\"eligible_scope\":false,\"click_through_rate_pct\":2.62,\"reports\":[{\"report_id\":\"outcome-report_2485\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":276,\"reported_on\":\"2026-07-03\"},{\"report_id\":\"outcome-report_2486\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-07-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1258\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":12,\"denominator\":276,\"window_days\":3,\"reported_on\":\"2026-07-05\",\"rate_pct\":4.35}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_574\",\"delivery_ids\":[\"delivery_1187\"],\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":18,\"secondary_denominator\":324,\"secondary_rate_pct\":5.5556,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_574\",\"delivery_ids\":[\"delivery_1188\"],\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"cost_per_outcome\":11.25,\"primary_value\":11.25,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":18,\"secondary_denominator\":303,\"secondary_rate_pct\":5.9406,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01PX8jyrEZQiYZvr7bjuDT5o",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PX8jyrEZQiYZvr7bjuDT5o",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01UrTWsq2g1nTrhBfWpSdMpx",
+     "input": {
+      "ad_id": "ad_102",
+      "delivery_id": "delivery_1187"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UrTWsq2g1nTrhBfWpSdMpx",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_102\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-01.jpg: still image",
+      "[image, 33947 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_015qJE6ZypraKP117uSdWF8L",
+     "input": {
+      "ad_id": "ad_101",
+      "delivery_id": "delivery_1188"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015qJE6ZypraKP117uSdWF8L",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_101\", \"copy\": \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\", \"cta\": null, \"note\": null}",
+      "tiramisu-teas-1-1714832280077078-02.jpg: still image",
+      "[image, 34673 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01NMK5H1uGSWjNZNtoAmhnuG",
+     "input": {
+      "governing_reports": {
+       "delivery_1187": "outcome-report_2484"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NMK5H1uGSWjNZNtoAmhnuG",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67}],\"unallocated_budget_usd\":68,\"steps\":[\"ad_101 in scope_574 gets $67, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_574\",\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"secondary_rate_pct\":5.5556,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"blocked_because\":[\"zero settled qualifying outcomes, so no supported cost per outcome\"]},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_574\",\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"cost_per_outcome\":11.25,\"primary_value\":11.25,\"secondary_rate_pct\":5.9406,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":67.0}],\"rules\":{\"governing_reports\":{\"delivery_1187\":\"outcome-report_2484\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01MPChW21uf5gs8LQ4dqF4L5",
+     "input": {
+      "rationale": "Commit $67 to ad_101 in Los Angeles, its approved ceiling: 48 fulfilled orders at $11.25 each, with 5.94% cancellations. Hold $68. ad_102's final count is zero after $454.72, so test a follow-up caption before funding it again. First check fulfillment matching: it recorded 324 placed orders and only 18 cancellations. The zero doesn't prove the creative caused it. A higher ad_101 ceiling or positive ad_102 results could change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_102",
+        "source_id": "ad_102",
+        "element": "Caption",
+        "proposed_change": "Test a caption that names only the drink pictured: \"Try the Da Hong Pao tiramisu milk tea with cap. Order it for pickup at a participating CHAGEE shop.\" Keep the image unchanged.",
+        "reason": "The current caption asks viewers to choose oolong or matcha, but the image shows only the Da Hong Pao drink. Whether matching them lifts fulfilled orders is untested.",
+        "reference": "Image shows only \"tea'ramisu Da Hong Pao Milk tea with Cap\"; caption says \"Choose Da Hong Pao oolong or matcha\""
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current_caption",
+         "single_drink_caption"
+        ],
+        "varied": [
+         "Caption text"
+        ],
+        "held_fixed": [
+         "ad_102 image",
+         "Los Angeles placement scope_574",
+         "Nearby tea shoppers who checked the pickup menu, iOS mobile, ages 35-44, en-US",
+         "Offer and no separate CTA button",
+         "Same dates",
+         "Equal spend per arm",
+         "Randomly assigned, non-overlapping audiences"
+        ],
+        "decision_rule": "Switch to the single-drink caption only if it has a lower settled cost per fulfilled paid order (unique order IDs) than the current caption, its paid pickup cancellation rate is 8% or lower, and the uncertainty interval excludes chance. If unclear, or either arm is pending or has zero orders, do not switch and keep ad_102 unfunded.",
+        "timing": "Start only after fulfillment matching is checked and the client approves a test budget. No test price or sample size is on record, so cost and schedule are not yet established. It does not change today's allocation."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2484",
+        "detail": "Final reconciled count for ad_102 is zero fulfilled paid orders, which meets the client's condition for a follow-up test."
+       },
+       {
+        "source_id": "outcome-report_2487",
+        "detail": "Later dashboard placeholder; the signed qualifying report controls the decision."
+       },
+       {
+        "source_id": "outcome-report_2480",
+        "detail": "324 placed orders for ad_102 are a funnel count, not fulfilled paid orders. The gap warrants a fulfillment-matching check."
+       },
+       {
+        "source_id": "secondary-report_1256",
+        "detail": "ad_102 had 18 cancellations of 324 (5.56%), within the 8% limit."
+       },
+       {
+        "source_id": "ad-limit_113",
+        "detail": "ad_101 is capped at $67, in force at the cutoff."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MPChW21uf5gs8LQ4dqF4L5",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1187": "outcome-report_2484"
+     }
+    },
+    "steps": [
+     "ad_101 in scope_574 gets $67, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_102",
+     "ad_101"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_482",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "spend_usd": 454.72,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "spend_usd": 540.0,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_102",
+    "source_id": "ad_102",
+    "element": "Caption",
+    "proposed_change": "Test a caption that names only the drink pictured: \"Try the Da Hong Pao tiramisu milk tea with cap. Order it for pickup at a participating CHAGEE shop.\" Keep the image unchanged.",
+    "reason": "The current caption asks viewers to choose oolong or matcha, but the image shows only the Da Hong Pao drink. Whether matching them lifts fulfilled orders is untested.",
+    "reference": "Image shows only \"tea'ramisu Da Hong Pao Milk tea with Cap\"; caption says \"Choose Da Hong Pao oolong or matcha\""
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current_caption",
+     "single_drink_caption"
+    ],
+    "varied": [
+     "Caption text"
+    ],
+    "held_fixed": [
+     "ad_102 image",
+     "Los Angeles placement scope_574",
+     "Nearby tea shoppers who checked the pickup menu, iOS mobile, ages 35-44, en-US",
+     "Offer and no separate CTA button",
+     "Same dates",
+     "Equal spend per arm",
+     "Randomly assigned, non-overlapping audiences"
+    ],
+    "decision_rule": "Switch to the single-drink caption only if it has a lower settled cost per fulfilled paid order (unique order IDs) than the current caption, its paid pickup cancellation rate is 8% or lower, and the uncertainty interval excludes chance. If unclear, or either arm is pending or has zero orders, do not switch and keep ad_102 unfunded.",
+    "timing": "Start only after fulfillment matching is checked and the client approves a test budget. No test price or sample size is on record, so cost and schedule are not yet established. It does not change today's allocation."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_482",
+    "detail": "Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135, the paid pickup cancellation rate must be <= 8% and the evidence cutoff is Jul 22."
+   },
+   {
+    "source_id": "scope_574",
+    "detail": "Eligible placement in Los Angeles. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_2484",
+    "detail": "ad_102 in Los Angeles: 0 qualifying outcomes. Final reconciled count for ad_102 is zero fulfilled paid orders, which meets the client's condition for a follow-up test."
+   },
+   {
+    "source_id": "secondary-report_1256",
+    "detail": "ad_102 in Los Angeles: paid pickup cancellation rate was 18 of 324 over 3 days. ad_102 had 18 cancellations of 324 (5.56%), within the 8% limit."
+   },
+   {
+    "source_id": "outcome-report_2482",
+    "detail": "ad_101 in Los Angeles: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1257",
+    "detail": "ad_101 in Los Angeles: paid pickup cancellation rate was 18 of 303 over 3 days."
+   },
+   {
+    "source_id": "delivery_1188",
+    "detail": "ad_101 ran in Los Angeles on Jul 7 and spent $540."
+   },
+   {
+    "source_id": "ad-limit_113",
+    "detail": "ad_101 in Los Angeles is capped at $67 at the cutoff. ad_101 is capped at $67, in force at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_2487",
+    "detail": "Later dashboard placeholder; the signed qualifying report controls the decision."
+   },
+   {
+    "source_id": "outcome-report_2480",
+    "detail": "324 placed orders for ad_102 are a funnel count, not fulfilled paid orders. The gap warrants a fulfillment-matching check."
+   }
+  ],
+  "rationale": "Commit $67 to ad_101 in Los Angeles, its approved ceiling: 48 fulfilled orders at $11.25 each, with 5.94% cancellations. Hold $68. ad_102's final count is zero after $454.72, so test a follow-up caption before funding it again. First check fulfillment matching: it recorded 324 placed orders and only 18 cancellations. The zero doesn't prove the creative caused it. A higher ad_101 ceiling or positive ad_102 results could change the plan."
+ }
+}

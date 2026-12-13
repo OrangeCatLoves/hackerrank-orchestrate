@@ -1,0 +1,225 @@
+{
+ "case_id": "case_499",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.0,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4811,
+     "cache_read": 30033,
+     "output": 863,
+     "cost_usd": 0.0308933
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01LC7X8gmqZSFiogztai1Fpo",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LC7X8gmqZSFiogztai1Fpo",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_499\",\"campaign_id\":\"campaign_09\",\"question\":\"Which additional spend can we actually use for retained Fold8 switcher orders before the next operating cutoff? Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"as_of\":\"2026-03-25\",\"decision_deadline\":\"2026-03-28\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_970\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Phone switchers checking whether their chats and photos will transfer\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_971\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Phone switchers checking whether their chats and photos will transfer\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_392\",\"scope_id\":\"scope_970\",\"ad_id\":\"ad_41\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-03-19\",\"reported_on\":\"2026-03-19\",\"reason\":\"Provisional allocation before review of inventory for eligible Fold8 switchers.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_393\",\"scope_id\":\"scope_970\",\"ad_id\":\"ad_41\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-03-24\",\"reported_on\":\"2026-03-24\",\"reason\":\"Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_394\",\"scope_id\":\"scope_970\",\"ad_id\":\"ad_41\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-03-29\",\"reported_on\":\"2026-03-25\",\"reason\":\"Next release for inventory for eligible Fold8 switchers.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_395\",\"scope_id\":\"scope_971\",\"ad_id\":\"ad_42\",\"max_spend_usd\":80.0,\"effective_on\":\"2026-03-24\",\"reported_on\":\"2026-03-24\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_41\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_42\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_44\",\"brand\":\"Google Pixel\",\"source\":\"peer\",\"copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media\":[\"hilight-messaging-feature-preview-1961730711459941.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01P367JZufvEH7KkCABrqDN8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01P367JZufvEH7KkCABrqDN8",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_fold8_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1792\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_970\",\"delivery_date\":\"2026-02-12\",\"impressions\":58708,\"clicks\":2717,\"spend_usd\":1212.64,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":4.63,\"reports\":[{\"report_id\":\"outcome-report_3764\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":819,\"reported_on\":\"2026-02-15\"},{\"report_id\":\"outcome-report_3765\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":273,\"reported_on\":\"2026-02-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1861\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":65,\"denominator\":819,\"window_days\":7,\"reported_on\":\"2026-02-23\",\"rate_pct\":7.94}]},{\"delivery_id\":\"delivery_1793\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_971\",\"delivery_date\":\"2026-02-12\",\"impressions\":79549,\"clicks\":2346,\"spend_usd\":1212.64,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.95,\"reports\":[{\"report_id\":\"outcome-report_3766\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":533,\"reported_on\":\"2026-02-14\"},{\"report_id\":\"outcome-report_3767\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":195,\"reported_on\":\"2026-02-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1862\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":26,\"denominator\":533,\"window_days\":7,\"reported_on\":\"2026-02-20\",\"rate_pct\":4.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_970\",\"delivery_ids\":[\"delivery_1792\"],\"spend_usd\":1212.64,\"qualifying_outcomes\":273,\"cost_per_outcome\":4.4419,\"primary_value\":4.4419,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":65,\"secondary_denominator\":819,\"secondary_rate_pct\":7.9365,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_971\",\"delivery_ids\":[\"delivery_1793\"],\"spend_usd\":1212.64,\"qualifying_outcomes\":195,\"cost_per_outcome\":6.2187,\"primary_value\":6.2187,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":26,\"secondary_denominator\":533,\"secondary_rate_pct\":4.878,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_018gVuzVT5bnqouwuXzNM9wX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018gVuzVT5bnqouwuXzNM9wX",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01G9UpbFijpgpqSGGL8LRBV7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01G9UpbFijpgpqSGGL8LRBV7",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_41 in scope_970 gets $160, bound by remaining budget\",\"ad_42 in scope_971 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_970\",\"spend_usd\":1212.64,\"qualifying_outcomes\":273,\"cost_per_outcome\":4.4419,\"primary_value\":4.4419,\"secondary_rate_pct\":7.9365,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_971\",\"spend_usd\":1212.64,\"qualifying_outcomes\":195,\"cost_per_outcome\":6.2187,\"primary_value\":6.2187,\"secondary_rate_pct\":4.878,\"meets_limit\":true,\"ad_cap_usd\":80.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01N2kiemgdyoeCeK16rQpLmk",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_393",
+        "detail": "The in-force approval allows up to USD 160 for ad_41 in California, and that availability cannot be transferred. The March 29 release is not yet effective."
+       },
+       {
+        "source_id": "ad-limit_395",
+        "detail": "ad_42 in Texas has approved backup capacity of USD 80, but gets nothing because ad_41 is more efficient and can take the full budget."
+       }
+      ],
+      "rationale": "Put all USD 160 into ad_41 in California. It cost USD 4.44 per retained switcher order (273 orders), with a 7.94% return rate, within the 10% limit. Texas ad_42 also qualifies, with a lower 4.88% return rate, but cost USD 6.22 per order. Nothing is left over. California's current approval covers the full amount. If that inventory fell before the cutoff, Texas could take up to USD 80. These results date from February, so they do not guarantee the same cost now."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01N2kiemgdyoeCeK16rQpLmk",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_41 in scope_970 gets $160, bound by remaining budget",
+     "ad_42 in scope_971 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_499",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_970"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_970"
+    },
+    "spend_usd": 1212.64,
+    "qualifying_outcomes": 273,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_971"
+    },
+    "spend_usd": 1212.64,
+    "qualifying_outcomes": 195,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.22,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 4.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_499",
+    "detail": "Lower cost per retained eligible fold8 switcher order. The budget is $160, the eligible fold8 return rate must be <= 10% and the evidence cutoff is Mar 25."
+   },
+   {
+    "source_id": "scope_970",
+    "detail": "Eligible placement in California. Spend cap $160."
+   },
+   {
+    "source_id": "scope_971",
+    "detail": "Eligible placement in Texas. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_3765",
+    "detail": "ad_41 in California: 273 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1861",
+    "detail": "ad_41 in California: eligible fold8 return rate was 65 of 819 over 7 days."
+   },
+   {
+    "source_id": "delivery_1792",
+    "detail": "ad_41 ran in California on Feb 12 and spent $1,212.64."
+   },
+   {
+    "source_id": "ad-limit_393",
+    "detail": "ad_41 in California is capped at $160 at the cutoff. The in-force approval allows up to USD 160 for ad_41 in California, and that availability cannot be transferred. The March 29 release is not yet effective."
+   },
+   {
+    "source_id": "outcome-report_3767",
+    "detail": "ad_42 in Texas: 195 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1862",
+    "detail": "ad_42 in Texas: eligible fold8 return rate was 26 of 533 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_395",
+    "detail": "ad_42 in Texas is capped at $80 at the cutoff. ad_42 in Texas has approved backup capacity of USD 80, but gets nothing because ad_41 is more efficient and can take the full budget."
+   }
+  ],
+  "rationale": "Put all USD 160 into ad_41 in California. It cost USD 4.44 per retained switcher order (273 orders), with a 7.94% return rate, within the 10% limit. Texas ad_42 also qualifies, with a lower 4.88% return rate, but cost USD 6.22 per order. Nothing is left over. California's current approval covers the full amount. If that inventory fell before the cutoff, Texas could take up to USD 80. These results date from February, so they do not guarantee the same cost now."
+ }
+}

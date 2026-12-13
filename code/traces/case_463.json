@@ -1,0 +1,276 @@
+{
+ "case_id": "case_463",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 13.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5748,
+     "cache_read": 31063,
+     "output": 1247,
+     "cost_usd": 0.0385843
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01UFFT3CiVRBEgpADphrLYKT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UFFT3CiVRBEgpADphrLYKT",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_463\",\"campaign_id\":\"campaign_20\",\"question\":\"The latest performance deck credits one creative for retained eligible Air Monarch IV orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\",\"as_of\":\"2026-09-24\",\"decision_deadline\":\"2026-09-27\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_air_monarch_iv_order\",\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Nike · Sell the Air Monarch IV on and off the field\\n\\n- **Campaign ID** `campaign_20`\\n\\n## What the campaign is about\\n\\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Air Monarch IV order.\\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 540.\\n- **Testing allowance** Up to USD 270 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\\n\",\"scopes\":[{\"scope_id\":\"scope_940\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV visitors who opened the size guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":62.0},{\"scope_id\":\"scope_941\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Air Monarch IV visitors who opened the size guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_358\",\"scope_id\":\"scope_940\",\"ad_id\":\"ad_92\",\"max_spend_usd\":62.0,\"effective_on\":\"2026-09-23\",\"reported_on\":\"2026-09-23\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_359\",\"scope_id\":\"scope_940\",\"ad_id\":\"ad_93\",\"max_spend_usd\":62.0,\"effective_on\":\"2026-09-23\",\"reported_on\":\"2026-09-23\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_92\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"cta\":\"Shop Now\",\"media\":[\"air-monarch-on-and-off-field-1362780035846833.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_93\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"Get the gear not afraid to put in the work. Nike Air Monarch IV\",\"cta\":\"See available sizes\",\"media\":[\"air-monarch-work-3422506447952881.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_95\",\"brand\":\"New Balance\",\"source\":\"peer\",\"copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media\":[\"holiday-footwear-in-store-29554070647538336.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Cg42cdTRSnx6oa1X9eEtXA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Cg42cdTRSnx6oa1X9eEtXA",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_air_monarch_iv_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1753\",\"ad_id\":\"ad_92\",\"scope_id\":\"scope_940\",\"delivery_date\":\"2025-12-16\",\"impressions\":54212,\"clicks\":1177,\"spend_usd\":662.3,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.17,\"reports\":[{\"report_id\":\"outcome-report_3683\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2025-12-19\"},{\"report_id\":\"outcome-report_3684\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":200,\"reported_on\":\"2025-12-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1822\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":16,\"denominator\":240,\"window_days\":7,\"reported_on\":\"2025-12-24\",\"rate_pct\":6.67}]},{\"delivery_id\":\"delivery_1754\",\"ad_id\":\"ad_93\",\"scope_id\":\"scope_940\",\"delivery_date\":\"2025-12-16\",\"impressions\":59823,\"clicks\":2027,\"spend_usd\":662.3,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.39,\"reports\":[{\"report_id\":\"outcome-report_3685\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":440,\"reported_on\":\"2025-12-17\"},{\"report_id\":\"outcome-report_3686\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2025-12-24\"},{\"report_id\":\"outcome-report_3689\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":200,\"reported_on\":\"2025-12-25\",\"measurement_definition\":\"Planning deck labels this result as ad_93 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1823\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":33,\"denominator\":440,\"window_days\":7,\"reported_on\":\"2025-12-23\",\"rate_pct\":7.5}]},{\"delivery_id\":\"delivery_1755\",\"ad_id\":\"ad_93\",\"scope_id\":\"scope_941\",\"delivery_date\":\"2025-12-16\",\"impressions\":55711,\"clicks\":1030,\"spend_usd\":703.7,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":1.85,\"reports\":[{\"report_id\":\"outcome-report_3687\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":189,\"reported_on\":\"2025-12-18\"},{\"report_id\":\"outcome-report_3688\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":110,\"reported_on\":\"2025-12-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1824\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":9,\"denominator\":189,\"window_days\":7,\"reported_on\":\"2025-12-27\",\"rate_pct\":4.76}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_940\",\"delivery_ids\":[\"delivery_1753\"],\"spend_usd\":662.3,\"qualifying_outcomes\":200,\"cost_per_outcome\":3.3115,\"primary_value\":3.3115,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":240,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_940\",\"delivery_ids\":[\"delivery_1754\"],\"spend_usd\":662.3,\"qualifying_outcomes\":140,\"cost_per_outcome\":4.7307,\"primary_value\":4.7307,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":440,\"secondary_rate_pct\":7.5,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_941\",\"delivery_ids\":[\"delivery_1755\"],\"spend_usd\":703.7,\"qualifying_outcomes\":110,\"cost_per_outcome\":6.3973,\"primary_value\":6.3973,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":9,\"secondary_denominator\":189,\"secondary_rate_pct\":4.7619,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01FuXs5e7vgeB54eenx4iuit",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FuXs5e7vgeB54eenx4iuit",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01HSxjuR73E6wNPUwVt2BNk2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HSxjuR73E6wNPUwVt2BNk2",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":28,\"steps\":[\"ad_92 in scope_940 gets $62, bound by scope room\",\"ad_93 in scope_940 qualifies but gets $0: no scope room\",\"ad_93 in scope_941 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_940\",\"spend_usd\":662.3,\"qualifying_outcomes\":200,\"cost_per_outcome\":3.3115,\"primary_value\":3.3115,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":62.0,\"ad_cap_usd\":62.0},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_940\",\"spend_usd\":662.3,\"qualifying_outcomes\":140,\"cost_per_outcome\":4.7307,\"primary_value\":4.7307,\"secondary_rate_pct\":7.5,\"meets_limit\":true,\"scope_cap_usd\":62.0,\"ad_cap_usd\":62.0},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_941\",\"spend_usd\":703.7,\"qualifying_outcomes\":110,\"cost_per_outcome\":6.3973,\"primary_value\":6.3973,\"secondary_rate_pct\":4.7619,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01KDiiNqQyZeSKDihdVN7WVu",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3689",
+        "detail": "The planning deck credits 200 outcomes to ad_93 across two delivery records. It is a planning attribution, not a qualifying count. 200 matches ad_92's retained orders in California."
+       },
+       {
+        "source_id": "outcome-report_3686",
+        "detail": "ad_93 retained 140 orders in California, at $4.73 each. It meets the return limit but costs more per order than ad_92."
+       },
+       {
+        "source_id": "ad-limit_359",
+        "detail": "ad_93 is approved in California up to $62, but ad_92 takes the full California room."
+       }
+      ],
+      "rationale": "Fund ad_92 with $62 in California and ad_93 with $35 in New York, filling both caps; $28 stays unspent. ad_92 cost $3.31 per retained order in California versus ad_93's $4.73. ad_93 is the only version with New York results, at $6.40. All meet the 10% return limit. The deck's 200-order credit to ad_93 is unsupported; that figure matches ad_92. Results date from December 2025. More approved room or new delivery results could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KDiiNqQyZeSKDihdVN7WVu",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_92 in scope_940 gets $62, bound by scope room",
+     "ad_93 in scope_940 qualifies but gets $0: no scope room",
+     "ad_93 in scope_941 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_463",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_940"
+    },
+    "allocation_usd": 62
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_941"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 28,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_940"
+    },
+    "spend_usd": 662.3,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_940"
+    },
+    "spend_usd": 662.3,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_941"
+    },
+    "spend_usd": 703.7,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_463",
+    "detail": "Lower cost per retained eligible air monarch iv order. The budget is $125, the eligible air monarch iv return rate must be <= 10% and the evidence cutoff is Sep 24."
+   },
+   {
+    "source_id": "scope_940",
+    "detail": "Eligible placement in California. Spend cap $62."
+   },
+   {
+    "source_id": "scope_941",
+    "detail": "Eligible placement in New York. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3684",
+    "detail": "ad_92 in California: 200 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1822",
+    "detail": "ad_92 in California: eligible air monarch iv return rate was 16 of 240 over 7 days."
+   },
+   {
+    "source_id": "delivery_1753",
+    "detail": "ad_92 ran in California on Dec 16 and spent $662.30."
+   },
+   {
+    "source_id": "ad-limit_358",
+    "detail": "ad_92 in California is capped at $62 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3686",
+    "detail": "ad_93 in California: 140 qualifying outcomes. ad_93 retained 140 orders in California, at $4.73 each. It meets the return limit but costs more per order than ad_92."
+   },
+   {
+    "source_id": "secondary-report_1823",
+    "detail": "ad_93 in California: eligible air monarch iv return rate was 33 of 440 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_359",
+    "detail": "ad_93 in California is capped at $62 at the cutoff. ad_93 is approved in California up to $62, but ad_92 takes the full California room."
+   },
+   {
+    "source_id": "outcome-report_3688",
+    "detail": "ad_93 in New York: 110 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1824",
+    "detail": "ad_93 in New York: eligible air monarch iv return rate was 9 of 189 over 7 days."
+   },
+   {
+    "source_id": "delivery_1755",
+    "detail": "ad_93 ran in New York on Dec 16 and spent $703.70."
+   },
+   {
+    "source_id": "outcome-report_3689",
+    "detail": "The planning deck credits 200 outcomes to ad_93 across two delivery records. It is a planning attribution, not a qualifying count. 200 matches ad_92's retained orders in California."
+   }
+  ],
+  "rationale": "Fund ad_92 with $62 in California and ad_93 with $35 in New York, filling both caps; $28 stays unspent. ad_92 cost $3.31 per retained order in California versus ad_93's $4.73. ad_93 is the only version with New York results, at $6.40. All meet the 10% return limit. The deck's 200-order credit to ad_93 is unsupported; that figure matches ad_92. Results date from December 2025. More approved room or new delivery results could change the plan."
+ }
+}

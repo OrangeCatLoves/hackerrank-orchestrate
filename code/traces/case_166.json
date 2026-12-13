@@ -1,0 +1,396 @@
+{
+ "case_id": "case_166",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.1,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 9974,
+     "cache_read": 34574,
+     "output": 2606,
+     "cost_usd": 0.0694294
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01RF4gL9fChpeBd1B96Z5Ha5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RF4gL9fChpeBd1B96Z5Ha5",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_166\",\"campaign_id\":\"campaign_24\",\"question\":\"The account team credits a single creative edit for the improvement in verified first published working projects. What can we claim and where could we repeat it? Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-07\",\"decision_deadline\":\"2026-02-10\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_223\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New builders working from the supplied Lovable brief\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_224\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New builders working from the supplied Lovable brief\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_179\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_017YJbXX2scMsV7MKZPfjTzH",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017YJbXX2scMsV7MKZPfjTzH",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"post_publish_verification_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_669\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_223\",\"delivery_date\":\"2025-12-03\",\"impressions\":97365,\"clicks\":3743,\"spend_usd\":1050.3,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.84,\"reports\":[{\"report_id\":\"outcome-report_1393\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":2187,\"reported_on\":\"2025-12-06\"},{\"report_id\":\"outcome-report_1394\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":99,\"reported_on\":\"2025-12-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_764\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":99,\"denominator\":1125,\"window_days\":3,\"reported_on\":\"2025-12-13\",\"rate_pct\":8.8}]},{\"delivery_id\":\"delivery_670\",\"ad_id\":\"ad_179\",\"scope_id\":\"scope_223\",\"delivery_date\":\"2025-12-03\",\"impressions\":97365,\"clicks\":4198,\"spend_usd\":1050.3,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.31,\"reports\":[{\"report_id\":\"outcome-report_1395\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":2340,\"reported_on\":\"2025-12-05\"},{\"report_id\":\"outcome-report_1396\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":225,\"reported_on\":\"2025-12-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_765\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":63,\"denominator\":738,\"window_days\":3,\"reported_on\":\"2025-12-13\",\"rate_pct\":8.54}]},{\"delivery_id\":\"delivery_671\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_224\",\"delivery_date\":\"2025-12-03\",\"impressions\":72678,\"clicks\":3515,\"spend_usd\":892.71,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":4.84,\"reports\":[{\"report_id\":\"outcome-report_1397\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":2194,\"reported_on\":\"2025-12-05\"},{\"report_id\":\"outcome-report_1398\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":270,\"reported_on\":\"2025-12-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_766\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":90,\"denominator\":1044,\"window_days\":3,\"reported_on\":\"2025-12-13\",\"rate_pct\":8.62}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_223\",\"delivery_ids\":[\"delivery_669\"],\"spend_usd\":1050.3,\"qualifying_outcomes\":99,\"cost_per_outcome\":10.6091,\"primary_value\":10.6091,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":99,\"secondary_denominator\":1125,\"secondary_rate_pct\":8.8,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_179\",\"scope_id\":\"scope_223\",\"delivery_ids\":[\"delivery_670\"],\"spend_usd\":1050.3,\"qualifying_outcomes\":225,\"cost_per_outcome\":4.668,\"primary_value\":4.668,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":63,\"secondary_denominator\":738,\"secondary_rate_pct\":8.5366,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01JLtxsEs1DWzW3M1q2mEmu3",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JLtxsEs1DWzW3M1q2mEmu3",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_166\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_223\",\"delivery_ids\":[\"delivery_669\"],\"spend_usd\":1050.3,\"qualifying_outcomes\":99,\"cost_per_outcome\":10.6091,\"primary_value\":10.6091,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":99,\"secondary_denominator\":1125,\"secondary_rate_pct\":8.8,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1394\"],\"secondary_report_ids\":[\"secondary-report_764\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_669\",\"scope_id\":\"scope_223\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.\",\"changed_element\":\"This is the Lovable control in Northeast. The caption opens with “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable control ran on YouTube in feed in Northeast on 2025-12-03.\",\"reported_on\":\"2025-12-12\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_179\",\"scope_id\":\"scope_223\",\"delivery_ids\":[\"delivery_670\"],\"spend_usd\":1050.3,\"qualifying_outcomes\":225,\"cost_per_outcome\":4.668,\"primary_value\":4.668,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":63,\"secondary_denominator\":738,\"secondary_rate_pct\":8.5366,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1396\"],\"secondary_report_ids\":[\"secondary-report_765\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_670\",\"scope_id\":\"scope_223\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “New builders working from the supplied Lovable brief”. Lovable ran this ad in Northeast on 2025-12-03.\",\"changed_element\":\"This is the Lovable treatment in Northeast. The caption opens with “Run the required workflow before publishing your first project.” The ad has no CTA label. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Lovable treatment ran on YouTube in feed in Northeast on 2025-12-03.\",\"reported_on\":\"2025-12-12\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.273,\"low\":1.794,\"high\":2.879,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01UFfYjXeUZGTvqr96wNmJft",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UFfYjXeUZGTvqr96wNmJft",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_179 in scope_223 gets $145, bound by remaining budget\",\"ad_113 in scope_223 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_223\",\"spend_usd\":1050.3,\"qualifying_outcomes\":99,\"cost_per_outcome\":10.6091,\"primary_value\":10.6091,\"secondary_rate_pct\":8.8,\"meets_limit\":true,\"scope_cap_usd\":145.0},{\"ad_id\":\"ad_179\",\"scope_id\":\"scope_223\",\"spend_usd\":1050.3,\"qualifying_outcomes\":225,\"cost_per_outcome\":4.668,\"primary_value\":4.668,\"secondary_rate_pct\":8.5366,\"meets_limit\":true,\"scope_cap_usd\":145.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01FJNZEgFGZh8D1891wekisF",
+     "input": {
+      "ad_id": "ad_179",
+      "delivery_id": "delivery_670"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FJNZEgFGZh8D1891wekisF",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_179\", \"copy\": \"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\", \"cta\": null, \"note\": null}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 83510 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01RWGMuT46CWcCztBBYFW3mn",
+     "input": {
+      "ad_id": "ad_113",
+      "delivery_id": "delivery_669"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RWGMuT46CWcCztBBYFW3mn",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_113\", \"copy\": \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\", \"cta\": null, \"note\": null}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 83510 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011EXAabktNmMY7yoNcSkWM9",
+     "input": {
+      "rationale": "Fund ad_179 in Northeast with all USD 145. Its added opening line produced 225 verified projects versus 99 for ad_113 at equal spend (USD 4.67 versus 10.61 each), 2.27 times as many per dollar (interval 1.79 to 2.88). Failure rates of 8.54% and 8.80% both pass. Claim this only for the tested Northeast audience. West Coast is a hypothesis to test; it is ineligible for spend today, and ad_114's results do not show the line works there.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_166",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line: \"Run the required workflow before publishing your first project.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "YouTube in-feed placement",
+         "Northeast",
+         "Delivery date 2025-12-03",
+         "Video asset",
+         "Offer",
+         "Original body copy",
+         "No CTA label",
+         "USD 1,050.30 spend per arm"
+        ],
+        "finding": "arm_01 (ad_113): USD 1,050.30, 99 verified first projects, USD 10.61 each, failure rate 8.8% (99/1125), passes the 10% limit. arm_02 (ad_179): USD 1,050.30, 225 projects, USD 4.67 each, failure rate 8.54% (63/738), passes. Arm_02 delivered 2.27 times the projects per dollar (interval 1.79 to 2.88), so chance is an unlikely explanation. Assignment was randomized and only the opening line changed, so the gain can be credited to that line for this audience and market. No claim is made that it lowers the failure rate."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current caption",
+         "Added opening line"
+        ],
+        "varied": [
+         "The opening line \"Run the required workflow before publishing your first project.\""
+        ],
+        "held_fixed": [
+         "West Coast new builders using the supplied Lovable brief, randomly split with no overlap",
+         "YouTube in-feed, Android, en-US, age 35-44",
+         "Same 15-second video",
+         "Same offer and remaining body copy (ad_113 text)",
+         "No CTA label",
+         "Same dates and equal spend per arm",
+         "Same project verification and 3-day failure window"
+        ],
+        "decision_rule": "Adopt the line on the West Coast only if it lowers cost per verified first published project, the interval on projects per dollar excludes no difference, and its failure rate is 10% or lower. If the result is unclear, do not claim the effect transfers; keep the current West Coast copy and consider a larger sample.",
+        "timing": "Run only after West Coast is made eligible and a separate test budget is approved; today's USD 145 is fully allocated to Northeast. No price or sample size has been quoted."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_179",
+        "element": "Caption opening line",
+        "proposed_change": "Keep \"Run the required workflow before publishing your first project.\" as the first line in Northeast, with the video, remaining copy and no CTA label unchanged.",
+        "reason": "It was the only element changed in the randomized comparison, and projects per dollar rose.",
+        "reference": "\"Run the required workflow before publishing your first project.\"",
+        "source_id": "ab-test_166"
+       },
+       {
+        "ad_variant_id": "ad_113",
+        "element": "Caption opening line for a West Coast test",
+        "proposed_change": "Make a test version that adds \"Run the required workflow before publishing your first project.\" above the existing ad_113 copy, and compare it with unchanged ad_113 once West Coast is eligible.",
+        "reason": "Tests whether the Northeast effect repeats; it has not been measured on the West Coast.",
+        "reference": "\"Ready to share your first Lovable project?\"",
+        "source_id": "ab-test_166"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_671",
+        "detail": "West Coast ad_114 is in an ineligible scope (Android) with different copy and no matched control. Its results cannot justify spend or show that the opening line transfers."
+       },
+       {
+        "source_id": "ad_179",
+        "detail": "ad_179 and ad_113 show the same 15-second video, from \"Still sorting shifts in the group chat?\" to the closing Lovable card, so the video does not explain the difference."
+       },
+       {
+        "source_id": "outcome-report_1394",
+        "detail": "ad_113: 99 verified first published working projects. Starter projects created are a funnel count and were not used."
+       },
+       {
+        "source_id": "outcome-report_1396",
+        "detail": "ad_179: 225 verified first published working projects."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011EXAabktNmMY7yoNcSkWM9",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_179 in scope_223 gets $145, bound by remaining budget",
+     "ad_113 in scope_223 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_179",
+     "ad_113"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_166",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_179",
+    "scope": {
+     "scope_id": "scope_223"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_223"
+    },
+    "spend_usd": 1050.3,
+    "qualifying_outcomes": 99,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.61,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 8.8,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_179",
+    "scope": {
+     "scope_id": "scope_223"
+    },
+    "spend_usd": 1050.3,
+    "qualifying_outcomes": 225,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 8.54,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_179",
+    "element": "Caption opening line",
+    "proposed_change": "Keep \"Run the required workflow before publishing your first project.\" as the first line in Northeast, with the video, remaining copy and no CTA label unchanged.",
+    "reason": "It was the only element changed in the randomized comparison, and projects per dollar rose.",
+    "reference": "\"Run the required workflow before publishing your first project.\"",
+    "source_id": "ab-test_166"
+   },
+   {
+    "ad_variant_id": "ad_113",
+    "element": "Caption opening line for a West Coast test",
+    "proposed_change": "Make a test version that adds \"Run the required workflow before publishing your first project.\" above the existing ad_113 copy, and compare it with unchanged ad_113 once West Coast is eligible.",
+    "reason": "Tests whether the Northeast effect repeats; it has not been measured on the West Coast.",
+    "reference": "\"Ready to share your first Lovable project?\"",
+    "source_id": "ab-test_166"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_166",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening caption line: \"Run the required workflow before publishing your first project.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "YouTube in-feed placement",
+     "Northeast",
+     "Delivery date 2025-12-03",
+     "Video asset",
+     "Offer",
+     "Original body copy",
+     "No CTA label",
+     "USD 1,050.30 spend per arm"
+    ],
+    "finding": "arm_01 (ad_113): USD 1,050.30, 99 verified first projects, USD 10.61 each, failure rate 8.8% (99/1125), passes the 10% limit. arm_02 (ad_179): USD 1,050.30, 225 projects, USD 4.67 each, failure rate 8.54% (63/738), passes. Arm_02 delivered 2.27 times the projects per dollar (interval 1.79 to 2.88), so chance is an unlikely explanation. Assignment was randomized and only the opening line changed, so the gain can be credited to that line for this audience and market. No claim is made that it lowers the failure rate."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current caption",
+     "Added opening line"
+    ],
+    "varied": [
+     "The opening line \"Run the required workflow before publishing your first project.\""
+    ],
+    "held_fixed": [
+     "West Coast new builders using the supplied Lovable brief, randomly split with no overlap",
+     "YouTube in-feed, Android, en-US, age 35-44",
+     "Same 15-second video",
+     "Same offer and remaining body copy (ad_113 text)",
+     "No CTA label",
+     "Same dates and equal spend per arm",
+     "Same project verification and 3-day failure window"
+    ],
+    "decision_rule": "Adopt the line on the West Coast only if it lowers cost per verified first published project, the interval on projects per dollar excludes no difference, and its failure rate is 10% or lower. If the result is unclear, do not claim the effect transfers; keep the current West Coast copy and consider a larger sample.",
+    "timing": "Run only after West Coast is made eligible and a separate test budget is approved; today's USD 145 is fully allocated to Northeast. No price or sample size has been quoted."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_166",
+    "detail": "Lower cost per verified first published working project. The budget is $145, the post publish verification failure rate must be <= 10% and the evidence cutoff is Feb 7."
+   },
+   {
+    "source_id": "scope_223",
+    "detail": "Eligible placement in Northeast. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_1394",
+    "detail": "ad_113 in Northeast: 99 qualifying outcomes. ad_113: 99 verified first published working projects. Starter projects created are a funnel count and were not used."
+   },
+   {
+    "source_id": "secondary-report_764",
+    "detail": "ad_113 in Northeast: post publish verification failure rate was 99 of 1125 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1396",
+    "detail": "ad_179 in Northeast: 225 qualifying outcomes. ad_179: 225 verified first published working projects."
+   },
+   {
+    "source_id": "secondary-report_765",
+    "detail": "ad_179 in Northeast: post publish verification failure rate was 63 of 738 over 3 days."
+   },
+   {
+    "source_id": "delivery_670",
+    "detail": "ad_179 ran in Northeast on Dec 3 and spent $1,050.30."
+   },
+   {
+    "source_id": "delivery_671",
+    "detail": "West Coast ad_114 is in an ineligible scope (Android) with different copy and no matched control. Its results cannot justify spend or show that the opening line transfers."
+   },
+   {
+    "source_id": "ad_179",
+    "detail": "ad_179 and ad_113 show the same 15-second video, from \"Still sorting shifts in the group chat?\" to the closing Lovable card, so the video does not explain the difference."
+   }
+  ],
+  "rationale": "Fund ad_179 in Northeast with all USD 145. Its added opening line produced 225 verified projects versus 99 for ad_113 at equal spend (USD 4.67 versus 10.61 each), 2.27 times as many per dollar (interval 1.79 to 2.88). Failure rates of 8.54% and 8.80% both pass. Claim this only for the tested Northeast audience. West Coast is a hypothesis to test; it is ineligible for spend today, and ad_114's results do not show the line works there."
+ }
+}

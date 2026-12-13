@@ -1,0 +1,293 @@
+{
+ "case_id": "case_47",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6461,
+     "cache_read": 31991,
+     "output": 1627,
+     "cost_usd": 0.045329100000000004
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01XZhe6yZ3nNBFTVfNx7bNYD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XZhe6yZ3nNBFTVfNx7bNYD",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_47\",\"campaign_id\":\"campaign_13\",\"question\":\"The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-10\",\"decision_deadline\":\"2026-04-13\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_177\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Small marketing teams writing their first cross-post\",\"platform\":\"Fanout\",\"channel\":\"workspace_home_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_178\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Small marketing teams writing their first cross-post\",\"platform\":\"Fanout\",\"channel\":\"workspace_home_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_162\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Open the preview and check both publishing destinations.\\nSchedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_58\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_61\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_014sGh8mCfVTqVcU181iNe8v",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014sGh8mCfVTqVcU181iNe8v",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"two_channel_publication_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_599\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_177\",\"delivery_date\":\"2025-10-11\",\"impressions\":28189,\"clicks\":911,\"spend_usd\":453.12,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.23,\"reports\":[{\"report_id\":\"outcome-report_1253\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":492,\"reported_on\":\"2025-10-14\"},{\"report_id\":\"outcome-report_1254\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2025-10-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_691\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":40,\"denominator\":356,\"window_days\":3,\"reported_on\":\"2025-10-21\",\"rate_pct\":11.24}]},{\"delivery_id\":\"delivery_600\",\"ad_id\":\"ad_162\",\"scope_id\":\"scope_177\",\"delivery_date\":\"2025-10-11\",\"impressions\":28189,\"clicks\":1407,\"spend_usd\":453.12,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":4.99,\"reports\":[{\"report_id\":\"outcome-report_1255\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":649,\"reported_on\":\"2025-10-14\"},{\"report_id\":\"outcome-report_1256\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2025-10-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_692\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":40,\"denominator\":372,\"window_days\":3,\"reported_on\":\"2025-10-21\",\"rate_pct\":10.75}]},{\"delivery_id\":\"delivery_601\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_178\",\"delivery_date\":\"2025-10-11\",\"impressions\":32278,\"clicks\":1738,\"spend_usd\":385.16,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":5.38,\"reports\":[{\"report_id\":\"outcome-report_1257\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":934,\"reported_on\":\"2025-10-14\"},{\"report_id\":\"outcome-report_1258\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":124,\"reported_on\":\"2025-10-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_693\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":44,\"denominator\":396,\"window_days\":3,\"reported_on\":\"2025-10-21\",\"rate_pct\":11.11}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_177\",\"delivery_ids\":[\"delivery_599\"],\"spend_usd\":453.12,\"qualifying_outcomes\":48,\"cost_per_outcome\":9.44,\"primary_value\":9.44,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":356,\"secondary_rate_pct\":11.236,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_162\",\"scope_id\":\"scope_177\",\"delivery_ids\":[\"delivery_600\"],\"spend_usd\":453.12,\"qualifying_outcomes\":104,\"cost_per_outcome\":4.3569,\"primary_value\":4.3569,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":372,\"secondary_rate_pct\":10.7527,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01VEgMibaS9c1E6Ev8iEGcZR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VEgMibaS9c1E6Ev8iEGcZR",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_47\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_177\",\"delivery_ids\":[\"delivery_599\"],\"spend_usd\":453.12,\"qualifying_outcomes\":48,\"cost_per_outcome\":9.44,\"primary_value\":9.44,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":356,\"secondary_rate_pct\":11.236,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1254\"],\"secondary_report_ids\":[\"secondary-report_691\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_599\",\"scope_id\":\"scope_177\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.\",\"changed_element\":\"This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-10-11.\",\"reported_on\":\"2025-10-20\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_162\",\"scope_id\":\"scope_177\",\"delivery_ids\":[\"delivery_600\"],\"spend_usd\":453.12,\"qualifying_outcomes\":104,\"cost_per_outcome\":4.3569,\"primary_value\":4.3569,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":372,\"secondary_rate_pct\":10.7527,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1256\"],\"secondary_report_ids\":[\"secondary-report_692\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_600\",\"scope_id\":\"scope_177\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.\",\"changed_element\":\"This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Schedule a test post”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout treatment ran on workspace home prompt in US Eastern on 2025-10-11.\",\"reported_on\":\"2025-10-20\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.167,\"low\":1.539,\"high\":3.05,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01PzGMfgsdm3iqhjgiQngB2K",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PzGMfgsdm3iqhjgiQngB2K",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_162 in scope_177 gets $135, bound by remaining budget\",\"ad_58 in scope_177 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_177\",\"spend_usd\":453.12,\"qualifying_outcomes\":48,\"cost_per_outcome\":9.44,\"primary_value\":9.44,\"secondary_rate_pct\":11.236,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_162\",\"scope_id\":\"scope_177\",\"spend_usd\":453.12,\"qualifying_outcomes\":104,\"cost_per_outcome\":4.3569,\"primary_value\":4.3569,\"secondary_rate_pct\":10.7527,\"meets_limit\":true,\"scope_cap_usd\":135.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01TT8ZfC5saWTnJ5eZzkmcDP",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_162",
+        "element": "Opening line of the caption",
+        "proposed_change": "Keep \"Open the preview and check both publishing destinations.\" as the first line, with the rest of the copy and the \"Schedule a test post\" button unchanged.",
+        "reason": "It was the only change against ad_58 in a randomized split with confirmed cross-posts as the outcome.",
+        "reference": "\"Open the preview and check both publishing destinations.\"",
+        "source_id": "ab-test_47"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_47",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line: \"Open the preview and check both publishing destinations.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Platform and placement",
+         "Delivery date",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "CTA label",
+         "Total arm spend"
+        ],
+        "finding": "arm_01 (ad_58): $453.12, 48 cross-posts, $9.44 each, failure 11.24% (40/356). arm_02 (ad_162): $453.12, 104 cross-posts, $4.36 each, failure 10.75% (40/372). Both meet the 12% limit. Outcomes per dollar ratio 2.17 (interval 1.54 to 3.05), which excludes no difference. The result applies to US Eastern; elsewhere it is untested."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_47",
+        "detail": "Randomized split in which only the opening caption line changed; supports crediting that line in US Eastern."
+       },
+       {
+        "source_id": "delivery_599",
+        "detail": "Control ad_58: 48 confirmed cross-posts on $453.12, failure rate 11.24%."
+       },
+       {
+        "source_id": "delivery_601",
+        "detail": "US Pacific ran ad_61, a different ad in an ineligible scope with no matched control; it cannot show the line works there or justify spend."
+       }
+      ],
+      "rationale": "Put all $135 into ad_162 in US Eastern. You can credit its added opening line there: confirmed cross-posts cost $4.36 versus $9.44 for ad_58, about 2.17 times as many per dollar (range 1.54 to 3.05), with failures at 10.75%, within 12%. Repeat it with this US Eastern audience and placement. US Pacific is ineligible and the line is untested there, so treat it as a hypothesis until a matched test and eligibility allow."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TT8ZfC5saWTnJ5eZzkmcDP",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_162 in scope_177 gets $135, bound by remaining budget",
+     "ad_58 in scope_177 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_47",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_162",
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "spend_usd": 453.12,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 11.24,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_162",
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "spend_usd": 453.12,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_162",
+    "element": "Opening line of the caption",
+    "proposed_change": "Keep \"Open the preview and check both publishing destinations.\" as the first line, with the rest of the copy and the \"Schedule a test post\" button unchanged.",
+    "reason": "It was the only change against ad_58 in a randomized split with confirmed cross-posts as the outcome.",
+    "reference": "\"Open the preview and check both publishing destinations.\"",
+    "source_id": "ab-test_47"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_47",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening caption line: \"Open the preview and check both publishing destinations.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement",
+     "Delivery date",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label",
+     "Total arm spend"
+    ],
+    "finding": "arm_01 (ad_58): $453.12, 48 cross-posts, $9.44 each, failure 11.24% (40/356). arm_02 (ad_162): $453.12, 104 cross-posts, $4.36 each, failure 10.75% (40/372). Both meet the 12% limit. Outcomes per dollar ratio 2.17 (interval 1.54 to 3.05), which excludes no difference. The result applies to US Eastern; elsewhere it is untested."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_47",
+    "detail": "Lower cost per first confirmed two channel cross post. The budget is $135, the two channel publication failure rate must be <= 12% and the evidence cutoff is Apr 10."
+   },
+   {
+    "source_id": "scope_177",
+    "detail": "Eligible placement in US Eastern. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_1254",
+    "detail": "ad_58 in US Eastern: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_691",
+    "detail": "ad_58 in US Eastern: two channel publication failure rate was 40 of 356 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1256",
+    "detail": "ad_162 in US Eastern: 104 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_692",
+    "detail": "ad_162 in US Eastern: two channel publication failure rate was 40 of 372 over 3 days."
+   },
+   {
+    "source_id": "delivery_600",
+    "detail": "ad_162 ran in US Eastern on Oct 11 and spent $453.12."
+   },
+   {
+    "source_id": "ab-test_47",
+    "detail": "Randomized split in which only the opening caption line changed; supports crediting that line in US Eastern."
+   },
+   {
+    "source_id": "delivery_599",
+    "detail": "Control ad_58: 48 confirmed cross-posts on $453.12, failure rate 11.24%."
+   },
+   {
+    "source_id": "delivery_601",
+    "detail": "US Pacific ran ad_61, a different ad in an ineligible scope with no matched control; it cannot show the line works there or justify spend."
+   }
+  ],
+  "rationale": "Put all $135 into ad_162 in US Eastern. You can credit its added opening line there: confirmed cross-posts cost $4.36 versus $9.44 for ad_58, about 2.17 times as many per dollar (range 1.54 to 3.05), with failures at 10.75%, within 12%. Repeat it with this US Eastern audience and placement. US Pacific is ineligible and the line is untested there, so treat it as a hypothesis until a matched test and eligibility allow."
+ }
+}

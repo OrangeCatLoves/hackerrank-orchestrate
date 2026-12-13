@@ -1,0 +1,431 @@
+{
+ "case_id": "case_07",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 16.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 13753,
+     "cache_read": 45557,
+     "output": 1819,
+     "cost_usd": 0.0777737
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01SdWG4FR2fEiacU61N8KZzQ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SdWG4FR2fEiacU61N8KZzQ",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_07\",\"campaign_id\":\"campaign_06\",\"question\":\"The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\",\"as_of\":\"2026-03-10\",\"decision_deadline\":\"2026-03-14\",\"budget_usd\":200.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"four_distinct_lines_active_and_ports_complete\",\"secondary_metric\":\"port_completion_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":14.0},\"campaign_brief\":\"# AT&T · Switch the whole household\\n\\n- **Campaign ID** `campaign_06`\\n\\n## What the campaign is about\\n\\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\\n\\n## Budget\\n\\n- **Total budget** USD 700.\\n- **Testing allowance** Up to USD 350 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_31\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"eligible four-line households\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18–24\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_48\",\"country\":\"US\",\"region\":\"Houston\",\"audience\":\"eligible four-line households\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":78.0},{\"scope_id\":\"scope_52\",\"country\":\"US\",\"region\":\"Houston\",\"audience\":\"eligible four-line households\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18–24\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_92\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"eligible four-line households\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":65.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_28\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"cta\":\"Shop Now\",\"media\":[\"bring-your-phone-still-1448495016928983.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_29\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\",\"cta\":\"Learn More\",\"media\":[\"bring-your-phone-video-1001434886017838.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_30\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\",\"cta\":\"Learn More\",\"media\":[\"bring-your-phone-video-1001434886017838.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_31\",\"brand\":\"AT&T\",\"source\":\"campaign\",\"copy\":\"Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\",\"cta\":\"Shop Now\",\"media\":[\"bring-your-phone-still-1448495016928983.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_017VDJ7x8cb8uXwRRb1xu5Gu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017VDJ7x8cb8uXwRRb1xu5Gu",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"port_completion_failure_rate <= 14%\",\"deliveries\":[{\"delivery_id\":\"delivery_105\",\"ad_id\":\"ad_31\",\"scope_id\":\"scope_31\",\"delivery_date\":\"2026-02-24\",\"impressions\":7407,\"clicks\":133,\"spend_usd\":52.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":false,\"click_through_rate_pct\":1.8,\"reports\":[{\"report_id\":\"outcome-report_210\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-03-04\"},{\"report_id\":\"outcome-report_209\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-03-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_117\",\"metric\":\"port_completion_failure_rate\",\"numerator\":6,\"denominator\":31,\"window_days\":3,\"reported_on\":\"2026-03-04\",\"rate_pct\":19.35}]},{\"delivery_id\":\"delivery_106\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_31\",\"delivery_date\":\"2026-02-26\",\"impressions\":9204,\"clicks\":134,\"spend_usd\":68.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":false,\"click_through_rate_pct\":1.46,\"reports\":[{\"report_id\":\"outcome-report_212\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_211\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_118\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":22,\"window_days\":3,\"reported_on\":\"2026-03-06\",\"rate_pct\":4.55}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_79\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":840,\"reached_end\":763,\"cta_clicks\":18,\"cta_clicks_per_100_starts\":2.14,\"retention_pct\":90.83},{\"id\":\"video-segment_80\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":763,\"reached_end\":639,\"cta_clicks\":46,\"cta_clicks_per_100_starts\":6.03,\"retention_pct\":83.75}]},{\"delivery_id\":\"delivery_107\",\"ad_id\":\"ad_30\",\"scope_id\":\"scope_31\",\"delivery_date\":\"2026-02-25\",\"impressions\":8081,\"clicks\":186,\"spend_usd\":56.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":false,\"click_through_rate_pct\":2.3,\"reports\":[{\"report_id\":\"outcome-report_214\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_213\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-03-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_119\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":5.0}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_81\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":484,\"reached_end\":429,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.24,\"retention_pct\":88.64},{\"id\":\"video-segment_82\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":429,\"reached_end\":342,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":3.5,\"retention_pct\":79.72}]},{\"delivery_id\":\"delivery_108\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_31\",\"delivery_date\":\"2026-02-24\",\"impressions\":8647,\"clicks\":193,\"spend_usd\":56.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":false,\"click_through_rate_pct\":2.23,\"reports\":[{\"report_id\":\"outcome-report_216\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-03-04\"},{\"report_id\":\"outcome-report_215\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-03-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_120\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":18,\"window_days\":3,\"reported_on\":\"2026-03-04\",\"rate_pct\":5.56}]},{\"delivery_id\":\"delivery_109\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_48\",\"delivery_date\":\"2026-02-24\",\"impressions\":8005,\"clicks\":71,\"spend_usd\":73.0,\"region\":\"Houston\",\"eligible_scope\":true,\"click_through_rate_pct\":0.89,\"reports\":[{\"report_id\":\"outcome-report_218\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-03-04\"},{\"report_id\":\"outcome-report_217\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-03-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_121\",\"metric\":\"port_completion_failure_rate\",\"numerator\":3,\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-03-04\",\"rate_pct\":17.65}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_83\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":1004,\"reached_end\":916,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":91.24},{\"id\":\"video-segment_84\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":916,\"reached_end\":746,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.22,\"retention_pct\":81.44}]},{\"delivery_id\":\"delivery_110\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_48\",\"delivery_date\":\"2026-02-26\",\"impressions\":8834,\"clicks\":117,\"spend_usd\":73.0,\"region\":\"Houston\",\"eligible_scope\":true,\"click_through_rate_pct\":1.32,\"reports\":[{\"report_id\":\"outcome-report_220\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_219\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_122\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-03-06\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_111\",\"ad_id\":\"ad_31\",\"scope_id\":\"scope_48\",\"delivery_date\":\"2026-02-26\",\"impressions\":3911,\"clicks\":62,\"spend_usd\":70.0,\"region\":\"Houston\",\"eligible_scope\":true,\"click_through_rate_pct\":1.59,\"reports\":[{\"report_id\":\"outcome-report_222\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_221\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_123\",\"metric\":\"port_completion_failure_rate\",\"denominator\":11,\"window_days\":3,\"reported_on\":\"2026-03-10\",\"settles_on\":\"2026-03-11\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_112\",\"ad_id\":\"ad_30\",\"scope_id\":\"scope_48\",\"delivery_date\":\"2026-02-25\",\"impressions\":3181,\"clicks\":142,\"spend_usd\":62.0,\"region\":\"Houston\",\"eligible_scope\":true,\"click_through_rate_pct\":4.46,\"reports\":[{\"report_id\":\"outcome-report_224\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":5,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_223\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-03-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_125\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":6,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":16.67}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_85\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":1056,\"reached_end\":965,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.38,\"retention_pct\":91.38},{\"id\":\"video-segment_86\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":965,\"reached_end\":780,\"cta_clicks\":12,\"cta_clicks_per_100_starts\":1.24,\"retention_pct\":80.83}]},{\"delivery_id\":\"delivery_113\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_52\",\"delivery_date\":\"2026-02-25\",\"impressions\":6995,\"clicks\":124,\"spend_usd\":62.0,\"region\":\"Houston\",\"eligible_scope\":false,\"click_through_rate_pct\":1.77,\"reports\":[{\"report_id\":\"outcome-report_226\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_225\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-03-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_126\",\"metric\":\"port_completion_failure_rate\",\"numerator\":6,\"denominator\":31,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":19.35}]},{\"delivery_id\":\"delivery_114\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_52\",\"delivery_date\":\"2026-02-25\",\"impressions\":9210,\"clicks\":147,\"spend_usd\":59.0,\"region\":\"Houston\",\"eligible_scope\":false,\"click_through_rate_pct\":1.6,\"reports\":[{\"report_id\":\"outcome-report_228\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_227\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":41,\"reported_on\":\"2026-03-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_127\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":22,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":4.55}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_87\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":1073,\"reached_end\":998,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.09,\"retention_pct\":93.01},{\"id\":\"video-segment_88\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":998,\"reached_end\":829,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":0.7,\"retention_pct\":83.07}]},{\"delivery_id\":\"delivery_115\",\"ad_id\":\"ad_30\",\"scope_id\":\"scope_52\",\"delivery_date\":\"2026-02-26\",\"impressions\":9030,\"clicks\":111,\"spend_usd\":59.0,\"region\":\"Houston\",\"eligible_scope\":false,\"click_through_rate_pct\":1.23,\"reports\":[{\"report_id\":\"outcome-report_230\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_229\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_128\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":19,\"window_days\":3,\"reported_on\":\"2026-03-06\",\"rate_pct\":5.26}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_89\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":1115,\"reached_end\":965,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.09,\"retention_pct\":86.55},{\"id\":\"video-segment_90\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":965,\"reached_end\":722,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.31,\"retention_pct\":74.82}]},{\"delivery_id\":\"delivery_116\",\"ad_id\":\"ad_31\",\"scope_id\":\"scope_52\",\"delivery_date\":\"2026-02-26\",\"impressions\":3325,\"clicks\":116,\"spend_usd\":50.0,\"region\":\"Houston\",\"eligible_scope\":false,\"click_through_rate_pct\":3.49,\"reports\":[{\"report_id\":\"outcome-report_232\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_231\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_129\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":16,\"window_days\":3,\"reported_on\":\"2026-03-06\",\"rate_pct\":6.25}]},{\"delivery_id\":\"delivery_101\",\"ad_id\":\"ad_28\",\"scope_id\":\"scope_92\",\"delivery_date\":\"2026-02-25\",\"impressions\":4831,\"clicks\":101,\"spend_usd\":66.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":2.09,\"reports\":[{\"report_id\":\"outcome-report_202\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-03-05\"},{\"report_id\":\"outcome-report_201\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-03-05\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_112\",\"metric\":\"port_completion_failure_rate\",\"numerator\":3,\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-03-05\",\"rate_pct\":17.65}]},{\"delivery_id\":\"delivery_102\",\"ad_id\":\"ad_31\",\"scope_id\":\"scope_92\",\"delivery_date\":\"2026-02-26\",\"impressions\":4362,\"clicks\":94,\"spend_usd\":66.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":2.15,\"reports\":[{\"report_id\":\"outcome-report_204\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_203\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_113\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-03-06\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_103\",\"ad_id\":\"ad_29\",\"scope_id\":\"scope_92\",\"delivery_date\":\"2026-02-26\",\"impressions\":7707,\"clicks\":142,\"spend_usd\":73.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":1.84,\"reports\":[{\"report_id\":\"outcome-report_206\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-03-06\"},{\"report_id\":\"outcome-report_205\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-03-06\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_114\",\"metric\":\"port_completion_failure_rate\",\"denominator\":9,\"window_days\":3,\"reported_on\":\"2026-03-10\",\"settles_on\":\"2026-03-11\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_75\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":591,\"reached_end\":520,\"cta_clicks\":12,\"cta_clicks_per_100_starts\":2.03,\"retention_pct\":87.99},{\"id\":\"video-segment_76\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":520,\"reached_end\":406,\"cta_clicks\":23,\"cta_clicks_per_100_starts\":4.42,\"retention_pct\":78.08}]},{\"delivery_id\":\"delivery_104\",\"ad_id\":\"ad_30\",\"scope_id\":\"scope_92\",\"delivery_date\":\"2026-02-24\",\"impressions\":6192,\"clicks\":116,\"spend_usd\":69.0,\"region\":\"Dallas–Fort Worth\",\"eligible_scope\":true,\"click_through_rate_pct\":1.87,\"reports\":[{\"report_id\":\"outcome-report_208\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":7,\"reported_on\":\"2026-03-04\"},{\"report_id\":\"outcome-report_207\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-03-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_116\",\"metric\":\"port_completion_failure_rate\",\"numerator\":1,\"denominator\":8,\"window_days\":3,\"reported_on\":\"2026-03-04\",\"rate_pct\":12.5}],\"played_window_s\":[0.0,4.133],\"video_segments\":[{\"id\":\"video-segment_77\",\"from_s\":0.0,\"to_s\":1.267,\"starts\":871,\"reached_end\":800,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.34,\"retention_pct\":91.85},{\"id\":\"video-segment_78\",\"from_s\":1.267,\"to_s\":4.133,\"starts\":800,\"reached_end\":643,\"cta_clicks\":14,\"cta_clicks_per_100_starts\":1.75,\"retention_pct\":80.38}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_48\",\"delivery_ids\":[\"delivery_109\"],\"spend_usd\":73.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.2143,\"primary_value\":5.2143,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":17,\"secondary_rate_pct\":17.6471,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_48\",\"delivery_ids\":[\"delivery_110\"],\"spend_usd\":73.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.6154,\"primary_value\":5.6154,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_31\",\"scope_id\":\"scope_48\",\"delivery_ids\":[\"delivery_111\"],\"spend_usd\":70.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.0,\"primary_value\":7.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":11,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-03-11\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_30\",\"scope_id\":\"scope_48\",\"delivery_ids\":[\"delivery_112\"],\"spend_usd\":62.0,\"qualifying_outcomes\":5,\"cost_per_outcome\":12.4,\"primary_value\":12.4,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":6,\"secondary_rate_pct\":16.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_92\",\"delivery_ids\":[\"delivery_101\"],\"spend_usd\":66.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":4.7143,\"primary_value\":4.7143,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":3,\"secondary_denominator\":17,\"secondary_rate_pct\":17.6471,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_31\",\"scope_id\":\"scope_92\",\"delivery_ids\":[\"delivery_102\"],\"spend_usd\":66.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.0769,\"primary_value\":5.0769,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_92\",\"delivery_ids\":[\"delivery_103\"],\"spend_usd\":73.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":9.125,\"primary_value\":9.125,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":9,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-03-11\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_30\",\"scope_id\":\"scope_92\",\"delivery_ids\":[\"delivery_104\"],\"spend_usd\":69.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":9.8571,\"primary_value\":9.8571,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":8,\"secondary_rate_pct\":12.5,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01RCeeYbseNHfS4wEYD2zVLF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RCeeYbseNHfS4wEYD2zVLF",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018PgPp23bPV18K78e2TvXL7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018PgPp23bPV18K78e2TvXL7",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_31\",\"scope\":{\"scope_id\":\"scope_92\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_48\"},\"allocation_usd\":78}],\"unallocated_budget_usd\":57,\"steps\":[\"ad_31 in scope_92 gets $65, bound by scope room\",\"ad_28 in scope_48 gets $78, bound by scope room\",\"ad_30 in scope_92 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_48\",\"spend_usd\":73.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.2143,\"primary_value\":5.2143,\"secondary_rate_pct\":17.6471,\"meets_limit\":false,\"scope_cap_usd\":78.0,\"blocked_because\":[\"port_completion_failure_rate 17.65% breaks <=14%\"]},{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_48\",\"spend_usd\":73.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.6154,\"primary_value\":5.6154,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":78.0},{\"ad_id\":\"ad_31\",\"scope_id\":\"scope_48\",\"spend_usd\":70.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":7.0,\"primary_value\":7.0,\"scope_cap_usd\":78.0,\"blocked_because\":[\"port_completion_failure_rate pending, settles 2026-03-11\"]},{\"ad_id\":\"ad_30\",\"scope_id\":\"scope_48\",\"spend_usd\":62.0,\"qualifying_outcomes\":5,\"cost_per_outcome\":12.4,\"primary_value\":12.4,\"secondary_rate_pct\":16.6667,\"meets_limit\":false,\"scope_cap_usd\":78.0,\"blocked_because\":[\"port_completion_failure_rate 16.67% breaks <=14%\"]},{\"ad_id\":\"ad_28\",\"scope_id\":\"scope_92\",\"spend_usd\":66.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":4.7143,\"primary_value\":4.7143,\"secondary_rate_pct\":17.6471,\"meets_limit\":false,\"scope_cap_usd\":65.0,\"blocked_because\":[\"port_completion_failure_rate 17.65% breaks <=14%\"]},{\"ad_id\":\"ad_31\",\"scope_id\":\"scope_92\",\"spend_usd\":66.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.0769,\"primary_value\":5.0769,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":65.0},{\"ad_id\":\"ad_29\",\"scope_id\":\"scope_92\",\"spend_usd\":73.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":9.125,\"primary_value\":9.125,\"scope_cap_usd\":65.0,\"blocked_because\":[\"port_completion_failure_rate pending, settles 2026-03-11\"]},{\"ad_id\":\"ad_30\",\"scope_id\":\"scope_92\",\"spend_usd\":69.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":9.8571,\"primary_value\":9.8571,\"secondary_rate_pct\":12.5,\"meets_limit\":true,\"scope_cap_usd\":65.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01W7aJY7uW1WSzk3k3TobH1F",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_202",
+        "detail": "ad_28 in Dallas–Fort Worth was cheapest at $4.71 per household, but secondary-report_112 shows 17.65% transfer failures, above the 14% limit."
+       },
+       {
+        "source_id": "outcome-report_218",
+        "detail": "ad_29 in Houston was cheapest at $5.21 per household, but secondary-report_121 shows 17.65% transfer failures, above the limit."
+       },
+       {
+        "source_id": "secondary-report_123",
+        "detail": "ad_31 in Houston has a pending failure rate due 2026-03-11. At $7.00 per household it would not displace ad_28."
+       },
+       {
+        "source_id": "secondary-report_114",
+        "detail": "ad_29 in Dallas–Fort Worth has a pending failure rate due 2026-03-11. At $9.13 per household it would not displace ad_31."
+       },
+       {
+        "source_id": "secondary-report_113",
+        "detail": "ad_31 Dallas–Fort Worth: 1 of 14 transfers failed, one part of the combined 2 of 28 (7.14%)."
+       },
+       {
+        "source_id": "secondary-report_122",
+        "detail": "ad_28 Houston: 1 of 14 transfers failed, the other part of the combined 2 of 28. These failure reports use a 3-day window."
+       }
+      ],
+      "rationale": "Book ad_31 in Dallas–Fort Worth at $65 and ad_28 in Houston at $78. For billing: 26 historical households, with a 7.14% transfer failure rate (2 of 28). Past costs were $5.08 and $5.62 per household. Cheaper ad_28 in Dallas–Fort Worth and ad_29 in Houston both failed 17.65% of transfers, above the 14% limit. $57 stays unspent because both placements are at their caps. Higher caps would change this; the pending March 11 reports would not."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W7aJY7uW1WSzk3k3TobH1F",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_31 in scope_92 gets $65, bound by scope room",
+     "ad_28 in scope_48 gets $78, bound by scope room",
+     "ad_30 in scope_92 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_07",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "allocation_usd": 65
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "allocation_usd": 78
+   }
+  ],
+  "unallocated_budget_usd": 57,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 17.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_30",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 16.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 17.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_30",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_07",
+    "detail": "Lower cost per four distinct lines active and ports complete. The budget is $200, the port completion failure rate must be <= 14% and the evidence cutoff is Mar 10."
+   },
+   {
+    "source_id": "scope_48",
+    "detail": "Eligible placement in Houston. Spend cap $78."
+   },
+   {
+    "source_id": "scope_92",
+    "detail": "Eligible placement in Dallas–Fort Worth. Spend cap $65."
+   },
+   {
+    "source_id": "outcome-report_218",
+    "detail": "ad_29 in Houston: 14 qualifying outcomes. ad_29 in Houston was cheapest at $5.21 per household, but secondary-report_121 shows 17.65% transfer failures, above the limit."
+   },
+   {
+    "source_id": "secondary-report_121",
+    "detail": "ad_29 in Houston: port completion failure rate was 3 of 17 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_220",
+    "detail": "ad_28 in Houston: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_122",
+    "detail": "ad_28 in Houston: port completion failure rate was 1 of 14 over 3 days. ad_28 Houston: 1 of 14 transfers failed, the other part of the combined 2 of 28. These failure reports use a 3-day window."
+   },
+   {
+    "source_id": "delivery_110",
+    "detail": "ad_28 ran in Houston on Feb 26 and spent $73."
+   },
+   {
+    "source_id": "outcome-report_222",
+    "detail": "ad_31 in Houston: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_123",
+    "detail": "ad_31 in Houston: port completion failure rate is pending, expected Mar 11. ad_31 in Houston has a pending failure rate due 2026-03-11. At $7.00 per household it would not displace ad_28."
+   },
+   {
+    "source_id": "outcome-report_224",
+    "detail": "ad_30 in Houston: 5 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_125",
+    "detail": "ad_30 in Houston: port completion failure rate was 1 of 6 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_202",
+    "detail": "ad_28 in Dallas–Fort Worth: 14 qualifying outcomes. ad_28 in Dallas–Fort Worth was cheapest at $4.71 per household, but secondary-report_112 shows 17.65% transfer failures, above the 14% limit."
+   },
+   {
+    "source_id": "secondary-report_112",
+    "detail": "ad_28 in Dallas–Fort Worth: port completion failure rate was 3 of 17 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_204",
+    "detail": "ad_31 in Dallas–Fort Worth: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_113",
+    "detail": "ad_31 in Dallas–Fort Worth: port completion failure rate was 1 of 14 over 3 days. ad_31 Dallas–Fort Worth: 1 of 14 transfers failed, one part of the combined 2 of 28 (7.14%)."
+   },
+   {
+    "source_id": "delivery_102",
+    "detail": "ad_31 ran in Dallas–Fort Worth on Feb 26 and spent $66."
+   },
+   {
+    "source_id": "outcome-report_206",
+    "detail": "ad_29 in Dallas–Fort Worth: 8 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_114",
+    "detail": "ad_29 in Dallas–Fort Worth: port completion failure rate is pending, expected Mar 11. ad_29 in Dallas–Fort Worth has a pending failure rate due 2026-03-11. At $9.13 per household it would not displace ad_31."
+   },
+   {
+    "source_id": "outcome-report_208",
+    "detail": "ad_30 in Dallas–Fort Worth: 7 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_116",
+    "detail": "ad_30 in Dallas–Fort Worth: port completion failure rate was 1 of 8 over 3 days."
+   }
+  ],
+  "rationale": "Book ad_31 in Dallas–Fort Worth at $65 and ad_28 in Houston at $78. For billing: 26 historical households, with a 7.14% transfer failure rate (2 of 28). Past costs were $5.08 and $5.62 per household. Cheaper ad_28 in Dallas–Fort Worth and ad_29 in Houston both failed 17.65% of transfers, above the 14% limit. $57 stays unspent because both placements are at their caps. Higher caps would change this; the pending March 11 reports would not."
+ }
+}

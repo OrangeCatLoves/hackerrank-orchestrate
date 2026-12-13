@@ -1,0 +1,426 @@
+{
+ "case_id": "case_10",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 13.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 14959,
+     "cache_read": 48458,
+     "output": 1420,
+     "cost_usd": 0.07889779999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01VvJTbrXEiUb6UjLRgwMqmQ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VvJTbrXEiUb6UjLRgwMqmQ",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_10\",\"campaign_id\":\"campaign_09\",\"question\":\"A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"as_of\":\"2026-03-21\",\"decision_deadline\":\"2026-03-24\",\"budget_usd\":177.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"secondary_metric\":\"fold8_switcher_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_01\",\"country\":\"KR\",\"region\":\"Seoul\",\"audience\":\"working professionals considering a foldable phone\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"ko-KR\",\"age_band\":\"25–44\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_36\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"eligible phone switcher households\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":77.0},{\"scope_id\":\"scope_42\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"eligible phone switcher households\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":103.0},{\"scope_id\":\"scope_45\",\"country\":\"AU\",\"region\":\"Sydney\",\"audience\":\"mobile shoppers comparing foldable phones for work and travel\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-AU\",\"age_band\":\"25–54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_41\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_42\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_43\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_44\",\"brand\":\"Google Pixel\",\"source\":\"peer\",\"copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media\":[\"hilight-messaging-feature-preview-1961730711459941.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_45\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Ko9nPiiwRJ8BFJHb6ajuX2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Ko9nPiiwRJ8BFJHb6ajuX2",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"fold8_switcher_return_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_157\",\"ad_id\":\"ad_45\",\"scope_id\":\"scope_01\",\"delivery_date\":\"2026-03-07\",\"impressions\":6433,\"clicks\":112,\"spend_usd\":59.0,\"region\":\"Seoul\",\"eligible_scope\":false,\"click_through_rate_pct\":1.74,\"reports\":[{\"report_id\":\"outcome-report_313\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-03-15\"},{\"report_id\":\"outcome-report_314\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-03-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_175\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":6,\"denominator\":32,\"window_days\":7,\"reported_on\":\"2026-03-15\",\"rate_pct\":18.75}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_115\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":947,\"reached_end\":722,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":0.95,\"retention_pct\":76.24},{\"id\":\"video-segment_116\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":722,\"reached_end\":352,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.69,\"retention_pct\":48.75}]},{\"delivery_id\":\"delivery_158\",\"ad_id\":\"ad_43\",\"scope_id\":\"scope_01\",\"delivery_date\":\"2026-03-08\",\"impressions\":3150,\"clicks\":138,\"spend_usd\":68.0,\"region\":\"Seoul\",\"eligible_scope\":false,\"click_through_rate_pct\":4.38,\"reports\":[{\"report_id\":\"outcome-report_315\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_316\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_176\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":7,\"reported_on\":\"2026-03-16\",\"rate_pct\":4.35}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_117\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":1146,\"reached_end\":780,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.26,\"retention_pct\":68.06},{\"id\":\"video-segment_118\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":780,\"reached_end\":653,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.13,\"retention_pct\":83.72}]},{\"delivery_id\":\"delivery_159\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_01\",\"delivery_date\":\"2026-03-07\",\"impressions\":4055,\"clicks\":135,\"spend_usd\":61.0,\"region\":\"Seoul\",\"eligible_scope\":false,\"click_through_rate_pct\":3.33,\"reports\":[{\"report_id\":\"outcome-report_317\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-03-15\"},{\"report_id\":\"outcome-report_318\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_177\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":7,\"reported_on\":\"2026-03-15\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_119\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":1036,\"reached_end\":713,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":68.82},{\"id\":\"video-segment_120\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":713,\"reached_end\":621,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.14,\"retention_pct\":87.1}]},{\"delivery_id\":\"delivery_160\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_01\",\"delivery_date\":\"2026-03-09\",\"impressions\":8767,\"clicks\":105,\"spend_usd\":54.0,\"region\":\"Seoul\",\"eligible_scope\":false,\"click_through_rate_pct\":1.2,\"reports\":[{\"report_id\":\"outcome-report_319\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":29,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_320\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_178\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":18,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":5.56}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_121\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":919,\"reached_end\":717,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":78.02},{\"id\":\"video-segment_122\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":717,\"reached_end\":342,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.28,\"retention_pct\":47.7}]},{\"delivery_id\":\"delivery_161\",\"ad_id\":\"ad_43\",\"scope_id\":\"scope_36\",\"delivery_date\":\"2026-03-09\",\"impressions\":5714,\"clicks\":152,\"spend_usd\":62.0,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.66,\"reports\":[{\"report_id\":\"outcome-report_321\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_322\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_179\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":4,\"denominator\":21,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":19.05}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_123\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":1070,\"reached_end\":653,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.56,\"retention_pct\":61.03},{\"id\":\"video-segment_124\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":653,\"reached_end\":600,\"cta_clicks\":21,\"cta_clicks_per_100_starts\":3.22,\"retention_pct\":91.88}]},{\"delivery_id\":\"delivery_162\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_36\",\"delivery_date\":\"2026-03-09\",\"impressions\":7612,\"clicks\":147,\"spend_usd\":64.0,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_323\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_324\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_180\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":7.14}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_125\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":809,\"reached_end\":506,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":0.99,\"retention_pct\":62.55},{\"id\":\"video-segment_126\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":506,\"reached_end\":415,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.79,\"retention_pct\":82.02}]},{\"delivery_id\":\"delivery_163\",\"ad_id\":\"ad_45\",\"scope_id\":\"scope_36\",\"delivery_date\":\"2026-03-08\",\"impressions\":5751,\"clicks\":104,\"spend_usd\":77.0,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":1.81,\"reports\":[{\"report_id\":\"outcome-report_325\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_326\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":9,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_181\",\"metric\":\"fold8_switcher_return_rate\",\"denominator\":10,\"window_days\":7,\"reported_on\":\"2026-03-21\",\"settles_on\":\"2026-03-22\",\"rate_pct\":null}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_127\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":891,\"reached_end\":606,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":68.01},{\"id\":\"video-segment_128\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":606,\"reached_end\":217,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":1.16,\"retention_pct\":35.81}]},{\"delivery_id\":\"delivery_164\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_36\",\"delivery_date\":\"2026-03-08\",\"impressions\":4516,\"clicks\":107,\"spend_usd\":59.0,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.37,\"reports\":[{\"report_id\":\"outcome-report_327\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_328\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":7,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_183\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":8,\"window_days\":7,\"reported_on\":\"2026-03-16\",\"rate_pct\":12.5}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_129\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":667,\"reached_end\":555,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.3,\"retention_pct\":83.21},{\"id\":\"video-segment_130\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":555,\"reached_end\":286,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":1.44,\"retention_pct\":51.53}]},{\"delivery_id\":\"delivery_153\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_42\",\"delivery_date\":\"2026-03-08\",\"impressions\":6502,\"clicks\":98,\"spend_usd\":52.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":1.51,\"reports\":[{\"report_id\":\"outcome-report_305\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_306\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_170\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":4,\"denominator\":21,\"window_days\":7,\"reported_on\":\"2026-03-16\",\"rate_pct\":19.05}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_107\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":516,\"reached_end\":362,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.58,\"retention_pct\":70.16},{\"id\":\"video-segment_108\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":362,\"reached_end\":190,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.66,\"retention_pct\":52.49}]},{\"delivery_id\":\"delivery_154\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_42\",\"delivery_date\":\"2026-03-09\",\"impressions\":3071,\"clicks\":154,\"spend_usd\":64.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":5.01,\"reports\":[{\"report_id\":\"outcome-report_307\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_308\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_171\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":15,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":6.67}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_109\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":606,\"reached_end\":382,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":63.04},{\"id\":\"video-segment_110\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":382,\"reached_end\":350,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":91.62}]},{\"delivery_id\":\"delivery_155\",\"ad_id\":\"ad_43\",\"scope_id\":\"scope_42\",\"delivery_date\":\"2026-03-09\",\"impressions\":3166,\"clicks\":147,\"spend_usd\":66.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":4.64,\"reports\":[{\"report_id\":\"outcome-report_309\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_310\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":9,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_172\",\"metric\":\"fold8_switcher_return_rate\",\"denominator\":10,\"window_days\":7,\"reported_on\":\"2026-03-21\",\"settles_on\":\"2026-03-22\",\"rate_pct\":null}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_111\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":664,\"reached_end\":412,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.6,\"retention_pct\":62.05},{\"id\":\"video-segment_112\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":412,\"reached_end\":349,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.49,\"retention_pct\":84.71}]},{\"delivery_id\":\"delivery_156\",\"ad_id\":\"ad_45\",\"scope_id\":\"scope_42\",\"delivery_date\":\"2026-03-08\",\"impressions\":9180,\"clicks\":116,\"spend_usd\":62.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":1.26,\"reports\":[{\"report_id\":\"outcome-report_311\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-03-16\"},{\"report_id\":\"outcome-report_312\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":6,\"reported_on\":\"2026-03-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_174\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":7,\"window_days\":7,\"reported_on\":\"2026-03-16\",\"rate_pct\":14.29}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_113\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":721,\"reached_end\":559,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":1.11,\"retention_pct\":77.53},{\"id\":\"video-segment_114\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":559,\"reached_end\":314,\"cta_clicks\":40,\"cta_clicks_per_100_starts\":7.16,\"retention_pct\":56.17}]},{\"delivery_id\":\"delivery_165\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_45\",\"delivery_date\":\"2026-03-09\",\"impressions\":5392,\"clicks\":175,\"spend_usd\":56.0,\"region\":\"Sydney\",\"eligible_scope\":false,\"click_through_rate_pct\":3.25,\"reports\":[{\"report_id\":\"outcome-report_329\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_330\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_184\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":6,\"denominator\":33,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":18.18}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_131\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":1089,\"reached_end\":640,\"cta_clicks\":22,\"cta_clicks_per_100_starts\":2.02,\"retention_pct\":58.77},{\"id\":\"video-segment_132\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":640,\"reached_end\":544,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.31,\"retention_pct\":85.0}]},{\"delivery_id\":\"delivery_166\",\"ad_id\":\"ad_45\",\"scope_id\":\"scope_45\",\"delivery_date\":\"2026-03-07\",\"impressions\":5586,\"clicks\":142,\"spend_usd\":67.0,\"region\":\"Sydney\",\"eligible_scope\":false,\"click_through_rate_pct\":2.54,\"reports\":[{\"report_id\":\"outcome-report_331\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-03-15\"},{\"report_id\":\"outcome-report_332\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-03-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_185\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":7,\"reported_on\":\"2026-03-15\",\"rate_pct\":4.35}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_133\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":614,\"reached_end\":414,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.16,\"retention_pct\":67.43},{\"id\":\"video-segment_134\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":414,\"reached_end\":152,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.48,\"retention_pct\":36.71}]},{\"delivery_id\":\"delivery_167\",\"ad_id\":\"ad_43\",\"scope_id\":\"scope_45\",\"delivery_date\":\"2026-03-07\",\"impressions\":7583,\"clicks\":141,\"spend_usd\":63.0,\"region\":\"Sydney\",\"eligible_scope\":false,\"click_through_rate_pct\":1.86,\"reports\":[{\"report_id\":\"outcome-report_333\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-03-15\"},{\"report_id\":\"outcome-report_334\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_186\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":7,\"reported_on\":\"2026-03-15\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,4.963],\"video_segments\":[{\"id\":\"video-segment_135\",\"from_s\":0.0,\"to_s\":3.462,\"starts\":598,\"reached_end\":400,\"cta_clicks\":10,\"cta_clicks_per_100_starts\":1.67,\"retention_pct\":66.89},{\"id\":\"video-segment_136\",\"from_s\":3.462,\"to_s\":4.963,\"starts\":400,\"reached_end\":325,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":1.25,\"retention_pct\":81.25}]},{\"delivery_id\":\"delivery_168\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_45\",\"delivery_date\":\"2026-03-09\",\"impressions\":5455,\"clicks\":172,\"spend_usd\":58.0,\"region\":\"Sydney\",\"eligible_scope\":false,\"click_through_rate_pct\":3.15,\"reports\":[{\"report_id\":\"outcome-report_335\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-03-17\"},{\"report_id\":\"outcome-report_336\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-03-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_187\",\"metric\":\"fold8_switcher_return_rate\",\"numerator\":1,\"denominator\":19,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":5.26}],\"played_window_s\":[0.0,7.799],\"video_segments\":[{\"id\":\"video-segment_137\",\"from_s\":0.0,\"to_s\":1.835,\"starts\":424,\"reached_end\":320,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.47,\"retention_pct\":75.47},{\"id\":\"video-segment_138\",\"from_s\":1.835,\"to_s\":7.799,\"starts\":320,\"reached_end\":143,\"cta_clicks\":16,\"cta_clicks_per_100_starts\":5.0,\"retention_pct\":44.69}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_43\",\"scope_id\":\"scope_36\",\"delivery_ids\":[\"delivery_161\"],\"spend_usd\":62.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.6471,\"primary_value\":3.6471,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":21,\"secondary_rate_pct\":19.0476,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_36\",\"delivery_ids\":[\"delivery_162\"],\"spend_usd\":64.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.9231,\"primary_value\":4.9231,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_45\",\"scope_id\":\"scope_36\",\"delivery_ids\":[\"delivery_163\"],\"spend_usd\":77.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":8.5556,\"primary_value\":8.5556,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":10,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-03-22\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_36\",\"delivery_ids\":[\"delivery_164\"],\"spend_usd\":59.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":8.4286,\"primary_value\":8.4286,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":8,\"secondary_rate_pct\":12.5,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_42\",\"delivery_ids\":[\"delivery_153\"],\"spend_usd\":52.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.0588,\"primary_value\":3.0588,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":21,\"secondary_rate_pct\":19.0476,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_42\",\"delivery_ids\":[\"delivery_154\"],\"spend_usd\":64.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":4.5714,\"primary_value\":4.5714,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":15,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_43\",\"scope_id\":\"scope_42\",\"delivery_ids\":[\"delivery_155\"],\"spend_usd\":66.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":7.3333,\"primary_value\":7.3333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":10,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-03-22\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_45\",\"scope_id\":\"scope_42\",\"delivery_ids\":[\"delivery_156\"],\"spend_usd\":62.0,\"qualifying_outcomes\":6,\"cost_per_outcome\":10.3333,\"primary_value\":10.3333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":7,\"secondary_rate_pct\":14.2857,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0112iEGY8pJrataLFbKHi7af",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0112iEGY8pJrataLFbKHi7af",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Nh7R5RQN66iWpPLcRGPL6r",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Nh7R5RQN66iWpPLcRGPL6r",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_42\"},\"allocation_usd\":103},{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_36\"},\"allocation_usd\":74}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_41 in scope_42 gets $103, bound by scope room\",\"ad_41 in scope_36 gets $74, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_43\",\"scope_id\":\"scope_36\",\"spend_usd\":62.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.6471,\"primary_value\":3.6471,\"secondary_rate_pct\":19.0476,\"meets_limit\":false,\"scope_cap_usd\":77.0,\"blocked_because\":[\"fold8_switcher_return_rate 19.05% breaks <=8%\"]},{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_36\",\"spend_usd\":64.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.9231,\"primary_value\":4.9231,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":77.0},{\"ad_id\":\"ad_45\",\"scope_id\":\"scope_36\",\"spend_usd\":77.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":8.5556,\"primary_value\":8.5556,\"scope_cap_usd\":77.0,\"blocked_because\":[\"fold8_switcher_return_rate pending, settles 2026-03-22\"]},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_36\",\"spend_usd\":59.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":8.4286,\"primary_value\":8.4286,\"secondary_rate_pct\":12.5,\"meets_limit\":false,\"scope_cap_usd\":77.0,\"blocked_because\":[\"fold8_switcher_return_rate 12.50% breaks <=8%\"]},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_42\",\"spend_usd\":52.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":3.0588,\"primary_value\":3.0588,\"secondary_rate_pct\":19.0476,\"meets_limit\":false,\"scope_cap_usd\":103.0,\"blocked_because\":[\"fold8_switcher_return_rate 19.05% breaks <=8%\"]},{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_42\",\"spend_usd\":64.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":4.5714,\"primary_value\":4.5714,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":103.0},{\"ad_id\":\"ad_43\",\"scope_id\":\"scope_42\",\"spend_usd\":66.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":7.3333,\"primary_value\":7.3333,\"scope_cap_usd\":103.0,\"blocked_because\":[\"fold8_switcher_return_rate pending, settles 2026-03-22\"]},{\"ad_id\":\"ad_45\",\"scope_id\":\"scope_42\",\"spend_usd\":62.0,\"qualifying_outcomes\":6,\"cost_per_outcome\":10.3333,\"primary_value\":10.3333,\"secondary_rate_pct\":14.2857,\"meets_limit\":false,\"scope_cap_usd\":103.0,\"blocked_because\":[\"fold8_switcher_return_rate 14.29% breaks <=8%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_017NCW9kQSVJVHJnTdmJSErz",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_328",
+        "detail": "Not used to fund: ad_42 in Texas has 7 retained orders, and its 12.5% return rate breaks the 8% limit."
+       },
+       {
+        "source_id": "secondary-report_179",
+        "detail": "ad_43 in Texas is cheaper at USD 3.65 per retained order, but 4 of 21 returns (19.05%) breaks the limit."
+       },
+       {
+        "source_id": "secondary-report_170",
+        "detail": "ad_42 in California is cheapest at USD 3.06 per retained order, but 19.05% returns breaks the limit."
+       },
+       {
+        "source_id": "secondary-report_172",
+        "detail": "ad_43 California return rate is pending until 2026-03-22; its cost of USD 7.33 is above ad_41's."
+       },
+       {
+        "source_id": "secondary-report_181",
+        "detail": "ad_45 Texas return rate is pending until 2026-03-22; its cost of USD 8.56 is above ad_41's."
+       }
+      ],
+      "rationale": "Run ad_41 in both markets: USD 103 in California and USD 74 in Texas, using the full USD 177. It costs USD 4.57 and USD 4.92 per retained order, with return rates of 6.67% and 7.14%, within 8%. Cheaper ad_42 (California) and ad_43 (Texas) both return 19.05%. Another dollar fits only in Texas, which has USD 3 of room; California is full. Pending return results due March 22 belong to costlier ads, so they should not change this ranking."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017NCW9kQSVJVHJnTdmJSErz",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_41 in scope_42 gets $103, bound by scope room",
+     "ad_41 in scope_36 gets $74, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_10",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "allocation_usd": 103
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "allocation_usd": 74
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_43",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.65,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_45",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.56,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.06,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_43",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_45",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_10",
+    "detail": "Lower cost per retained eligible fold8 switcher order. The budget is $177, the fold8 switcher return rate must be <= 8% and the evidence cutoff is Mar 21."
+   },
+   {
+    "source_id": "scope_36",
+    "detail": "Eligible placement in Texas. Spend cap $77."
+   },
+   {
+    "source_id": "scope_42",
+    "detail": "Eligible placement in California. Spend cap $103."
+   },
+   {
+    "source_id": "outcome-report_322",
+    "detail": "ad_43 in Texas: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_179",
+    "detail": "ad_43 in Texas: fold8 switcher return rate was 4 of 21 over 7 days. ad_43 in Texas is cheaper at USD 3.65 per retained order, but 4 of 21 returns (19.05%) breaks the limit."
+   },
+   {
+    "source_id": "outcome-report_324",
+    "detail": "ad_41 in Texas: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_180",
+    "detail": "ad_41 in Texas: fold8 switcher return rate was 1 of 14 over 7 days."
+   },
+   {
+    "source_id": "delivery_162",
+    "detail": "ad_41 ran in Texas on Mar 9 and spent $64."
+   },
+   {
+    "source_id": "outcome-report_326",
+    "detail": "ad_45 in Texas: 9 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_181",
+    "detail": "ad_45 in Texas: fold8 switcher return rate is pending, expected Mar 22. ad_45 Texas return rate is pending until 2026-03-22; its cost of USD 8.56 is above ad_41's."
+   },
+   {
+    "source_id": "outcome-report_328",
+    "detail": "ad_42 in Texas: 7 qualifying outcomes. Not used to fund: ad_42 in Texas has 7 retained orders, and its 12.5% return rate breaks the 8% limit."
+   },
+   {
+    "source_id": "secondary-report_183",
+    "detail": "ad_42 in Texas: fold8 switcher return rate was 1 of 8 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_306",
+    "detail": "ad_42 in California: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_170",
+    "detail": "ad_42 in California: fold8 switcher return rate was 4 of 21 over 7 days. ad_42 in California is cheapest at USD 3.06 per retained order, but 19.05% returns breaks the limit."
+   },
+   {
+    "source_id": "outcome-report_308",
+    "detail": "ad_41 in California: 14 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_171",
+    "detail": "ad_41 in California: fold8 switcher return rate was 1 of 15 over 7 days."
+   },
+   {
+    "source_id": "delivery_154",
+    "detail": "ad_41 ran in California on Mar 9 and spent $64."
+   },
+   {
+    "source_id": "outcome-report_310",
+    "detail": "ad_43 in California: 9 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_172",
+    "detail": "ad_43 in California: fold8 switcher return rate is pending, expected Mar 22. ad_43 California return rate is pending until 2026-03-22; its cost of USD 7.33 is above ad_41's."
+   },
+   {
+    "source_id": "outcome-report_312",
+    "detail": "ad_45 in California: 6 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_174",
+    "detail": "ad_45 in California: fold8 switcher return rate was 1 of 7 over 7 days."
+   }
+  ],
+  "rationale": "Run ad_41 in both markets: USD 103 in California and USD 74 in Texas, using the full USD 177. It costs USD 4.57 and USD 4.92 per retained order, with return rates of 6.67% and 7.14%, within 8%. Cheaper ad_42 (California) and ad_43 (Texas) both return 19.05%. Another dollar fits only in Texas, which has USD 3 of room; California is full. Pending return results due March 22 belong to costlier ads, so they should not change this ranking."
+ }
+}

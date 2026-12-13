@@ -1,0 +1,416 @@
+{
+ "case_id": "case_100",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.1,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10980,
+     "cache_read": 48902,
+     "output": 2522,
+     "cost_usd": 0.07405020000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01EWskTTqLtFqrCPBzxrDScS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EWskTTqLtFqrCPBzxrDScS",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_100\",\"campaign_id\":\"campaign_27\",\"question\":\"How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"as_of\":\"2026-05-05\",\"decision_deadline\":\"2026-05-09\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_1383\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1384\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_493\",\"scope_id\":\"scope_1383\",\"ad_id\":\"ad_127\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-04-28\",\"reported_on\":\"2026-04-28\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_494\",\"scope_id\":\"scope_1383\",\"ad_id\":\"ad_127\",\"max_spend_usd\":95.0,\"effective_on\":\"2026-05-04\",\"reported_on\":\"2026-05-04\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_496\",\"scope_id\":\"scope_1383\",\"ad_id\":\"ad_127\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-10\",\"reported_on\":\"2026-05-05\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_495\",\"scope_id\":\"scope_1384\",\"ad_id\":\"ad_128\",\"max_spend_usd\":90.0,\"effective_on\":\"2026-05-04\",\"reported_on\":\"2026-05-04\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_127\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_128\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_129\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01JCUc9ggJQwXKKLNmSpK4NU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JCUc9ggJQwXKKLNmSpK4NU",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"featured_bar_substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2378\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_1383\",\"delivery_date\":\"2026-04-24\",\"impressions\":38057,\"clicks\":2068,\"spend_usd\":661.71,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":5.43,\"reports\":[{\"report_id\":\"outcome-report_4991\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":815,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_4992\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-04-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2389\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":65,\"denominator\":815,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"rate_pct\":7.98}]},{\"delivery_id\":\"delivery_2380\",\"ad_id\":\"ad_129\",\"scope_id\":\"scope_1383\",\"delivery_date\":\"2026-04-24\",\"impressions\":47478,\"clicks\":1532,\"spend_usd\":661.71,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.23,\"reports\":[{\"report_id\":\"outcome-report_4995\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":508,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_4996\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-04-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2391\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":78,\"denominator\":507,\"window_days\":3,\"reported_on\":\"2026-04-30\",\"rate_pct\":15.38}]},{\"delivery_id\":\"delivery_2379\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_1384\",\"delivery_date\":\"2026-04-24\",\"impressions\":52254,\"clicks\":2422,\"spend_usd\":661.71,\"region\":\"Midwest\",\"eligible_scope\":true,\"click_through_rate_pct\":4.64,\"reports\":[{\"report_id\":\"outcome-report_4993\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":840,\"reported_on\":\"2026-04-25\"},{\"report_id\":\"outcome-report_4994\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-04-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2390\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":64,\"denominator\":840,\"window_days\":3,\"reported_on\":\"2026-04-27\",\"rate_pct\":7.62}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_1383\",\"delivery_ids\":[\"delivery_2378\"],\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"cost_per_outcome\":4.7265,\"primary_value\":4.7265,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":65,\"secondary_denominator\":815,\"secondary_rate_pct\":7.9755,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_129\",\"scope_id\":\"scope_1383\",\"delivery_ids\":[\"delivery_2380\"],\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"cost_per_outcome\":3.3761,\"primary_value\":3.3761,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":78,\"secondary_denominator\":507,\"secondary_rate_pct\":15.3846,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_1384\",\"delivery_ids\":[\"delivery_2379\"],\"spend_usd\":661.71,\"qualifying_outcomes\":91,\"cost_per_outcome\":7.2715,\"primary_value\":7.2715,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":840,\"secondary_rate_pct\":7.619,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01WfbhD3Bv7ZXabL5CzBPQki",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WfbhD3Bv7ZXabL5CzBPQki",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01EmsSFePwxHP37GvDNq7M9p",
+     "input": {
+      "ad_id": "ad_127",
+      "delivery_id": "delivery_2378"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EmsSFePwxHP37GvDNq7M9p",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_127\", \"copy\": \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "creme-bars-15s-1419606686685883.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 93629 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01FJEHvGPBECPsYtNyD7jotW",
+     "input": {
+      "ad_id": "ad_128",
+      "delivery_id": "delivery_2379"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FJEHvGPBECPsYtNyD7jotW",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_128\", \"copy\": \"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "creme-bars-6s-1071196952278470.mp4: 6.1s video, frames left to right then down at 00:00.4, 00:01.1, 00:01.9, 00:02.6, 00:03.4, 00:04.2, 00:04.9, 00:05.7",
+      "[image, 105305 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01M6mhdUAQDtHGVT9YQFWX6s",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01M6mhdUAQDtHGVT9YQFWX6s",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"allocation_usd\":65}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_127 in scope_1383 gets $95, bound by ad cap\",\"ad_128 in scope_1384 gets $65, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_1383\",\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"cost_per_outcome\":4.7265,\"primary_value\":4.7265,\"secondary_rate_pct\":7.9755,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":95.0},{\"ad_id\":\"ad_129\",\"scope_id\":\"scope_1383\",\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"cost_per_outcome\":3.3761,\"primary_value\":3.3761,\"secondary_rate_pct\":15.3846,\"meets_limit\":false,\"scope_cap_usd\":160.0,\"blocked_because\":[\"featured_bar_substitution_rate 15.38% breaks <=10%\"]},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_1384\",\"spend_usd\":661.71,\"qualifying_outcomes\":91,\"cost_per_outcome\":7.2715,\"primary_value\":7.2715,\"secondary_rate_pct\":7.619,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":90.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01FctW7dfVmAPhYWw9CTnLwk",
+     "input": {
+      "ad_id": "ad_127",
+      "delivery_id": "delivery_2378",
+      "start_s": 0,
+      "end_s": 2
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FctW7dfVmAPhYWw9CTnLwk",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_127\", \"copy\": \"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "creme-bars-15s-1419606686685883.mp4: 15.0s video, frames left to right then down at 00:00.1, 00:00.4, 00:00.6, 00:00.9, 00:01.1, 00:01.4, 00:01.6, 00:01.9",
+      "[image, 90152 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01UvTPTymoY5YQJmVhbc5emV",
+     "input": {
+      "rationale": "Spend $95 on ad_127 in Northeast and $65 on ad_128 in Midwest, using all $160. ad_127 costs $4.73 per retained order with 7.98% substitution and is capped at $95. ad_128 costs $7.27 with 7.62% substitution. ad_129 is cheaper at $3.38 but fails the 10% limit at 15.38%. The unapproved first-flavor test should not affect today’s spend. ad_127’s higher $160 cap starts May 10, not now.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_127",
+        "element": "Opening shot (test variant only)",
+        "proposed_change": "Replace the first second, where the rider takes the bar from her bag and holds it up, with a close-up of one hand holding only the Salted Caramel pack against the blurred train. Keep the flavor, the rest of the video, the copy and the \"Shop Now\" button unchanged. The current cut stays in today's rollout.",
+        "reason": "This isolates the first-flavor shot the draft question asks about. Whether it raises retained orders is untested.",
+        "reference": "ad_127 00:00–00:01: rider holding the Salted Caramel bar; ad_128 00:00–00:01: isolated Salted Caramel hand shot",
+        "source_id": "delivery_2378"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current opening",
+         "isolated first-flavor opening"
+        ],
+        "varied": [
+         "First second of video: in-scene rider with Salted Caramel bar versus isolated Salted Caramel pack close-up"
+        ],
+        "held_fixed": [
+         "ad_127 copy and Shop Now CTA",
+         "Remaining video and 15-second length",
+         "Salted Caramel as first flavor shown",
+         "Northeast scope_1383 audience, Facebook feed, iOS mobile",
+         "Offer",
+         "Same dates",
+         "Equal spend per arm",
+         "Randomly assigned, non-overlapping people"
+        ],
+        "decision_rule": "Switch to the isolated opening only if its cost per retained featured-bar order is lower than the current opening, the uncertainty interval on the difference excludes no change, and its substitution rate is 10% or less. If the result is unclear or substitution is pending or above 10%, keep the current opening.",
+        "timing": "Run only after approval. It does not change today's allocation. Price, sample size and dates still need to be set, within the USD 310 testing allowance."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2380",
+        "detail": "ad_129 has the lowest cost at $3.38 per retained order but 15.38% substitution (78 of 507), above the 10% limit, so it gets no spend."
+       },
+       {
+        "source_id": "ad-limit_494",
+        "detail": "The in-force cap for ad_127 in scope_1383 is $95."
+       },
+       {
+        "source_id": "ad-limit_496",
+        "detail": "The $160 cap for ad_127 is not effective until 2026-05-10."
+       },
+       {
+        "source_id": "ad_128",
+        "detail": "ad_128 already opens on an isolated Salted Caramel shot, but it differs from ad_127 in copy, length, market and device, so it cannot show the effect of that shot. No completed comparison is recorded."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UvTPTymoY5YQJmVhbc5emV",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_127 in scope_1383 gets $95, bound by ad cap",
+     "ad_128 in scope_1384 gets $65, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_127",
+     "ad_128",
+     "ad_127"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_100",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "allocation_usd": 95
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_1384"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.98,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_129",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 15.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_1384"
+    },
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.62,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "element": "Opening shot (test variant only)",
+    "proposed_change": "Replace the first second, where the rider takes the bar from her bag and holds it up, with a close-up of one hand holding only the Salted Caramel pack against the blurred train. Keep the flavor, the rest of the video, the copy and the \"Shop Now\" button unchanged. The current cut stays in today's rollout.",
+    "reason": "This isolates the first-flavor shot the draft question asks about. Whether it raises retained orders is untested.",
+    "reference": "ad_127 00:00–00:01: rider holding the Salted Caramel bar; ad_128 00:00–00:01: isolated Salted Caramel hand shot",
+    "source_id": "delivery_2378"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current opening",
+     "isolated first-flavor opening"
+    ],
+    "varied": [
+     "First second of video: in-scene rider with Salted Caramel bar versus isolated Salted Caramel pack close-up"
+    ],
+    "held_fixed": [
+     "ad_127 copy and Shop Now CTA",
+     "Remaining video and 15-second length",
+     "Salted Caramel as first flavor shown",
+     "Northeast scope_1383 audience, Facebook feed, iOS mobile",
+     "Offer",
+     "Same dates",
+     "Equal spend per arm",
+     "Randomly assigned, non-overlapping people"
+    ],
+    "decision_rule": "Switch to the isolated opening only if its cost per retained featured-bar order is lower than the current opening, the uncertainty interval on the difference excludes no change, and its substitution rate is 10% or less. If the result is unclear or substitution is pending or above 10%, keep the current opening.",
+    "timing": "Run only after approval. It does not change today's allocation. Price, sample size and dates still need to be set, within the USD 310 testing allowance."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_100",
+    "detail": "Lower cost per retained order with featured creme bar. The budget is $160, the featured bar substitution rate must be <= 10% and the evidence cutoff is May 5."
+   },
+   {
+    "source_id": "scope_1383",
+    "detail": "Eligible placement in Northeast. Spend cap $160."
+   },
+   {
+    "source_id": "scope_1384",
+    "detail": "Eligible placement in Midwest. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_4992",
+    "detail": "ad_127 in Northeast: 140 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2389",
+    "detail": "ad_127 in Northeast: featured bar substitution rate was 65 of 815 over 3 days."
+   },
+   {
+    "source_id": "delivery_2378",
+    "detail": "ad_127 ran in Northeast on Apr 24 and spent $661.71."
+   },
+   {
+    "source_id": "ad-limit_494",
+    "detail": "ad_127 in Northeast is capped at $95 at the cutoff. The in-force cap for ad_127 in scope_1383 is $95."
+   },
+   {
+    "source_id": "outcome-report_4996",
+    "detail": "ad_129 in Northeast: 196 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2391",
+    "detail": "ad_129 in Northeast: featured bar substitution rate was 78 of 507 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4994",
+    "detail": "ad_128 in Midwest: 91 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2390",
+    "detail": "ad_128 in Midwest: featured bar substitution rate was 64 of 840 over 3 days."
+   },
+   {
+    "source_id": "delivery_2379",
+    "detail": "ad_128 ran in Midwest on Apr 24 and spent $661.71."
+   },
+   {
+    "source_id": "ad-limit_495",
+    "detail": "ad_128 in Midwest is capped at $90 at the cutoff."
+   },
+   {
+    "source_id": "delivery_2380",
+    "detail": "ad_129 has the lowest cost at $3.38 per retained order but 15.38% substitution (78 of 507), above the 10% limit, so it gets no spend."
+   },
+   {
+    "source_id": "ad-limit_496",
+    "detail": "The $160 cap for ad_127 is not effective until 2026-05-10."
+   },
+   {
+    "source_id": "ad_128",
+    "detail": "ad_128 already opens on an isolated Salted Caramel shot, but it differs from ad_127 in copy, length, market and device, so it cannot show the effect of that shot. No completed comparison is recorded."
+   }
+  ],
+  "rationale": "Spend $95 on ad_127 in Northeast and $65 on ad_128 in Midwest, using all $160. ad_127 costs $4.73 per retained order with 7.98% substitution and is capped at $95. ad_128 costs $7.27 with 7.62% substitution. ad_129 is cheaper at $3.38 but fails the 10% limit at 15.38%. The unapproved first-flavor test should not affect today’s spend. ad_127’s higher $160 cap starts May 10, not now."
+ }
+}

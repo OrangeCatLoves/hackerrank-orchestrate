@@ -1,0 +1,253 @@
+{
+ "case_id": "case_448",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.4,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6817,
+     "cache_read": 31531,
+     "output": 1498,
+     "cost_usd": 0.0454171
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01PvrUQ7mCawTqqt37oGbfek",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PvrUQ7mCawTqqt37oGbfek",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_448\",\"campaign_id\":\"campaign_21\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2255 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\",\"as_of\":\"2026-10-18\",\"decision_deadline\":\"2026-10-22\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_first_app_order_from_new_install\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# PUMA · Turn early-access interest into a first PUMA app order\\n\\n- **Campaign ID** `campaign_21`\\n\\n## What the campaign is about\\n\\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first app order.\\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\\n\\n## Budget\\n\\n- **Total budget** USD 740.\\n- **Testing allowance** Up to USD 370 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\\n\",\"scopes\":[{\"scope_id\":\"scope_1291\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"PUMA app users who have yet to place their first order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1292\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"PUMA app users who have yet to place their first order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1293\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"PUMA app users who have yet to place their first order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_97\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media\":[\"app-early-access-1829335934289583.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_98\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media\":[\"app-exclusive-drops-1080446293931056.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01PMuqxpyddAdn3o8ejV8CfV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PMuqxpyddAdn3o8ejV8CfV",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2255\",\"ad_id\":\"ad_97\",\"scope_id\":\"scope_1291\",\"delivery_date\":\"2026-09-16\",\"impressions\":79390,\"clicks\":2980,\"spend_usd\":777.2,\"region\":\"Colorado\",\"eligible_scope\":false,\"click_through_rate_pct\":3.75,\"reports\":[{\"report_id\":\"outcome-report_4739\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2980,\"reported_on\":\"2026-09-17\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-10 through 2026-09-16.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2252\",\"ad_id\":\"ad_97\",\"scope_id\":\"scope_1292\",\"delivery_date\":\"2026-10-07\",\"impressions\":71260,\"clicks\":1550,\"spend_usd\":822.9,\"region\":\"Colorado\",\"eligible_scope\":true,\"click_through_rate_pct\":2.18,\"reports\":[{\"report_id\":\"outcome-report_4738\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1550,\"reported_on\":\"2026-10-08\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-10-01 through 2026-10-07.\"},{\"report_id\":\"outcome-report_4732\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":470,\"reported_on\":\"2026-10-09\"},{\"report_id\":\"outcome-report_4733\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-10-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2278\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":40,\"denominator\":470,\"window_days\":7,\"reported_on\":\"2026-10-15\",\"rate_pct\":8.51}]},{\"delivery_id\":\"delivery_2253\",\"ad_id\":\"ad_98\",\"scope_id\":\"scope_1292\",\"delivery_date\":\"2026-10-07\",\"impressions\":47917,\"clicks\":931,\"spend_usd\":822.9,\"region\":\"Colorado\",\"eligible_scope\":true,\"click_through_rate_pct\":1.94,\"reports\":[{\"report_id\":\"outcome-report_4734\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":357,\"reported_on\":\"2026-10-09\"},{\"report_id\":\"outcome-report_4735\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-10-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2279\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":28,\"denominator\":357,\"window_days\":7,\"reported_on\":\"2026-10-17\",\"rate_pct\":7.84}]},{\"delivery_id\":\"delivery_2254\",\"ad_id\":\"ad_98\",\"scope_id\":\"scope_1293\",\"delivery_date\":\"2026-09-09\",\"impressions\":85343,\"clicks\":1868,\"spend_usd\":969.2,\"region\":\"Texas\",\"eligible_scope\":false,\"click_through_rate_pct\":2.19,\"reports\":[{\"report_id\":\"outcome-report_4736\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":800,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_4737\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":240,\"reported_on\":\"2026-09-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2280\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":60,\"denominator\":800,\"window_days\":7,\"reported_on\":\"2026-09-18\",\"rate_pct\":7.5}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_1292\",\"delivery_ids\":[\"delivery_2252\"],\"spend_usd\":822.9,\"qualifying_outcomes\":140,\"cost_per_outcome\":5.8779,\"primary_value\":5.8779,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":470,\"secondary_rate_pct\":8.5106,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_1292\",\"delivery_ids\":[\"delivery_2253\"],\"spend_usd\":822.9,\"qualifying_outcomes\":100,\"cost_per_outcome\":8.229,\"primary_value\":8.229,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":357,\"secondary_rate_pct\":7.8431,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_013BbqDaB7B5pdxKU6skZhuL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013BbqDaB7B5pdxKU6skZhuL",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_0128edyhwgSqsWaZUEpfN4Fu",
+     "input": {
+      "delivery_id": "delivery_2255"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0128edyhwgSqsWaZUEpfN4Fu",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2255\",\"ad_id\":\"ad_97\",\"delivery_date\":\"2026-09-16\",\"impressions\":79390,\"clicks\":2980,\"interactions\":3680,\"spend_usd\":777.2,\"source\":\"campaign\",\"brand\":\"PUMA\",\"click_through_rate_pct\":3.75,\"interaction_rate_pct\":4.64,\"placement\":{\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"PUMA app users who have yet to place their first order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4739\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2980,\"reported_on\":\"2026-09-17\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-10 through 2026-09-16.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2252\",\"ad_id\":\"ad_97\",\"delivery_date\":\"2026-10-07\",\"impressions\":71260,\"clicks\":1550,\"interactions\":2060,\"spend_usd\":822.9,\"source\":\"campaign\",\"brand\":\"PUMA\",\"click_through_rate_pct\":2.18,\"interaction_rate_pct\":2.89,\"placement\":{\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"PUMA app users who have yet to place their first order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4738\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1550,\"reported_on\":\"2026-10-08\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-10-01 through 2026-10-07.\"},{\"report_id\":\"outcome-report_4732\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":470,\"reported_on\":\"2026-10-09\"},{\"report_id\":\"outcome-report_4733\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-10-11\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2253\",\"ad_id\":\"ad_98\",\"delivery_date\":\"2026-10-07\",\"impressions\":47917,\"clicks\":931,\"interactions\":1202,\"spend_usd\":822.9,\"source\":\"campaign\",\"brand\":\"PUMA\",\"click_through_rate_pct\":1.94,\"interaction_rate_pct\":2.51,\"placement\":{\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"PUMA app users who have yet to place their first order\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4734\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":357,\"reported_on\":\"2026-10-09\"},{\"report_id\":\"outcome-report_4735\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-10-11\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2252\":[],\"delivery_2253\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015R2zxy5ZgQ7BMBWtqs8Nx4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015R2zxy5ZgQ7BMBWtqs8Nx4",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1292\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_97 in scope_1292 gets $130, bound by remaining budget\",\"ad_98 in scope_1292 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_1292\",\"spend_usd\":822.9,\"qualifying_outcomes\":140,\"cost_per_outcome\":5.8779,\"primary_value\":5.8779,\"secondary_rate_pct\":8.5106,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_1292\",\"spend_usd\":822.9,\"qualifying_outcomes\":100,\"cost_per_outcome\":8.229,\"primary_value\":8.229,\"secondary_rate_pct\":7.8431,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01XNXgYj5EkowMFquwmbndeZ",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2255",
+        "detail": "Rejected as an order or uninstall benchmark: it has no fulfilled first app order or uninstall report and ran in scope_1291, which is not eligible. Its 3.75% click-through rate is only an engagement reference."
+       },
+       {
+        "source_id": "outcome-report_4739",
+        "detail": "Reference reports paid outbound clicks only: 2980 for 2026-09-10 through 2026-09-16."
+       },
+       {
+        "source_id": "outcome-report_4738",
+        "detail": "ad_97 in scope_1292 uses the same paid outbound click definition: 1550 clicks for 2026-10-01 through 2026-10-07, a 2.18% click-through rate."
+       },
+       {
+        "source_id": "delivery_2253",
+        "detail": "ad_98 in scope_1292 also passes the uninstall limit at 7.84% but costs USD 8.23 per fulfilled first app order (100 orders on USD 822.90)."
+       }
+      ],
+      "rationale": "Spend the full USD 130 on ad_97 in Colorado (scope_1292). It delivered fulfilled first app orders at USD 5.88 each, against USD 8.23 for ad_98, with 8.51% uninstalls, within the 10% limit. delivery_2255 is no order benchmark: it records only clicks, in an ineligible scope. Its 3.75% click-through (ad_97 now: 2.18%) can only serve as an engagement reference. Nothing is left over. New order or uninstall results could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XNXgYj5EkowMFquwmbndeZ",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_97 in scope_1292 gets $130, bound by remaining budget",
+     "ad_98 in scope_1292 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_448",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_1292"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_1292"
+    },
+    "spend_usd": 822.9,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.51,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1292"
+    },
+    "spend_usd": 822.9,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.23,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_448",
+    "detail": "Lower cost per fulfilled first app order from new install. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Oct 18."
+   },
+   {
+    "source_id": "scope_1292",
+    "detail": "Eligible placement in Colorado. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4733",
+    "detail": "ad_97 in Colorado: 140 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2278",
+    "detail": "ad_97 in Colorado: seven day uninstall rate was 40 of 470 over 7 days."
+   },
+   {
+    "source_id": "delivery_2252",
+    "detail": "ad_97 ran in Colorado on Oct 7 and spent $822.90."
+   },
+   {
+    "source_id": "outcome-report_4735",
+    "detail": "ad_98 in Colorado: 100 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2279",
+    "detail": "ad_98 in Colorado: seven day uninstall rate was 28 of 357 over 7 days."
+   },
+   {
+    "source_id": "delivery_2255",
+    "detail": "Rejected as an order or uninstall benchmark: it has no fulfilled first app order or uninstall report and ran in scope_1291, which is not eligible. Its 3.75% click-through rate is only an engagement reference."
+   },
+   {
+    "source_id": "outcome-report_4739",
+    "detail": "Reference reports paid outbound clicks only: 2980 for 2026-09-10 through 2026-09-16."
+   },
+   {
+    "source_id": "outcome-report_4738",
+    "detail": "ad_97 in scope_1292 uses the same paid outbound click definition: 1550 clicks for 2026-10-01 through 2026-10-07, a 2.18% click-through rate."
+   },
+   {
+    "source_id": "delivery_2253",
+    "detail": "ad_98 in scope_1292 also passes the uninstall limit at 7.84% but costs USD 8.23 per fulfilled first app order (100 orders on USD 822.90)."
+   }
+  ],
+  "rationale": "Spend the full USD 130 on ad_97 in Colorado (scope_1292). It delivered fulfilled first app orders at USD 5.88 each, against USD 8.23 for ad_98, with 8.51% uninstalls, within the 10% limit. delivery_2255 is no order benchmark: it records only clicks, in an ineligible scope. Its 3.75% click-through (ad_97 now: 2.18%) can only serve as an engagement reference. Nothing is left over. New order or uninstall results could change the choice."
+ }
+}

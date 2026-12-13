@@ -1,0 +1,469 @@
+{
+ "case_id": "case_126",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 27.6,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 13720,
+     "cache_read": 54137,
+     "output": 3288,
+     "cost_usd": 0.0931937
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01TjTfrabzsDTbWEBZn8SD5e",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TjTfrabzsDTbWEBZn8SD5e",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_126\",\"campaign_id\":\"campaign_24\",\"question\":\"The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-02-06\",\"decision_deadline\":\"2026-02-09\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1120\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1121\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_803\",\"scope_id\":\"scope_1120\",\"ad_id\":\"ad_199\",\"max_spend_usd\":145.0,\"effective_on\":\"2026-02-03\",\"reported_on\":\"2026-02-03\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_805\",\"scope_id\":\"scope_1120\",\"ad_id\":\"ad_198\",\"max_spend_usd\":145.0,\"effective_on\":\"2026-02-03\",\"reported_on\":\"2026-02-03\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_807\",\"scope_id\":\"scope_1120\",\"ad_id\":\"ad_199\",\"max_spend_usd\":145.0,\"effective_on\":\"2026-02-05\",\"reported_on\":\"2026-02-05\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_808\",\"scope_id\":\"scope_1120\",\"ad_id\":\"ad_198\",\"max_spend_usd\":145.0,\"effective_on\":\"2026-02-05\",\"reported_on\":\"2026-02-05\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_116\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":null,\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_198\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_199\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_014C3z3FWRbCeXGMU1paxJtJ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014C3z3FWRbCeXGMU1paxJtJ",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"post_publish_verification_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2015\",\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\",\"delivery_date\":\"2025-10-07\",\"impressions\":56951,\"clicks\":1323,\"spend_usd\":801.9,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.32,\"reports\":[{\"report_id\":\"outcome-report_4233\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":558,\"reported_on\":\"2025-10-24\"},{\"report_id\":\"outcome-report_4234\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":99,\"reported_on\":\"2025-10-27\"},{\"report_id\":\"outcome-report_5230\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":53,\"reported_on\":\"2026-02-06\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2077\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":36,\"denominator\":558,\"window_days\":3,\"reported_on\":\"2025-10-27\",\"rate_pct\":6.45}],\"played_window_s\":[0.0,5.2],\"video_segments\":[{\"id\":\"video-segment_546\",\"from_s\":0.0,\"to_s\":1.663,\"starts\":13099,\"reached_end\":10348,\"cta_clicks\":39,\"cta_clicks_per_100_starts\":0.3,\"retention_pct\":79.0},{\"id\":\"video-segment_547\",\"from_s\":1.663,\"to_s\":3.691,\"starts\":10348,\"reached_end\":8121,\"cta_clicks\":66,\"cta_clicks_per_100_starts\":0.64,\"retention_pct\":78.48},{\"id\":\"video-segment_548\",\"from_s\":3.691,\"to_s\":5.2,\"starts\":8121,\"reached_end\":7204,\"cta_clicks\":52,\"cta_clicks_per_100_starts\":0.64,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_2016\",\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\",\"delivery_date\":\"2025-10-07\",\"impressions\":75214,\"clicks\":2256,\"spend_usd\":801.9,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.0,\"reports\":[{\"report_id\":\"outcome-report_4235\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":612,\"reported_on\":\"2025-10-24\"},{\"report_id\":\"outcome-report_4236\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":99,\"reported_on\":\"2025-10-27\"},{\"report_id\":\"outcome-report_5231\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":39,\"reported_on\":\"2026-02-06\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2078\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":45,\"denominator\":612,\"window_days\":3,\"reported_on\":\"2025-10-30\",\"rate_pct\":7.35}],\"played_window_s\":[6.3,11.5],\"video_segments\":[{\"id\":\"video-segment_543\",\"from_s\":6.3,\"to_s\":7.963,\"starts\":17299,\"reached_end\":13666,\"cta_clicks\":67,\"cta_clicks_per_100_starts\":0.39,\"retention_pct\":79.0},{\"id\":\"video-segment_544\",\"from_s\":7.963,\"to_s\":9.991,\"starts\":13666,\"reached_end\":10725,\"cta_clicks\":112,\"cta_clicks_per_100_starts\":0.82,\"retention_pct\":78.48},{\"id\":\"video-segment_545\",\"from_s\":9.991,\"to_s\":11.5,\"starts\":10725,\"reached_end\":9514,\"cta_clicks\":90,\"cta_clicks_per_100_starts\":0.84,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_2017\",\"ad_id\":\"ad_116\",\"scope_id\":\"scope_1121\",\"delivery_date\":\"2025-10-09\",\"impressions\":62860,\"clicks\":2425,\"spend_usd\":906.93,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":3.86,\"reports\":[{\"report_id\":\"outcome-report_4237\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":1173,\"reported_on\":\"2025-10-10\"},{\"report_id\":\"outcome-report_4238\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":153,\"reported_on\":\"2025-10-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2079\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":85,\"denominator\":1173,\"window_days\":3,\"reported_on\":\"2025-10-14\",\"rate_pct\":7.25}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\",\"delivery_ids\":[\"delivery_2015\"],\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"cost_per_outcome\":15.1302,\"primary_value\":15.1302,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":558,\"secondary_rate_pct\":6.4516,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\",\"delivery_ids\":[\"delivery_2016\"],\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"cost_per_outcome\":20.5615,\"primary_value\":20.5615,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":45,\"secondary_denominator\":612,\"secondary_rate_pct\":7.3529,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01VKQJKqx6PDX88TwpvCAod2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VKQJKqx6PDX88TwpvCAod2",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_126\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\",\"delivery_ids\":[\"delivery_2016\"],\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"cost_per_outcome\":20.5615,\"primary_value\":20.5615,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":45,\"secondary_denominator\":612,\"secondary_rate_pct\":7.3529,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5231\"],\"secondary_report_ids\":[\"secondary-report_2078\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2016\",\"scope_id\":\"scope_1120\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2016 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-02-05\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\",\"delivery_ids\":[\"delivery_2015\"],\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"cost_per_outcome\":15.1302,\"primary_value\":15.1302,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":558,\"secondary_rate_pct\":6.4516,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5230\"],\"secondary_report_ids\":[\"secondary-report_2077\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2015\",\"scope_id\":\"scope_1120\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2015 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-02-05\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.359,\"low\":0.899,\"high\":2.055,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01UGMB8hgfBzBms9zJTwbAzF",
+     "input": {
+      "ad_id": "ad_199",
+      "delivery_id": "delivery_2015"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UGMB8hgfBzBms9zJTwbAzF",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_199\", \"copy\": \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\", \"cta\": null, \"note\": \"Only 00:00.0 to 00:05.2 is recorded as played in delivery_2015.\"}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:00.3, 00:01.0, 00:01.6, 00:02.3, 00:02.9, 00:03.6, 00:04.2, 00:04.9",
+      "[image, 75638 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01RNh7xPr8UZmhPojPumJNZW",
+     "input": {
+      "ad_id": "ad_198",
+      "delivery_id": "delivery_2016"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RNh7xPr8UZmhPojPumJNZW",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_198\", \"copy\": \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\", \"cta\": null, \"note\": \"Only 00:06.3 to 00:11.5 is recorded as played in delivery_2016.\"}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:06.6, 00:07.3, 00:07.9, 00:08.6, 00:09.2, 00:09.9, 00:10.5, 00:11.2",
+      "[image, 114017 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_0114HaLy3z7dehQkEA3itcwP",
+     "input": {
+      "governing_reports": {
+       "delivery_2015": "outcome-report_5230",
+       "delivery_2016": "outcome-report_5231"
+      },
+      "exclusions": [
+       {
+        "ad_id": "ad_198",
+        "scope_id": "scope_1120",
+        "reason": "Played window 00:06.3-00:11.5 shows only the populated schedule and never the group-chat problem.",
+        "condition_quote": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0114HaLy3z7dehQkEA3itcwP",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_199 in scope_1120 gets $145, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\",\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"cost_per_outcome\":15.1302,\"primary_value\":15.1302,\"secondary_rate_pct\":6.4516,\"meets_limit\":true,\"scope_cap_usd\":145.0,\"ad_cap_usd\":145.0},{\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\",\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"cost_per_outcome\":20.5615,\"primary_value\":20.5615,\"secondary_rate_pct\":7.3529,\"meets_limit\":true,\"scope_cap_usd\":145.0,\"ad_cap_usd\":145.0,\"blocked_because\":[\"excluded by you: Played window 00:06.3-00:11.5 shows only the populated schedule and never the group-chat problem.\"]}],\"rules\":{\"governing_reports\":{\"delivery_2015\":\"outcome-report_5230\",\"delivery_2016\":\"outcome-report_5231\"},\"exclusions\":[{\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\",\"reason\":\"Played window 00:06.3-00:11.5 shows only the populated schedule and never the group-chat problem.\",\"condition_quote\":\"The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01B2Eook78tsNDfe49E973Wm",
+     "input": {
+      "ad_id": "ad_199",
+      "delivery_id": "delivery_2015",
+      "start_s": 0,
+      "end_s": 1.2
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01B2Eook78tsNDfe49E973Wm",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_199\", \"copy\": \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\", \"cta\": null, \"note\": null}",
+      "tools-that-fit-15s-2671352843267916.mp4: 15.0s video, frames left to right then down at 00:00.1, 00:00.2, 00:00.4, 00:00.5, 00:00.7, 00:00.8, 00:01.0, 00:01.1",
+      "[image, 80576 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01VZCNzfkUxETgfEmZyzpFcP",
+     "input": {
+      "rationale": "Put all USD 145 into ad_199 in the Northeast; it can go live today with its 00:00–00:05.2 cut. Final results: 53 verified publications at USD 15.13, 6.45% failure. ad_198 (39 at USD 20.56, 7.35%) never shows the group chat. The gap could be chance, and whole edits differed. Nothing is left over. Test the caption opening next; it needs separate funding.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_199",
+        "element": "Opening cue and played footage (keep)",
+        "proposed_change": "Ship the 00:00–00:05.2 cut as delivered: the headline \"Still sorting shifts in the group chat?\" over the Damson & Rye crew chat, then the Lovable prompt being typed. Keep the current caption and add no CTA.",
+        "reason": "The signed handoff requires the group-chat problem to be visible before any build workflow, and this cut does that.",
+        "reference": "00:00.1–00:00.8 shows the chat messages \"Anyone take my Thu close?\", \"Running 10 late\", \"Off Fri–Mon?\"; the prompt box appears at about 00:01.0",
+        "source_id": "ad-limit_807"
+       },
+       {
+        "ad_variant_id": "ad_199",
+        "element": "Caption (test only, not for today's launch)",
+        "proposed_change": "Change the caption to \"Turn the shift group chat into one shared schedule. Build the assigned starter workflow, check that it works, and verify the URL after you publish.\" Keep the video unchanged.",
+        "reason": "This links the caption to the opening problem. It is an untested hypothesis, and the change to the approved package needs sign-off before it runs.",
+        "reference": "Current caption: \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\"",
+        "source_id": "delivery_2015"
+       },
+       {
+        "ad_variant_id": "ad_198",
+        "element": "Played window (hold from this slot)",
+        "proposed_change": "Do not run the 00:06.3–00:11.5 cut in this awareness slot.",
+        "reason": "It shows the populated schedule and \"One schedule the whole team can see\" but never the group-chat problem. The earlier spec asking for the schedule is superseded.",
+        "reference": "00:06.6–00:11.2: weekly schedule only, no group chat",
+        "source_id": "ad-limit_808"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_126",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Played portion of the same 15s master: ad_198 ran 00:06.3–00:11.5 (populated schedule, team-visibility headline); ad_199 ran 00:00–00:05.2 (group-chat problem, then typed prompt)"
+        ],
+        "held_fixed": [
+         "Eligible randomized Northeast audience",
+         "Facebook feed mobile iOS placement",
+         "Delivery date",
+         "Offer and destination",
+         "Caption copy",
+         "Spend of USD 801.90 per arm"
+        ],
+        "finding": "arm_01 (ad_198): USD 801.90, 39 verified publications, USD 20.56 each, failure rate 7.35% (45/612), within the 10% limit. arm_02 (ad_199): USD 801.90, 53 publications, USD 15.13 each, failure rate 6.45% (36/558), within the limit. arm_02 gave 1.36 times the publications per dollar, but the interval of 0.90 to 2.06 includes no difference. Footage, headline and on-screen content all differ, so no single element can be credited."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current_caption",
+         "group_chat_caption"
+        ],
+        "varied": [
+         "Opening sentence of the caption: the group-chat caption adds \"Turn the shift group chat into one shared schedule.\" before the current text"
+        ],
+        "held_fixed": [
+         "ad_199 footage 00:00–00:05.2 with the group-chat opening cue",
+         "Northeast first-time builders, US, en-US, age 35-44",
+         "Facebook feed, mobile iOS",
+         "Offer and destination",
+         "No CTA button, as now",
+         "Same dates and equal spend per arm",
+         "Verified first publication definition and 3-day failure window"
+        ],
+        "decision_rule": "Randomize eligible builders into mutually exclusive arms. Switch to the new caption only if its cost per verified first publication is lower, the interval for the difference excludes no difference, and its post-publish verification failure rate is at or below 10%. If unclear or the limit fails, keep the current caption.",
+        "timing": "After today's launch, once separate funding and sign-off on the new caption are in place. Read only after publication and failure checks settle. No test price or sample size is on record."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_807",
+        "detail": "In-force handoff for ad_199: group-chat problem must be visible before any build workflow; applies to footage that played. Caps the ad at USD 145."
+       },
+       {
+        "source_id": "ad-limit_808",
+        "detail": "Same in-force condition for ad_198, which its played window fails."
+       },
+       {
+        "source_id": "ab-test_126",
+        "detail": "Outcomes per dollar ratio 1.36, interval 0.90 to 2.06, so the difference could be chance."
+       },
+       {
+        "source_id": "outcome-report_5231",
+        "detail": "Final deduplicated count of 39 for ad_198 replaces the earlier 99."
+       },
+       {
+        "source_id": "outcome-report_5230",
+        "detail": "Final deduplicated count of 53 for ad_199 replaces the earlier 99."
+       },
+       {
+        "source_id": "delivery_2017",
+        "detail": "ad_116 ran on the West Coast, which is not an eligible scope, so it cannot support spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VZCNzfkUxETgfEmZyzpFcP",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_2015": "outcome-report_5230",
+      "delivery_2016": "outcome-report_5231"
+     },
+     "exclusions": [
+      {
+       "ad_id": "ad_198",
+       "scope_id": "scope_1120",
+       "reason": "Played window 00:06.3-00:11.5 shows only the populated schedule and never the group-chat problem.",
+       "condition_quote": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow."
+      }
+     ]
+    },
+    "steps": [
+     "ad_199 in scope_1120 gets $145, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_199",
+     "ad_198",
+     "ad_199"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_126",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_199",
+    "scope": {
+     "scope_id": "scope_1120"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_199",
+    "scope": {
+     "scope_id": "scope_1120"
+    },
+    "spend_usd": 801.9,
+    "qualifying_outcomes": 53,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 15.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_198",
+    "scope": {
+     "scope_id": "scope_1120"
+    },
+    "spend_usd": 801.9,
+    "qualifying_outcomes": 39,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 20.56,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_199",
+    "element": "Opening cue and played footage (keep)",
+    "proposed_change": "Ship the 00:00–00:05.2 cut as delivered: the headline \"Still sorting shifts in the group chat?\" over the Damson & Rye crew chat, then the Lovable prompt being typed. Keep the current caption and add no CTA.",
+    "reason": "The signed handoff requires the group-chat problem to be visible before any build workflow, and this cut does that.",
+    "reference": "00:00.1–00:00.8 shows the chat messages \"Anyone take my Thu close?\", \"Running 10 late\", \"Off Fri–Mon?\"; the prompt box appears at about 00:01.0",
+    "source_id": "ad-limit_807"
+   },
+   {
+    "ad_variant_id": "ad_199",
+    "element": "Caption (test only, not for today's launch)",
+    "proposed_change": "Change the caption to \"Turn the shift group chat into one shared schedule. Build the assigned starter workflow, check that it works, and verify the URL after you publish.\" Keep the video unchanged.",
+    "reason": "This links the caption to the opening problem. It is an untested hypothesis, and the change to the approved package needs sign-off before it runs.",
+    "reference": "Current caption: \"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\"",
+    "source_id": "delivery_2015"
+   },
+   {
+    "ad_variant_id": "ad_198",
+    "element": "Played window (hold from this slot)",
+    "proposed_change": "Do not run the 00:06.3–00:11.5 cut in this awareness slot.",
+    "reason": "It shows the populated schedule and \"One schedule the whole team can see\" but never the group-chat problem. The earlier spec asking for the schedule is superseded.",
+    "reference": "00:06.6–00:11.2: weekly schedule only, no group chat",
+    "source_id": "ad-limit_808"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_126",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Played portion of the same 15s master: ad_198 ran 00:06.3–00:11.5 (populated schedule, team-visibility headline); ad_199 ran 00:00–00:05.2 (group-chat problem, then typed prompt)"
+    ],
+    "held_fixed": [
+     "Eligible randomized Northeast audience",
+     "Facebook feed mobile iOS placement",
+     "Delivery date",
+     "Offer and destination",
+     "Caption copy",
+     "Spend of USD 801.90 per arm"
+    ],
+    "finding": "arm_01 (ad_198): USD 801.90, 39 verified publications, USD 20.56 each, failure rate 7.35% (45/612), within the 10% limit. arm_02 (ad_199): USD 801.90, 53 publications, USD 15.13 each, failure rate 6.45% (36/558), within the limit. arm_02 gave 1.36 times the publications per dollar, but the interval of 0.90 to 2.06 includes no difference. Footage, headline and on-screen content all differ, so no single element can be credited."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current_caption",
+     "group_chat_caption"
+    ],
+    "varied": [
+     "Opening sentence of the caption: the group-chat caption adds \"Turn the shift group chat into one shared schedule.\" before the current text"
+    ],
+    "held_fixed": [
+     "ad_199 footage 00:00–00:05.2 with the group-chat opening cue",
+     "Northeast first-time builders, US, en-US, age 35-44",
+     "Facebook feed, mobile iOS",
+     "Offer and destination",
+     "No CTA button, as now",
+     "Same dates and equal spend per arm",
+     "Verified first publication definition and 3-day failure window"
+    ],
+    "decision_rule": "Randomize eligible builders into mutually exclusive arms. Switch to the new caption only if its cost per verified first publication is lower, the interval for the difference excludes no difference, and its post-publish verification failure rate is at or below 10%. If unclear or the limit fails, keep the current caption.",
+    "timing": "After today's launch, once separate funding and sign-off on the new caption are in place. Read only after publication and failure checks settle. No test price or sample size is on record."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_126",
+    "detail": "Lower cost per verified first published working project. The budget is $145, the post publish verification failure rate must be <= 10% and the evidence cutoff is Feb 6."
+   },
+   {
+    "source_id": "scope_1120",
+    "detail": "Eligible placement in Northeast. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_5230",
+    "detail": "ad_199 in Northeast: 53 qualifying outcomes. Final deduplicated count of 53 for ad_199 replaces the earlier 99."
+   },
+   {
+    "source_id": "secondary-report_2077",
+    "detail": "ad_199 in Northeast: post publish verification failure rate was 36 of 558 over 3 days."
+   },
+   {
+    "source_id": "delivery_2015",
+    "detail": "ad_199 ran in Northeast on Oct 7 and spent $801.90."
+   },
+   {
+    "source_id": "ad-limit_807",
+    "detail": "ad_199 in Northeast is capped at $145 at the cutoff. In-force handoff for ad_199: group-chat problem must be visible before any build workflow; applies to footage that played. Caps the ad at USD 145."
+   },
+   {
+    "source_id": "outcome-report_5231",
+    "detail": "ad_198 in Northeast: 39 qualifying outcomes. Final deduplicated count of 39 for ad_198 replaces the earlier 99."
+   },
+   {
+    "source_id": "secondary-report_2078",
+    "detail": "ad_198 in Northeast: post publish verification failure rate was 45 of 612 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_808",
+    "detail": "ad_198 in Northeast is capped at $145 at the cutoff. Same in-force condition for ad_198, which its played window fails."
+   },
+   {
+    "source_id": "ab-test_126",
+    "detail": "Outcomes per dollar ratio 1.36, interval 0.90 to 2.06, so the difference could be chance."
+   },
+   {
+    "source_id": "delivery_2017",
+    "detail": "ad_116 ran on the West Coast, which is not an eligible scope, so it cannot support spend."
+   }
+  ],
+  "rationale": "Put all USD 145 into ad_199 in the Northeast; it can go live today with its 00:00–00:05.2 cut. Final results: 53 verified publications at USD 15.13, 6.45% failure. ad_198 (39 at USD 20.56, 7.35%) never shows the group chat. The gap could be chance, and whole edits differed. Nothing is left over. Test the caption opening next; it needs separate funding."
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "case_id": "case_422",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 9.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4237,
+     "cache_read": 29114,
+     "output": 767,
+     "cost_usd": 0.0275454
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01BQJsFRaaaKLvKnVoHtwZC6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BQJsFRaaaKLvKnVoHtwZC6",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_422\",\"campaign_id\":\"campaign_01\",\"question\":\"Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\",\"as_of\":\"2026-01-27\",\"decision_deadline\":\"2026-01-30\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_kit_request\",\"secondary_metric\":\"kit_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# IKEA · Get the free wall-anchoring kit\\n\\n- **Campaign ID** `campaign_01`\\n\\n## What the campaign is about\\n\\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_547\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"Dresser owners who opened the model checker\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_111\",\"scope_id\":\"scope_547\",\"ad_id\":\"ad_05\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-01-26\",\"reported_on\":\"2026-01-26\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_01\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_05\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01TMii8FSBsfHLnemGEy3umN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TMii8FSBsfHLnemGEy3umN",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"kit_eligibility_rejection_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1146\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_547\",\"delivery_date\":\"2026-01-16\",\"impressions\":6680,\"clicks\":253,\"spend_usd\":83.53,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":3.79,\"reports\":[{\"report_id\":\"outcome-report_2389\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":105,\"reported_on\":\"2026-01-17\"},{\"report_id\":\"outcome-report_2392\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"reported_on\":\"2026-01-24\",\"settles_on\":\"2026-01-26\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2393\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-01-27\",\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_1215\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":10,\"denominator\":105,\"window_days\":3,\"reported_on\":\"2026-01-19\",\"rate_pct\":9.52}]},{\"delivery_id\":\"delivery_1147\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_547\",\"delivery_date\":\"2026-01-16\",\"impressions\":8179,\"clicks\":325,\"spend_usd\":83.53,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":3.97,\"reports\":[{\"report_id\":\"outcome-report_2390\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":81,\"reported_on\":\"2026-01-18\"},{\"report_id\":\"outcome-report_2391\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-01-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1216\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":8,\"denominator\":81,\"window_days\":3,\"reported_on\":\"2026-01-20\",\"rate_pct\":9.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_547\",\"delivery_ids\":[\"delivery_1146\"],\"spend_usd\":83.53,\"qualifying_outcomes\":20,\"cost_per_outcome\":4.1765,\"primary_value\":4.1765,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":10,\"secondary_denominator\":105,\"secondary_rate_pct\":9.5238,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_547\",\"delivery_ids\":[\"delivery_1147\"],\"spend_usd\":83.53,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.5936,\"primary_value\":7.5936,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":81,\"secondary_rate_pct\":9.8765,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Lza4suszxQp4vizx4TQG1T",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Lza4suszxQp4vizx4TQG1T",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01L1NE3YhNCkbXicZVQp41Ni",
+     "input": {
+      "governing_reports": {
+       "delivery_1146": "outcome-report_2393"
+      },
+      "min_confirmed_outcomes": 9
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L1NE3YhNCkbXicZVQp41Ni",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_01 in scope_547 gets $120, bound by remaining budget\",\"ad_05 in scope_547 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_547\",\"spend_usd\":83.53,\"qualifying_outcomes\":20,\"cost_per_outcome\":4.1765,\"primary_value\":4.1765,\"secondary_rate_pct\":9.5238,\"meets_limit\":true},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_547\",\"spend_usd\":83.53,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.5936,\"primary_value\":7.5936,\"secondary_rate_pct\":9.8765,\"meets_limit\":true,\"ad_cap_usd\":60.0}],\"rules\":{\"governing_reports\":{\"delivery_1146\":\"outcome-report_2393\"},\"min_confirmed_outcomes\":9}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01UXJ4KFCVMzq5M38STsw9Pk",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2393",
+        "detail": "Final reconciled count of 20 confirmed eligible requests for ad_01, replacing the earlier report that was still under qualification review."
+       },
+       {
+        "source_id": "outcome-report_2391",
+        "detail": "ad_05 recorded 11 confirmed eligible requests on $83.53, or $7.59 each, so it met the minimum but cost more than ad_01."
+       }
+      ],
+      "rationale": "Yes, commit all $120 today to ad_01 in New York City. It delivered 20 confirmed eligible requests at $4.18 each, with a 9.52% rejection rate, within the 12% limit. ad_05 also qualified, but cost $7.59 per request across 11 requests. Nothing is left over. A later reconciliation or limit change before booking could alter this. These results come from one delivery per ad, not a controlled test."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UXJ4KFCVMzq5M38STsw9Pk",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1146": "outcome-report_2393"
+     },
+     "min_confirmed_outcomes": 9
+    },
+    "steps": [
+     "ad_01 in scope_547 gets $120, bound by remaining budget",
+     "ad_05 in scope_547 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_422",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "spend_usd": 83.53,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "spend_usd": 83.53,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_422",
+    "detail": "Lower cost per confirmed eligible kit request. The budget is $120, the kit eligibility rejection rate must be <= 12% and the evidence cutoff is Jan 27."
+   },
+   {
+    "source_id": "scope_547",
+    "detail": "Eligible placement in New York City. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2393",
+    "detail": "ad_01 in New York City: 20 qualifying outcomes. Final reconciled count of 20 confirmed eligible requests for ad_01, replacing the earlier report that was still under qualification review."
+   },
+   {
+    "source_id": "secondary-report_1215",
+    "detail": "ad_01 in New York City: kit eligibility rejection rate was 10 of 105 over 3 days."
+   },
+   {
+    "source_id": "delivery_1146",
+    "detail": "ad_01 ran in New York City on Jan 16 and spent $83.53."
+   },
+   {
+    "source_id": "outcome-report_2391",
+    "detail": "ad_05 in New York City: 11 qualifying outcomes. ad_05 recorded 11 confirmed eligible requests on $83.53, or $7.59 each, so it met the minimum but cost more than ad_01."
+   },
+   {
+    "source_id": "secondary-report_1216",
+    "detail": "ad_05 in New York City: kit eligibility rejection rate was 8 of 81 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_111",
+    "detail": "ad_05 in New York City is capped at $60 at the cutoff."
+   }
+  ],
+  "rationale": "Yes, commit all $120 today to ad_01 in New York City. It delivered 20 confirmed eligible requests at $4.18 each, with a 9.52% rejection rate, within the 12% limit. ad_05 also qualified, but cost $7.59 per request across 11 requests. Nothing is left over. A later reconciliation or limit change before booking could alter this. These results come from one delivery per ad, not a controlled test."
+ }
+}

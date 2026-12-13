@@ -1,0 +1,424 @@
+{
+ "case_id": "case_12",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 14853,
+     "cache_read": 47989,
+     "output": 1663,
+     "cost_usd": 0.0808569
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01PYSfTpYvNreXPA9k6ETzUH",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PYSfTpYvNreXPA9k6ETzUH",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_12\",\"campaign_id\":\"campaign_11\",\"question\":\"Barnes & Noble has $125 to commit before the playset shipping cutoff. Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable winner. Give the buyer the order in which to reserve the eligible Northeast and Midwest inventory. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\",\"as_of\":\"2026-12-16\",\"decision_deadline\":\"2026-12-18\",\"budget_usd\":125.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_playset_order\",\"outcome_value_usd\":26.0,\"secondary_metric\":\"playset_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":13.0},\"campaign_brief\":\"# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\\n\\n- **Campaign ID** `campaign_11`\\n\\n## What the campaign is about\\n\\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 440.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\\n\",\"scopes\":[{\"scope_id\":\"scope_41\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"eligible holiday playset shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18–24\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_46\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"eligible holiday playset shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":89.0},{\"scope_id\":\"scope_101\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"eligible holiday playset shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":75.0},{\"scope_id\":\"scope_102\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"eligible holiday playset shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18–24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_50\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media\":[\"calico-critters-cozy-cottage-1540755104503237.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_51\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_52\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨\",\"cta\":\"Shop now\",\"media\":[\"calico-critters-cozy-cottage-1540755104503237.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_53\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01X1MjJgueQHaFf44YKSyAuX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01X1MjJgueQHaFf44YKSyAuX",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"playset_return_rate <= 13%\",\"deliveries\":[{\"delivery_id\":\"delivery_197\",\"ad_id\":\"ad_52\",\"scope_id\":\"scope_41\",\"delivery_date\":\"2026-12-05\",\"impressions\":6283,\"clicks\":121,\"spend_usd\":71.0,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_393\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-12-12\"},{\"report_id\":\"outcome-report_394\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_220\",\"metric\":\"playset_return_rate\",\"numerator\":6,\"denominator\":33,\"window_days\":3,\"reported_on\":\"2026-12-13\",\"rate_pct\":18.18}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_163\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":485,\"reached_end\":385,\"cta_clicks\":7,\"cta_clicks_per_100_starts\":1.44,\"retention_pct\":79.38},{\"id\":\"video-segment_164\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":385,\"reached_end\":227,\"cta_clicks\":14,\"cta_clicks_per_100_starts\":3.64,\"retention_pct\":58.96}]},{\"delivery_id\":\"delivery_198\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_41\",\"delivery_date\":\"2026-12-03\",\"impressions\":5936,\"clicks\":173,\"spend_usd\":71.0,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":2.91,\"reports\":[{\"report_id\":\"outcome-report_395\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_396\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_221\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":3.85}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_165\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":1095,\"reached_end\":802,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.27,\"retention_pct\":73.24},{\"id\":\"video-segment_166\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":802,\"reached_end\":695,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.25,\"retention_pct\":86.66}]},{\"delivery_id\":\"delivery_199\",\"ad_id\":\"ad_53\",\"scope_id\":\"scope_41\",\"delivery_date\":\"2026-12-03\",\"impressions\":8946,\"clicks\":186,\"spend_usd\":53.0,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":2.08,\"reports\":[{\"report_id\":\"outcome-report_397\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_398\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_222\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":4.17}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_167\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":971,\"reached_end\":648,\"cta_clicks\":35,\"cta_clicks_per_100_starts\":3.6,\"retention_pct\":66.74},{\"id\":\"video-segment_168\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":648,\"reached_end\":560,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.46,\"retention_pct\":86.42}]},{\"delivery_id\":\"delivery_200\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_41\",\"delivery_date\":\"2026-12-03\",\"impressions\":4534,\"clicks\":107,\"spend_usd\":78.0,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":2.36,\"reports\":[{\"report_id\":\"outcome-report_399\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":29,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_400\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_223\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":5.0}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_169\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":1067,\"reached_end\":812,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":0.84,\"retention_pct\":76.1},{\"id\":\"video-segment_170\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":812,\"reached_end\":435,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":1.11,\"retention_pct\":53.57}]},{\"delivery_id\":\"delivery_185\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_46\",\"delivery_date\":\"2026-12-03\",\"impressions\":9268,\"clicks\":87,\"spend_usd\":58.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":0.94,\"reports\":[{\"report_id\":\"outcome-report_369\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_370\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_206\",\"metric\":\"playset_return_rate\",\"numerator\":4,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":17.39}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_139\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":720,\"reached_end\":422,\"cta_clicks\":8,\"cta_clicks_per_100_starts\":1.11,\"retention_pct\":58.61},{\"id\":\"video-segment_140\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":422,\"reached_end\":362,\"cta_clicks\":13,\"cta_clicks_per_100_starts\":3.08,\"retention_pct\":85.78}]},{\"delivery_id\":\"delivery_186\",\"ad_id\":\"ad_53\",\"scope_id\":\"scope_46\",\"delivery_date\":\"2026-12-03\",\"impressions\":5251,\"clicks\":101,\"spend_usd\":73.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.92,\"reports\":[{\"report_id\":\"outcome-report_371\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_372\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_207\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":5.88}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_141\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":733,\"reached_end\":477,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.41,\"retention_pct\":65.08},{\"id\":\"video-segment_142\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":477,\"reached_end\":391,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":1.89,\"retention_pct\":81.97}]},{\"delivery_id\":\"delivery_187\",\"ad_id\":\"ad_52\",\"scope_id\":\"scope_46\",\"delivery_date\":\"2026-12-05\",\"impressions\":4144,\"clicks\":65,\"spend_usd\":80.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.57,\"reports\":[{\"report_id\":\"outcome-report_373\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-12-12\"},{\"report_id\":\"outcome-report_374\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_208\",\"metric\":\"playset_return_rate\",\"denominator\":13,\"window_days\":3,\"reported_on\":\"2026-12-16\",\"settles_on\":\"2026-12-17\",\"rate_pct\":null}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_143\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":950,\"reached_end\":771,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.32,\"retention_pct\":81.16},{\"id\":\"video-segment_144\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":771,\"reached_end\":458,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.78,\"retention_pct\":59.4}]},{\"delivery_id\":\"delivery_188\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_46\",\"delivery_date\":\"2026-12-03\",\"impressions\":3819,\"clicks\":94,\"spend_usd\":58.0,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.46,\"reports\":[{\"report_id\":\"outcome-report_375\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_376\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_210\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":9,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":11.11}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_145\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":508,\"reached_end\":394,\"cta_clicks\":4,\"cta_clicks_per_100_starts\":0.79,\"retention_pct\":77.56},{\"id\":\"video-segment_146\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":394,\"reached_end\":225,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":1.27,\"retention_pct\":57.11}]},{\"delivery_id\":\"delivery_193\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_101\",\"delivery_date\":\"2026-12-05\",\"impressions\":8053,\"clicks\":128,\"spend_usd\":76.0,\"region\":\"Midwest\",\"eligible_scope\":true,\"click_through_rate_pct\":1.59,\"reports\":[{\"report_id\":\"outcome-report_385\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-12-12\"},{\"report_id\":\"outcome-report_386\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_215\",\"metric\":\"playset_return_rate\",\"numerator\":4,\"denominator\":22,\"window_days\":3,\"reported_on\":\"2026-12-13\",\"rate_pct\":18.18}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_155\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":1094,\"reached_end\":604,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.27,\"retention_pct\":55.21},{\"id\":\"video-segment_156\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":604,\"reached_end\":470,\"cta_clicks\":0,\"cta_clicks_per_100_starts\":0.0,\"retention_pct\":77.81}]},{\"delivery_id\":\"delivery_194\",\"ad_id\":\"ad_53\",\"scope_id\":\"scope_101\",\"delivery_date\":\"2026-12-04\",\"impressions\":7649,\"clicks\":105,\"spend_usd\":61.0,\"region\":\"Midwest\",\"eligible_scope\":true,\"click_through_rate_pct\":1.37,\"reports\":[{\"report_id\":\"outcome-report_387\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_388\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-12-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_216\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":16,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":6.25}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_157\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":450,\"reached_end\":261,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.22,\"retention_pct\":58.0},{\"id\":\"video-segment_158\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":261,\"reached_end\":200,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.77,\"retention_pct\":76.63}]},{\"delivery_id\":\"delivery_195\",\"ad_id\":\"ad_52\",\"scope_id\":\"scope_101\",\"delivery_date\":\"2026-12-04\",\"impressions\":5385,\"clicks\":68,\"spend_usd\":72.0,\"region\":\"Midwest\",\"eligible_scope\":true,\"click_through_rate_pct\":1.26,\"reports\":[{\"report_id\":\"outcome-report_389\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":32,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_390\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-12-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_217\",\"metric\":\"playset_return_rate\",\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-12-16\",\"settles_on\":\"2026-12-17\",\"rate_pct\":null}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_159\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":1006,\"reached_end\":816,\"cta_clicks\":1,\"cta_clicks_per_100_starts\":0.1,\"retention_pct\":81.11},{\"id\":\"video-segment_160\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":816,\"reached_end\":567,\"cta_clicks\":3,\"cta_clicks_per_100_starts\":0.37,\"retention_pct\":69.49}]},{\"delivery_id\":\"delivery_196\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_101\",\"delivery_date\":\"2026-12-04\",\"impressions\":8753,\"clicks\":87,\"spend_usd\":76.0,\"region\":\"Midwest\",\"eligible_scope\":true,\"click_through_rate_pct\":0.99,\"reports\":[{\"report_id\":\"outcome-report_391\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_392\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-12-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_219\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":9,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":11.11}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_161\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":711,\"reached_end\":538,\"cta_clicks\":2,\"cta_clicks_per_100_starts\":0.28,\"retention_pct\":75.67},{\"id\":\"video-segment_162\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":538,\"reached_end\":319,\"cta_clicks\":9,\"cta_clicks_per_100_starts\":1.67,\"retention_pct\":59.29}]},{\"delivery_id\":\"delivery_189\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_102\",\"delivery_date\":\"2026-12-04\",\"impressions\":4455,\"clicks\":184,\"spend_usd\":79.0,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":4.13,\"reports\":[{\"report_id\":\"outcome-report_377\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_378\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-12-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_211\",\"metric\":\"playset_return_rate\",\"numerator\":6,\"denominator\":33,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":18.18}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_147\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":832,\"reached_end\":477,\"cta_clicks\":5,\"cta_clicks_per_100_starts\":0.6,\"retention_pct\":57.33},{\"id\":\"video-segment_148\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":477,\"reached_end\":406,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.26,\"retention_pct\":85.12}]},{\"delivery_id\":\"delivery_190\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_102\",\"delivery_date\":\"2026-12-03\",\"impressions\":5829,\"clicks\":101,\"spend_usd\":69.0,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":1.73,\"reports\":[{\"report_id\":\"outcome-report_379\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_380\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_212\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":3.7}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_149\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":835,\"reached_end\":690,\"cta_clicks\":13,\"cta_clicks_per_100_starts\":1.56,\"retention_pct\":82.63},{\"id\":\"video-segment_150\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":690,\"reached_end\":441,\"cta_clicks\":23,\"cta_clicks_per_100_starts\":3.33,\"retention_pct\":63.91}]},{\"delivery_id\":\"delivery_191\",\"ad_id\":\"ad_53\",\"scope_id\":\"scope_102\",\"delivery_date\":\"2026-12-04\",\"impressions\":4428,\"clicks\":142,\"spend_usd\":64.0,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":3.21,\"reports\":[{\"report_id\":\"outcome-report_381\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_382\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-12-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_213\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":22,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":4.55}],\"played_window_s\":[0.0,5.12],\"video_segments\":[{\"id\":\"video-segment_151\",\"from_s\":0.0,\"to_s\":3.08,\"starts\":639,\"reached_end\":359,\"cta_clicks\":45,\"cta_clicks_per_100_starts\":7.04,\"retention_pct\":56.18},{\"id\":\"video-segment_152\",\"from_s\":3.08,\"to_s\":5.12,\"starts\":359,\"reached_end\":285,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":1.67,\"retention_pct\":79.39}]},{\"delivery_id\":\"delivery_192\",\"ad_id\":\"ad_52\",\"scope_id\":\"scope_102\",\"delivery_date\":\"2026-12-03\",\"impressions\":6781,\"clicks\":114,\"spend_usd\":69.0,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":1.68,\"reports\":[{\"report_id\":\"outcome-report_383\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":29,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_384\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-12-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_214\",\"metric\":\"playset_return_rate\",\"numerator\":1,\"denominator\":21,\"window_days\":3,\"reported_on\":\"2026-12-11\",\"rate_pct\":4.76}],\"played_window_s\":[0.0,5.105],\"video_segments\":[{\"id\":\"video-segment_153\",\"from_s\":0.0,\"to_s\":1.635,\"starts\":1142,\"reached_end\":824,\"cta_clicks\":6,\"cta_clicks_per_100_starts\":0.53,\"retention_pct\":72.15},{\"id\":\"video-segment_154\",\"from_s\":1.635,\"to_s\":5.105,\"starts\":824,\"reached_end\":457,\"cta_clicks\":13,\"cta_clicks_per_100_starts\":1.58,\"retention_pct\":55.46}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_46\",\"delivery_ids\":[\"delivery_185\"],\"spend_usd\":58.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.0526,\"primary_value\":436.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":23,\"secondary_rate_pct\":17.3913,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_53\",\"scope_id\":\"scope_46\",\"delivery_ids\":[\"delivery_186\"],\"spend_usd\":73.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":4.5625,\"primary_value\":343.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":17,\"secondary_rate_pct\":5.8824,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_52\",\"scope_id\":\"scope_46\",\"delivery_ids\":[\"delivery_187\"],\"spend_usd\":80.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.6667,\"primary_value\":232.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":13,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-12-17\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_46\",\"delivery_ids\":[\"delivery_188\"],\"spend_usd\":58.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":7.25,\"primary_value\":150.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":9,\"secondary_rate_pct\":11.1111,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_101\",\"delivery_ids\":[\"delivery_193\"],\"spend_usd\":76.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":4.2222,\"primary_value\":392.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":22,\"secondary_rate_pct\":18.1818,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_53\",\"scope_id\":\"scope_101\",\"delivery_ids\":[\"delivery_194\"],\"spend_usd\":61.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.0667,\"primary_value\":329.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":16,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_52\",\"scope_id\":\"scope_101\",\"delivery_ids\":[\"delivery_195\"],\"spend_usd\":72.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.5385,\"primary_value\":266.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":14,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-12-17\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_101\",\"delivery_ids\":[\"delivery_196\"],\"spend_usd\":76.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":9.5,\"primary_value\":132.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":9,\"secondary_rate_pct\":11.1111,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_012kZB6JGximNv7zt67tjiVR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012kZB6JGximNv7zt67tjiVR",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01MVLbCagXUi8sYMdw8qEMRk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MVLbCagXUi8sYMdw8qEMRk",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_101\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_46\"},\"allocation_usd\":50}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_53 in scope_101 gets $75, bound by scope room\",\"ad_53 in scope_46 gets $50, bound by remaining budget\",\"ad_50 in scope_46 qualifies but gets $0: no remaining budget\",\"ad_50 in scope_101 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_46\",\"spend_usd\":58.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.0526,\"primary_value\":436.0,\"secondary_rate_pct\":17.3913,\"meets_limit\":false,\"scope_cap_usd\":89.0,\"blocked_because\":[\"playset_return_rate 17.39% breaks <=13%\"]},{\"ad_id\":\"ad_53\",\"scope_id\":\"scope_46\",\"spend_usd\":73.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":4.5625,\"primary_value\":343.0,\"secondary_rate_pct\":5.8824,\"meets_limit\":true,\"scope_cap_usd\":89.0},{\"ad_id\":\"ad_52\",\"scope_id\":\"scope_46\",\"spend_usd\":80.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.6667,\"primary_value\":232.0,\"scope_cap_usd\":89.0,\"blocked_because\":[\"playset_return_rate pending, settles 2026-12-17\"]},{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_46\",\"spend_usd\":58.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":7.25,\"primary_value\":150.0,\"secondary_rate_pct\":11.1111,\"meets_limit\":true,\"scope_cap_usd\":89.0},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_101\",\"spend_usd\":76.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":4.2222,\"primary_value\":392.0,\"secondary_rate_pct\":18.1818,\"meets_limit\":false,\"scope_cap_usd\":75.0,\"blocked_because\":[\"playset_return_rate 18.18% breaks <=13%\"]},{\"ad_id\":\"ad_53\",\"scope_id\":\"scope_101\",\"spend_usd\":61.0,\"qualifying_outcomes\":15,\"cost_per_outcome\":4.0667,\"primary_value\":329.0,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":75.0},{\"ad_id\":\"ad_52\",\"scope_id\":\"scope_101\",\"spend_usd\":72.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.5385,\"primary_value\":266.0,\"scope_cap_usd\":75.0,\"blocked_because\":[\"playset_return_rate pending, settles 2026-12-17\"]},{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_101\",\"spend_usd\":76.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":9.5,\"primary_value\":132.0,\"secondary_rate_pct\":11.1111,\"meets_limit\":true,\"scope_cap_usd\":75.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_0198r2RXLtmNv91ps5NcK3Ms",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_206",
+        "detail": "ad_51 Northeast returns were 4 of 23 (17.39%), above the 13% limit, despite $7.52 net contribution per ad dollar."
+       },
+       {
+        "source_id": "secondary-report_215",
+        "detail": "ad_51 Midwest returns were 4 of 22 (18.18%), above the 13% limit."
+       },
+       {
+        "source_id": "secondary-report_208",
+        "detail": "ad_52 Northeast return rate is pending until 2026-12-17. Its observed net contribution per ad dollar is $2.90, below ad_53's $4.70."
+       },
+       {
+        "source_id": "secondary-report_217",
+        "detail": "ad_52 Midwest return rate is pending until 2026-12-17. Its observed net contribution per ad dollar is $3.69, below ad_53's $5.39."
+       }
+      ],
+      "rationale": "Reserve ad_53 in the Midwest first ($75, its cap), then ad_53 in the Northeast ($50). Observed net contribution per ad dollar was $5.39 in the Midwest (15 retained orders, $61 spend) and $4.70 in the Northeast (16 orders, $73). Return rates were 6.25% and 5.88%. ad_51 earned $7.52 per dollar in the Northeast but its 17.39% returns break the 13% limit. The full $125 is committed. ad_52's pending returns would not change this order."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0198r2RXLtmNv91ps5NcK3Ms",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_53 in scope_101 gets $75, bound by scope room",
+     "ad_53 in scope_46 gets $50, bound by remaining budget",
+     "ad_50 in scope_46 qualifies but gets $0: no remaining budget",
+     "ad_50 in scope_101 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_12",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_53",
+    "scope": {
+     "scope_id": "scope_101"
+    },
+    "allocation_usd": 75
+   },
+   {
+    "ad_variant_id": "ad_53",
+    "scope": {
+     "scope_id": "scope_46"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_46"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "net_value",
+     "value": 436.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_53",
+    "scope": {
+     "scope_id": "scope_46"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "net_value",
+     "value": 343.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_52",
+    "scope": {
+     "scope_id": "scope_46"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "net_value",
+     "value": 232.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_46"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "net_value",
+     "value": 150.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_101"
+    },
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "net_value",
+     "value": 392.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": 18.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_53",
+    "scope": {
+     "scope_id": "scope_101"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "net_value",
+     "value": 329.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_52",
+    "scope": {
+     "scope_id": "scope_101"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "net_value",
+     "value": 266.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_101"
+    },
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "net_value",
+     "value": 132.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "playset_return_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 13.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_12",
+    "detail": "Maximize net value from retained eligible playset order. The budget is $125, the playset return rate must be <= 13% and the evidence cutoff is Dec 16."
+   },
+   {
+    "source_id": "scope_46",
+    "detail": "Eligible placement in Northeast. Spend cap $89."
+   },
+   {
+    "source_id": "scope_101",
+    "detail": "Eligible placement in Midwest. Spend cap $75."
+   },
+   {
+    "source_id": "outcome-report_370",
+    "detail": "ad_51 in Northeast: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_206",
+    "detail": "ad_51 in Northeast: playset return rate was 4 of 23 over 3 days. ad_51 Northeast returns were 4 of 23 (17.39%), above the 13% limit, despite $7.52 net contribution per ad dollar."
+   },
+   {
+    "source_id": "outcome-report_372",
+    "detail": "ad_53 in Northeast: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_207",
+    "detail": "ad_53 in Northeast: playset return rate was 1 of 17 over 3 days."
+   },
+   {
+    "source_id": "delivery_186",
+    "detail": "ad_53 ran in Northeast on Dec 3 and spent $73."
+   },
+   {
+    "source_id": "outcome-report_374",
+    "detail": "ad_52 in Northeast: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_208",
+    "detail": "ad_52 in Northeast: playset return rate is pending, expected Dec 17. ad_52 Northeast return rate is pending until 2026-12-17. Its observed net contribution per ad dollar is $2.90, below ad_53's $4.70."
+   },
+   {
+    "source_id": "outcome-report_376",
+    "detail": "ad_50 in Northeast: 8 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_210",
+    "detail": "ad_50 in Northeast: playset return rate was 1 of 9 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_386",
+    "detail": "ad_51 in Midwest: 18 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_215",
+    "detail": "ad_51 in Midwest: playset return rate was 4 of 22 over 3 days. ad_51 Midwest returns were 4 of 22 (18.18%), above the 13% limit."
+   },
+   {
+    "source_id": "outcome-report_388",
+    "detail": "ad_53 in Midwest: 15 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_216",
+    "detail": "ad_53 in Midwest: playset return rate was 1 of 16 over 3 days."
+   },
+   {
+    "source_id": "delivery_194",
+    "detail": "ad_53 ran in Midwest on Dec 4 and spent $61."
+   },
+   {
+    "source_id": "outcome-report_390",
+    "detail": "ad_52 in Midwest: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_217",
+    "detail": "ad_52 in Midwest: playset return rate is pending, expected Dec 17. ad_52 Midwest return rate is pending until 2026-12-17. Its observed net contribution per ad dollar is $3.69, below ad_53's $5.39."
+   },
+   {
+    "source_id": "outcome-report_392",
+    "detail": "ad_50 in Midwest: 8 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_219",
+    "detail": "ad_50 in Midwest: playset return rate was 1 of 9 over 3 days."
+   }
+  ],
+  "rationale": "Reserve ad_53 in the Midwest first ($75, its cap), then ad_53 in the Northeast ($50). Observed net contribution per ad dollar was $5.39 in the Midwest (15 retained orders, $61 spend) and $4.70 in the Northeast (16 orders, $73). Return rates were 6.25% and 5.88%. ad_51 earned $7.52 per dollar in the Northeast but its 17.39% returns break the 13% limit. The full $125 is committed. ad_52's pending returns would not change this order."
+ }
+}

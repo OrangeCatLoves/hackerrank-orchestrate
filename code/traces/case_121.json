@@ -1,0 +1,482 @@
+{
+ "case_id": "case_121",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 33.6,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 10365,
+     "cache_read": 58628,
+     "output": 4502,
+     "cost_usd": 0.09236680000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014aRYEg9ciACJxRNiTz2wgg",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014aRYEg9ciACJxRNiTz2wgg",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_121\",\"campaign_id\":\"campaign_20\",\"question\":\"Nike wants more first purchases to stay sold after the returns window. Propose a test that gives buyers a size cue earlier. Use the mature evidence to fund the approved rollout placements in California and New York up to their applicable caps. Assess a separate test slot in California using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm plus a one-time $6 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\",\"as_of\":\"2026-09-23\",\"decision_deadline\":\"2026-09-26\",\"budget_usd\":184.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_air_monarch_iv_order\",\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Nike · Sell the Air Monarch IV on and off the field\\n\\n- **Campaign ID** `campaign_20`\\n\\n## What the campaign is about\\n\\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Air Monarch IV order.\\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 540.\\n- **Testing allowance** Up to USD 270 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\\n\",\"scopes\":[{\"scope_id\":\"scope_319\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"eligible Air Monarch IV shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":91.0},{\"scope_id\":\"scope_320\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"eligible Air Monarch IV shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":70.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_57\",\"scope_id\":\"scope_319\",\"ad_id\":\"ad_92\",\"max_spend_usd\":83.0,\"effective_on\":\"2026-09-18\",\"reported_on\":\"2026-09-18\",\"reason\":\"Provisional clearance before the placement review.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_58\",\"scope_id\":\"scope_319\",\"ad_id\":\"ad_92\",\"max_spend_usd\":52.0,\"effective_on\":\"2026-09-22\",\"reported_on\":\"2026-09-22\",\"reason\":\"Signed placement clearance for the current rollout.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_92\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"cta\":\"Shop Now\",\"media\":[\"air-monarch-on-and-off-field-1362780035846833.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_93\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"Get the gear not afraid to put in the work. Nike Air Monarch IV\",\"cta\":\"See available sizes\",\"media\":[\"air-monarch-work-3422506447952881.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_95\",\"brand\":\"New Balance\",\"source\":\"peer\",\"copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media\":[\"holiday-footwear-in-store-29554070647538336.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01DjGKgdbgGDt4HrUQXmNJVu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DjGKgdbgGDt4HrUQXmNJVu",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_air_monarch_iv_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_798\",\"ad_id\":\"ad_92\",\"scope_id\":\"scope_319\",\"delivery_date\":\"2026-09-11\",\"impressions\":9450,\"clicks\":250,\"spend_usd\":92.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.65,\"reports\":[{\"report_id\":\"outcome-report_1596\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_1595\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-09-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_867\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":4,\"denominator\":53,\"window_days\":7,\"reported_on\":\"2026-09-18\",\"rate_pct\":7.55}]},{\"delivery_id\":\"delivery_800\",\"ad_id\":\"ad_93\",\"scope_id\":\"scope_319\",\"delivery_date\":\"2026-09-11\",\"impressions\":10270,\"clicks\":328,\"spend_usd\":92.0,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.19,\"reports\":[{\"report_id\":\"outcome-report_1600\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":61,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_1599\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":33,\"reported_on\":\"2026-09-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_869\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":8,\"denominator\":61,\"window_days\":7,\"reported_on\":\"2026-09-18\",\"rate_pct\":13.11}]},{\"delivery_id\":\"delivery_799\",\"ad_id\":\"ad_93\",\"scope_id\":\"scope_320\",\"delivery_date\":\"2026-09-11\",\"impressions\":9860,\"clicks\":289,\"spend_usd\":92.0,\"region\":\"New York\",\"eligible_scope\":true,\"click_through_rate_pct\":2.93,\"reports\":[{\"report_id\":\"outcome-report_1598\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_1597\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-09-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_868\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":4,\"denominator\":49,\"window_days\":7,\"reported_on\":\"2026-09-18\",\"rate_pct\":8.16}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_319\",\"delivery_ids\":[\"delivery_798\"],\"spend_usd\":92.0,\"qualifying_outcomes\":26,\"cost_per_outcome\":3.5385,\"primary_value\":3.5385,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":53,\"secondary_rate_pct\":7.5472,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_319\",\"delivery_ids\":[\"delivery_800\"],\"spend_usd\":92.0,\"qualifying_outcomes\":33,\"cost_per_outcome\":2.7879,\"primary_value\":2.7879,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":61,\"secondary_rate_pct\":13.1148,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_320\",\"delivery_ids\":[\"delivery_799\"],\"spend_usd\":92.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":4.8421,\"primary_value\":4.8421,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":49,\"secondary_rate_pct\":8.1633,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0147dMe7b2YgL3k5x64j9QMG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0147dMe7b2YgL3k5x64j9QMG",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01WJAqfp9eimcHNd7pCcHPpN",
+     "input": {
+      "ad_id": "ad_92"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WJAqfp9eimcHNd7pCcHPpN",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_92\", \"copy\": \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "air-monarch-on-and-off-field-1362780035846833.jpg: still image",
+      "[image, 20336 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Mp6fNJACkdR75SvFPgGC8T",
+     "input": {
+      "ad_id": "ad_93"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Mp6fNJACkdR75SvFPgGC8T",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_93\", \"copy\": \"Get the gear not afraid to put in the work. Nike Air Monarch IV\", \"cta\": \"See available sizes\", \"note\": null}",
+      "air-monarch-work-3422506447952881.jpg: still image",
+      "[image, 17183 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01MoruFWGBu89L6bNGoumuff",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MoruFWGBu89L6bNGoumuff",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"allocation_usd\":52},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"allocation_usd\":70}],\"unallocated_budget_usd\":62,\"steps\":[\"ad_92 in scope_319 gets $52, bound by ad cap\",\"ad_93 in scope_320 gets $70, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_319\",\"spend_usd\":92.0,\"qualifying_outcomes\":26,\"cost_per_outcome\":3.5385,\"primary_value\":3.5385,\"secondary_rate_pct\":7.5472,\"meets_limit\":true,\"scope_cap_usd\":91.0,\"ad_cap_usd\":52.0},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_319\",\"spend_usd\":92.0,\"qualifying_outcomes\":33,\"cost_per_outcome\":2.7879,\"primary_value\":2.7879,\"secondary_rate_pct\":13.1148,\"meets_limit\":false,\"scope_cap_usd\":91.0,\"blocked_because\":[\"eligible_air_monarch_iv_return_rate 13.11% breaks <=10%\"]},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_320\",\"spend_usd\":92.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":4.8421,\"primary_value\":4.8421,\"secondary_rate_pct\":8.1633,\"meets_limit\":true,\"scope_cap_usd\":70.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "check_test_feasibility",
+     "call_id": "toolu_01Y8H4dCuunBmTMr9DSiNeVQ",
+     "input": {
+      "media_per_arm_usd": 27,
+      "one_time_fee_usd": 6,
+      "start_date": "2026-09-24",
+      "review_days": 7,
+      "result_needed_by": "2026-09-26"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Y8H4dCuunBmTMr9DSiNeVQ",
+     "is_error": false,
+     "output": [
+      "{\"estimated_cost_usd\":60,\"available_for_test_usd\":62,\"fits_budget\":true,\"surplus_or_shortfall_usd\":2,\"feasible\":true}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01VqfaJhuzXvy5wpTTkJzDU4",
+     "input": {
+      "rationale": "Fund ad_92 in California at $52 (its signed cap) and ad_93 in New York at $70. ad_92 cost $3.54 per retained order with 7.55% returns; New York ad_93 cost $4.84 with 8.16%. California ad_93 was cheaper at $2.79 but its 13.11% returns break the 10% limit. The $62 left covers the $60 size-cue test, subject to clearance. Its settled returns cannot arrive by September 26, so switching must wait.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_92",
+        "source_id": "ad_92",
+        "element": "Copy order (size cue)",
+        "proposed_change": "Test arm only: move the size sentence first, to read \"See available sizes for the Nike Air Monarch IV. A trainer for days on and off the field.\" Keep the same white-and-navy side-view shoe image and the \"Shop Now\" button. Get placement clearance for this wording before it runs.",
+        "reason": "Buyers meet the size cue before the use-case line. Whether this raises retained orders or lowers returns is untested.",
+        "reference": "Quoted copy: \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\""
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_92",
+         "size-first ad_92"
+        ],
+        "varied": [
+         "Order of the two copy sentences (size sentence first)"
+        ],
+        "held_fixed": [
+         "White-and-navy shoe image",
+         "Wording of both sentences",
+         "Shop Now button",
+         "Destination and offer",
+         "California Facebook feed, mobile iOS, en-US, adults 18+ eligible shoppers",
+         "Same run dates",
+         "$27 media per arm",
+         "7-day return window"
+        ],
+        "decision_rule": "Randomly split eligible shoppers into non-overlapping arms. Switch to size-first only if, after all 7-day returns settle, it has a lower cost per retained eligible Air Monarch IV order than the current ad and its return rate is 10% or lower. If the gap is small, orders are too few to separate the arms, or returns are pending, keep the current ad_92 and retest with a larger sample.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 62,
+        "fits_budget": true,
+        "fits_deadline": false,
+        "timing": "Even starting September 24, a 7-day return window cannot close before October 1, after the September 26 decision deadline. Today's rollout uses existing mature evidence; the test informs a later decision.",
+        "finding": "The $60 cost ($27 media per arm plus a $6 setup fee) fits the $62 balance, leaving $2. $27 per arm will yield only a small number of orders, so read the result as directional. The test slot is treated as separate from the rollout caps; confirm this and clearance for the new copy before launch."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_58",
+        "detail": "Signed clearance in force caps ad_92 in California at $52; it replaces the superseded $83 provisional cap (ad-limit_57)."
+       },
+       {
+        "source_id": "secondary-report_869",
+        "detail": "California ad_93 returned 8 of 61 orders (13.11%), above the 10% limit, so it is not funded there despite its lower cost."
+       },
+       {
+        "source_id": "outcome-report_1599",
+        "detail": "California ad_93 had 33 retained orders on $92, or $2.79 each."
+       },
+       {
+        "source_id": "ad_92",
+        "detail": "Current copy already mentions available sizes, but only in the second sentence; the image shows no size cue."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VqfaJhuzXvy5wpTTkJzDU4",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"test cost fields differ from the last check_test_feasibility result: {'estimated_cost_usd': 60, 'available_for_test_usd': 62, 'fits_budget': True, 'surplus_or_shortfall_usd': 2, 'feasible': True}\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Qc5daSbkvSknRc3gymaent",
+     "input": {
+      "rationale": "Fund ad_92 in California at $52 (its signed cap) and ad_93 in New York at $70. ad_92 cost $3.54 per retained order with 7.55% returns; New York ad_93 cost $4.84 with 8.16%. California ad_93 was cheaper at $2.79 but its 13.11% returns break the 10% limit. The $62 left covers the $60 size-cue test, subject to clearance. Its settled returns cannot arrive by September 26, so switching must wait.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_92",
+        "source_id": "ad_92",
+        "element": "Copy order (size cue)",
+        "proposed_change": "Test arm only: move the size sentence first, to read \"See available sizes for the Nike Air Monarch IV. A trainer for days on and off the field.\" Keep the same white-and-navy side-view shoe image and the \"Shop Now\" button. Get placement clearance for this wording before it runs.",
+        "reason": "Buyers meet the size cue before the use-case line. Whether this raises retained orders or lowers returns is untested.",
+        "reference": "Quoted copy: \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\""
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_92",
+         "size-first ad_92"
+        ],
+        "varied": [
+         "Order of the two copy sentences (size sentence first)"
+        ],
+        "held_fixed": [
+         "White-and-navy shoe image",
+         "Wording of both sentences",
+         "Shop Now button",
+         "Destination and offer",
+         "California Facebook feed, mobile iOS, en-US, adults 18+ eligible shoppers",
+         "Same run dates",
+         "$27 media per arm",
+         "7-day return window"
+        ],
+        "decision_rule": "Randomly split eligible shoppers into non-overlapping arms. Switch to size-first only if, after all 7-day returns settle, it has a lower cost per retained eligible Air Monarch IV order than the current ad and its return rate is 10% or lower. If the gap is small, orders are too few to separate the arms, or returns are pending, keep the current ad_92 and retest with a larger sample.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 62,
+        "fits_budget": true,
+        "timing": "Does not fit the September 26 review date: even starting September 24, a 7-day return window cannot close before October 1. Today's rollout uses existing mature evidence; the test informs a later decision.",
+        "finding": "The $60 cost ($27 media per arm plus a $6 setup fee) fits the $62 balance, leaving $2. $27 per arm will yield only a small number of orders, so read the result as directional. The test slot is treated as separate from the rollout caps; confirm this and clearance for the new copy before launch."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_58",
+        "detail": "Signed clearance in force caps ad_92 in California at $52; it replaces the superseded $83 provisional cap (ad-limit_57)."
+       },
+       {
+        "source_id": "secondary-report_869",
+        "detail": "California ad_93 returned 8 of 61 orders (13.11%), above the 10% limit, so it is not funded there despite its lower cost."
+       },
+       {
+        "source_id": "outcome-report_1599",
+        "detail": "California ad_93 had 33 retained orders on $92, or $2.79 each."
+       },
+       {
+        "source_id": "ad_92",
+        "detail": "Current copy already mentions available sizes, but only in the second sentence; the image shows no size cue."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Qc5daSbkvSknRc3gymaent",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "The plan for case_121 has been accepted, so I'm wrapping up.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_92 in scope_319 gets $52, bound by ad cap",
+     "ad_93 in scope_320 gets $70, bound by scope room"
+    ],
+    "submissions": 2,
+    "inspected": [
+     "ad_92",
+     "ad_93"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_121",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_319"
+    },
+    "allocation_usd": 52
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_320"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 62,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_319"
+    },
+    "spend_usd": 92.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.54,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_319"
+    },
+    "spend_usd": 92.0,
+    "qualifying_outcomes": 33,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 13.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_320"
+    },
+    "spend_usd": 92.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.84,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 8.16,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_92",
+    "source_id": "ad_92",
+    "element": "Copy order (size cue)",
+    "proposed_change": "Test arm only: move the size sentence first, to read \"See available sizes for the Nike Air Monarch IV. A trainer for days on and off the field.\" Keep the same white-and-navy side-view shoe image and the \"Shop Now\" button. Get placement clearance for this wording before it runs.",
+    "reason": "Buyers meet the size cue before the use-case line. Whether this raises retained orders or lowers returns is untested.",
+    "reference": "Quoted copy: \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\""
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_92",
+     "size-first ad_92"
+    ],
+    "varied": [
+     "Order of the two copy sentences (size sentence first)"
+    ],
+    "held_fixed": [
+     "White-and-navy shoe image",
+     "Wording of both sentences",
+     "Shop Now button",
+     "Destination and offer",
+     "California Facebook feed, mobile iOS, en-US, adults 18+ eligible shoppers",
+     "Same run dates",
+     "$27 media per arm",
+     "7-day return window"
+    ],
+    "decision_rule": "Randomly split eligible shoppers into non-overlapping arms. Switch to size-first only if, after all 7-day returns settle, it has a lower cost per retained eligible Air Monarch IV order than the current ad and its return rate is 10% or lower. If the gap is small, orders are too few to separate the arms, or returns are pending, keep the current ad_92 and retest with a larger sample.",
+    "estimated_cost_usd": 60,
+    "available_for_test_usd": 62,
+    "fits_budget": true,
+    "timing": "Does not fit the September 26 review date: even starting September 24, a 7-day return window cannot close before October 1. Today's rollout uses existing mature evidence; the test informs a later decision.",
+    "finding": "The $60 cost ($27 media per arm plus a $6 setup fee) fits the $62 balance, leaving $2. $27 per arm will yield only a small number of orders, so read the result as directional. The test slot is treated as separate from the rollout caps; confirm this and clearance for the new copy before launch."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_121",
+    "detail": "Lower cost per retained eligible air monarch iv order. The budget is $184, the eligible air monarch iv return rate must be <= 10% and the evidence cutoff is Sep 23."
+   },
+   {
+    "source_id": "scope_319",
+    "detail": "Eligible placement in California. Spend cap $91."
+   },
+   {
+    "source_id": "scope_320",
+    "detail": "Eligible placement in New York. Spend cap $70."
+   },
+   {
+    "source_id": "outcome-report_1595",
+    "detail": "ad_92 in California: 26 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_867",
+    "detail": "ad_92 in California: eligible air monarch iv return rate was 4 of 53 over 7 days."
+   },
+   {
+    "source_id": "delivery_798",
+    "detail": "ad_92 ran in California on Sep 11 and spent $92."
+   },
+   {
+    "source_id": "ad-limit_58",
+    "detail": "ad_92 in California is capped at $52 at the cutoff. Signed clearance in force caps ad_92 in California at $52; it replaces the superseded $83 provisional cap (ad-limit_57)."
+   },
+   {
+    "source_id": "outcome-report_1599",
+    "detail": "ad_93 in California: 33 qualifying outcomes. California ad_93 had 33 retained orders on $92, or $2.79 each."
+   },
+   {
+    "source_id": "secondary-report_869",
+    "detail": "ad_93 in California: eligible air monarch iv return rate was 8 of 61 over 7 days. California ad_93 returned 8 of 61 orders (13.11%), above the 10% limit, so it is not funded there despite its lower cost."
+   },
+   {
+    "source_id": "outcome-report_1597",
+    "detail": "ad_93 in New York: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_868",
+    "detail": "ad_93 in New York: eligible air monarch iv return rate was 4 of 49 over 7 days."
+   },
+   {
+    "source_id": "delivery_799",
+    "detail": "ad_93 ran in New York on Sep 11 and spent $92."
+   },
+   {
+    "source_id": "ad_92",
+    "detail": "Current copy already mentions available sizes, but only in the second sentence; the image shows no size cue."
+   }
+  ],
+  "rationale": "Fund ad_92 in California at $52 (its signed cap) and ad_93 in New York at $70. ad_92 cost $3.54 per retained order with 7.55% returns; New York ad_93 cost $4.84 with 8.16%. California ad_93 was cheaper at $2.79 but its 13.11% returns break the 10% limit. The $62 left covers the $60 size-cue test, subject to clearance. Its settled returns cannot arrive by September 26, so switching must wait."
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "case_id": "case_390",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.0,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4677,
+     "cache_read": 29598,
+     "output": 1035,
+     "cost_usd": 0.0320338
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01QyBZHXP6APhU4mf8fUXjxC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QyBZHXP6APhU4mf8fUXjxC",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_390\",\"campaign_id\":\"campaign_25\",\"question\":\"Can we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-14\",\"decision_deadline\":\"2026-07-17\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_529\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"JBL shoppers who opened the clips fit guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":150.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_107\",\"scope_id\":\"scope_529\",\"ad_id\":\"ad_118\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-07-13\",\"reported_on\":\"2026-07-13\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_117\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-getaway-1148597707925628.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_118\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-training-1022795287549995.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_119\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_122\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01ENK1Fg5M8uzak81n7yDKzf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ENK1Fg5M8uzak81n7yDKzf",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_soundgear_clips_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1119\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_529\",\"delivery_date\":\"2026-07-03\",\"impressions\":6368,\"clicks\":148,\"spend_usd\":82.11,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.32,\"reports\":[{\"report_id\":\"outcome-report_2330\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-07-07\"},{\"report_id\":\"outcome-report_2333\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"reported_on\":\"2026-07-11\",\"settles_on\":\"2026-07-18\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1188\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":3,\"denominator\":42,\"window_days\":7,\"reported_on\":\"2026-07-12\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_1120\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_529\",\"delivery_date\":\"2026-07-03\",\"impressions\":5299,\"clicks\":171,\"spend_usd\":82.11,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.23,\"reports\":[{\"report_id\":\"outcome-report_2331\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-07-04\"},{\"report_id\":\"outcome-report_2332\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-07-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1189\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":4,\"denominator\":50,\"window_days\":7,\"reported_on\":\"2026-07-10\",\"rate_pct\":8.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_529\",\"delivery_ids\":[\"delivery_1119\"],\"spend_usd\":82.11,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":3,\"secondary_denominator\":42,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-07-18\"},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_529\",\"delivery_ids\":[\"delivery_1120\"],\"spend_usd\":82.11,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.4645,\"primary_value\":7.4645,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":50,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01SZZva2YSn1oq6tj477eyMQ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SZZva2YSn1oq6tj477eyMQ",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01TNyrX9HKvZQw5Nw1BwntB5",
+     "input": {
+      "min_confirmed_outcomes": 9
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TNyrX9HKvZQw5Nw1BwntB5",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_529\"},\"allocation_usd\":75}],\"unallocated_budget_usd\":75,\"steps\":[\"ad_118 in scope_529 gets $75, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_529\",\"spend_usd\":82.11,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":150.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-07-18\"]},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_529\",\"spend_usd\":82.11,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.4645,\"primary_value\":7.4645,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":150.0,\"ad_cap_usd\":75.0}],\"rules\":{\"min_confirmed_outcomes\":9}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01GuhSnraJvgoZqE3SMgrT11",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2333",
+        "detail": "ad_117 retained orders are still under qualification review and settle on 2026-07-18, after the 2026-07-17 booking deadline."
+       },
+       {
+        "source_id": "ad-limit_107",
+        "detail": "The in-force ceiling holds ad_118 to $75 in California."
+       },
+       {
+        "source_id": "outcome-report_2330",
+        "detail": "ad_117's 42 placed orders are a funnel count, not retained orders."
+       }
+      ],
+      "rationale": "Commit $75, not the full $150, to ad_118 in California. It has 11 retained orders at $7.46 each, above your minimum of 9, and an 8% return rate within the 10% limit. Its approved ceiling is $75, so the other $75 stays unspent. ad_117 returns less often (7.14%), but its retained orders are pending until July 18, after the July 17 booking deadline. Its 42 placed orders do not count. A raised ad_118 ceiling before the deadline could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GuhSnraJvgoZqE3SMgrT11",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "min_confirmed_outcomes": 9
+    },
+    "steps": [
+     "ad_118 in scope_529 gets $75, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_390",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_529"
+    },
+    "allocation_usd": 75
+   }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_529"
+    },
+    "spend_usd": 82.11,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_529"
+    },
+    "spend_usd": 82.11,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_390",
+    "detail": "Lower cost per retained eligible soundgear clips order. The budget is $150, the eligible soundgear clips return rate must be <= 10% and the evidence cutoff is Jul 14."
+   },
+   {
+    "source_id": "scope_529",
+    "detail": "Eligible placement in California. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_2333",
+    "detail": "ad_117 in California: qualifying outcomes pending, expected Jul 18. ad_117 retained orders are still under qualification review and settle on 2026-07-18, after the 2026-07-17 booking deadline."
+   },
+   {
+    "source_id": "secondary-report_1188",
+    "detail": "ad_117 in California: eligible soundgear clips return rate was 3 of 42 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_2332",
+    "detail": "ad_118 in California: 11 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1189",
+    "detail": "ad_118 in California: eligible soundgear clips return rate was 4 of 50 over 7 days."
+   },
+   {
+    "source_id": "delivery_1120",
+    "detail": "ad_118 ran in California on Jul 3 and spent $82.11."
+   },
+   {
+    "source_id": "ad-limit_107",
+    "detail": "ad_118 in California is capped at $75 at the cutoff. The in-force ceiling holds ad_118 to $75 in California."
+   },
+   {
+    "source_id": "outcome-report_2330",
+    "detail": "ad_117's 42 placed orders are a funnel count, not retained orders."
+   }
+  ],
+  "rationale": "Commit $75, not the full $150, to ad_118 in California. It has 11 retained orders at $7.46 each, above your minimum of 9, and an 8% return rate within the 10% limit. Its approved ceiling is $75, so the other $75 stays unspent. ad_117 returns less often (7.14%), but its retained orders are pending until July 18, after the July 17 booking deadline. Its 42 placed orders do not count. A raised ad_118 ceiling before the deadline could change the plan."
+ }
+}

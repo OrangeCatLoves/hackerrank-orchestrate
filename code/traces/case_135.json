@@ -1,0 +1,270 @@
+{
+ "case_id": "case_135",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.2,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 5486,
+     "cache_read": 39582,
+     "output": 1345,
+     "cost_usd": 0.0393722
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01TANmL6yjHRpUU566wfdpJV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TANmL6yjHRpUU566wfdpJV",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_135\",\"campaign_id\":\"campaign_13\",\"question\":\"The client asks why announcements scheduled and the final result disagree. Where should the next $135 go? A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-09\",\"decision_deadline\":\"2026-04-12\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_384\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"composer_setup_prompt\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_385\",\"country\":\"AU\",\"region\":\"Sydney\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"composer_setup_prompt\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_58\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_61\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01AEachafQsuW1D8EkmwodKX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AEachafQsuW1D8EkmwodKX",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"two_channel_publication_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_898\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_384\",\"delivery_date\":\"2026-02-11\",\"impressions\":42903,\"clicks\":1363,\"spend_usd\":388.88,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.18,\"reports\":[{\"report_id\":\"outcome-report_1822\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":384,\"reported_on\":\"2026-02-13\"},{\"report_id\":\"outcome-report_1823\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":92,\"reported_on\":\"2026-02-14\"},{\"report_id\":\"outcome-report_1826\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":52,\"reported_on\":\"2026-02-21\",\"measurement_definition\":\"Signed review replacing the cumulative snapshot. Exclusions include one channel never confirms, or repeated runs by the same workspace.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_967\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":36,\"denominator\":384,\"window_days\":3,\"reported_on\":\"2026-02-14\",\"rate_pct\":9.38}]},{\"delivery_id\":\"delivery_899\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_384\",\"delivery_date\":\"2026-02-11\",\"impressions\":41322,\"clicks\":1423,\"spend_usd\":388.88,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.44,\"reports\":[{\"report_id\":\"outcome-report_1824\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":344,\"reported_on\":\"2026-02-12\"},{\"report_id\":\"outcome-report_1825\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":68,\"reported_on\":\"2026-02-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_968\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":32,\"denominator\":344,\"window_days\":3,\"reported_on\":\"2026-02-17\",\"rate_pct\":9.3}]},{\"delivery_id\":\"delivery_900\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_385\",\"delivery_date\":\"2026-02-11\",\"impressions\":36384,\"clicks\":896,\"spend_usd\":388.88,\"region\":\"Sydney\",\"eligible_scope\":false,\"click_through_rate_pct\":2.46,\"reports\":[{\"report_id\":\"outcome-report_1827\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":448,\"reported_on\":\"2026-02-12\"},{\"report_id\":\"outcome-report_1828\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-02-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_969\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":44,\"denominator\":448,\"window_days\":3,\"reported_on\":\"2026-02-17\",\"rate_pct\":9.82}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_384\",\"delivery_ids\":[\"delivery_898\"],\"spend_usd\":388.88,\"qualifying_outcomes\":52,\"cost_per_outcome\":7.4785,\"primary_value\":7.4785,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":36,\"secondary_denominator\":384,\"secondary_rate_pct\":9.375,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_384\",\"delivery_ids\":[\"delivery_899\"],\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"cost_per_outcome\":5.7188,\"primary_value\":5.7188,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":344,\"secondary_rate_pct\":9.3023,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_011rqVe8m42TGQimv814Amdf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011rqVe8m42TGQimv814Amdf",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018suwVTBoL4Q9muAcbpx91N",
+     "input": {
+      "governing_reports": {
+       "delivery_898": "outcome-report_1823",
+       "delivery_899": "outcome-report_1825"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018suwVTBoL4Q9muAcbpx91N",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_384\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_58 in scope_384 gets $135, bound by remaining budget\",\"ad_61 in scope_384 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_384\",\"spend_usd\":388.88,\"qualifying_outcomes\":92,\"cost_per_outcome\":4.227,\"primary_value\":4.227,\"secondary_rate_pct\":9.375,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_384\",\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"cost_per_outcome\":5.7188,\"primary_value\":5.7188,\"secondary_rate_pct\":9.3023,\"meets_limit\":true,\"scope_cap_usd\":135.0}],\"rules\":{\"governing_reports\":{\"delivery_898\":\"outcome-report_1823\",\"delivery_899\":\"outcome-report_1825\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01SzawZdyHgUZUa3c9mYNtFQ",
+     "input": {
+      "governing_reports": {
+       "delivery_898": "outcome-report_1826",
+       "delivery_899": "outcome-report_1825"
+      }
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SzawZdyHgUZUa3c9mYNtFQ",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_61 in scope_384 gets $135, bound by remaining budget\",\"ad_58 in scope_384 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_384\",\"spend_usd\":388.88,\"qualifying_outcomes\":52,\"cost_per_outcome\":7.4785,\"primary_value\":7.4785,\"secondary_rate_pct\":9.375,\"meets_limit\":true,\"scope_cap_usd\":135.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_384\",\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"cost_per_outcome\":5.7188,\"primary_value\":5.7188,\"secondary_rate_pct\":9.3023,\"meets_limit\":true,\"scope_cap_usd\":135.0}],\"rules\":{\"governing_reports\":{\"delivery_898\":\"outcome-report_1826\",\"delivery_899\":\"outcome-report_1825\"}}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Q7omURaqmQL2Ebwi4FLdAb",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1822",
+        "detail": "ad_58 had 384 announcements scheduled. This is a funnel count, not confirmed publication on both channels."
+       },
+       {
+        "source_id": "outcome-report_1824",
+        "detail": "ad_61 had 344 announcements scheduled, also a funnel count."
+       },
+       {
+        "source_id": "outcome-report_1823",
+        "detail": "Earlier cumulative ad_58 count of 92, replaced by the signed review."
+       },
+       {
+        "source_id": "outcome-report_1826",
+        "detail": "Signed review gives 52 for ad_58. Its exclusions include one channel never confirming and repeated runs by the same workspace."
+       },
+       {
+        "source_id": "outcome-report_1828",
+        "detail": "The Sydney result for ad_58 is outside the eligible US scope and cannot justify spend."
+       }
+      ],
+      "rationale": "Put all $135 into ad_61 in US Eastern: 68 confirmed workspaces at $5.72 each, versus 52 at $7.48 for ad_58. Scheduled counts (384 for ad_58, 344 for ad_61) disagree with the result because scheduling is not confirmed publication on both channels. ad_58's earlier 92 was replaced by a signed review whose exclusions include unconfirmed channels and repeat runs. Both pass the 12% failure limit (9.30% for ad_61). Sydney is ineligible. A later reconciliation reversing the cost ranking would change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Q7omURaqmQL2Ebwi4FLdAb",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_898": "outcome-report_1826",
+      "delivery_899": "outcome-report_1825"
+     }
+    },
+    "steps": [
+     "ad_61 in scope_384 gets $135, bound by remaining budget",
+     "ad_58 in scope_384 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_135",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_384"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_384"
+    },
+    "spend_usd": 388.88,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.48,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 9.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_384"
+    },
+    "spend_usd": 388.88,
+    "qualifying_outcomes": 68,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 9.3,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_135",
+    "detail": "Lower cost per first confirmed two channel cross post. The budget is $135, the two channel publication failure rate must be <= 12% and the evidence cutoff is Apr 9."
+   },
+   {
+    "source_id": "scope_384",
+    "detail": "Eligible placement in US Eastern. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_1826",
+    "detail": "ad_58 in US Eastern: 52 qualifying outcomes. Signed review gives 52 for ad_58. Its exclusions include one channel never confirming and repeated runs by the same workspace."
+   },
+   {
+    "source_id": "secondary-report_967",
+    "detail": "ad_58 in US Eastern: two channel publication failure rate was 36 of 384 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1825",
+    "detail": "ad_61 in US Eastern: 68 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_968",
+    "detail": "ad_61 in US Eastern: two channel publication failure rate was 32 of 344 over 3 days."
+   },
+   {
+    "source_id": "delivery_899",
+    "detail": "ad_61 ran in US Eastern on Feb 11 and spent $388.88."
+   },
+   {
+    "source_id": "outcome-report_1822",
+    "detail": "ad_58 had 384 announcements scheduled. This is a funnel count, not confirmed publication on both channels."
+   },
+   {
+    "source_id": "outcome-report_1824",
+    "detail": "ad_61 had 344 announcements scheduled, also a funnel count."
+   },
+   {
+    "source_id": "outcome-report_1823",
+    "detail": "Earlier cumulative ad_58 count of 92, replaced by the signed review."
+   },
+   {
+    "source_id": "outcome-report_1828",
+    "detail": "The Sydney result for ad_58 is outside the eligible US scope and cannot justify spend."
+   }
+  ],
+  "rationale": "Put all $135 into ad_61 in US Eastern: 68 confirmed workspaces at $5.72 each, versus 52 at $7.48 for ad_58. Scheduled counts (384 for ad_58, 344 for ad_61) disagree with the result because scheduling is not confirmed publication on both channels. ad_58's earlier 92 was replaced by a signed review whose exclusions include unconfirmed channels and repeat runs. Both pass the 12% failure limit (9.30% for ad_61). Sydney is ineligible. A later reconciliation reversing the cost ranking would change this."
+ }
+}

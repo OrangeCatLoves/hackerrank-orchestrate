@@ -1,0 +1,309 @@
+{
+ "case_id": "case_200",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 15.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7938,
+     "cache_read": 33505,
+     "output": 1698,
+     "cost_usd": 0.0520985
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_0174B9QH62uxvL8TgdjCTmSj",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0174B9QH62uxvL8TgdjCTmSj",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_200\",\"campaign_id\":\"campaign_18\",\"question\":\"Review the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-04\",\"decision_deadline\":\"2026-07-08\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_200\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_201\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_170\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Check grocery delivery for your ZIP code before building a basket.\\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_81\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_82\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01BYt1EVjQHvDHcg8wxycSnp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BYt1EVjQHvDHcg8wxycSnp",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_634\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_200\",\"delivery_date\":\"2026-06-19\",\"impressions\":46948,\"clicks\":2055,\"spend_usd\":790.32,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":4.38,\"reports\":[{\"report_id\":\"outcome-report_1323\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":738,\"reported_on\":\"2026-06-24\"},{\"report_id\":\"outcome-report_1324\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-06-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_727\",\"metric\":\"substitution_rate\",\"numerator\":60,\"denominator\":678,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":8.85}]},{\"delivery_id\":\"delivery_635\",\"ad_id\":\"ad_170\",\"scope_id\":\"scope_200\",\"delivery_date\":\"2026-06-19\",\"impressions\":46948,\"clicks\":2624,\"spend_usd\":790.32,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":5.59,\"reports\":[{\"report_id\":\"outcome-report_1325\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":730,\"reported_on\":\"2026-06-24\"},{\"report_id\":\"outcome-report_1326\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":132,\"reported_on\":\"2026-06-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_728\",\"metric\":\"substitution_rate\",\"denominator\":528,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"settles_on\":\"2026-07-09\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_636\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_201\",\"delivery_date\":\"2026-06-19\",\"impressions\":52718,\"clicks\":3496,\"spend_usd\":671.82,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":6.63,\"reports\":[{\"report_id\":\"outcome-report_1327\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":1318,\"reported_on\":\"2026-06-24\"},{\"report_id\":\"outcome-report_1328\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-06-27\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_730\",\"metric\":\"substitution_rate\",\"numerator\":66,\"denominator\":720,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"rate_pct\":9.17}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_200\",\"delivery_ids\":[\"delivery_634\"],\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"cost_per_outcome\":10.1323,\"primary_value\":10.1323,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":60,\"secondary_denominator\":678,\"secondary_rate_pct\":8.8496,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_170\",\"scope_id\":\"scope_200\",\"delivery_ids\":[\"delivery_635\"],\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"cost_per_outcome\":5.9873,\"primary_value\":5.9873,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":528,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-07-09\",\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_017oq9aExBAkhSzY8EWL7r7c",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017oq9aExBAkhSzY8EWL7r7c",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_200\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_200\",\"delivery_ids\":[\"delivery_634\"],\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"cost_per_outcome\":10.1323,\"primary_value\":10.1323,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":60,\"secondary_denominator\":678,\"secondary_rate_pct\":8.8496,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1324\"],\"secondary_report_ids\":[\"secondary-report_727\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_634\",\"scope_id\":\"scope_200\",\"eligible_scope\":1,\"assignment_method\":\"Amazon ran this ad in Atlanta on 2026-06-19. Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”.\",\"changed_element\":\"This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”.\",\"held_fixed\":\"The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"reported_on\":\"2026-07-02\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_170\",\"scope_id\":\"scope_200\",\"delivery_ids\":[\"delivery_635\"],\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"cost_per_outcome\":5.9873,\"primary_value\":5.9873,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":528,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"outcome_report_ids\":[\"outcome-report_1326\"],\"secondary_report_ids\":[\"secondary-report_728\"],\"secondary_settles_on\":\"2026-07-09\",\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_635\",\"scope_id\":\"scope_200\",\"eligible_scope\":1,\"assignment_method\":\"Amazon ran this ad in Atlanta on 2026-06-19. Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”.\",\"changed_element\":\"This is the Amazon treatment in Atlanta. Added an opening line to the existing ad copy. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”.\",\"held_fixed\":\"The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"reported_on\":\"2026-07-02\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.692,\"low\":1.279,\"high\":2.239,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018cm7NwMbXcBFZE7mpZ5c8Y",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018cm7NwMbXcBFZE7mpZ5c8Y",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_81 in scope_200 gets $160, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_200\",\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"cost_per_outcome\":10.1323,\"primary_value\":10.1323,\"secondary_rate_pct\":8.8496,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_170\",\"scope_id\":\"scope_200\",\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"cost_per_outcome\":5.9873,\"primary_value\":5.9873,\"scope_cap_usd\":160.0,\"blocked_because\":[\"substitution_rate pending, settles 2026-07-09\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01QtvTTwec1ps3zqoC4miDqH",
+     "input": {
+      "ad_id": "ad_170",
+      "delivery_id": "delivery_635"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QtvTTwec1ps3zqoC4miDqH",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_170\", \"copy\": \"Check grocery delivery for your ZIP code before building a basket.\\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "grocery-feeding-a-household-1075967455322605.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 95714 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01WyyRwz9dNmHXh6yDoUnHth",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_81",
+        "element": "Caption opening line",
+        "proposed_change": "Keep ad_81's current caption for the next flight. Hold the added opening line until ad_170's substitution rate settles and is 10% or lower. If it passes, add only that line, keeping the video, body copy and \"Shop Now\" button.",
+        "reason": "The added line raised fulfilled first orders per dollar, but its substitution result is still pending.",
+        "reference": "\"Check grocery delivery for your ZIP code before building a basket.\"",
+        "source_id": "secondary-report_728"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added caption opening line"
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Instagram feed placement in Atlanta",
+         "Delivery date",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "Shop Now CTA",
+         "Total arm spend"
+        ],
+        "finding": "arm_01 (ad_81): $790.32, 78 fulfilled first orders, $10.13 each, substitution 8.85% (60/678), meets the 10% limit. arm_02 (ad_170): $790.32, 132 orders, $5.99 each, substitution pending on 528 until 2026-07-09. arm_02 delivered 1.69 times the orders per dollar (interval 1.28 to 2.24), unlikely to be chance. This holds for the tested Atlanta audience only.",
+        "decision_rule": "Switch to ad_170 only if its settled substitution rate is 10% or lower; otherwise keep ad_81.",
+        "timing": "Substitution settles 2026-07-09, after the 2026-07-08 decision deadline."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_200",
+        "detail": "Only the opening caption line differed; ad_170 had more fulfilled first orders per dollar (ratio 1.69, interval 1.28 to 2.24)."
+       },
+       {
+        "source_id": "secondary-report_728",
+        "detail": "ad_170's substitution rate is pending and settles 2026-07-09, after the decision deadline."
+       },
+       {
+        "source_id": "outcome-report_1326",
+        "detail": "ad_170 recorded 132 fulfilled first orders on $790.32, or $5.99 each."
+       }
+      ],
+      "rationale": "Not yet: don't apply the edit. Put all $160 into ad_81 in Atlanta, at $10.13 per fulfilled first order and 8.85% substitution. The edited ad_170 was cheaper at $5.99, but its substitution rate is pending until July 9, after the July 8 deadline. Switch once it settles at 10% or lower."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WyyRwz9dNmHXh6yDoUnHth",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_81 in scope_200 gets $160, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_170"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_200",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_200"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_200"
+    },
+    "spend_usd": 790.32,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 8.85,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_170",
+    "scope": {
+     "scope_id": "scope_200"
+    },
+    "spend_usd": 790.32,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "element": "Caption opening line",
+    "proposed_change": "Keep ad_81's current caption for the next flight. Hold the added opening line until ad_170's substitution rate settles and is 10% or lower. If it passes, add only that line, keeping the video, body copy and \"Shop Now\" button.",
+    "reason": "The added line raised fulfilled first orders per dollar, but its substitution result is still pending.",
+    "reference": "\"Check grocery delivery for your ZIP code before building a basket.\"",
+    "source_id": "secondary-report_728"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_200",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added caption opening line"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Instagram feed placement in Atlanta",
+     "Delivery date",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Shop Now CTA",
+     "Total arm spend"
+    ],
+    "finding": "arm_01 (ad_81): $790.32, 78 fulfilled first orders, $10.13 each, substitution 8.85% (60/678), meets the 10% limit. arm_02 (ad_170): $790.32, 132 orders, $5.99 each, substitution pending on 528 until 2026-07-09. arm_02 delivered 1.69 times the orders per dollar (interval 1.28 to 2.24), unlikely to be chance. This holds for the tested Atlanta audience only.",
+    "decision_rule": "Switch to ad_170 only if its settled substitution rate is 10% or lower; otherwise keep ad_81.",
+    "timing": "Substitution settles 2026-07-09, after the 2026-07-08 decision deadline."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_200",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $160, the substitution rate must be <= 10% and the evidence cutoff is Jul 4."
+   },
+   {
+    "source_id": "scope_200",
+    "detail": "Eligible placement in Atlanta. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_1324",
+    "detail": "ad_81 in Atlanta: 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_727",
+    "detail": "ad_81 in Atlanta: substitution rate was 60 of 678 over 3 days."
+   },
+   {
+    "source_id": "delivery_634",
+    "detail": "ad_81 ran in Atlanta on Jun 19 and spent $790.32."
+   },
+   {
+    "source_id": "outcome-report_1326",
+    "detail": "ad_170 in Atlanta: 132 qualifying outcomes. ad_170 recorded 132 fulfilled first orders on $790.32, or $5.99 each."
+   },
+   {
+    "source_id": "secondary-report_728",
+    "detail": "ad_170 in Atlanta: substitution rate is pending, expected Jul 9. ad_170's substitution rate is pending and settles 2026-07-09, after the decision deadline."
+   },
+   {
+    "source_id": "ab-test_200",
+    "detail": "Only the opening caption line differed; ad_170 had more fulfilled first orders per dollar (ratio 1.69, interval 1.28 to 2.24)."
+   }
+  ],
+  "rationale": "Not yet: don't apply the edit. Put all $160 into ad_81 in Atlanta, at $10.13 per fulfilled first order and 8.85% substitution. The edited ad_170 was cheaper at $5.99, but its substitution rate is pending until July 9, after the July 8 deadline. Switch once it settles at 10% or lower."
+ }
+}

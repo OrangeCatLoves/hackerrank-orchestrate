@@ -1,0 +1,455 @@
+{
+ "case_id": "case_376",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 31.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 13973,
+     "cache_read": 55678,
+     "output": 3535,
+     "cost_usd": 0.0968298
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01DDTeMzS8WNGm9fKY4ofjWc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DDTeMzS8WNGm9fKY4ofjWc",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_376\",\"campaign_id\":\"campaign_23\",\"question\":\"Stripe needs one US Eastern Payment Link placement. Compare the video viewers received with the current account clearance, then separate the A/B result from the effect of any single element. Give a controlled follow-up for the approved version. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-10-23\",\"decision_deadline\":\"2026-10-26\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_assigned_test_mode_checkout\",\"secondary_metric\":\"live_mode_misrouting_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":2.0},\"campaign_brief\":\"# Stripe · Get merchants to complete their first Payment Link checkout\\n\\n- **Campaign ID** `campaign_23`\\n\\n## What the campaign is about\\n\\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed test checkout.\\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\\n\",\"scopes\":[{\"scope_id\":\"scope_1263\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Small merchants trying Payment Links with a test customer\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_1264\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Small merchants trying Payment Links with a test customer\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_839\",\"scope_id\":\"scope_1263\",\"ad_id\":\"ad_205\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-10-20\",\"reported_on\":\"2026-10-20\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_841\",\"scope_id\":\"scope_1263\",\"ad_id\":\"ad_204\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-10-20\",\"reported_on\":\"2026-10-20\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_843\",\"scope_id\":\"scope_1263\",\"ad_id\":\"ad_205\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-10-22\",\"reported_on\":\"2026-10-22\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_844\",\"scope_id\":\"scope_1263\",\"ad_id\":\"ad_204\",\"max_spend_usd\":140.0,\"effective_on\":\"2026-10-22\",\"reported_on\":\"2026-10-22\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_109\",\"brand\":\"Square\",\"source\":\"peer\",\"copy\":\"Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\",\"cta\":\"Learn More\",\"media\":[\"stored-card-invoice-workflow-1035355455972728.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_110\",\"brand\":\"Square\",\"source\":\"peer\",\"copy\":\"Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\",\"cta\":\"See details\",\"media\":[\"merchant-payment-setup-1430259711995845.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_178\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Open the assigned Payment Link in test mode before starting checkout.\\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\",\"cta\":\"Learn More\",\"media\":[\"share-a-payment-link-1683921193299585.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_204\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Use the assigned Stripe Payment Link to complete a test-mode checkout.\",\"cta\":\"Learn More\",\"media\":[\"get-paid-without-code-956203527035969.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_205\",\"brand\":\"Stripe\",\"source\":\"campaign\",\"copy\":\"Use the assigned Stripe Payment Link to complete a test-mode checkout.\",\"cta\":\"Sign Up\",\"media\":[\"share-a-payment-link-1683921193299585.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_015q8uKMYqKWPxnZiZLRstth",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015q8uKMYqKWPxnZiZLRstth",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"live_mode_misrouting_rate <= 2%\",\"deliveries\":[{\"delivery_id\":\"delivery_2212\",\"ad_id\":\"ad_205\",\"scope_id\":\"scope_1263\",\"delivery_date\":\"2026-10-09\",\"impressions\":28350,\"clicks\":525,\"spend_usd\":362.2,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.85,\"reports\":[{\"report_id\":\"outcome-report_4648\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-10-10\"},{\"report_id\":\"outcome-report_4649\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-10-12\"},{\"report_id\":\"outcome-report_5242\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":46,\"reported_on\":\"2026-10-23\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2242\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":0,\"denominator\":220,\"window_days\":3,\"reported_on\":\"2026-10-14\",\"rate_pct\":0.0}],\"played_window_s\":[21.0,25.8],\"video_segments\":[{\"id\":\"video-segment_582\",\"from_s\":21.0,\"to_s\":22.547,\"starts\":6520,\"reached_end\":5150,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":0.23,\"retention_pct\":78.99},{\"id\":\"video-segment_583\",\"from_s\":22.547,\"to_s\":24.433,\"starts\":5150,\"reached_end\":4042,\"cta_clicks\":26,\"cta_clicks_per_100_starts\":0.5,\"retention_pct\":78.49},{\"id\":\"video-segment_584\",\"from_s\":24.433,\"to_s\":25.8,\"starts\":4042,\"reached_end\":3586,\"cta_clicks\":21,\"cta_clicks_per_100_starts\":0.52,\"retention_pct\":88.72}]},{\"delivery_id\":\"delivery_2213\",\"ad_id\":\"ad_204\",\"scope_id\":\"scope_1263\",\"delivery_date\":\"2026-10-09\",\"impressions\":23628,\"clicks\":520,\"spend_usd\":362.2,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":2.2,\"reports\":[{\"report_id\":\"outcome-report_4650\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":275,\"reported_on\":\"2026-10-11\"},{\"report_id\":\"outcome-report_4651\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-10-12\"},{\"report_id\":\"outcome-report_5243\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":34,\"reported_on\":\"2026-10-23\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2243\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":0,\"denominator\":275,\"window_days\":3,\"reported_on\":\"2026-10-13\",\"rate_pct\":0.0}],\"played_window_s\":[20.7,24.5],\"video_segments\":[{\"id\":\"video-segment_579\",\"from_s\":20.7,\"to_s\":21.915,\"starts\":5434,\"reached_end\":4292,\"cta_clicks\":15,\"cta_clicks_per_100_starts\":0.28,\"retention_pct\":78.98},{\"id\":\"video-segment_580\",\"from_s\":21.915,\"to_s\":23.397,\"starts\":4292,\"reached_end\":3369,\"cta_clicks\":26,\"cta_clicks_per_100_starts\":0.61,\"retention_pct\":78.49},{\"id\":\"video-segment_581\",\"from_s\":23.397,\"to_s\":24.5,\"starts\":3369,\"reached_end\":2988,\"cta_clicks\":20,\"cta_clicks_per_100_starts\":0.59,\"retention_pct\":88.69}]},{\"delivery_id\":\"delivery_2214\",\"ad_id\":\"ad_178\",\"scope_id\":\"scope_1264\",\"delivery_date\":\"2026-09-25\",\"impressions\":21550,\"clicks\":1025,\"spend_usd\":419.7,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":4.76,\"reports\":[{\"report_id\":\"outcome-report_4652\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":475,\"reported_on\":\"2026-09-27\"},{\"report_id\":\"outcome-report_4653\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":90,\"reported_on\":\"2026-09-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2244\",\"metric\":\"live_mode_misrouting_rate\",\"numerator\":0,\"denominator\":475,\"window_days\":3,\"reported_on\":\"2026-09-29\",\"rate_pct\":0.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_205\",\"scope_id\":\"scope_1263\",\"delivery_ids\":[\"delivery_2212\"],\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"cost_per_outcome\":7.8739,\"primary_value\":7.8739,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":220,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_204\",\"scope_id\":\"scope_1263\",\"delivery_ids\":[\"delivery_2213\"],\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"cost_per_outcome\":10.6529,\"primary_value\":10.6529,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":275,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01YFb66tMkLF6Fuz57aK1Rvd",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01YFb66tMkLF6Fuz57aK1Rvd",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_376\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_204\",\"scope_id\":\"scope_1263\",\"delivery_ids\":[\"delivery_2213\"],\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"cost_per_outcome\":10.6529,\"primary_value\":10.6529,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":275,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5243\"],\"secondary_report_ids\":[\"secondary-report_2243\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2213\",\"scope_id\":\"scope_1263\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2213 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-10-22\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_205\",\"scope_id\":\"scope_1263\",\"delivery_ids\":[\"delivery_2212\"],\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"cost_per_outcome\":7.8739,\"primary_value\":7.8739,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":0,\"secondary_denominator\":220,\"secondary_rate_pct\":0.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5242\"],\"secondary_report_ids\":[\"secondary-report_2242\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2212\",\"scope_id\":\"scope_1263\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2212 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-10-22\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.353,\"low\":0.868,\"high\":2.108,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01KAjAdu4ujF9t6jMUTwVRVL",
+     "input": {
+      "ad_id": "ad_204",
+      "delivery_id": "delivery_2213"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01GMBGs5kMgLj1CSfSJnARhr",
+     "input": {
+      "ad_id": "ad_205",
+      "delivery_id": "delivery_2212"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KAjAdu4ujF9t6jMUTwVRVL",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_204\", \"copy\": \"Use the assigned Stripe Payment Link to complete a test-mode checkout.\", \"cta\": \"Learn More\", \"note\": \"Only 00:20.7 to 00:24.5 is recorded as played in delivery_2213.\"}",
+      "get-paid-without-code-956203527035969.mp4: 25.9s video, frames left to right then down at 00:20.9, 00:21.4, 00:21.9, 00:22.4, 00:22.8, 00:23.3, 00:23.8, 00:24.3",
+      "[image, 69293 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GMBGs5kMgLj1CSfSJnARhr",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_205\", \"copy\": \"Use the assigned Stripe Payment Link to complete a test-mode checkout.\", \"cta\": \"Sign Up\", \"note\": \"Only 00:21.0 to 00:25.8 is recorded as played in delivery_2212.\"}",
+      "share-a-payment-link-1683921193299585.mp4: 46.3s video, frames left to right then down at 00:21.3, 00:21.9, 00:22.5, 00:23.1, 00:23.7, 00:24.3, 00:24.9, 00:25.5",
+      "[image, 94142 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_016jF5a7UMLY8YMYWinqn3Yf",
+     "input": {
+      "governing_reports": {
+       "delivery_2212": "outcome-report_5242",
+       "delivery_2213": "outcome-report_5243"
+      },
+      "exclusions": [
+       {
+        "ad_id": "ad_204",
+        "scope_id": "scope_1263",
+        "reason": "Played window 00:20.7-00:24.5 shows only the purple title card: no checkout and no payment-method list.",
+        "condition_quote": "needs a readable example checkout and a visible payment-method list"
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016jF5a7UMLY8YMYWinqn3Yf",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1263\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_205 in scope_1263 gets $140, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_205\",\"scope_id\":\"scope_1263\",\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"cost_per_outcome\":7.8739,\"primary_value\":7.8739,\"secondary_rate_pct\":0.0,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"ad_cap_usd\":140.0},{\"ad_id\":\"ad_204\",\"scope_id\":\"scope_1263\",\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"cost_per_outcome\":10.6529,\"primary_value\":10.6529,\"secondary_rate_pct\":0.0,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"ad_cap_usd\":140.0,\"blocked_because\":[\"excluded by you: Played window 00:20.7-00:24.5 shows only the purple title card: no checkout and no payment-method list.\"]}],\"rules\":{\"governing_reports\":{\"delivery_2212\":\"outcome-report_5242\",\"delivery_2213\":\"outcome-report_5243\"},\"exclusions\":[{\"ad_id\":\"ad_204\",\"scope_id\":\"scope_1263\",\"reason\":\"Played window 00:20.7-00:24.5 shows only the purple title card: no checkout and no payment-method list.\",\"condition_quote\":\"needs a readable example checkout and a visible payment-method list\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01BR5PMhhtZMbfyZymG36yZ7",
+     "input": {
+      "rationale": "Run ad_205 in US Eastern today with the full $140.00, using footage 00:21.0–00:25.8. It shows the required checkout and payment methods; ad_204 showed only a title card. ad_205 cost $7.87 per first checkout (46) versus $10.65 (34), with 0% misrouting in both. Footage and CTA both changed, and the difference could be chance. Nothing is left over, so the follow-up test needs separate funding.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_205",
+        "element": "Footage and on-screen content (keep)",
+        "proposed_change": "Ship the delivered window 00:21.0–00:25.8 with the example checkout and payment-method list readable, the current caption and the \"Sign Up\" CTA, linking to the assigned test-mode exercise.",
+        "reason": "It meets the in-force handoff, which applies to the footage that actually played.",
+        "reference": "00:21.3–00:25.5: checkout form under \"Payment method\" listing Card, AU BECS Direct Debit, WeChat and Alipay",
+        "source_id": "ad-limit_843"
+       },
+       {
+        "ad_variant_id": "ad_204",
+        "element": "Played footage (do not run)",
+        "proposed_change": "Hold ad_204. A new cut would need a readable example checkout and a visible payment-method list in the played window, and its own results before funding.",
+        "reason": "Its played window is a static title card, which fails the in-force handoff.",
+        "reference": "00:20.9–00:24.3: purple card reading \"Start selling in minutes with payment links\"",
+        "source_id": "ad-limit_844"
+       },
+       {
+        "ad_variant_id": "ad_205",
+        "element": "Post copy (test only, not for today)",
+        "proposed_change": "In a test arm, replace the post copy with \"Open the assigned Payment Link in test mode before starting checkout.\" Keep the footage and \"Sign Up\" CTA.",
+        "reason": "An untested hypothesis: a clearer first step may lead more merchants to complete a checkout. The line comes from the client's own ad_178, whose US Pacific results do not support spend here.",
+        "reference": "Current copy: \"Use the assigned Stripe Payment Link to complete a test-mode checkout.\"",
+        "source_id": "ad_178"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_376",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Played footage (ad_204 title card at 00:20.7–00:24.5; ad_205 checkout at 00:21.0–00:25.8)",
+         "CTA (Learn More vs Sign Up)"
+        ],
+        "held_fixed": [
+         "Eligible randomized audience",
+         "Placement",
+         "Delivery dates",
+         "Qualifying cohort",
+         "Offer",
+         "Destination",
+         "Post copy",
+         "Spend per arm ($362.20)"
+        ],
+        "finding": "arm_01 (ad_204): $362.20, 34 first checkouts, $10.65 each, misrouting 0/275 (0%), meets the 2% limit. arm_02 (ad_205): $362.20, 46 first checkouts, $7.87 each, misrouting 0/220 (0%), meets the limit. arm_02 had 1.35 times the outcomes per dollar, with an interval of 0.87 to 2.11, so the difference could be chance. Footage and CTA changed together, so no single element can be credited. The result applies to this US Eastern audience."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current copy",
+         "Test-mode first line"
+        ],
+        "varied": [
+         "Post copy: current line vs \"Open the assigned Payment Link in test mode before starting checkout.\""
+        ],
+        "held_fixed": [
+         "ad_205 footage 00:21.0–00:25.8 with readable checkout and payment-method list",
+         "CTA \"Sign Up\"",
+         "US Eastern merchant audience",
+         "LinkedIn desktop feed placement",
+         "Test-mode exercise offer and destination",
+         "Same dates",
+         "Equal spend per arm",
+         "First completed test checkout, deduplicated"
+        ],
+        "decision_rule": "Randomize eligible merchants into mutually exclusive arms. Switch to the new line only if it lowers cost per first completed test checkout, the interval for the difference excludes no difference, and live-mode misrouting is 2% or less. If unclear or over the limit, keep the current copy.",
+        "timing": "Not funded today: the $140.00 is fully allocated. It needs separately approved test budget, a media price and a sample target before a start date can be set."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_843",
+        "detail": "In-force handoff for ad_205 requires a readable example checkout and visible payment-method list in the played footage, with test-mode destination."
+       },
+       {
+        "source_id": "ad-limit_844",
+        "detail": "The same in-force requirement applies to ad_204, whose played window shows only a title card."
+       },
+       {
+        "source_id": "ad-limit_839",
+        "detail": "The earlier title-card requirement is superseded and does not apply."
+       },
+       {
+        "source_id": "ab-test_376",
+        "detail": "Presentation and CTA both differed; the outcomes-per-dollar interval includes no difference."
+       },
+       {
+        "source_id": "outcome-report_5242",
+        "detail": "Final deduplicated count of 46 replaces the earlier 60 for ad_205."
+       },
+       {
+        "source_id": "outcome-report_5243",
+        "detail": "Final deduplicated count of 34 replaces the earlier 60 for ad_204."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BR5PMhhtZMbfyZymG36yZ7",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_2212": "outcome-report_5242",
+      "delivery_2213": "outcome-report_5243"
+     },
+     "exclusions": [
+      {
+       "ad_id": "ad_204",
+       "scope_id": "scope_1263",
+       "reason": "Played window 00:20.7-00:24.5 shows only the purple title card: no checkout and no payment-method list.",
+       "condition_quote": "needs a readable example checkout and a visible payment-method list"
+      }
+     ]
+    },
+    "steps": [
+     "ad_205 in scope_1263 gets $140, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_204",
+     "ad_205"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_376",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_205",
+    "scope": {
+     "scope_id": "scope_1263"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_205",
+    "scope": {
+     "scope_id": "scope_1263"
+    },
+    "spend_usd": 362.2,
+    "qualifying_outcomes": 46,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.87,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_204",
+    "scope": {
+     "scope_id": "scope_1263"
+    },
+    "spend_usd": 362.2,
+    "qualifying_outcomes": 34,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.65,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_205",
+    "element": "Footage and on-screen content (keep)",
+    "proposed_change": "Ship the delivered window 00:21.0–00:25.8 with the example checkout and payment-method list readable, the current caption and the \"Sign Up\" CTA, linking to the assigned test-mode exercise.",
+    "reason": "It meets the in-force handoff, which applies to the footage that actually played.",
+    "reference": "00:21.3–00:25.5: checkout form under \"Payment method\" listing Card, AU BECS Direct Debit, WeChat and Alipay",
+    "source_id": "ad-limit_843"
+   },
+   {
+    "ad_variant_id": "ad_204",
+    "element": "Played footage (do not run)",
+    "proposed_change": "Hold ad_204. A new cut would need a readable example checkout and a visible payment-method list in the played window, and its own results before funding.",
+    "reason": "Its played window is a static title card, which fails the in-force handoff.",
+    "reference": "00:20.9–00:24.3: purple card reading \"Start selling in minutes with payment links\"",
+    "source_id": "ad-limit_844"
+   },
+   {
+    "ad_variant_id": "ad_205",
+    "element": "Post copy (test only, not for today)",
+    "proposed_change": "In a test arm, replace the post copy with \"Open the assigned Payment Link in test mode before starting checkout.\" Keep the footage and \"Sign Up\" CTA.",
+    "reason": "An untested hypothesis: a clearer first step may lead more merchants to complete a checkout. The line comes from the client's own ad_178, whose US Pacific results do not support spend here.",
+    "reference": "Current copy: \"Use the assigned Stripe Payment Link to complete a test-mode checkout.\"",
+    "source_id": "ad_178"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_376",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Played footage (ad_204 title card at 00:20.7–00:24.5; ad_205 checkout at 00:21.0–00:25.8)",
+     "CTA (Learn More vs Sign Up)"
+    ],
+    "held_fixed": [
+     "Eligible randomized audience",
+     "Placement",
+     "Delivery dates",
+     "Qualifying cohort",
+     "Offer",
+     "Destination",
+     "Post copy",
+     "Spend per arm ($362.20)"
+    ],
+    "finding": "arm_01 (ad_204): $362.20, 34 first checkouts, $10.65 each, misrouting 0/275 (0%), meets the 2% limit. arm_02 (ad_205): $362.20, 46 first checkouts, $7.87 each, misrouting 0/220 (0%), meets the limit. arm_02 had 1.35 times the outcomes per dollar, with an interval of 0.87 to 2.11, so the difference could be chance. Footage and CTA changed together, so no single element can be credited. The result applies to this US Eastern audience."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current copy",
+     "Test-mode first line"
+    ],
+    "varied": [
+     "Post copy: current line vs \"Open the assigned Payment Link in test mode before starting checkout.\""
+    ],
+    "held_fixed": [
+     "ad_205 footage 00:21.0–00:25.8 with readable checkout and payment-method list",
+     "CTA \"Sign Up\"",
+     "US Eastern merchant audience",
+     "LinkedIn desktop feed placement",
+     "Test-mode exercise offer and destination",
+     "Same dates",
+     "Equal spend per arm",
+     "First completed test checkout, deduplicated"
+    ],
+    "decision_rule": "Randomize eligible merchants into mutually exclusive arms. Switch to the new line only if it lowers cost per first completed test checkout, the interval for the difference excludes no difference, and live-mode misrouting is 2% or less. If unclear or over the limit, keep the current copy.",
+    "timing": "Not funded today: the $140.00 is fully allocated. It needs separately approved test budget, a media price and a sample target before a start date can be set."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_376",
+    "detail": "Lower cost per first completed assigned test mode checkout. The budget is $140, the live mode misrouting rate must be <= 2% and the evidence cutoff is Oct 23."
+   },
+   {
+    "source_id": "scope_1263",
+    "detail": "Eligible placement in US Eastern. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_5242",
+    "detail": "ad_205 in US Eastern: 46 qualifying outcomes. Final deduplicated count of 46 replaces the earlier 60 for ad_205."
+   },
+   {
+    "source_id": "secondary-report_2242",
+    "detail": "ad_205 in US Eastern: live mode misrouting rate was 0 of 220 over 3 days."
+   },
+   {
+    "source_id": "delivery_2212",
+    "detail": "ad_205 ran in US Eastern on Oct 9 and spent $362.20."
+   },
+   {
+    "source_id": "ad-limit_843",
+    "detail": "ad_205 in US Eastern is capped at $140 at the cutoff. In-force handoff for ad_205 requires a readable example checkout and visible payment-method list in the played footage, with test-mode destination."
+   },
+   {
+    "source_id": "outcome-report_5243",
+    "detail": "ad_204 in US Eastern: 34 qualifying outcomes. Final deduplicated count of 34 replaces the earlier 60 for ad_204."
+   },
+   {
+    "source_id": "secondary-report_2243",
+    "detail": "ad_204 in US Eastern: live mode misrouting rate was 0 of 275 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_844",
+    "detail": "ad_204 in US Eastern is capped at $140 at the cutoff. The same in-force requirement applies to ad_204, whose played window shows only a title card."
+   },
+   {
+    "source_id": "ad-limit_839",
+    "detail": "The earlier title-card requirement is superseded and does not apply."
+   },
+   {
+    "source_id": "ab-test_376",
+    "detail": "Presentation and CTA both differed; the outcomes-per-dollar interval includes no difference."
+   }
+  ],
+  "rationale": "Run ad_205 in US Eastern today with the full $140.00, using footage 00:21.0–00:25.8. It shows the required checkout and payment methods; ad_204 showed only a title card. ad_205 cost $7.87 per first checkout (46) versus $10.65 (34), with 0% misrouting in both. Footage and CTA both changed, and the difference could be chance. Nothing is left over, so the follow-up test needs separate funding."
+ }
+}

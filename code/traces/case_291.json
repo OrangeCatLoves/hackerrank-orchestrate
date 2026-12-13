@@ -1,0 +1,262 @@
+{
+ "case_id": "case_291",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5404,
+     "cache_read": 30918,
+     "output": 973,
+     "cost_usd": 0.0344538
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_015hY7Dv86znfJVdxjCpZCGN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015hY7Dv86znfJVdxjCpZCGN",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_291\",\"campaign_id\":\"campaign_27\",\"question\":\"A Hershey’s Northeast retail partner has approved one Creme Bar placement. Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate. Count one paid and fulfilled order if it retains a featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.\",\"as_of\":\"2026-05-07\",\"decision_deadline\":\"2026-05-11\",\"budget_usd\":160.0,\"objective\":\"net_value\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"incentive_cost_usd\":0.65,\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_475\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_476\",\"country\":\"CA\",\"region\":\"Toronto\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_761\",\"scope_id\":\"scope_475\",\"ad_id\":\"ad_127\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-06\",\"reported_on\":\"2026-05-06\",\"reason\":\"Signed account finance terms for this full $160 booking. Contribution is $5.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_763\",\"scope_id\":\"scope_475\",\"ad_id\":\"ad_128\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-06\",\"reported_on\":\"2026-05-06\",\"reason\":\"Signed account finance terms for this full $160 booking. Contribution is $7.55 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_127\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_128\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01MiJyUb9SuLAXXaamfLbD3a",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MiJyUb9SuLAXXaamfLbD3a",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"featured_bar_substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1037\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_475\",\"delivery_date\":\"2026-04-23\",\"impressions\":92760,\"clicks\":2655,\"spend_usd\":1059.52,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.86,\"reports\":[{\"report_id\":\"outcome-report_2142\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":975,\"reported_on\":\"2026-04-27\"},{\"report_id\":\"outcome-report_2143\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":308,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1106\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":75,\"denominator\":975,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_1038\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_475\",\"delivery_date\":\"2026-04-23\",\"impressions\":76454,\"clicks\":3257,\"spend_usd\":1059.52,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.26,\"reports\":[{\"report_id\":\"outcome-report_2144\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":737,\"reported_on\":\"2026-04-27\"},{\"report_id\":\"outcome-report_2145\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":242,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1107\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":55,\"denominator\":737,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"rate_pct\":7.46}]},{\"delivery_id\":\"delivery_1039\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_476\",\"delivery_date\":\"2026-04-23\",\"impressions\":143998,\"clicks\":3658,\"spend_usd\":1059.52,\"region\":\"Toronto\",\"eligible_scope\":false,\"click_through_rate_pct\":2.54,\"reports\":[{\"report_id\":\"outcome-report_2147\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":1254,\"reported_on\":\"2026-04-27\"},{\"report_id\":\"outcome-report_2148\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":363,\"reported_on\":\"2026-05-01\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1108\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":88,\"denominator\":1254,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"rate_pct\":7.02}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_475\",\"delivery_ids\":[\"delivery_1037\"],\"spend_usd\":1059.52,\"qualifying_outcomes\":308,\"cost_per_outcome\":3.44,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":75,\"secondary_denominator\":975,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_475\",\"delivery_ids\":[\"delivery_1038\"],\"spend_usd\":1059.52,\"qualifying_outcomes\":242,\"cost_per_outcome\":4.3782,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"unavailable\",\"secondary_numerator\":55,\"secondary_denominator\":737,\"secondary_rate_pct\":7.4627,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01UHKQvLyz8hEE5XvDcdjmCD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UHKQvLyz8hEE5XvDcdjmCD",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01URCDxVoNQuCAfsYmp1wwdS",
+     "input": {
+      "fixed_blocks": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_475",
+        "price_usd": 160,
+        "contribution_per_outcome_usd": 5.2
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_475",
+        "price_usd": 160,
+        "contribution_per_outcome_usd": 7.55
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01URCDxVoNQuCAfsYmp1wwdS",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_128 in scope_475 has the best whole-block projection\"],\"candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_475\",\"spend_usd\":1059.52,\"qualifying_outcomes\":308,\"cost_per_outcome\":3.44,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0,\"projection\":{\"price_usd\":160,\"projected_outcomes\":46,\"contribution_before_incentive_usd\":5.2,\"net_contribution_per_outcome_usd\":4.55,\"objective_value\":49.3}},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_475\",\"spend_usd\":1059.52,\"qualifying_outcomes\":242,\"cost_per_outcome\":4.3782,\"secondary_rate_pct\":7.4627,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0,\"projection\":{\"price_usd\":160,\"projected_outcomes\":36,\"contribution_before_incentive_usd\":7.55,\"net_contribution_per_outcome_usd\":6.9,\"objective_value\":88.4}}],\"rules\":{\"fixed_blocks\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_475\",\"price_usd\":160,\"contribution_per_outcome_usd\":5.2},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_475\",\"price_usd\":160,\"contribution_per_outcome_usd\":7.55}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016XkShjcQPvjuiPx78JGkoB",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_761",
+        "detail": "Signed contribution for ad_127 is $5.20 per order before the $0.65 incentive: 46 projected orders give $49.30 net."
+       },
+       {
+        "source_id": "ad-limit_763",
+        "detail": "Signed contribution for ad_128 is $7.55 per order before the $0.65 incentive: 36 projected orders give $88.40 net."
+       }
+      ],
+      "rationale": "Reserve ad_128 in the Northeast for the full $160, leaving $0. It projects 36 retained orders and $88.40 net value after the incentive and media price. ad_127 projects more orders, 46, and was cheaper historically ($3.44 versus $4.38 per order), but its lower signed contribution leaves only $49.30. Both pass the 10% substitution limit: ad_128 at 7.46%, ad_127 at 7.69%. These are historical projections, not guarantees; changed signed terms or new settled results could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016XkShjcQPvjuiPx78JGkoB",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "fixed_blocks": [
+      {
+       "ad_id": "ad_127",
+       "scope_id": "scope_475",
+       "price_usd": 160,
+       "contribution_per_outcome_usd": 5.2
+      },
+      {
+       "ad_id": "ad_128",
+       "scope_id": "scope_475",
+       "price_usd": 160,
+       "contribution_per_outcome_usd": 7.55
+      }
+     ]
+    },
+    "steps": [
+     "ad_128 in scope_475 has the best whole-block projection"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_291",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 308,
+    "primary": {
+     "name": "net_value",
+     "value": 49.3,
+     "unit": "USD",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 160,
+     "projected_outcomes": 46,
+     "contribution_before_incentive_usd": 5.2,
+     "net_contribution_per_outcome_usd": 4.55
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 242,
+    "primary": {
+     "name": "net_value",
+     "value": 88.4,
+     "unit": "USD",
+     "status": "projected"
+    },
+    "projection": {
+     "price_usd": 160,
+     "projected_outcomes": 36,
+     "contribution_before_incentive_usd": 7.55,
+     "net_contribution_per_outcome_usd": 6.9
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_291",
+    "detail": "Maximize net value from retained order with featured creme bar. The budget is $160, the featured bar substitution rate must be <= 10% and the evidence cutoff is May 7."
+   },
+   {
+    "source_id": "scope_475",
+    "detail": "Eligible placement in Northeast. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_2143",
+    "detail": "ad_127 in Northeast: 308 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1106",
+    "detail": "ad_127 in Northeast: featured bar substitution rate was 75 of 975 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_761",
+    "detail": "ad_127 in Northeast is capped at $160 at the cutoff. Signed contribution for ad_127 is $5.20 per order before the $0.65 incentive: 46 projected orders give $49.30 net."
+   },
+   {
+    "source_id": "outcome-report_2145",
+    "detail": "ad_128 in Northeast: 242 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1107",
+    "detail": "ad_128 in Northeast: featured bar substitution rate was 55 of 737 over 3 days."
+   },
+   {
+    "source_id": "delivery_1038",
+    "detail": "ad_128 ran in Northeast on Apr 23 and spent $1,059.52."
+   },
+   {
+    "source_id": "ad-limit_763",
+    "detail": "ad_128 in Northeast is capped at $160 at the cutoff. Signed contribution for ad_128 is $7.55 per order before the $0.65 incentive: 36 projected orders give $88.40 net."
+   }
+  ],
+  "rationale": "Reserve ad_128 in the Northeast for the full $160, leaving $0. It projects 36 retained orders and $88.40 net value after the incentive and media price. ad_127 projects more orders, 46, and was cheaper historically ($3.44 versus $4.38 per order), but its lower signed contribution leaves only $49.30. Both pass the 10% substitution limit: ad_128 at 7.46%, ad_127 at 7.69%. These are historical projections, not guarantees; changed signed terms or new settled results could change the choice."
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "case_id": "case_37",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 9.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 10710,
+     "cache_read": 25383,
+     "output": 969,
+     "cost_usd": 0.055084299999999996
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01GHJqJu87TUJqU6fBCdjuas",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GHJqJu87TUJqU6fBCdjuas",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_37\",\"campaign_id\":\"campaign_21\",\"question\":\"The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\",\"as_of\":\"2026-10-15\",\"decision_deadline\":\"2026-10-19\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_first_app_order_from_new_install\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# PUMA · Turn early-access interest into a first PUMA app order\\n\\n- **Campaign ID** `campaign_21`\\n\\n## What the campaign is about\\n\\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first app order.\\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\\n\\n## Budget\\n\\n- **Total budget** USD 740.\\n- **Testing allowance** Up to USD 370 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\\n\",\"scopes\":[{\"scope_id\":\"scope_655\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"Early-access subscribers with no PUMA app purchase\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":65.0},{\"scope_id\":\"scope_656\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Early-access subscribers with no PUMA app purchase\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_131\",\"scope_id\":\"scope_655\",\"ad_id\":\"ad_98\",\"max_spend_usd\":65.0,\"effective_on\":\"2026-10-14\",\"reported_on\":\"2026-10-14\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_132\",\"scope_id\":\"scope_655\",\"ad_id\":\"ad_97\",\"max_spend_usd\":65.0,\"effective_on\":\"2026-10-14\",\"reported_on\":\"2026-10-14\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_97\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media\":[\"app-early-access-1829335934289583.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_98\",\"brand\":\"PUMA\",\"source\":\"campaign\",\"copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media\":[\"app-exclusive-drops-1080446293931056.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_018TST1n39qv9AxDXjkDbiL7",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018TST1n39qv9AxDXjkDbiL7",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1314\",\"ad_id\":\"ad_98\",\"scope_id\":\"scope_655\",\"delivery_date\":\"2026-09-04\",\"impressions\":82906,\"clicks\":3179,\"spend_usd\":1045.0,\"region\":\"Colorado\",\"eligible_scope\":true,\"click_through_rate_pct\":3.83,\"reports\":[{\"report_id\":\"outcome-report_2767\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":1112,\"reported_on\":\"2026-09-05\"},{\"report_id\":\"outcome-report_2768\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-09-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1383\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":88,\"denominator\":1112,\"window_days\":7,\"reported_on\":\"2026-09-14\",\"rate_pct\":7.91}]},{\"delivery_id\":\"delivery_1315\",\"ad_id\":\"ad_97\",\"scope_id\":\"scope_655\",\"delivery_date\":\"2026-09-04\",\"impressions\":64213,\"clicks\":2492,\"spend_usd\":1045.0,\"region\":\"Colorado\",\"eligible_scope\":true,\"click_through_rate_pct\":3.88,\"reports\":[{\"report_id\":\"outcome-report_2769\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":561,\"reported_on\":\"2026-09-06\"},{\"report_id\":\"outcome-report_2770\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-09-08\"},{\"report_id\":\"outcome-report_2773\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":154,\"reported_on\":\"2026-09-13\",\"measurement_definition\":\"Planning deck labels this result as ad_97 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1384\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":33,\"denominator\":561,\"window_days\":7,\"reported_on\":\"2026-09-12\",\"rate_pct\":5.88}]},{\"delivery_id\":\"delivery_1316\",\"ad_id\":\"ad_98\",\"scope_id\":\"scope_656\",\"delivery_date\":\"2026-09-04\",\"impressions\":60837,\"clicks\":1335,\"spend_usd\":1110.34,\"region\":\"Texas\",\"eligible_scope\":true,\"click_through_rate_pct\":2.19,\"reports\":[{\"report_id\":\"outcome-report_2771\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":352,\"reported_on\":\"2026-09-06\"},{\"report_id\":\"outcome-report_2772\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2026-09-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1385\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":22,\"denominator\":352,\"window_days\":7,\"reported_on\":\"2026-09-11\",\"rate_pct\":6.25}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_655\",\"delivery_ids\":[\"delivery_1314\"],\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"cost_per_outcome\":6.7857,\"primary_value\":6.7857,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":88,\"secondary_denominator\":1112,\"secondary_rate_pct\":7.9137,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_655\",\"delivery_ids\":[\"delivery_1315\"],\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"cost_per_outcome\":11.875,\"primary_value\":11.875,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":561,\"secondary_rate_pct\":5.8824,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_656\",\"delivery_ids\":[\"delivery_1316\"],\"spend_usd\":1110.34,\"qualifying_outcomes\":55,\"cost_per_outcome\":20.188,\"primary_value\":20.188,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":22,\"secondary_denominator\":352,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Kzp41hzw5KejvFBmrWWAE2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Kzp41hzw5KejvFBmrWWAE2",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01QA13yMtJWe77RwE5MTfKQx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QA13yMtJWe77RwE5MTfKQx",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":30,\"steps\":[\"ad_98 in scope_655 gets $65, bound by scope room\",\"ad_97 in scope_655 qualifies but gets $0: no scope room\",\"ad_98 in scope_656 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_655\",\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"cost_per_outcome\":6.7857,\"primary_value\":6.7857,\"secondary_rate_pct\":7.9137,\"meets_limit\":true,\"scope_cap_usd\":65.0,\"ad_cap_usd\":65.0},{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_655\",\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"cost_per_outcome\":11.875,\"primary_value\":11.875,\"secondary_rate_pct\":5.8824,\"meets_limit\":true,\"scope_cap_usd\":65.0,\"ad_cap_usd\":65.0},{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_656\",\"spend_usd\":1110.34,\"qualifying_outcomes\":55,\"cost_per_outcome\":20.188,\"primary_value\":20.188,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_017LHQa4cnyPr51jJzXt8m8p",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2773",
+        "detail": "The planning deck labels 154 outcomes as ad_97 across two delivery records. It is a planning attribution, not a qualifying count. The 154 matches ad_98's Colorado delivery report."
+       },
+       {
+        "source_id": "outcome-report_2770",
+        "detail": "ad_97's own Colorado delivery recorded 88 fulfilled first orders on USD 1,045.00, or USD 11.88 each, against ad_98's USD 6.79."
+       }
+      ],
+      "rationale": "Fund ad_98: USD 65 in Colorado and USD 35 in Texas. In Colorado it delivered 154 fulfilled first orders at USD 6.79 each; ad_97 delivered 88 at USD 11.88, so the deck's 154 credit to ad_97 is not supported. Texas cost USD 20.19 per order. Both funded markets pass the 10% uninstall limit (7.91% and 6.25%). USD 30 stays unspent because both market caps are full. Raised caps or new delivery results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017LHQa4cnyPr51jJzXt8m8p",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_98 in scope_655 gets $65, bound by scope room",
+     "ad_97 in scope_655 qualifies but gets $0: no scope room",
+     "ad_98 in scope_656 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_37",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "allocation_usd": 65
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_656"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 30,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "spend_usd": 1045.0,
+    "qualifying_outcomes": 154,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "spend_usd": 1045.0,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_656"
+    },
+    "spend_usd": 1110.34,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 20.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_37",
+    "detail": "Lower cost per fulfilled first app order from new install. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Oct 15."
+   },
+   {
+    "source_id": "scope_655",
+    "detail": "Eligible placement in Colorado. Spend cap $65."
+   },
+   {
+    "source_id": "scope_656",
+    "detail": "Eligible placement in Texas. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_2768",
+    "detail": "ad_98 in Colorado: 154 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1383",
+    "detail": "ad_98 in Colorado: seven day uninstall rate was 88 of 1112 over 7 days."
+   },
+   {
+    "source_id": "delivery_1314",
+    "detail": "ad_98 ran in Colorado on Sep 4 and spent $1,045."
+   },
+   {
+    "source_id": "ad-limit_131",
+    "detail": "ad_98 in Colorado is capped at $65 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_2770",
+    "detail": "ad_97 in Colorado: 88 qualifying outcomes. ad_97's own Colorado delivery recorded 88 fulfilled first orders on USD 1,045.00, or USD 11.88 each, against ad_98's USD 6.79."
+   },
+   {
+    "source_id": "secondary-report_1384",
+    "detail": "ad_97 in Colorado: seven day uninstall rate was 33 of 561 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_132",
+    "detail": "ad_97 in Colorado is capped at $65 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_2772",
+    "detail": "ad_98 in Texas: 55 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1385",
+    "detail": "ad_98 in Texas: seven day uninstall rate was 22 of 352 over 7 days."
+   },
+   {
+    "source_id": "delivery_1316",
+    "detail": "ad_98 ran in Texas on Sep 4 and spent $1,110.34."
+   },
+   {
+    "source_id": "outcome-report_2773",
+    "detail": "The planning deck labels 154 outcomes as ad_97 across two delivery records. It is a planning attribution, not a qualifying count. The 154 matches ad_98's Colorado delivery report."
+   }
+  ],
+  "rationale": "Fund ad_98: USD 65 in Colorado and USD 35 in Texas. In Colorado it delivered 154 fulfilled first orders at USD 6.79 each; ad_97 delivered 88 at USD 11.88, so the deck's 154 credit to ad_97 is not supported. Texas cost USD 20.19 per order. Both funded markets pass the 10% uninstall limit (7.91% and 6.25%). USD 30 stays unspent because both market caps are full. Raised caps or new delivery results could change this."
+ }
+}

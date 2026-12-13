@@ -1,0 +1,338 @@
+{
+ "case_id": "case_596",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 10234,
+     "cache_read": 36355,
+     "output": 2786,
+     "cost_usd": 0.07244750000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01W43rMcVLydV3GHBqUF4RVf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W43rMcVLydV3GHBqUF4RVf",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_596\",\"campaign_id\":\"campaign_09\",\"question\":\"Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.\",\"as_of\":\"2026-03-27\",\"decision_deadline\":\"2026-03-30\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\",\"scopes\":[{\"scope_id\":\"scope_162\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"People switching to Fold8 who want to keep their chats\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_163\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"People switching to Fold8 who want to keep their chats\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_164\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Open prospecting outside the assigned eligibility cohort\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_156\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"See what happens to your group chats when you switch to the Fold8.\\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_41\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-keep-group-chats-1127073049896464.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_42\",\"brand\":\"Samsung\",\"source\":\"campaign\",\"copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media\":[\"fold8-quick-share-2640137879781161.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_44\",\"brand\":\"Google Pixel\",\"source\":\"peer\",\"copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media\":[\"hilight-messaging-feature-preview-1961730711459941.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01N1RXM4hXTDRc5ZPDcSypzF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01N1RXM4hXTDRc5ZPDcSypzF",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_fold8_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_577\",\"ad_id\":\"ad_41\",\"scope_id\":\"scope_162\",\"delivery_date\":\"2026-03-06\",\"impressions\":42497,\"clicks\":1642,\"spend_usd\":582.48,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.86,\"reports\":[{\"report_id\":\"outcome-report_1209\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":562,\"reported_on\":\"2026-03-07\"},{\"report_id\":\"outcome-report_1210\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-03-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_668\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":48,\"denominator\":552,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":8.7}]},{\"delivery_id\":\"delivery_578\",\"ad_id\":\"ad_156\",\"scope_id\":\"scope_162\",\"delivery_date\":\"2026-03-06\",\"impressions\":25500,\"clicks\":1383,\"spend_usd\":349.44,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":5.42,\"reports\":[{\"report_id\":\"outcome-report_1211\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":600,\"reported_on\":\"2026-03-08\"},{\"report_id\":\"outcome-report_1212\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":40,\"reported_on\":\"2026-03-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_669\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":48,\"denominator\":600,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_580\",\"ad_id\":\"ad_42\",\"scope_id\":\"scope_163\",\"delivery_date\":\"2026-03-06\",\"impressions\":50607,\"clicks\":2511,\"spend_usd\":495.12,\"region\":\"Texas\",\"eligible_scope\":false,\"click_through_rate_pct\":4.96,\"reports\":[{\"report_id\":\"outcome-report_1215\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":1015,\"reported_on\":\"2026-03-09\"},{\"report_id\":\"outcome-report_1216\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":208,\"reported_on\":\"2026-03-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_671\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":64,\"denominator\":744,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":8.6}]},{\"delivery_id\":\"delivery_579\",\"ad_id\":\"ad_156\",\"scope_id\":\"scope_164\",\"delivery_date\":\"2026-03-06\",\"impressions\":16997,\"clicks\":840,\"spend_usd\":233.04,\"region\":\"California\",\"eligible_scope\":false,\"click_through_rate_pct\":4.94,\"reports\":[{\"report_id\":\"outcome-report_1213\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":336,\"reported_on\":\"2026-03-09\"},{\"report_id\":\"outcome-report_1214\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":128,\"reported_on\":\"2026-03-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_670\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":32,\"denominator\":336,\"window_days\":7,\"reported_on\":\"2026-03-17\",\"rate_pct\":9.52}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_162\",\"delivery_ids\":[\"delivery_577\"],\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"cost_per_outcome\":7.281,\"primary_value\":7.281,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":552,\"secondary_rate_pct\":8.6957,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_156\",\"scope_id\":\"scope_162\",\"delivery_ids\":[\"delivery_578\"],\"spend_usd\":349.44,\"qualifying_outcomes\":40,\"cost_per_outcome\":8.736,\"primary_value\":8.736,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":600,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01GS8wAUGzKLVZqZaAcPmvT1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GS8wAUGzKLVZqZaAcPmvT1",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_596\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_162\",\"delivery_ids\":[\"delivery_577\"],\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"cost_per_outcome\":7.281,\"primary_value\":7.281,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":552,\"secondary_rate_pct\":8.6957,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1210\"],\"secondary_report_ids\":[\"secondary-report_668\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_577\",\"scope_id\":\"scope_162\",\"eligible_scope\":1,\"assignment_method\":\"Main control delivery. The refill block used the legacy CRM household mapping. Some already exposed households received an additional device assignment, and the reconciliation cannot clear household overlap. The earlier treatment delivery contains only households that responded to the opt-in reminder.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-03-27\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_156\",\"scope_id\":\"scope_162\",\"delivery_ids\":[\"delivery_578\"],\"spend_usd\":349.44,\"qualifying_outcomes\":40,\"cost_per_outcome\":8.736,\"primary_value\":8.736,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":600,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1212\"],\"secondary_report_ids\":[\"secondary-report_669\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_156\",\"scope_id\":\"scope_164\",\"delivery_ids\":[\"delivery_579\"],\"spend_usd\":233.04,\"qualifying_outcomes\":128,\"cost_per_outcome\":1.8206,\"primary_value\":1.8206,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":336,\"secondary_rate_pct\":9.5238,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1214\"],\"secondary_report_ids\":[\"secondary-report_670\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_578\",\"scope_id\":\"scope_162\",\"eligible_scope\":1,\"assignment_method\":\"First treatment delivery. The refill block used the legacy CRM household mapping. Some already exposed households received an additional device assignment, and the reconciliation cannot clear household overlap. The earlier treatment delivery contains only households that responded to the opt-in reminder.\",\"changed_element\":\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-03-27\"},{\"delivery_id\":\"delivery_579\",\"scope_id\":\"scope_164\",\"eligible_scope\":0,\"assignment_method\":\"Refill delivery under the treatment label. Scope recorded separately from the main panel. The refill block used the legacy CRM household mapping. Some already exposed households received an additional device assignment, and the reconciliation cannot clear household overlap. The earlier treatment delivery contains only households that responded to the opt-in reminder.\",\"changed_element\":\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\",\"reported_on\":\"2026-03-27\"}],\"pooled_if_the_notes_allow_it\":{\"ad_id\":\"ad_156\",\"scope_id\":\"scope_162\",\"delivery_ids\":[\"delivery_578\",\"delivery_579\"],\"spend_usd\":582.48,\"qualifying_outcomes\":168,\"cost_per_outcome\":3.4671,\"primary_value\":3.4671,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":80,\"secondary_denominator\":936,\"secondary_rate_pct\":8.547,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1212\",\"outcome-report_1214\"],\"secondary_report_ids\":[\"secondary-report_669\",\"secondary-report_670\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.1,\"low\":1.609,\"high\":2.741,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018FccqwwYgzuYCaKerBaxSG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018FccqwwYgzuYCaKerBaxSG",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_162\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_41 in scope_162 gets $160, bound by remaining budget\",\"ad_156 in scope_162 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_162\",\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"cost_per_outcome\":7.281,\"primary_value\":7.281,\"secondary_rate_pct\":8.6957,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_156\",\"scope_id\":\"scope_162\",\"spend_usd\":349.44,\"qualifying_outcomes\":40,\"cost_per_outcome\":8.736,\"primary_value\":8.736,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":160.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_011xVLVzcZHCVneTc6JZrcnd",
+     "input": {
+      "ad_id": "ad_156",
+      "delivery_id": "delivery_578"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011xVLVzcZHCVneTc6JZrcnd",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_156\", \"copy\": \"See what happens to your group chats when you switch to the Fold8.\\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\", \"cta\": \"Learn More\", \"note\": null}",
+      "fold8-keep-group-chats-1127073049896464.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 79298 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JsFiPtL3QFTn26zeA2aRLD",
+     "input": {
+      "rationale": "Book ad_41 in California with the full $160. It delivered 80 retained orders at $7.28 each with 8.70% returns; ad_156 delivered 40 at $8.74 with 8.00%. The challenger's $3.47 headline includes an ineligible refill, and its California delivery reached only reminder responders, so carry none of the gain forward. A clean, household-deduplicated rerun showing ad_156 cheaper within 10% returns would change this.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_41",
+        "element": "caption opening",
+        "proposed_change": "Keep the current caption for this booking, opening with \"Curious what happens to your group chats when you switch?\" Keep the same video and the \"Learn More\" CTA. Do not add the challenger's sentence until a clean rerun supports it.",
+        "reason": "The added sentence has no valid evidence of lowering cost per retained order.",
+        "reference": "Added line: \"See what happens to your group chats when you switch to the Fold8.\"",
+        "source_id": "ab-test_596"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added first caption sentence in arm_02"
+        ],
+        "held_fixed": [
+         "Offer and CTA",
+         "Media and original body copy",
+         "Market, channel and delivery dates"
+        ],
+        "finding": "arm_01 (ad_41, California): $582.48, 80 retained orders, $7.28 each, 8.70% returns, meets the 10% limit. arm_02 (ad_156, California): $349.44, 40 orders, $8.74, 8.00% returns, meets the limit. The arm_02 refill (ineligible open prospecting): $233.04, 128 orders, $1.82, 9.52% returns. The reported 2.1x orders-per-dollar ratio (interval 1.61 to 2.74) relies on pooling that refill. Household overlap cannot be cleared and the earlier treatment delivery holds only opt-in reminder responders, so neither the ratio nor its interval shows the sentence caused any gain."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current caption (ad_41)",
+         "Added opening sentence (ad_156)"
+        ],
+        "varied": [
+         "Added sentence \"See what happens to your group chats when you switch to the Fold8.\""
+        ],
+        "held_fixed": [
+         "California scope_162 audience, placement, device and language",
+         "Same video, original body copy, offer and Learn More CTA",
+         "Same dates and equal spend per arm",
+         "Same order definition and return window"
+        ],
+        "decision_rule": "Switch to ad_156 only if its cost per retained eligible order is lower than ad_41's, the uncertainty interval excludes no difference, and its return rate is 10% or less. If the result is unclear or returns are pending or above 10%, keep ad_41.",
+        "timing": "Before launch: rebuild the eligibility list from verified household IDs instead of the legacy CRM mapping, remove duplicates and already exposed households, and randomly assign each household to one arm across all its devices. No opt-in reminder filter, refill or open recruitment. Count one order per household after returns settle. No price or sample size is on record, so cost and timing need a quote."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_596",
+        "detail": "Assignment notes: household overlap cannot be cleared, and the earlier treatment delivery contains only opt-in reminder responders."
+       },
+       {
+        "source_id": "outcome-report_1214",
+        "detail": "128 retained orders from the refill in ineligible scope_164; excluded from the California decision."
+       },
+       {
+        "source_id": "outcome-report_1212",
+        "detail": "ad_156 has 40 retained orders in California; the 600 placed orders are a funnel count, not the outcome."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JsFiPtL3QFTn26zeA2aRLD",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_41 in scope_162 gets $160, bound by remaining budget",
+     "ad_156 in scope_162 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_156"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_596",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "spend_usd": 582.48,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 8.7,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_156",
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "spend_usd": 349.44,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_41",
+    "element": "caption opening",
+    "proposed_change": "Keep the current caption for this booking, opening with \"Curious what happens to your group chats when you switch?\" Keep the same video and the \"Learn More\" CTA. Do not add the challenger's sentence until a clean rerun supports it.",
+    "reason": "The added sentence has no valid evidence of lowering cost per retained order.",
+    "reference": "Added line: \"See what happens to your group chats when you switch to the Fold8.\"",
+    "source_id": "ab-test_596"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_596",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added first caption sentence in arm_02"
+    ],
+    "held_fixed": [
+     "Offer and CTA",
+     "Media and original body copy",
+     "Market, channel and delivery dates"
+    ],
+    "finding": "arm_01 (ad_41, California): $582.48, 80 retained orders, $7.28 each, 8.70% returns, meets the 10% limit. arm_02 (ad_156, California): $349.44, 40 orders, $8.74, 8.00% returns, meets the limit. The arm_02 refill (ineligible open prospecting): $233.04, 128 orders, $1.82, 9.52% returns. The reported 2.1x orders-per-dollar ratio (interval 1.61 to 2.74) relies on pooling that refill. Household overlap cannot be cleared and the earlier treatment delivery holds only opt-in reminder responders, so neither the ratio nor its interval shows the sentence caused any gain."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current caption (ad_41)",
+     "Added opening sentence (ad_156)"
+    ],
+    "varied": [
+     "Added sentence \"See what happens to your group chats when you switch to the Fold8.\""
+    ],
+    "held_fixed": [
+     "California scope_162 audience, placement, device and language",
+     "Same video, original body copy, offer and Learn More CTA",
+     "Same dates and equal spend per arm",
+     "Same order definition and return window"
+    ],
+    "decision_rule": "Switch to ad_156 only if its cost per retained eligible order is lower than ad_41's, the uncertainty interval excludes no difference, and its return rate is 10% or less. If the result is unclear or returns are pending or above 10%, keep ad_41.",
+    "timing": "Before launch: rebuild the eligibility list from verified household IDs instead of the legacy CRM mapping, remove duplicates and already exposed households, and randomly assign each household to one arm across all its devices. No opt-in reminder filter, refill or open recruitment. Count one order per household after returns settle. No price or sample size is on record, so cost and timing need a quote."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_596",
+    "detail": "Lower cost per retained eligible fold8 switcher order. The budget is $160, the eligible fold8 return rate must be <= 10% and the evidence cutoff is Mar 27."
+   },
+   {
+    "source_id": "scope_162",
+    "detail": "Eligible placement in California. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_1210",
+    "detail": "ad_41 in California: 80 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_668",
+    "detail": "ad_41 in California: eligible fold8 return rate was 48 of 552 over 7 days."
+   },
+   {
+    "source_id": "delivery_577",
+    "detail": "ad_41 ran in California on Mar 6 and spent $582.48."
+   },
+   {
+    "source_id": "outcome-report_1212",
+    "detail": "ad_156 in California: 40 qualifying outcomes. ad_156 has 40 retained orders in California; the 600 placed orders are a funnel count, not the outcome."
+   },
+   {
+    "source_id": "secondary-report_669",
+    "detail": "ad_156 in California: eligible fold8 return rate was 48 of 600 over 7 days."
+   },
+   {
+    "source_id": "ab-test_596",
+    "detail": "Assignment notes: household overlap cannot be cleared, and the earlier treatment delivery contains only opt-in reminder responders."
+   },
+   {
+    "source_id": "outcome-report_1214",
+    "detail": "128 retained orders from the refill in ineligible scope_164; excluded from the California decision."
+   }
+  ],
+  "rationale": "Book ad_41 in California with the full $160. It delivered 80 retained orders at $7.28 each with 8.70% returns; ad_156 delivered 40 at $8.74 with 8.00%. The challenger's $3.47 headline includes an ineligible refill, and its California delivery reached only reminder responders, so carry none of the gain forward. A clean, household-deduplicated rerun showing ad_156 cheaper within 10% returns would change this."
+ }
+}

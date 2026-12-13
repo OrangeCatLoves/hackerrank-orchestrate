@@ -1,0 +1,232 @@
+{
+ "case_id": "case_335",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4973,
+     "cache_read": 30203,
+     "output": 952,
+     "cost_usd": 0.0324483
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01FEVpCCNNjHMFXWZBsCMbQP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FEVpCCNNjHMFXWZBsCMbQP",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_335\",\"campaign_id\":\"campaign_07\",\"question\":\"Which additional spend can we actually use for retained eligible case orders before the next operating cutoff? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-14\",\"decision_deadline\":\"2026-05-16\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_852\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_853\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_282\",\"scope_id\":\"scope_852\",\"ad_id\":\"ad_33\",\"max_spend_usd\":150.0,\"effective_on\":\"2026-05-08\",\"reported_on\":\"2026-05-08\",\"reason\":\"Provisional allocation before review of compatible case models in serviceable pin codes.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_283\",\"scope_id\":\"scope_852\",\"ad_id\":\"ad_33\",\"max_spend_usd\":0.0,\"remaining_capacity\":0,\"effective_on\":\"2026-05-13\",\"reported_on\":\"2026-05-13\",\"reason\":\"Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_284\",\"scope_id\":\"scope_852\",\"ad_id\":\"ad_33\",\"max_spend_usd\":150.0,\"effective_on\":\"2026-05-17\",\"reported_on\":\"2026-05-14\",\"reason\":\"Next release for compatible case models in serviceable pin codes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_285\",\"scope_id\":\"scope_853\",\"ad_id\":\"ad_34\",\"max_spend_usd\":75.0,\"effective_on\":\"2026-05-13\",\"reported_on\":\"2026-05-13\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_011k2BcLXJPdXCgrAB7r39n1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011k2BcLXJPdXCgrAB7r39n1",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_case_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1619\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_852\",\"delivery_date\":\"2026-02-21\",\"impressions\":106000,\"clicks\":1915,\"spend_usd\":530.74,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":1.81,\"reports\":[{\"report_id\":\"outcome-report_3405\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":245,\"reported_on\":\"2026-02-25\"},{\"report_id\":\"outcome-report_3406\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-02-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1688\",\"metric\":\"eligible_case_return_rate\",\"numerator\":14,\"denominator\":245,\"window_days\":7,\"reported_on\":\"2026-03-02\",\"rate_pct\":5.71}]},{\"delivery_id\":\"delivery_1620\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_853\",\"delivery_date\":\"2026-02-21\",\"impressions\":122540,\"clicks\":3552,\"spend_usd\":530.74,\"region\":\"Delhi NCR\",\"eligible_scope\":true,\"click_through_rate_pct\":2.9,\"reports\":[{\"report_id\":\"outcome-report_3407\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":490,\"reported_on\":\"2026-02-22\"},{\"report_id\":\"outcome-report_3408\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":77,\"reported_on\":\"2026-02-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1689\",\"metric\":\"eligible_case_return_rate\",\"numerator\":35,\"denominator\":490,\"window_days\":7,\"reported_on\":\"2026-03-03\",\"rate_pct\":7.14}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_852\",\"delivery_ids\":[\"delivery_1619\"],\"spend_usd\":530.74,\"qualifying_outcomes\":119,\"cost_per_outcome\":4.46,\"primary_value\":4.46,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":14,\"secondary_denominator\":245,\"secondary_rate_pct\":5.7143,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_853\",\"delivery_ids\":[\"delivery_1620\"],\"spend_usd\":530.74,\"qualifying_outcomes\":77,\"cost_per_outcome\":6.8927,\"primary_value\":6.8927,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":35,\"secondary_denominator\":490,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LsjKtBkVPmhMA8LwzXJWcp",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LsjKtBkVPmhMA8LwzXJWcp",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012bERPFs9SSXEdwZQPz3MTS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012bERPFs9SSXEdwZQPz3MTS",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75}],\"unallocated_budget_usd\":75,\"steps\":[\"ad_34 in scope_853 gets $75, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_852\",\"spend_usd\":530.74,\"qualifying_outcomes\":119,\"cost_per_outcome\":4.46,\"primary_value\":4.46,\"secondary_rate_pct\":5.7143,\"meets_limit\":true,\"scope_cap_usd\":150.0,\"ad_cap_usd\":0.0,\"blocked_because\":[\"ad cap is $0 (ad-limit_283)\"]},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_853\",\"spend_usd\":530.74,\"qualifying_outcomes\":77,\"cost_per_outcome\":6.8927,\"primary_value\":6.8927,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":150.0,\"ad_cap_usd\":75.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01FeY8FCbnYrxkJs2WYgAWVX",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_283",
+        "detail": "Mumbai ad_33 has $0 approved spend and zero remaining capacity from 2026-05-13, and the availability cannot be transferred."
+       },
+       {
+        "source_id": "ad-limit_284",
+        "detail": "The next $150 release for Mumbai ad_33 takes effect 2026-05-17, after the 2026-05-16 decision deadline."
+       },
+       {
+        "source_id": "ad-limit_285",
+        "detail": "Delhi NCR ad_34 has $75 of approved local backup capacity in force."
+       }
+      ],
+      "rationale": "Spend $75 on ad_34 in Delhi NCR and leave $75 unspent. ad_34 delivered 77 retained orders at $6.89 each, with a 7.14% return rate against the 10% limit. Mumbai's ad_33 was cheaper at $4.46, but its approved capacity is currently zero and cannot be transferred. Its next $150 release starts May 17, after the May 16 deadline; revisit then. These results come from February delivery and do not guarantee the same cost now."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FeY8FCbnYrxkJs2WYgAWVX",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_34 in scope_853 gets $75, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_335",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_853"
+    },
+    "allocation_usd": 75
+   }
+  ],
+  "unallocated_budget_usd": 75,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_852"
+    },
+    "spend_usd": 530.74,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 5.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_853"
+    },
+    "spend_usd": 530.74,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.89,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_335",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $150, the eligible case return rate must be <= 10% and the evidence cutoff is May 14."
+   },
+   {
+    "source_id": "scope_852",
+    "detail": "Eligible placement in Mumbai. Spend cap $150."
+   },
+   {
+    "source_id": "scope_853",
+    "detail": "Eligible placement in Delhi NCR. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_3406",
+    "detail": "ad_33 in Mumbai: 119 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1688",
+    "detail": "ad_33 in Mumbai: eligible case return rate was 14 of 245 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_283",
+    "detail": "ad_33 in Mumbai is capped at $0 at the cutoff. Mumbai ad_33 has $0 approved spend and zero remaining capacity from 2026-05-13, and the availability cannot be transferred."
+   },
+   {
+    "source_id": "outcome-report_3408",
+    "detail": "ad_34 in Delhi NCR: 77 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1689",
+    "detail": "ad_34 in Delhi NCR: eligible case return rate was 35 of 490 over 7 days."
+   },
+   {
+    "source_id": "delivery_1620",
+    "detail": "ad_34 ran in Delhi NCR on Feb 21 and spent $530.74."
+   },
+   {
+    "source_id": "ad-limit_285",
+    "detail": "ad_34 in Delhi NCR is capped at $75 at the cutoff. Delhi NCR ad_34 has $75 of approved local backup capacity in force."
+   },
+   {
+    "source_id": "ad-limit_284",
+    "detail": "The next $150 release for Mumbai ad_33 takes effect 2026-05-17, after the 2026-05-16 decision deadline."
+   }
+  ],
+  "rationale": "Spend $75 on ad_34 in Delhi NCR and leave $75 unspent. ad_34 delivered 77 retained orders at $6.89 each, with a 7.14% return rate against the 10% limit. Mumbai's ad_33 was cheaper at $4.46, but its approved capacity is currently zero and cannot be transferred. Its next $150 release starts May 17, after the May 16 deadline; revisit then. These results come from February delivery and do not guarantee the same cost now."
+ }
+}

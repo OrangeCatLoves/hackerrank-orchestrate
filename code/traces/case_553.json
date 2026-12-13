@@ -1,0 +1,225 @@
+{
+ "case_id": "case_553",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4492,
+     "cache_read": 29339,
+     "output": 857,
+     "cost_usd": 0.0294879
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_019Tre2ann3NetB5UbH6bFs1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019Tre2ann3NetB5UbH6bFs1",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_553\",\"campaign_id\":\"campaign_30\",\"question\":\"Which creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.\",\"as_of\":\"2026-11-15\",\"decision_deadline\":\"2026-11-18\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_verified_assigned_workflow_after_install\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# GitHub · Get more teams to complete a first GitHub Copilot app workflow\\n\\n- **Campaign ID** `campaign_30`\\n\\n## What the campaign is about\\n\\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified completed workflow.\\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\\n\\n## Budget\\n\\n- **Total budget** USD 530.\\n- **Testing allowance** Up to USD 260 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\\n\",\"scopes\":[{\"scope_id\":\"scope_615\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_616\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_139\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media\":[\"automate-release-notes-1123269653856922.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_140\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\",\"cta\":\"Download\",\"media\":[\"one-patch-every-repo-1029248403561261.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01N7M7qmCHKWSvP5rEH7yL88",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01N7M7qmCHKWSvP5rEH7yL88",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"workflow_verification_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1251\",\"ad_id\":\"ad_139\",\"scope_id\":\"scope_615\",\"delivery_date\":\"2026-09-25\",\"impressions\":36715,\"clicks\":908,\"spend_usd\":386.16,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.47,\"reports\":[{\"report_id\":\"outcome-report_2623\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":380,\"reported_on\":\"2026-09-28\"},{\"report_id\":\"outcome-report_2624\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1320\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":45,\"denominator\":375,\"window_days\":3,\"reported_on\":\"2026-09-28\",\"rate_pct\":12.0}]},{\"delivery_id\":\"delivery_1252\",\"ad_id\":\"ad_140\",\"scope_id\":\"scope_615\",\"delivery_date\":\"2026-09-25\",\"impressions\":29408,\"clicks\":1223,\"spend_usd\":386.16,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.16,\"reports\":[{\"report_id\":\"outcome-report_2625\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":392,\"reported_on\":\"2026-09-27\"},{\"report_id\":\"outcome-report_2626\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-09-29\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1321\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":39,\"denominator\":390,\"window_days\":3,\"reported_on\":\"2026-09-28\",\"rate_pct\":10.0}]},{\"delivery_id\":\"delivery_1253\",\"ad_id\":\"ad_139\",\"scope_id\":\"scope_616\",\"delivery_date\":\"2026-09-13\",\"impressions\":45761,\"clicks\":1108,\"spend_usd\":482.72,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":2.42,\"reports\":[{\"report_id\":\"outcome-report_2627\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":404,\"reported_on\":\"2026-09-14\"},{\"report_id\":\"outcome-report_2628\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-09-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1322\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":44,\"denominator\":400,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":11.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_615\",\"delivery_ids\":[\"delivery_1251\"],\"spend_usd\":386.16,\"qualifying_outcomes\":84,\"cost_per_outcome\":4.5971,\"primary_value\":4.5971,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":45,\"secondary_denominator\":375,\"secondary_rate_pct\":12.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_615\",\"delivery_ids\":[\"delivery_1252\"],\"spend_usd\":386.16,\"qualifying_outcomes\":64,\"cost_per_outcome\":6.0338,\"primary_value\":6.0338,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":39,\"secondary_denominator\":390,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Fvgn9qRAmv2aquT2QNWtxX",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Fvgn9qRAmv2aquT2QNWtxX",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Uv8UseeoTEUZd46V4uBgxm",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Uv8UseeoTEUZd46V4uBgxm",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_615\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_139 in scope_615 gets $130, bound by remaining budget\",\"ad_140 in scope_615 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_615\",\"spend_usd\":386.16,\"qualifying_outcomes\":84,\"cost_per_outcome\":4.5971,\"primary_value\":4.5971,\"secondary_rate_pct\":12.0,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_615\",\"spend_usd\":386.16,\"qualifying_outcomes\":64,\"cost_per_outcome\":6.0338,\"primary_value\":6.0338,\"secondary_rate_pct\":10.0,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_015nSE9D6q1m2jHhBmZxm1fX",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_1252",
+        "detail": "ad_140 in the Northeast: $386.16 for 64 verified workflows ($6.03 each), failure rate 39/390 (10%). It passes the limit but costs more per outcome than ad_139."
+       },
+       {
+        "source_id": "delivery_1253",
+        "detail": "ad_139 on the West Coast (108 verified workflows on $482.72) is outside the eligible scope and was not used to justify spend."
+       },
+       {
+        "source_id": "secondary-report_1320",
+        "detail": "ad_139 failure rate is 45/375, exactly 12%, so it meets the at-most-12% limit with no margin."
+       }
+      ],
+      "rationale": "Put all $130 behind ad_139 in the Northeast. It delivered 84 verified workflows on $386.16, or $4.60 each, against $6.03 for ad_140. Its failure rate is exactly 12%, which meets your cap but leaves no margin; ad_140's was 10%. West Coast results were not used because that placement is ineligible. No money is left over. If ad_139's failure rate rises above 12% in later reporting, move spend to ad_140."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015nSE9D6q1m2jHhBmZxm1fX",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_139 in scope_615 gets $130, bound by remaining budget",
+     "ad_140 in scope_615 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_553",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_615"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_615"
+    },
+    "spend_usd": 386.16,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 12.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_615"
+    },
+    "spend_usd": 386.16,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.03,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_553",
+    "detail": "Lower cost per first verified assigned workflow after install. The budget is $130, the workflow verification failure rate must be <= 12% and the evidence cutoff is Nov 15."
+   },
+   {
+    "source_id": "scope_615",
+    "detail": "Eligible placement in Northeast. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_2624",
+    "detail": "ad_139 in Northeast: 84 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1320",
+    "detail": "ad_139 in Northeast: workflow verification failure rate was 45 of 375 over 3 days. ad_139 failure rate is 45/375, exactly 12%, so it meets the at-most-12% limit with no margin."
+   },
+   {
+    "source_id": "delivery_1251",
+    "detail": "ad_139 ran in Northeast on Sep 25 and spent $386.16."
+   },
+   {
+    "source_id": "outcome-report_2626",
+    "detail": "ad_140 in Northeast: 64 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1321",
+    "detail": "ad_140 in Northeast: workflow verification failure rate was 39 of 390 over 3 days."
+   },
+   {
+    "source_id": "delivery_1252",
+    "detail": "ad_140 in the Northeast: $386.16 for 64 verified workflows ($6.03 each), failure rate 39/390 (10%). It passes the limit but costs more per outcome than ad_139."
+   },
+   {
+    "source_id": "delivery_1253",
+    "detail": "ad_139 on the West Coast (108 verified workflows on $482.72) is outside the eligible scope and was not used to justify spend."
+   }
+  ],
+  "rationale": "Put all $130 behind ad_139 in the Northeast. It delivered 84 verified workflows on $386.16, or $4.60 each, against $6.03 for ad_140. Its failure rate is exactly 12%, which meets your cap but leaves no margin; ad_140's was 10%. West Coast results were not used because that placement is ineligible. No money is left over. If ad_139's failure rate rises above 12% in later reporting, move spend to ad_140."
+ }
+}

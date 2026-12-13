@@ -1,0 +1,384 @@
+{
+ "case_id": "case_437",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.4,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 9176,
+     "cache_read": 57807,
+     "output": 2851,
+     "cost_usd": 0.0710187
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01TFQa9hG1CzUc541UTcVZ3V",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TFQa9hG1CzUc541UTcVZ3V",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_437\",\"campaign_id\":\"campaign_27\",\"question\":\"Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"as_of\":\"2026-05-08\",\"decision_deadline\":\"2026-05-12\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_237\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers looking for Creme Bars at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_238\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Shoppers looking for Creme Bars at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_127\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_128\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_183\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Look for the Affogato Creme Bar in your retailer’s current stock.\\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XPDbn1wi5oxXCqFPTMcoKv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XPDbn1wi5oxXCqFPTMcoKv",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"featured_bar_substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_690\",\"ad_id\":\"ad_127\",\"scope_id\":\"scope_237\",\"delivery_date\":\"2026-04-25\",\"impressions\":48101,\"clicks\":2118,\"spend_usd\":652.88,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":4.4,\"reports\":[{\"report_id\":\"outcome-report_1435\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":902,\"reported_on\":\"2026-04-28\"},{\"report_id\":\"outcome-report_1436\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_787\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":64,\"denominator\":728,\"window_days\":3,\"reported_on\":\"2026-05-07\",\"rate_pct\":8.79}]},{\"delivery_id\":\"delivery_691\",\"ad_id\":\"ad_183\",\"scope_id\":\"scope_237\",\"delivery_date\":\"2026-04-25\",\"impressions\":48101,\"clicks\":2563,\"spend_usd\":652.88,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":5.33,\"reports\":[{\"report_id\":\"outcome-report_1437\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":811,\"reported_on\":\"2026-04-28\"},{\"report_id\":\"outcome-report_1438\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":184,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_788\",\"metric\":\"featured_bar_substitution_rate\",\"denominator\":798,\"window_days\":3,\"reported_on\":\"2026-05-07\",\"settles_on\":\"2026-05-13\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_692\",\"ad_id\":\"ad_128\",\"scope_id\":\"scope_238\",\"delivery_date\":\"2026-04-25\",\"impressions\":34134,\"clicks\":2566,\"spend_usd\":554.96,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":7.52,\"reports\":[{\"report_id\":\"outcome-report_1439\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":1036,\"reported_on\":\"2026-04-28\"},{\"report_id\":\"outcome-report_1440\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":224,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_790\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":64,\"denominator\":680,\"window_days\":3,\"reported_on\":\"2026-05-07\",\"rate_pct\":9.41}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_237\",\"delivery_ids\":[\"delivery_690\"],\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"cost_per_outcome\":5.8293,\"primary_value\":5.8293,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":728,\"secondary_rate_pct\":8.7912,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_183\",\"scope_id\":\"scope_237\",\"delivery_ids\":[\"delivery_691\"],\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"cost_per_outcome\":3.5483,\"primary_value\":3.5483,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":798,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-05-13\",\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01UGZrfaQ6z4wnWBvVPCUET4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UGZrfaQ6z4wnWBvVPCUET4",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_437\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_237\",\"delivery_ids\":[\"delivery_690\"],\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"cost_per_outcome\":5.8293,\"primary_value\":5.8293,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":728,\"secondary_rate_pct\":8.7912,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1436\"],\"secondary_report_ids\":[\"secondary-report_787\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_690\",\"scope_id\":\"scope_237\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-25.\",\"changed_element\":\"This is the Hershey’s control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” The button reads “Shop Now”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s control ran on Facebook feed in Northeast on 2026-04-25.\",\"reported_on\":\"2026-05-06\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_183\",\"scope_id\":\"scope_237\",\"delivery_ids\":[\"delivery_691\"],\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"cost_per_outcome\":3.5483,\"primary_value\":3.5483,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":798,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"outcome_report_ids\":[\"outcome-report_1438\"],\"secondary_report_ids\":[\"secondary-report_788\"],\"secondary_settles_on\":\"2026-05-13\",\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_691\",\"scope_id\":\"scope_237\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Shoppers looking for Creme Bars at participating retailers”. Hershey’s ran this ad in Northeast on 2026-04-25.\",\"changed_element\":\"This is the Hershey’s treatment in Northeast. Added an opening line to the existing ad copy. The caption opens with “Look for the Affogato Creme Bar in your retailer’s current stock.” The button reads “Shop Now”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hershey’s treatment ran on Facebook feed in Northeast on 2026-04-25.\",\"reported_on\":\"2026-05-06\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.643,\"low\":1.299,\"high\":2.078,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_019xHYisVs3CH2hGsvSQVaus",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019xHYisVs3CH2hGsvSQVaus",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_127 in scope_237 gets $160, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_237\",\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"cost_per_outcome\":5.8293,\"primary_value\":5.8293,\"secondary_rate_pct\":8.7912,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_183\",\"scope_id\":\"scope_237\",\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"cost_per_outcome\":3.5483,\"primary_value\":3.5483,\"scope_cap_usd\":160.0,\"blocked_because\":[\"featured_bar_substitution_rate pending, settles 2026-05-13\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Qj766WqoYAePWWpLUdzfQc",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_183",
+        "element": "Caption opening line",
+        "proposed_change": "Do not apply the added line in Northeast yet. Keep the next flight on the ad_127 caption, without the line. Once the substitution rate settles on 2026-05-13, adopt the line only if it is 10% or lower.",
+        "reason": "The line lowered cost per retained order in Northeast, but its substitution rate is still pending, so it has not passed the limit.",
+        "reference": "\"Look for the Affogato Creme Bar in your retailer’s current stock.\"",
+        "source_id": "secondary-report_788"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line"
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Platform and placement",
+         "Delivery dates",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "CTA label (Shop Now)",
+         "Total spend per arm"
+        ],
+        "finding": "Northeast. arm_01 (ad_127): $652.88, 112 retained orders, $5.83 each, substitution 8.79% (64/728), meets the 10% limit. arm_02 (ad_183): $652.88, 184 retained orders, $3.55 each, substitution pending until 2026-05-13 (798 denominator), so the limit is unconfirmed. arm_02 delivered 1.64 times the orders per dollar (interval 1.30 to 2.08), a difference unlikely to be chance.",
+        "decision_rule": "Adopt the added line only if arm_02's settled substitution rate is 10% or lower; otherwise keep ad_127."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_437",
+        "detail": "Randomized Northeast comparison where only the opening caption line changed; arm_02 had 1.64 times the retained orders per dollar (1.30 to 2.08)."
+       },
+       {
+        "source_id": "secondary-report_788",
+        "detail": "ad_183 substitution rate is pending and settles 2026-05-13, after the 2026-05-12 decision deadline."
+       },
+       {
+        "source_id": "outcome-report_1438",
+        "detail": "ad_183 had 184 retained orders with a featured Creme Bar, the qualifying outcome."
+       },
+       {
+        "source_id": "outcome-report_1437",
+        "detail": "The 811 orders placed for ad_183 are a funnel count before returns and substitutions, not the qualifying outcome."
+       }
+      ],
+      "rationale": "Not yet: do not apply the new opening line in Northeast. Put the full $160 on ad_127 ($5.83 per retained order, 8.79% substitution). ad_183, with the line, was cheaper at $3.55, but its substitution rate is pending until May 13, after the May 12 deadline. Nothing is left over. If that rate settles at 10% or lower, adopt the line for a later flight."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Qj766WqoYAePWWpLUdzfQc",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"a visual recommendation needs inspect_creative first\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01NYdM4zZFQq8BbDb1QiZnU2",
+     "input": {
+      "ad_id": "ad_183",
+      "delivery_id": "delivery_691"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NYdM4zZFQq8BbDb1QiZnU2",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_183\", \"copy\": \"Look for the Affogato Creme Bar in your retailer’s current stock.\\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "creme-bars-15s-1419606686685883.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 93629 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_013mG4nTVKHSS7afrDLTsViA",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_183",
+        "element": "Caption opening line",
+        "proposed_change": "Do not apply the added line in Northeast yet. Keep the next flight on the ad_127 caption, with the same 15s video and Shop Now button. Once the substitution rate settles on 2026-05-13, adopt the line only if it is 10% or lower.",
+        "reason": "The line lowered cost per retained order in Northeast, but its substitution rate is still pending, so it has not passed the limit.",
+        "reference": "\"Look for the Affogato Creme Bar in your retailer’s current stock.\"",
+        "source_id": "secondary-report_788"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line"
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Platform and placement",
+         "Delivery dates",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "CTA label (Shop Now)",
+         "Total spend per arm"
+        ],
+        "finding": "Northeast. arm_01 (ad_127): $652.88, 112 retained orders, $5.83 each, substitution 8.79% (64/728), meets the 10% limit. arm_02 (ad_183): $652.88, 184 retained orders, $3.55 each, substitution pending until 2026-05-13 (798 denominator), so the limit is unconfirmed. arm_02 delivered 1.64 times the orders per dollar (interval 1.30 to 2.08), a difference unlikely to be chance.",
+        "decision_rule": "Adopt the added line only if arm_02's settled substitution rate is 10% or lower; otherwise keep ad_127."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_437",
+        "detail": "Randomized Northeast comparison where only the opening caption line changed; arm_02 had 1.64 times the retained orders per dollar (1.30 to 2.08)."
+       },
+       {
+        "source_id": "secondary-report_788",
+        "detail": "ad_183 substitution rate is pending and settles 2026-05-13, after the 2026-05-12 decision deadline."
+       },
+       {
+        "source_id": "outcome-report_1438",
+        "detail": "ad_183 had 184 retained orders with a featured Creme Bar, the qualifying outcome."
+       },
+       {
+        "source_id": "outcome-report_1437",
+        "detail": "The 811 orders placed for ad_183 are a funnel count before returns and substitutions, not the qualifying outcome."
+       }
+      ],
+      "rationale": "Not yet: do not apply the new opening line in Northeast. Put the full $160 on ad_127 ($5.83 per retained order, 8.79% substitution). ad_183, with the line, was cheaper at $3.55, but its substitution rate is pending until May 13, after the May 12 deadline. Nothing is left over. If that rate settles at 10% or lower, adopt the line for a later flight."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013mG4nTVKHSS7afrDLTsViA",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "The plan for case_437 has just been accepted, so I'm wrapping up now.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_127 in scope_237 gets $160, bound by remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": [
+     "ad_183"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_437",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_237"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_237"
+    },
+    "spend_usd": 652.88,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.79,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_183",
+    "scope": {
+     "scope_id": "scope_237"
+    },
+    "spend_usd": 652.88,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_183",
+    "element": "Caption opening line",
+    "proposed_change": "Do not apply the added line in Northeast yet. Keep the next flight on the ad_127 caption, with the same 15s video and Shop Now button. Once the substitution rate settles on 2026-05-13, adopt the line only if it is 10% or lower.",
+    "reason": "The line lowered cost per retained order in Northeast, but its substitution rate is still pending, so it has not passed the limit.",
+    "reference": "\"Look for the Affogato Creme Bar in your retailer’s current stock.\"",
+    "source_id": "secondary-report_788"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_437",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening caption line"
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Platform and placement",
+     "Delivery dates",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (Shop Now)",
+     "Total spend per arm"
+    ],
+    "finding": "Northeast. arm_01 (ad_127): $652.88, 112 retained orders, $5.83 each, substitution 8.79% (64/728), meets the 10% limit. arm_02 (ad_183): $652.88, 184 retained orders, $3.55 each, substitution pending until 2026-05-13 (798 denominator), so the limit is unconfirmed. arm_02 delivered 1.64 times the orders per dollar (interval 1.30 to 2.08), a difference unlikely to be chance.",
+    "decision_rule": "Adopt the added line only if arm_02's settled substitution rate is 10% or lower; otherwise keep ad_127."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_437",
+    "detail": "Lower cost per retained order with featured creme bar. The budget is $160, the featured bar substitution rate must be <= 10% and the evidence cutoff is May 8."
+   },
+   {
+    "source_id": "scope_237",
+    "detail": "Eligible placement in Northeast. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_1436",
+    "detail": "ad_127 in Northeast: 112 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_787",
+    "detail": "ad_127 in Northeast: featured bar substitution rate was 64 of 728 over 3 days."
+   },
+   {
+    "source_id": "delivery_690",
+    "detail": "ad_127 ran in Northeast on Apr 25 and spent $652.88."
+   },
+   {
+    "source_id": "outcome-report_1438",
+    "detail": "ad_183 in Northeast: 184 qualifying outcomes. ad_183 had 184 retained orders with a featured Creme Bar, the qualifying outcome."
+   },
+   {
+    "source_id": "secondary-report_788",
+    "detail": "ad_183 in Northeast: featured bar substitution rate is pending, expected May 13. ad_183 substitution rate is pending and settles 2026-05-13, after the 2026-05-12 decision deadline."
+   },
+   {
+    "source_id": "ab-test_437",
+    "detail": "Randomized Northeast comparison where only the opening caption line changed; arm_02 had 1.64 times the retained orders per dollar (1.30 to 2.08)."
+   },
+   {
+    "source_id": "outcome-report_1437",
+    "detail": "The 811 orders placed for ad_183 are a funnel count before returns and substitutions, not the qualifying outcome."
+   }
+  ],
+  "rationale": "Not yet: do not apply the new opening line in Northeast. Put the full $160 on ad_127 ($5.83 per retained order, 8.79% substitution). ad_183, with the line, was cheaper at $3.55, but its substitution rate is pending until May 13, after the May 12 deadline. Nothing is left over. If that rate settles at 10% or lower, adopt the line for a later flight."
+ }
+}

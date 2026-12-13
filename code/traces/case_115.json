@@ -1,0 +1,229 @@
+{
+ "case_id": "case_115",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 10.8,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4965,
+     "cache_read": 30399,
+     "output": 927,
+     "cost_usd": 0.0321859
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01RBorDzJXW7GUTfEPjVdTgv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RBorDzJXW7GUTfEPjVdTgv",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_115\",\"campaign_id\":\"campaign_02\",\"question\":\"Which additional spend can we actually use for net fulfilled featured Apple units before the next operating cutoff? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\",\"as_of\":\"2026-12-17\",\"decision_deadline\":\"2026-12-20\",\"budget_usd\":125.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"net_fulfilled_featured_apple_unit\",\"secondary_metric\":\"late_gift_fulfillment_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":6.0},\"campaign_brief\":\"# Target · Sell more Apple gifts\\n\\n- **Campaign ID** `campaign_02`\\n\\n## What the campaign is about\\n\\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\\n\\n## Success criteria\\n\\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\\n\\n## Budget\\n\\n- **Total budget** USD 650.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\\n\",\"scopes\":[{\"scope_id\":\"scope_704\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_705\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_154\",\"scope_id\":\"scope_704\",\"ad_id\":\"ad_09\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-12-11\",\"reported_on\":\"2026-12-11\",\"reason\":\"Provisional allocation before review of eligible SKU units with a holiday pickup promise.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_155\",\"scope_id\":\"scope_704\",\"ad_id\":\"ad_09\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-12-16\",\"reported_on\":\"2026-12-16\",\"reason\":\"Updated operations approval for eligible SKU units with a holiday pickup promise. Availability is local and cannot be transferred.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_156\",\"scope_id\":\"scope_704\",\"ad_id\":\"ad_09\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-12-21\",\"reported_on\":\"2026-12-17\",\"reason\":\"Next release for eligible SKU units with a holiday pickup promise.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_157\",\"scope_id\":\"scope_705\",\"ad_id\":\"ad_11\",\"max_spend_usd\":62.0,\"effective_on\":\"2026-12-16\",\"reported_on\":\"2026-12-16\",\"reason\":\"Approved local backup capacity.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_09\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"apple-watch-series-12-1413050974101019.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_10\",\"brand\":\"Best Buy\",\"source\":\"peer\",\"copy\":\"When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\",\"cta\":\"Shop Now\",\"media\":[\"garmin-holiday-smartwatch-gift-2496253980905304.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_11\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"airpods-max-sound-waves-3648227128660176.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Szc41xEGqx1wYe2ZeQD8k4",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Szc41xEGqx1wYe2ZeQD8k4",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_fulfillment_rate <= 6%\",\"deliveries\":[{\"delivery_id\":\"delivery_1391\",\"ad_id\":\"ad_09\",\"scope_id\":\"scope_704\",\"delivery_date\":\"2026-12-04\",\"impressions\":47949,\"clicks\":1340,\"spend_usd\":801.44,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":2.79,\"reports\":[{\"report_id\":\"outcome-report_2929\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":408,\"reported_on\":\"2026-12-05\"},{\"report_id\":\"outcome-report_2930\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":128,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1460\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":8,\"denominator\":408,\"window_days\":3,\"reported_on\":\"2026-12-08\",\"rate_pct\":1.96}]},{\"delivery_id\":\"delivery_1392\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_705\",\"delivery_date\":\"2026-12-04\",\"impressions\":72870,\"clicks\":1217,\"spend_usd\":801.44,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":1.67,\"reports\":[{\"report_id\":\"outcome-report_2931\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":553,\"reported_on\":\"2026-12-05\"},{\"report_id\":\"outcome-report_2932\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1461\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":14,\"denominator\":553,\"window_days\":3,\"reported_on\":\"2026-12-08\",\"rate_pct\":2.53}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_704\",\"delivery_ids\":[\"delivery_1391\"],\"spend_usd\":801.44,\"qualifying_outcomes\":128,\"cost_per_outcome\":6.2613,\"primary_value\":128,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":408,\"secondary_rate_pct\":1.9608,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_705\",\"delivery_ids\":[\"delivery_1392\"],\"spend_usd\":801.44,\"qualifying_outcomes\":80,\"cost_per_outcome\":10.018,\"primary_value\":80,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":14,\"secondary_denominator\":553,\"secondary_rate_pct\":2.5316,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_019EdBNvL7RQ641vsVTrtSqB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019EdBNvL7RQ641vsVTrtSqB",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01LAwWK4rVAqEo6xWJ33Jgyc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LAwWK4rVAqEo6xWJ33Jgyc",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_09 in scope_704 gets $125, bound by remaining budget\",\"ad_11 in scope_705 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_704\",\"spend_usd\":801.44,\"qualifying_outcomes\":128,\"cost_per_outcome\":6.2613,\"primary_value\":128,\"secondary_rate_pct\":1.9608,\"meets_limit\":true,\"ad_cap_usd\":125.0},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_705\",\"spend_usd\":801.44,\"qualifying_outcomes\":80,\"cost_per_outcome\":10.018,\"primary_value\":80,\"secondary_rate_pct\":2.5316,\"meets_limit\":true,\"ad_cap_usd\":62.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01R4WJxRt4Fbjo8Z6fBZX9Ld",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_155",
+        "detail": "In-force approval caps ad_09 at USD 125 in the Twin Cities; availability is local and cannot be transferred."
+       },
+       {
+        "source_id": "ad-limit_157",
+        "detail": "Chicago backup capacity for ad_11 is capped at USD 62."
+       },
+       {
+        "source_id": "outcome-report_2932",
+        "detail": "ad_11 had 80 net fulfilled units on USD 801.44, about USD 10.02 per unit."
+       }
+      ],
+      "rationale": "Put the full USD 125 on ad_09 in the Twin Cities. It delivered 128 net fulfilled units at USD 6.26 each, with 1.96% late fulfillment against the 6% limit. ad_11 in Chicago also qualifies, but cost USD 10.02 per unit. Nothing is left over. Chicago's USD 62 capacity becomes relevant if the Twin Cities approval is withdrawn or reduced; local availability cannot be transferred."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01R4WJxRt4Fbjo8Z6fBZX9Ld",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_09 in scope_704 gets $125, bound by remaining budget",
+     "ad_11 in scope_705 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_115",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_704"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_704"
+    },
+    "spend_usd": 801.44,
+    "qualifying_outcomes": 128,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 128,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 1.96,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_705"
+    },
+    "spend_usd": 801.44,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 80,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_115",
+    "detail": "Maximize confirmed net fulfilled featured apple unit. The budget is $125, the late gift fulfillment rate must be <= 6% and the evidence cutoff is Dec 17."
+   },
+   {
+    "source_id": "scope_704",
+    "detail": "Eligible placement in Twin Cities. No scope spend cap."
+   },
+   {
+    "source_id": "scope_705",
+    "detail": "Eligible placement in Chicago. No scope spend cap."
+   },
+   {
+    "source_id": "outcome-report_2930",
+    "detail": "ad_09 in Twin Cities: 128 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1460",
+    "detail": "ad_09 in Twin Cities: late gift fulfillment rate was 8 of 408 over 3 days."
+   },
+   {
+    "source_id": "delivery_1391",
+    "detail": "ad_09 ran in Twin Cities on Dec 4 and spent $801.44."
+   },
+   {
+    "source_id": "ad-limit_155",
+    "detail": "ad_09 in Twin Cities is capped at $125 at the cutoff. In-force approval caps ad_09 at USD 125 in the Twin Cities; availability is local and cannot be transferred."
+   },
+   {
+    "source_id": "outcome-report_2932",
+    "detail": "ad_11 in Chicago: 80 qualifying outcomes. ad_11 had 80 net fulfilled units on USD 801.44, about USD 10.02 per unit."
+   },
+   {
+    "source_id": "secondary-report_1461",
+    "detail": "ad_11 in Chicago: late gift fulfillment rate was 14 of 553 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_157",
+    "detail": "ad_11 in Chicago is capped at $62 at the cutoff. Chicago backup capacity for ad_11 is capped at USD 62."
+   }
+  ],
+  "rationale": "Put the full USD 125 on ad_09 in the Twin Cities. It delivered 128 net fulfilled units at USD 6.26 each, with 1.96% late fulfillment against the 6% limit. ad_11 in Chicago also qualifies, but cost USD 10.02 per unit. Nothing is left over. Chicago's USD 62 capacity becomes relevant if the Twin Cities approval is withdrawn or reduced; local availability cannot be transferred."
+ }
+}

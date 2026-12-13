@@ -1,0 +1,383 @@
+{
+ "case_id": "case_61",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.4,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 7237,
+     "cache_read": 41420,
+     "output": 2460,
+     "cost_usd": 0.05771
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01JA1VuV7Y1LeiwrViniNBML",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JA1VuV7Y1LeiwrViniNBML",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_61\",\"campaign_id\":\"campaign_14\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.\",\"as_of\":\"2026-09-17\",\"decision_deadline\":\"2026-09-19\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"eligible_attributed_first_app_open\",\"secondary_metric\":\"install_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":5.0},\"campaign_brief\":\"# DraftKings · Get football fans through their first app session\\n\\n- **Campaign ID** `campaign_14`\\n\\n## What the campaign is about\\n\\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per eligible first app open.\\n- **Qualifying outcome** One attributed first app open after an eligible new install.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\\n\",\"scopes\":[{\"scope_id\":\"scope_1087\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Eligible first-time app users following football\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_1088\",\"country\":\"US\",\"region\":\"designated area B\",\"audience\":\"Eligible first-time app users following football\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_164\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Eligible adults can open the fantasy app to see the Battle Royale format.\\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_63\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_64\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01LwfTa4ZcTq84NDHNMhdM1H",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LwfTa4ZcTq84NDHNMhdM1H",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"install_eligibility_rejection_rate <= 5%\",\"deliveries\":[{\"delivery_id\":\"delivery_1968\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1087\",\"delivery_date\":\"2026-08-01\",\"impressions\":42890,\"clicks\":1299,\"spend_usd\":635.16,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":3.03,\"reports\":[{\"report_id\":\"outcome-report_4135\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":360,\"reported_on\":\"2026-08-03\"},{\"report_id\":\"outcome-report_4136\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-08-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2035\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":6,\"denominator\":360,\"window_days\":3,\"reported_on\":\"2026-08-05\",\"rate_pct\":1.67}]},{\"delivery_id\":\"delivery_1969\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1087\",\"delivery_date\":\"2026-08-01\",\"impressions\":37632,\"clicks\":1017,\"spend_usd\":635.16,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":2.7,\"reports\":[{\"report_id\":\"outcome-report_4137\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":264,\"reported_on\":\"2026-08-03\"},{\"report_id\":\"outcome-report_4138\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-08-04\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2036\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":6,\"denominator\":264,\"window_days\":3,\"reported_on\":\"2026-08-08\",\"rate_pct\":2.27}]},{\"delivery_id\":\"delivery_1970\",\"ad_id\":\"ad_164\",\"scope_id\":\"scope_1088\",\"delivery_date\":\"2026-07-18\",\"impressions\":52042,\"clicks\":2361,\"spend_usd\":773.58,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":4.54,\"reports\":[{\"report_id\":\"outcome-report_4139\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":804,\"reported_on\":\"2026-07-20\"},{\"report_id\":\"outcome-report_4140\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":114,\"reported_on\":\"2026-07-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2037\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":18,\"denominator\":804,\"window_days\":3,\"reported_on\":\"2026-07-21\",\"rate_pct\":2.24}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1087\",\"delivery_ids\":[\"delivery_1968\"],\"spend_usd\":635.16,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1431,\"primary_value\":8.1431,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":360,\"secondary_rate_pct\":1.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1087\",\"delivery_ids\":[\"delivery_1969\"],\"spend_usd\":635.16,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1431,\"primary_value\":8.1431,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":6,\"secondary_denominator\":264,\"secondary_rate_pct\":2.2727,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_012pPKASxt8fCzD4GWX7s1Sy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012pPKASxt8fCzD4GWX7s1Sy",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01W4J53XhdZN2BSJNYr7evex",
+     "input": {
+      "ad_id": "ad_63",
+      "delivery_id": "delivery_1968"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W4J53XhdZN2BSJNYr7evex",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_63\", \"copy\": \"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\", \"cta\": \"Install Now\", \"note\": null}",
+      "battle-royale-app-1697032385453118.jpg: still image",
+      "[image, 28469 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_017PPfQSYhXfE4iy3zhMiT6r",
+     "input": {
+      "ad_id": "ad_64",
+      "delivery_id": "delivery_1969"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017PPfQSYhXfE4iy3zhMiT6r",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_64\", \"copy\": \"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\", \"cta\": \"Install Now\", \"note\": null}",
+      "football-season-app-1321092556798997.jpg: still image",
+      "[image, 28220 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01SzR9reGoThP3iGVu9gpAnX",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_1087",
+        "reason": "Shows an 'Introducing Battle Royale' title card with format copy; no football-season first-app-session explainer.",
+        "condition_quote": "Placement approval requires the shipped creative to use football-season first-app-session explainer."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SzR9reGoThP3iGVu9gpAnX",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1087\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_64 in scope_1087 gets $140, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1087\",\"spend_usd\":635.16,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1431,\"primary_value\":8.1431,\"secondary_rate_pct\":1.6667,\"meets_limit\":true,\"scope_cap_usd\":140.0,\"blocked_because\":[\"excluded by you: Shows an 'Introducing Battle Royale' title card with format copy; no football-season first-app-session explainer.\"]},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1087\",\"spend_usd\":635.16,\"qualifying_outcomes\":78,\"cost_per_outcome\":8.1431,\"primary_value\":8.1431,\"secondary_rate_pct\":2.2727,\"meets_limit\":true,\"scope_cap_usd\":140.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1087\",\"reason\":\"Shows an 'Introducing Battle Royale' title card with format copy; no football-season first-app-session explainer.\",\"condition_quote\":\"Placement approval requires the shipped creative to use football-season first-app-session explainer.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_018iMpcUkqqXzeVfSCDn9hLw",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Football-season visual and first-session caption (keep)",
+        "proposed_change": "Ship with the football-field image, the DraftKings and NFL lockup, the full responsible-gaming and eligibility text, the \"Install Now\" button and the caption line \"see what the first session looks like\" all visible. Do not crop out the field or the disclaimers.",
+        "reason": "The football setting and first-session line are what meet the placement approval condition.",
+        "reference": "Image: yard-line field, \"Official Daily Fantasy Partner of the NFL\"; copy: \"see what the first session looks like\"",
+        "source_id": "ad_64"
+       },
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Dated prize footnote (check before shipping)",
+        "proposed_change": "Have compliance confirm the footnote dates and prize claim before launch, and replace the image file if they are wrong.",
+        "reason": "The footnote cites dates later than the 2026-09-17 reporting cutoff.",
+        "reference": "Image footnote: \"contest on 10/11/26. As of 11/10/26\"",
+        "source_id": "ad_64"
+       },
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Caption (test only, not for today's spend)",
+        "proposed_change": "Test this line against the current caption: \"New to the DraftKings fantasy app? Eligible adults: install it, then open it to start your first session.\"",
+        "reason": "States the first step more plainly. No record shows yet whether this changes verified opens.",
+        "reference": "Current copy: \"download it and see what the first session looks like\"",
+        "source_id": "ad_64"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current caption",
+         "Plainer caption"
+        ],
+        "varied": [
+         "Caption wording about the first session"
+        ],
+        "held_fixed": [
+         "ad_64 image",
+         "Install Now button",
+         "designated area A, iOS, Facebook feed audience",
+         "Offer and disclaimers",
+         "Same dates",
+         "Equal spend per arm",
+         "First app open definition"
+        ],
+        "decision_rule": "Switch only if the plainer caption has a lower cost per eligible attributed first app open, the difference is larger than chance would explain, and its install rejection rate is 5% or less. If unclear, keep the current caption.",
+        "timing": "Needs separately approved test funds; today's USD 140 is fully allocated. Randomly assign non-overlapping users, and set sample size and price before launch."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_63",
+        "detail": "Cost per open ties ad_64 at USD 8.14 with 1.67% rejection, but its image is a Battle Royale title card, so it fails the placement approval condition."
+       },
+       {
+        "source_id": "delivery_1970",
+        "detail": "Designated area B (Android) is not an eligible placement and cannot support spend."
+       },
+       {
+        "source_id": "ad_64",
+        "detail": "The image shows a winning-lineup prize message; the first-session explanation is carried by the caption."
+       }
+      ],
+      "rationale": "Fund ad_64 with USD 140 in designated area A. It cost USD 8.14 per first app open (78 opens), with 2.27% install rejections against a 5% limit. ad_63 matched that cost but lacks the football-season first-session explainer. Keep the field, NFL lockup, disclaimers and first-session line visible. Whether plainer wording lifts opens is untested; a caption A/B test would answer it. Confirm the image's future-dated prize footnote before launch."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018iMpcUkqqXzeVfSCDn9hLw",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_63",
+       "scope_id": "scope_1087",
+       "reason": "Shows an 'Introducing Battle Royale' title card with format copy; no football-season first-app-session explainer.",
+       "condition_quote": "Placement approval requires the shipped creative to use football-season first-app-session explainer."
+      }
+     ]
+    },
+    "steps": [
+     "ad_64 in scope_1087 gets $140, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_63",
+     "ad_64"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_61",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "spend_usd": 635.16,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 1.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "spend_usd": 635.16,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.27,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_64",
+    "element": "Football-season visual and first-session caption (keep)",
+    "proposed_change": "Ship with the football-field image, the DraftKings and NFL lockup, the full responsible-gaming and eligibility text, the \"Install Now\" button and the caption line \"see what the first session looks like\" all visible. Do not crop out the field or the disclaimers.",
+    "reason": "The football setting and first-session line are what meet the placement approval condition.",
+    "reference": "Image: yard-line field, \"Official Daily Fantasy Partner of the NFL\"; copy: \"see what the first session looks like\"",
+    "source_id": "ad_64"
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "element": "Dated prize footnote (check before shipping)",
+    "proposed_change": "Have compliance confirm the footnote dates and prize claim before launch, and replace the image file if they are wrong.",
+    "reason": "The footnote cites dates later than the 2026-09-17 reporting cutoff.",
+    "reference": "Image footnote: \"contest on 10/11/26. As of 11/10/26\"",
+    "source_id": "ad_64"
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "element": "Caption (test only, not for today's spend)",
+    "proposed_change": "Test this line against the current caption: \"New to the DraftKings fantasy app? Eligible adults: install it, then open it to start your first session.\"",
+    "reason": "States the first step more plainly. No record shows yet whether this changes verified opens.",
+    "reference": "Current copy: \"download it and see what the first session looks like\"",
+    "source_id": "ad_64"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current caption",
+     "Plainer caption"
+    ],
+    "varied": [
+     "Caption wording about the first session"
+    ],
+    "held_fixed": [
+     "ad_64 image",
+     "Install Now button",
+     "designated area A, iOS, Facebook feed audience",
+     "Offer and disclaimers",
+     "Same dates",
+     "Equal spend per arm",
+     "First app open definition"
+    ],
+    "decision_rule": "Switch only if the plainer caption has a lower cost per eligible attributed first app open, the difference is larger than chance would explain, and its install rejection rate is 5% or less. If unclear, keep the current caption.",
+    "timing": "Needs separately approved test funds; today's USD 140 is fully allocated. Randomly assign non-overlapping users, and set sample size and price before launch."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_61",
+    "detail": "Lower cost per eligible attributed first app open. The budget is $140, the install eligibility rejection rate must be <= 5% and the evidence cutoff is Sep 17."
+   },
+   {
+    "source_id": "scope_1087",
+    "detail": "Eligible placement in designated area A. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_4136",
+    "detail": "ad_63 in designated area A: 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2035",
+    "detail": "ad_63 in designated area A: install eligibility rejection rate was 6 of 360 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4138",
+    "detail": "ad_64 in designated area A: 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2036",
+    "detail": "ad_64 in designated area A: install eligibility rejection rate was 6 of 264 over 3 days."
+   },
+   {
+    "source_id": "delivery_1969",
+    "detail": "ad_64 ran in designated area A on Aug 1 and spent $635.16."
+   },
+   {
+    "source_id": "ad_63",
+    "detail": "Cost per open ties ad_64 at USD 8.14 with 1.67% rejection, but its image is a Battle Royale title card, so it fails the placement approval condition."
+   },
+   {
+    "source_id": "delivery_1970",
+    "detail": "Designated area B (Android) is not an eligible placement and cannot support spend."
+   },
+   {
+    "source_id": "ad_64",
+    "detail": "The image shows a winning-lineup prize message; the first-session explanation is carried by the caption."
+   }
+  ],
+  "rationale": "Fund ad_64 with USD 140 in designated area A. It cost USD 8.14 per first app open (78 opens), with 2.27% install rejections against a 5% limit. ad_63 matched that cost but lacks the football-season first-session explainer. Keep the field, NFL lockup, disclaimers and first-session line visible. Whether plainer wording lifts opens is untested; a caption A/B test would answer it. Confirm the image's future-dated prize footnote before launch."
+ }
+}

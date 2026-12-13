@@ -1,0 +1,376 @@
+{
+ "case_id": "case_244",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 20.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8123,
+     "cache_read": 33062,
+     "output": 2368,
+     "cost_usd": 0.0594942
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01GjeNmZnyGkpCxN3VL9VCsw",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GjeNmZnyGkpCxN3VL9VCsw",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_244\",\"campaign_id\":\"campaign_05\",\"question\":\"The account team credits a single creative edit for the improvement in unique intended PDF downloads. What can we claim and where could we repeat it? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\",\"as_of\":\"2026-02-21\",\"decision_deadline\":\"2026-02-24\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_intended_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Postman · Get more platform engineering guide downloads\\n\\n- **Campaign ID** `campaign_05`\\n\\n## What the campaign is about\\n\\nGet platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\\n- **Qualifying outcome** An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_146\",\"country\":\"US\",\"region\":\"United States\",\"audience\":\"Platform engineering leads reviewing API ownership\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_147\",\"country\":\"CA\",\"region\":\"Canada\",\"audience\":\"Platform engineering leads reviewing API ownership\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-CA\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_150\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Find out who owns each API before your next platform review.\\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"cta\":\"Learn More\",\"media\":[\"api-platform-guide-908447204974668.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_24\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"cta\":\"Download\",\"media\":[\"api-platform-guide-908447204974668.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_25\",\"brand\":\"Postman\",\"source\":\"campaign\",\"copy\":\"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\",\"cta\":\"Download\",\"media\":[\"api-platform-finserv-guide-4126846444292440.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01HxBgnpeabX2B2X7CKLF2Rm",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HxBgnpeabX2B2X7CKLF2Rm",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_552\",\"ad_id\":\"ad_24\",\"scope_id\":\"scope_146\",\"delivery_date\":\"2026-01-16\",\"impressions\":35401,\"clicks\":1233,\"spend_usd\":484.32,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":3.48,\"reports\":[{\"report_id\":\"outcome-report_1159\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":414,\"reported_on\":\"2026-01-17\"},{\"report_id\":\"outcome-report_1160\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-01-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_642\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":28,\"denominator\":376,\"window_days\":3,\"reported_on\":\"2026-01-26\",\"rate_pct\":7.45}]},{\"delivery_id\":\"delivery_553\",\"ad_id\":\"ad_150\",\"scope_id\":\"scope_146\",\"delivery_date\":\"2026-01-16\",\"impressions\":35401,\"clicks\":1560,\"spend_usd\":484.32,\"region\":\"United States\",\"eligible_scope\":true,\"click_through_rate_pct\":4.41,\"reports\":[{\"report_id\":\"outcome-report_1161\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":690,\"reported_on\":\"2026-01-17\"},{\"report_id\":\"outcome-report_1162\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":156,\"reported_on\":\"2026-01-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_643\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":40,\"denominator\":585,\"window_days\":3,\"reported_on\":\"2026-01-26\",\"rate_pct\":6.84}]},{\"delivery_id\":\"delivery_554\",\"ad_id\":\"ad_25\",\"scope_id\":\"scope_147\",\"delivery_date\":\"2026-01-16\",\"impressions\":35123,\"clicks\":2372,\"spend_usd\":411.6,\"region\":\"Canada\",\"eligible_scope\":false,\"click_through_rate_pct\":6.75,\"reports\":[{\"report_id\":\"outcome-report_1163\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":999,\"reported_on\":\"2026-01-17\"},{\"report_id\":\"outcome-report_1164\",\"event\":\"unique_confirmed_intended_guide_download\",\"stage\":\"outcome\",\"count\":186,\"reported_on\":\"2026-01-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_644\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":42,\"denominator\":576,\"window_days\":3,\"reported_on\":\"2026-01-26\",\"rate_pct\":7.29}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_146\",\"delivery_ids\":[\"delivery_552\"],\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"cost_per_outcome\":6.7267,\"primary_value\":6.7267,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":376,\"secondary_rate_pct\":7.4468,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_150\",\"scope_id\":\"scope_146\",\"delivery_ids\":[\"delivery_553\"],\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"cost_per_outcome\":3.1046,\"primary_value\":3.1046,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":585,\"secondary_rate_pct\":6.8376,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01PXkdZ3CiL8WjYkZnHd896M",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PXkdZ3CiL8WjYkZnHd896M",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_244\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_146\",\"delivery_ids\":[\"delivery_552\"],\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"cost_per_outcome\":6.7267,\"primary_value\":6.7267,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":376,\"secondary_rate_pct\":7.4468,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1160\"],\"secondary_report_ids\":[\"secondary-report_642\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_552\",\"scope_id\":\"scope_146\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-16.\",\"changed_element\":\"This is the Postman control in United States. The caption opens with “Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API…” The button reads “Download”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Download” to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Postman control ran on LinkedIn feed in United States on 2026-01-16.\",\"reported_on\":\"2026-01-25\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_150\",\"scope_id\":\"scope_146\",\"delivery_ids\":[\"delivery_553\"],\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"cost_per_outcome\":3.1046,\"primary_value\":3.1046,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":40,\"secondary_denominator\":585,\"secondary_rate_pct\":6.8376,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1162\"],\"secondary_report_ids\":[\"secondary-report_643\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_553\",\"scope_id\":\"scope_146\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Platform engineering leads reviewing API ownership”. Postman ran this ad in United States on 2026-01-16.\",\"changed_element\":\"This is the Postman treatment in United States. The caption opens with “Find out who owns each API before your next platform review.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Download” to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Postman treatment ran on LinkedIn feed in United States on 2026-01-16.\",\"reported_on\":\"2026-01-25\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.167,\"low\":1.639,\"high\":2.865,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Tvrs8fugzFrG1iBT8aYBwh",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Tvrs8fugzFrG1iBT8aYBwh",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_150 in scope_146 gets $140, bound by remaining budget\",\"ad_24 in scope_146 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_24\",\"scope_id\":\"scope_146\",\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"cost_per_outcome\":6.7267,\"primary_value\":6.7267,\"secondary_rate_pct\":7.4468,\"meets_limit\":true,\"scope_cap_usd\":140.0},{\"ad_id\":\"ad_150\",\"scope_id\":\"scope_146\",\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"cost_per_outcome\":3.1046,\"primary_value\":3.1046,\"secondary_rate_pct\":6.8376,\"meets_limit\":true,\"scope_cap_usd\":140.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01RgqXUK5NPwQASS9vkEt5Xe",
+     "input": {
+      "ad_id": "ad_150",
+      "delivery_id": "delivery_553"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RgqXUK5NPwQASS9vkEt5Xe",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_150\", \"copy\": \"Find out who owns each API before your next platform review.\\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\", \"cta\": \"Learn More\", \"note\": null}",
+      "api-platform-guide-908447204974668.jpg: still image",
+      "[image, 42026 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01JzRkG28bR9NGx8zMzXgVJP",
+     "input": {
+      "rationale": "Put USD 140 into ad_150 in the United States. It cost USD 3.10 per confirmed download (156) against USD 6.73 for ad_24 (72), with failed delivery at 6.84%. That is 2.17 times the downloads per dollar (interval 1.64 to 2.87). Claim this for the new opening line and “Learn More” button together, not either alone. Repeat it for this United States audience on LinkedIn mobile iOS; elsewhere, including Canada, it is untested. A button-only test would separate the two.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_244",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line: \"Find out who owns each API before your next platform review.\"",
+         "CTA changed from \"Download\" to \"Learn More\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "LinkedIn feed placement in the United States",
+         "Delivery date 2026-01-16",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "Total spend per arm (USD 484.32)"
+        ],
+        "finding": "arm_01 (ad_24): USD 484.32, 72 downloads, USD 6.73 each, failed delivery 28/376 (7.45%), meets the 8% limit. arm_02 (ad_150): USD 484.32, 156 downloads, USD 3.10 each, failed delivery 40/585 (6.84%), meets the limit. Downloads per dollar ratio 2.17 (1.64 to 2.87), so chance is an unlikely explanation. Two elements changed, so the gain belongs to the combined edit."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "learn_more",
+         "download"
+        ],
+        "varied": [
+         "CTA button: \"Learn More\" (ad_150 as it runs) versus \"Download\""
+        ],
+        "held_fixed": [
+         "ad_150 caption including the opening line",
+         "Image",
+         "Guide offer and destination",
+         "United States platform engineering leads, LinkedIn feed, mobile iOS",
+         "Same dates",
+         "Equal spend per arm",
+         "Random assignment with no person in both arms",
+         "48-hour download window and one download per person"
+        ],
+        "decision_rule": "Switch to \"Download\" only if it lowers cost per unique confirmed guide download, the uncertainty interval excludes no difference, and failed delivery is 8% or less. If the result is unclear, keep ad_150 with \"Learn More\" and do not credit the button.",
+        "timing": "Not part of today's allocation. No price, sample size or start date has been given, so cost and feasibility are not yet assessed."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_150",
+        "element": "Caption opening line and CTA",
+        "proposed_change": "Keep both as they ran: open with \"Find out who owns each API before your next platform review.\" and keep the \"Learn More\" button. Treat them as one package until a test separates them.",
+        "reason": "The package won on cost per confirmed download and met the delivery limit, but the two edits changed together.",
+        "reference": "Opening line \"Find out who owns each API before your next platform review.\" with button \"Learn More\"",
+        "source_id": "ab-test_244"
+       },
+       {
+        "ad_variant_id": "ad_150",
+        "element": "CTA button (test variant only)",
+        "proposed_change": "Make a copy of ad_150 with the platform button set to \"Download\". Leave the caption and image, including the in-image \"Read the guide\" button, unchanged.",
+        "reason": "This isolates the button's contribution. It is a test, not a proven improvement.",
+        "reference": "Image button reads \"Read the guide\"; platform CTA on ad_150 is \"Learn More\"",
+        "source_id": "ad_150"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_244",
+        "detail": "Randomized comparison in which both the opening line and the CTA changed; the media asset was the same."
+       },
+       {
+        "source_id": "delivery_552",
+        "detail": "Control ad_24: 72 confirmed downloads on USD 484.32. The 414 form submissions are not downloads."
+       },
+       {
+        "source_id": "delivery_554",
+        "detail": "Canada delivery of the FinServ edition (ad_25) is outside the eligible scope and is a different ad, so it does not show the edit works in Canada."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JzRkG28bR9NGx8zMzXgVJP",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_150 in scope_146 gets $140, bound by remaining budget",
+     "ad_24 in scope_146 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_150"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_244",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_150",
+    "scope": {
+     "scope_id": "scope_146"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_146"
+    },
+    "spend_usd": 484.32,
+    "qualifying_outcomes": 72,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 7.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_150",
+    "scope": {
+     "scope_id": "scope_146"
+    },
+    "spend_usd": 484.32,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_150",
+    "element": "Caption opening line and CTA",
+    "proposed_change": "Keep both as they ran: open with \"Find out who owns each API before your next platform review.\" and keep the \"Learn More\" button. Treat them as one package until a test separates them.",
+    "reason": "The package won on cost per confirmed download and met the delivery limit, but the two edits changed together.",
+    "reference": "Opening line \"Find out who owns each API before your next platform review.\" with button \"Learn More\"",
+    "source_id": "ab-test_244"
+   },
+   {
+    "ad_variant_id": "ad_150",
+    "element": "CTA button (test variant only)",
+    "proposed_change": "Make a copy of ad_150 with the platform button set to \"Download\". Leave the caption and image, including the in-image \"Read the guide\" button, unchanged.",
+    "reason": "This isolates the button's contribution. It is a test, not a proven improvement.",
+    "reference": "Image button reads \"Read the guide\"; platform CTA on ad_150 is \"Learn More\"",
+    "source_id": "ad_150"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_244",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line: \"Find out who owns each API before your next platform review.\"",
+     "CTA changed from \"Download\" to \"Learn More\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "LinkedIn feed placement in the United States",
+     "Delivery date 2026-01-16",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "Total spend per arm (USD 484.32)"
+    ],
+    "finding": "arm_01 (ad_24): USD 484.32, 72 downloads, USD 6.73 each, failed delivery 28/376 (7.45%), meets the 8% limit. arm_02 (ad_150): USD 484.32, 156 downloads, USD 3.10 each, failed delivery 40/585 (6.84%), meets the limit. Downloads per dollar ratio 2.17 (1.64 to 2.87), so chance is an unlikely explanation. Two elements changed, so the gain belongs to the combined edit."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "learn_more",
+     "download"
+    ],
+    "varied": [
+     "CTA button: \"Learn More\" (ad_150 as it runs) versus \"Download\""
+    ],
+    "held_fixed": [
+     "ad_150 caption including the opening line",
+     "Image",
+     "Guide offer and destination",
+     "United States platform engineering leads, LinkedIn feed, mobile iOS",
+     "Same dates",
+     "Equal spend per arm",
+     "Random assignment with no person in both arms",
+     "48-hour download window and one download per person"
+    ],
+    "decision_rule": "Switch to \"Download\" only if it lowers cost per unique confirmed guide download, the uncertainty interval excludes no difference, and failed delivery is 8% or less. If the result is unclear, keep ad_150 with \"Learn More\" and do not credit the button.",
+    "timing": "Not part of today's allocation. No price, sample size or start date has been given, so cost and feasibility are not yet assessed."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_244",
+    "detail": "Lower cost per unique confirmed intended guide download. The budget is $140, the failed guide delivery rate must be <= 8% and the evidence cutoff is Feb 21."
+   },
+   {
+    "source_id": "scope_146",
+    "detail": "Eligible placement in United States. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_1160",
+    "detail": "ad_24 in United States: 72 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_642",
+    "detail": "ad_24 in United States: failed guide delivery rate was 28 of 376 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1162",
+    "detail": "ad_150 in United States: 156 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_643",
+    "detail": "ad_150 in United States: failed guide delivery rate was 40 of 585 over 3 days."
+   },
+   {
+    "source_id": "delivery_553",
+    "detail": "ad_150 ran in United States on Jan 16 and spent $484.32."
+   },
+   {
+    "source_id": "ab-test_244",
+    "detail": "Randomized comparison in which both the opening line and the CTA changed; the media asset was the same."
+   },
+   {
+    "source_id": "delivery_552",
+    "detail": "Control ad_24: 72 confirmed downloads on USD 484.32. The 414 form submissions are not downloads."
+   },
+   {
+    "source_id": "delivery_554",
+    "detail": "Canada delivery of the FinServ edition (ad_25) is outside the eligible scope and is a different ad, so it does not show the edit works in Canada."
+   }
+  ],
+  "rationale": "Put USD 140 into ad_150 in the United States. It cost USD 3.10 per confirmed download (156) against USD 6.73 for ad_24 (72), with failed delivery at 6.84%. That is 2.17 times the downloads per dollar (interval 1.64 to 2.87). Claim this for the new opening line and “Learn More” button together, not either alone. Repeat it for this United States audience on LinkedIn mobile iOS; elsewhere, including Canada, it is untested. A button-only test would separate the two."
+ }
+}

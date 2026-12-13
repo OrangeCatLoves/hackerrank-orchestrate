@@ -1,0 +1,224 @@
+{
+ "case_id": "case_83",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5137,
+     "cache_read": 30478,
+     "output": 994,
+     "cost_usd": 0.0335518
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01PZtDDkHJuYWBiMkbSUVjAU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PZtDDkHJuYWBiMkbSUVjAU",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_83\",\"campaign_id\":\"campaign_17\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for attended eligible Kangoo E-Tech test drives. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\",\"as_of\":\"2026-04-22\",\"decision_deadline\":\"2026-04-26\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"secondary_metric\":\"dealer_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":18.0},\"campaign_brief\":\"# Renault · Get small fleets to a Kangoo test drive\\n\\n- **Campaign ID** `campaign_17`\\n\\n## What the campaign is about\\n\\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended eligible test drive.\\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\\n\\n## Budget\\n\\n- **Total budget** USD 810.\\n- **Testing allowance** Up to USD 420 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\\n\",\"scopes\":[{\"scope_id\":\"scope_356\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Local tradespeople browsing electric vans for their next lease\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_357\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Local tradespeople browsing electric vans for their next lease\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"45-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_76\",\"scope_id\":\"scope_356\",\"ad_id\":\"ad_76\",\"max_spend_usd\":77.0,\"effective_on\":\"2026-04-21\",\"reported_on\":\"2026-04-21\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_75\",\"brand\":\"Renault\",\"source\":\"campaign\",\"copy\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"cta\":\"Learn More\",\"media\":[\"discover-kangoo-28046608111677272.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_76\",\"brand\":\"Renault\",\"source\":\"campaign\",\"copy\":\"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\",\"cta\":\"Book Now\",\"media\":[\"kangoo-electric-test-drive-958576530566999.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_77\",\"brand\":\"Ford Pro UK\",\"source\":\"peer\",\"copy\":\"Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\",\"cta\":\"Book Now\",\"media\":[\"ranger-72-hour-test-drive-1346224535237521.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_78\",\"brand\":\"Ford Pro UK\",\"source\":\"peer\",\"copy\":\"The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today\",\"cta\":\"Learn More\",\"media\":[\"e-transit-custom-grant-1446723580690528.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_016T7NWhKjFaZRrrAt3XkXwr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016T7NWhKjFaZRrrAt3XkXwr",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"dealer_no_show_rate <= 18%\",\"deliveries\":[{\"delivery_id\":\"delivery_855\",\"ad_id\":\"ad_75\",\"scope_id\":\"scope_356\",\"delivery_date\":\"2026-04-09\",\"impressions\":42176,\"clicks\":816,\"spend_usd\":643.86,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_1721\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":122,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_1724\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"reported_on\":\"2026-04-19\",\"settles_on\":\"2026-04-27\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_1728\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-04-22\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_924\",\"metric\":\"dealer_no_show_rate\",\"numerator\":19,\"denominator\":122,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"rate_pct\":15.57}]},{\"delivery_id\":\"delivery_856\",\"ad_id\":\"ad_76\",\"scope_id\":\"scope_356\",\"delivery_date\":\"2026-04-09\",\"impressions\":55160,\"clicks\":1860,\"spend_usd\":764.64,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":3.37,\"reports\":[{\"report_id\":\"outcome-report_1722\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":452,\"reported_on\":\"2026-04-12\"},{\"report_id\":\"outcome-report_1723\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":66,\"reported_on\":\"2026-04-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_925\",\"metric\":\"dealer_no_show_rate\",\"numerator\":72,\"denominator\":452,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"rate_pct\":15.93}]},{\"delivery_id\":\"delivery_857\",\"ad_id\":\"ad_75\",\"scope_id\":\"scope_357\",\"delivery_date\":\"2026-03-31\",\"impressions\":25725,\"clicks\":558,\"spend_usd\":321.96,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":2.17,\"reports\":[{\"report_id\":\"outcome-report_1726\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":125,\"reported_on\":\"2026-04-03\"},{\"report_id\":\"outcome-report_1727\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-04-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_926\",\"metric\":\"dealer_no_show_rate\",\"numerator\":20,\"denominator\":125,\"window_days\":3,\"reported_on\":\"2026-04-05\",\"rate_pct\":16.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_356\",\"delivery_ids\":[\"delivery_855\"],\"spend_usd\":643.86,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":19,\"secondary_denominator\":122,\"secondary_rate_pct\":15.5738,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-04-27\"},{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_356\",\"delivery_ids\":[\"delivery_856\"],\"spend_usd\":764.64,\"qualifying_outcomes\":66,\"cost_per_outcome\":11.5855,\"primary_value\":11.5855,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":72,\"secondary_denominator\":452,\"secondary_rate_pct\":15.9292,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01WXkZoQbByGgci6STRgEfTy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WXkZoQbByGgci6STRgEfTy",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01FDcHYfgeJtrTh63AsWpxcF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FDcHYfgeJtrTh63AsWpxcF",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"allocation_usd\":77}],\"unallocated_budget_usd\":78,\"steps\":[\"ad_76 in scope_356 gets $77, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_356\",\"spend_usd\":643.86,\"secondary_rate_pct\":15.5738,\"meets_limit\":true,\"scope_cap_usd\":155.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-04-27\"]},{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_356\",\"spend_usd\":764.64,\"qualifying_outcomes\":66,\"cost_per_outcome\":11.5855,\"primary_value\":11.5855,\"secondary_rate_pct\":15.9292,\"meets_limit\":true,\"scope_cap_usd\":155.0,\"ad_cap_usd\":77.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Xf23QGfVYeVD1EbSqcXmyy",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_1724",
+        "detail": "ad_75's attended test-drive count is blank while qualification review is open; it settles on 2026-04-27, after the 2026-04-26 decision deadline."
+       },
+       {
+        "source_id": "outcome-report_1728",
+        "detail": "The dashboard zero is a placeholder, not a settled qualifying count, so it does not trigger the follow-up test."
+       },
+       {
+        "source_id": "ad-limit_76",
+        "detail": "The in-force ceiling limits ad_76 to USD 77."
+       }
+      ],
+      "rationale": "Commit USD 77 to ad_76 in Greater London: 66 attended test drives at USD 11.59 each, with 15.93% no-shows against an 18% limit. Its approved ceiling leaves USD 78 unspent. Don't revise or test ad_75 yet: its result is pending, not zero, until April 27, after your April 26 deadline. The dashboard zero is only a placeholder. Recommend a follow-up test only if the settled count is zero."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Xf23QGfVYeVD1EbSqcXmyy",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_76 in scope_356 gets $77, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_83",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_356"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 78,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_356"
+    },
+    "spend_usd": 643.86,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.57,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_356"
+    },
+    "spend_usd": 764.64,
+    "qualifying_outcomes": 66,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.93,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_83",
+    "detail": "Lower cost per attended eligible kangoo e tech test drive. The budget is $155, the dealer no show rate must be <= 18% and the evidence cutoff is Apr 22."
+   },
+   {
+    "source_id": "scope_356",
+    "detail": "Eligible placement in Greater London. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_1724",
+    "detail": "ad_75 in Greater London: qualifying outcomes pending, expected Apr 27. ad_75's attended test-drive count is blank while qualification review is open; it settles on 2026-04-27, after the 2026-04-26 decision deadline."
+   },
+   {
+    "source_id": "secondary-report_924",
+    "detail": "ad_75 in Greater London: dealer no show rate was 19 of 122 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1723",
+    "detail": "ad_76 in Greater London: 66 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_925",
+    "detail": "ad_76 in Greater London: dealer no show rate was 72 of 452 over 3 days."
+   },
+   {
+    "source_id": "delivery_856",
+    "detail": "ad_76 ran in Greater London on Apr 9 and spent $764.64."
+   },
+   {
+    "source_id": "ad-limit_76",
+    "detail": "ad_76 in Greater London is capped at $77 at the cutoff. The in-force ceiling limits ad_76 to USD 77."
+   },
+   {
+    "source_id": "outcome-report_1728",
+    "detail": "The dashboard zero is a placeholder, not a settled qualifying count, so it does not trigger the follow-up test."
+   }
+  ],
+  "rationale": "Commit USD 77 to ad_76 in Greater London: 66 attended test drives at USD 11.59 each, with 15.93% no-shows against an 18% limit. Its approved ceiling leaves USD 78 unspent. Don't revise or test ad_75 yet: its result is pending, not zero, until April 27, after your April 26 deadline. The dashboard zero is only a placeholder. Recommend a follow-up test only if the settled count is zero."
+ }
+}

@@ -1,0 +1,482 @@
+{
+ "case_id": "case_14",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 13220,
+     "cache_read": 45445,
+     "output": 1059,
+     "cost_usd": 0.0680305
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01LiBqeQ3NZaGwqyi4ZPegiV",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LiBqeQ3NZaGwqyi4ZPegiV",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_14\",\"campaign_id\":\"campaign_13\",\"question\":\"Fanout's onboarding team sees a high number of scheduled announcements and wants to boost the prompts. Find the Pacific promo with the most confirmed two-channel publishes and check whether it qualifies. Reserve the new inventory for the prompts that actually clear the publication floor in the Eastern and Pacific audiences. A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-01\",\"decision_deadline\":\"2026-04-04\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"secondary_metric\":\"two_channel_publish_success_rate\",\"secondary_operator\":\">=\",\"secondary_limit_pct\":89.0},\"campaign_brief\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_14\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":88.0},{\"scope_id\":\"scope_37\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"experienced marketing workspaces that have published to both channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_57\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":69.0},{\"scope_id\":\"scope_108\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"marketing workspaces with one connected publishing channel\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_58\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_59\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_60\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_61\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_62\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01VuW1PuNZHwY8ZLaHk7TmTB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VuW1PuNZHwY8ZLaHk7TmTB",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"two_channel_publish_success_rate >= 89%\",\"deliveries\":[{\"delivery_id\":\"delivery_217\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_14\",\"delivery_date\":\"2026-03-21\",\"impressions\":6578,\"clicks\":96,\"spend_usd\":55.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.46,\"reports\":[{\"report_id\":\"outcome-report_433\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-03-24\"},{\"report_id\":\"outcome-report_434\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_242\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":19,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":82.61}]},{\"delivery_id\":\"delivery_218\",\"ad_id\":\"ad_60\",\"scope_id\":\"scope_14\",\"delivery_date\":\"2026-03-21\",\"impressions\":8854,\"clicks\":134,\"spend_usd\":69.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.51,\"reports\":[{\"report_id\":\"outcome-report_435\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-03-24\"},{\"report_id\":\"outcome-report_436\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_243\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":16,\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":94.12}]},{\"delivery_id\":\"delivery_219\",\"ad_id\":\"ad_59\",\"scope_id\":\"scope_14\",\"delivery_date\":\"2026-03-20\",\"impressions\":8829,\"clicks\":133,\"spend_usd\":51.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.51,\"reports\":[{\"report_id\":\"outcome-report_437\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_438\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_244\",\"metric\":\"two_channel_publish_success_rate\",\"denominator\":13,\"window_days\":3,\"reported_on\":\"2026-04-01\",\"settles_on\":\"2026-04-02\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_220\",\"ad_id\":\"ad_62\",\"scope_id\":\"scope_14\",\"delivery_date\":\"2026-03-19\",\"impressions\":7983,\"clicks\":83,\"spend_usd\":55.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.04,\"reports\":[{\"report_id\":\"outcome-report_439\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-03-22\"},{\"report_id\":\"outcome-report_440\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":9,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_246\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":9,\"denominator\":10,\"window_days\":3,\"reported_on\":\"2026-03-27\",\"rate_pct\":90.0}]},{\"delivery_id\":\"delivery_221\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_14\",\"delivery_date\":\"2026-03-20\",\"impressions\":6459,\"clicks\":76,\"spend_usd\":54.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.18,\"reports\":[{\"report_id\":\"outcome-report_441\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_442\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":7,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_247\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":7,\"denominator\":8,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":87.5}]},{\"delivery_id\":\"delivery_222\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_37\",\"delivery_date\":\"2026-03-21\",\"impressions\":6067,\"clicks\":134,\"spend_usd\":63.0,\"region\":\"US Eastern\",\"eligible_scope\":false,\"click_through_rate_pct\":2.21,\"reports\":[{\"report_id\":\"outcome-report_443\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-03-24\"},{\"report_id\":\"outcome-report_444\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":29,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_248\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":29,\"denominator\":36,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":80.56}]},{\"delivery_id\":\"delivery_223\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_37\",\"delivery_date\":\"2026-03-21\",\"impressions\":8137,\"clicks\":130,\"spend_usd\":70.0,\"region\":\"US Eastern\",\"eligible_scope\":false,\"click_through_rate_pct\":1.6,\"reports\":[{\"report_id\":\"outcome-report_445\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":41,\"reported_on\":\"2026-03-24\"},{\"report_id\":\"outcome-report_446\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_249\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":26,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":96.3}]},{\"delivery_id\":\"delivery_224\",\"ad_id\":\"ad_62\",\"scope_id\":\"scope_37\",\"delivery_date\":\"2026-03-20\",\"impressions\":8258,\"clicks\":104,\"spend_usd\":63.0,\"region\":\"US Eastern\",\"eligible_scope\":false,\"click_through_rate_pct\":1.26,\"reports\":[{\"report_id\":\"outcome-report_447\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_448\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_250\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":23,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":95.83}]},{\"delivery_id\":\"delivery_225\",\"ad_id\":\"ad_59\",\"scope_id\":\"scope_37\",\"delivery_date\":\"2026-03-21\",\"impressions\":5596,\"clicks\":118,\"spend_usd\":75.0,\"region\":\"US Eastern\",\"eligible_scope\":false,\"click_through_rate_pct\":2.11,\"reports\":[{\"report_id\":\"outcome-report_449\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-03-24\"},{\"report_id\":\"outcome-report_450\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_251\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":20,\"denominator\":21,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":95.24}]},{\"delivery_id\":\"delivery_226\",\"ad_id\":\"ad_60\",\"scope_id\":\"scope_37\",\"delivery_date\":\"2026-03-20\",\"impressions\":3127,\"clicks\":114,\"spend_usd\":67.0,\"region\":\"US Eastern\",\"eligible_scope\":false,\"click_through_rate_pct\":3.65,\"reports\":[{\"report_id\":\"outcome-report_451\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_452\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_252\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":16,\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":94.12}]},{\"delivery_id\":\"delivery_227\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_57\",\"delivery_date\":\"2026-03-20\",\"impressions\":7909,\"clicks\":130,\"spend_usd\":62.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":1.64,\"reports\":[{\"report_id\":\"outcome-report_453\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":29,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_454\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_253\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":20,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":80.0}]},{\"delivery_id\":\"delivery_228\",\"ad_id\":\"ad_59\",\"scope_id\":\"scope_57\",\"delivery_date\":\"2026-03-19\",\"impressions\":9048,\"clicks\":140,\"spend_usd\":73.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":1.55,\"reports\":[{\"report_id\":\"outcome-report_455\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-03-22\"},{\"report_id\":\"outcome-report_456\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":17,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_254\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":17,\"denominator\":18,\"window_days\":3,\"reported_on\":\"2026-03-27\",\"rate_pct\":94.44}]},{\"delivery_id\":\"delivery_229\",\"ad_id\":\"ad_62\",\"scope_id\":\"scope_57\",\"delivery_date\":\"2026-03-20\",\"impressions\":3847,\"clicks\":154,\"spend_usd\":79.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":4.0,\"reports\":[{\"report_id\":\"outcome-report_457\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_458\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":14,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_255\",\"metric\":\"two_channel_publish_success_rate\",\"denominator\":15,\"window_days\":3,\"reported_on\":\"2026-04-01\",\"settles_on\":\"2026-04-02\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_230\",\"ad_id\":\"ad_60\",\"scope_id\":\"scope_57\",\"delivery_date\":\"2026-03-19\",\"impressions\":3340,\"clicks\":82,\"spend_usd\":77.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":2.46,\"reports\":[{\"report_id\":\"outcome-report_459\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-03-22\"},{\"report_id\":\"outcome-report_460\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_257\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":11,\"denominator\":12,\"window_days\":3,\"reported_on\":\"2026-03-27\",\"rate_pct\":91.67}]},{\"delivery_id\":\"delivery_231\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_57\",\"delivery_date\":\"2026-03-21\",\"impressions\":6923,\"clicks\":59,\"spend_usd\":62.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":0.85,\"reports\":[{\"report_id\":\"outcome-report_461\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-03-24\"},{\"report_id\":\"outcome-report_462\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":7,\"reported_on\":\"2026-03-24\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_258\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":7,\"denominator\":8,\"window_days\":3,\"reported_on\":\"2026-03-29\",\"rate_pct\":87.5}]},{\"delivery_id\":\"delivery_232\",\"ad_id\":\"ad_60\",\"scope_id\":\"scope_108\",\"delivery_date\":\"2026-03-20\",\"impressions\":4886,\"clicks\":128,\"spend_usd\":52.0,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":2.62,\"reports\":[{\"report_id\":\"outcome-report_463\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_464\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":29,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_259\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":29,\"denominator\":36,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":80.56}]},{\"delivery_id\":\"delivery_233\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_108\",\"delivery_date\":\"2026-03-20\",\"impressions\":7548,\"clicks\":193,\"spend_usd\":77.0,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":2.56,\"reports\":[{\"report_id\":\"outcome-report_465\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-03-23\"},{\"report_id\":\"outcome-report_466\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-03-23\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_260\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":25,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-03-28\",\"rate_pct\":96.15}]},{\"delivery_id\":\"delivery_234\",\"ad_id\":\"ad_62\",\"scope_id\":\"scope_108\",\"delivery_date\":\"2026-03-19\",\"impressions\":4976,\"clicks\":189,\"spend_usd\":59.0,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":3.8,\"reports\":[{\"report_id\":\"outcome-report_467\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-03-22\"},{\"report_id\":\"outcome-report_468\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_261\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":22,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-03-27\",\"rate_pct\":95.65}]},{\"delivery_id\":\"delivery_235\",\"ad_id\":\"ad_59\",\"scope_id\":\"scope_108\",\"delivery_date\":\"2026-03-19\",\"impressions\":5474,\"clicks\":152,\"spend_usd\":79.0,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":2.78,\"reports\":[{\"report_id\":\"outcome-report_469\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-03-22\"},{\"report_id\":\"outcome-report_470\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_262\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":21,\"denominator\":22,\"window_days\":3,\"reported_on\":\"2026-03-27\",\"rate_pct\":95.45}]},{\"delivery_id\":\"delivery_236\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_108\",\"delivery_date\":\"2026-03-19\",\"impressions\":4448,\"clicks\":103,\"spend_usd\":69.0,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":2.32,\"reports\":[{\"report_id\":\"outcome-report_471\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":42,\"reported_on\":\"2026-03-22\"},{\"report_id\":\"outcome-report_472\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-03-22\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_263\",\"metric\":\"two_channel_publish_success_rate\",\"numerator\":18,\"denominator\":19,\"window_days\":3,\"reported_on\":\"2026-03-27\",\"rate_pct\":94.74}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_14\",\"delivery_ids\":[\"delivery_217\"],\"spend_usd\":55.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":2.8947,\"primary_value\":2.8947,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":19,\"secondary_denominator\":23,\"secondary_rate_pct\":82.6087,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_60\",\"scope_id\":\"scope_14\",\"delivery_ids\":[\"delivery_218\"],\"spend_usd\":69.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":4.3125,\"primary_value\":4.3125,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":17,\"secondary_rate_pct\":94.1176,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_59\",\"scope_id\":\"scope_14\",\"delivery_ids\":[\"delivery_219\"],\"spend_usd\":51.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":4.25,\"primary_value\":4.25,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":13,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-04-02\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_62\",\"scope_id\":\"scope_14\",\"delivery_ids\":[\"delivery_220\"],\"spend_usd\":55.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":6.1111,\"primary_value\":6.1111,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":9,\"secondary_denominator\":10,\"secondary_rate_pct\":90.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_14\",\"delivery_ids\":[\"delivery_221\"],\"spend_usd\":54.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":7.7143,\"primary_value\":7.7143,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":7,\"secondary_denominator\":8,\"secondary_rate_pct\":87.5,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_57\",\"delivery_ids\":[\"delivery_227\"],\"spend_usd\":62.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.1,\"primary_value\":3.1,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":20,\"secondary_denominator\":25,\"secondary_rate_pct\":80.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_59\",\"scope_id\":\"scope_57\",\"delivery_ids\":[\"delivery_228\"],\"spend_usd\":73.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.2941,\"primary_value\":4.2941,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":17,\"secondary_denominator\":18,\"secondary_rate_pct\":94.4444,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_62\",\"scope_id\":\"scope_57\",\"delivery_ids\":[\"delivery_229\"],\"spend_usd\":79.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.6429,\"primary_value\":5.6429,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":15,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-04-02\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_60\",\"scope_id\":\"scope_57\",\"delivery_ids\":[\"delivery_230\"],\"spend_usd\":77.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.0,\"primary_value\":7.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":11,\"secondary_denominator\":12,\"secondary_rate_pct\":91.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_57\",\"delivery_ids\":[\"delivery_231\"],\"spend_usd\":62.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":8.8571,\"primary_value\":8.8571,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":7,\"secondary_denominator\":8,\"secondary_rate_pct\":87.5,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_014KPMGjyDJmQJrHuEMvZR2Q",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014KPMGjyDJmQJrHuEMvZR2Q",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01T1vKqu3BPPgM67AZiMRnW5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01T1vKqu3BPPgM67AZiMRnW5",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_59\",\"scope\":{\"scope_id\":\"scope_57\"},\"allocation_usd\":69},{\"ad_variant_id\":\"ad_60\",\"scope\":{\"scope_id\":\"scope_14\"},\"allocation_usd\":88}],\"unallocated_budget_usd\":3,\"steps\":[\"ad_59 in scope_57 gets $69, bound by scope room\",\"ad_60 in scope_14 gets $88, bound by scope room\",\"ad_62 in scope_14 qualifies but gets $0: no scope room\",\"ad_60 in scope_57 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_14\",\"spend_usd\":55.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":2.8947,\"primary_value\":2.8947,\"secondary_rate_pct\":82.6087,\"meets_limit\":false,\"scope_cap_usd\":88.0,\"blocked_because\":[\"two_channel_publish_success_rate 82.61% breaks >=89%\"]},{\"ad_id\":\"ad_60\",\"scope_id\":\"scope_14\",\"spend_usd\":69.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":4.3125,\"primary_value\":4.3125,\"secondary_rate_pct\":94.1176,\"meets_limit\":true,\"scope_cap_usd\":88.0},{\"ad_id\":\"ad_59\",\"scope_id\":\"scope_14\",\"spend_usd\":51.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":4.25,\"primary_value\":4.25,\"scope_cap_usd\":88.0,\"blocked_because\":[\"two_channel_publish_success_rate pending, settles 2026-04-02\"]},{\"ad_id\":\"ad_62\",\"scope_id\":\"scope_14\",\"spend_usd\":55.0,\"qualifying_outcomes\":9,\"cost_per_outcome\":6.1111,\"primary_value\":6.1111,\"secondary_rate_pct\":90.0,\"meets_limit\":true,\"scope_cap_usd\":88.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_14\",\"spend_usd\":54.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":7.7143,\"primary_value\":7.7143,\"secondary_rate_pct\":87.5,\"meets_limit\":false,\"scope_cap_usd\":88.0,\"blocked_because\":[\"two_channel_publish_success_rate 87.50% breaks >=89%\"]},{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_57\",\"spend_usd\":62.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.1,\"primary_value\":3.1,\"secondary_rate_pct\":80.0,\"meets_limit\":false,\"scope_cap_usd\":69.0,\"blocked_because\":[\"two_channel_publish_success_rate 80.00% breaks >=89%\"]},{\"ad_id\":\"ad_59\",\"scope_id\":\"scope_57\",\"spend_usd\":73.0,\"qualifying_outcomes\":17,\"cost_per_outcome\":4.2941,\"primary_value\":4.2941,\"secondary_rate_pct\":94.4444,\"meets_limit\":true,\"scope_cap_usd\":69.0},{\"ad_id\":\"ad_62\",\"scope_id\":\"scope_57\",\"spend_usd\":79.0,\"qualifying_outcomes\":14,\"cost_per_outcome\":5.6429,\"primary_value\":5.6429,\"scope_cap_usd\":69.0,\"blocked_because\":[\"two_channel_publish_success_rate pending, settles 2026-04-02\"]},{\"ad_id\":\"ad_60\",\"scope_id\":\"scope_57\",\"spend_usd\":77.0,\"qualifying_outcomes\":11,\"cost_per_outcome\":7.0,\"primary_value\":7.0,\"secondary_rate_pct\":91.6667,\"meets_limit\":true,\"scope_cap_usd\":69.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_57\",\"spend_usd\":62.0,\"qualifying_outcomes\":7,\"cost_per_outcome\":8.8571,\"primary_value\":8.8571,\"secondary_rate_pct\":87.5,\"meets_limit\":false,\"scope_cap_usd\":69.0,\"blocked_because\":[\"two_channel_publish_success_rate 87.50% breaks >=89%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01HHe1jsbJvBtvJYkY7ehSdc",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_253",
+        "detail": "ad_58 has the most Pacific publishes (20) at USD 3.10 each, but its success rate is 20/25 = 80%, below the 89% floor."
+       },
+       {
+        "source_id": "secondary-report_244",
+        "detail": "ad_59's Eastern success rate is pending and settles 2026-04-02, so it cannot be funded there today."
+       },
+       {
+        "source_id": "secondary-report_255",
+        "detail": "ad_62's Pacific success rate is pending and settles 2026-04-02."
+       }
+      ],
+      "rationale": "Fund ad_60 in US Eastern with USD 88 (USD 4.31 per publish, 94.12% success) and ad_59 in US Pacific with USD 69 (USD 4.29, 94.44%). Pacific leader ad_58 has 20 publishes but only 80% success, below the 89% floor. USD 3 remains because both regions are capped. Recheck on April 2: Eastern ad_59 (USD 4.25) could replace ad_60 if its pending success rate reaches 89%."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HHe1jsbJvBtvJYkY7ehSdc",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_59 in scope_57 gets $69, bound by scope room",
+     "ad_60 in scope_14 gets $88, bound by scope room",
+     "ad_62 in scope_14 qualifies but gets $0: no scope room",
+     "ad_60 in scope_57 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_14",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_59",
+    "scope": {
+     "scope_id": "scope_57"
+    },
+    "allocation_usd": 69
+   },
+   {
+    "ad_variant_id": "ad_60",
+    "scope": {
+     "scope_id": "scope_14"
+    },
+    "allocation_usd": 88
+   }
+  ],
+  "unallocated_budget_usd": 3,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_14"
+    },
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.89,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 82.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_60",
+    "scope": {
+     "scope_id": "scope_14"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 94.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_59",
+    "scope": {
+     "scope_id": "scope_14"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_62",
+    "scope": {
+     "scope_id": "scope_14"
+    },
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 90.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_14"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 87.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_57"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 80.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_59",
+    "scope": {
+     "scope_id": "scope_57"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 94.44,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_62",
+    "scope": {
+     "scope_id": "scope_57"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_60",
+    "scope": {
+     "scope_id": "scope_57"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 91.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_57"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publish_success_rate",
+     "value": 87.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 89.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_14",
+    "detail": "Lower cost per first confirmed two channel cross post. The budget is $160, the two channel publish success rate must be >= 89% and the evidence cutoff is Apr 1."
+   },
+   {
+    "source_id": "scope_14",
+    "detail": "Eligible placement in US Eastern. Spend cap $88."
+   },
+   {
+    "source_id": "scope_57",
+    "detail": "Eligible placement in US Pacific. Spend cap $69."
+   },
+   {
+    "source_id": "outcome-report_434",
+    "detail": "ad_58 in US Eastern: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_242",
+    "detail": "ad_58 in US Eastern: two channel publish success rate was 19 of 23 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_436",
+    "detail": "ad_60 in US Eastern: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_243",
+    "detail": "ad_60 in US Eastern: two channel publish success rate was 16 of 17 over 3 days."
+   },
+   {
+    "source_id": "delivery_218",
+    "detail": "ad_60 ran in US Eastern on Mar 21 and spent $69."
+   },
+   {
+    "source_id": "outcome-report_438",
+    "detail": "ad_59 in US Eastern: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_244",
+    "detail": "ad_59 in US Eastern: two channel publish success rate is pending, expected Apr 2. ad_59's Eastern success rate is pending and settles 2026-04-02, so it cannot be funded there today."
+   },
+   {
+    "source_id": "outcome-report_440",
+    "detail": "ad_62 in US Eastern: 9 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_246",
+    "detail": "ad_62 in US Eastern: two channel publish success rate was 9 of 10 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_442",
+    "detail": "ad_61 in US Eastern: 7 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_247",
+    "detail": "ad_61 in US Eastern: two channel publish success rate was 7 of 8 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_454",
+    "detail": "ad_58 in US Pacific: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_253",
+    "detail": "ad_58 in US Pacific: two channel publish success rate was 20 of 25 over 3 days. ad_58 has the most Pacific publishes (20) at USD 3.10 each, but its success rate is 20/25 = 80%, below the 89% floor."
+   },
+   {
+    "source_id": "outcome-report_456",
+    "detail": "ad_59 in US Pacific: 17 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_254",
+    "detail": "ad_59 in US Pacific: two channel publish success rate was 17 of 18 over 3 days."
+   },
+   {
+    "source_id": "delivery_228",
+    "detail": "ad_59 ran in US Pacific on Mar 19 and spent $73."
+   },
+   {
+    "source_id": "outcome-report_458",
+    "detail": "ad_62 in US Pacific: 14 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_255",
+    "detail": "ad_62 in US Pacific: two channel publish success rate is pending, expected Apr 2. ad_62's Pacific success rate is pending and settles 2026-04-02."
+   },
+   {
+    "source_id": "outcome-report_460",
+    "detail": "ad_60 in US Pacific: 11 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_257",
+    "detail": "ad_60 in US Pacific: two channel publish success rate was 11 of 12 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_462",
+    "detail": "ad_61 in US Pacific: 7 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_258",
+    "detail": "ad_61 in US Pacific: two channel publish success rate was 7 of 8 over 3 days."
+   }
+  ],
+  "rationale": "Fund ad_60 in US Eastern with USD 88 (USD 4.31 per publish, 94.12% success) and ad_59 in US Pacific with USD 69 (USD 4.29, 94.44%). Pacific leader ad_58 has 20 publishes but only 80% success, below the 89% floor. USD 3 remains because both regions are capped. Recheck on April 2: Eastern ad_59 (USD 4.25) could replace ad_60 if its pending success rate reaches 89%."
+ }
+}

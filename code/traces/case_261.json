@@ -1,0 +1,276 @@
+{
+ "case_id": "case_261",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.3,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 5484,
+     "cache_read": 30848,
+     "output": 1138,
+     "cost_usd": 0.0364168
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Nr2q1WX3xx6gPN2yew2X8v",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Nr2q1WX3xx6gPN2yew2X8v",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_261\",\"campaign_id\":\"campaign_01\",\"question\":\"The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\",\"as_of\":\"2026-01-28\",\"decision_deadline\":\"2026-01-31\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_kit_request\",\"secondary_metric\":\"kit_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# IKEA · Get the free wall-anchoring kit\\n\\n- **Campaign ID** `campaign_01`\\n\\n## What the campaign is about\\n\\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_804\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"Dresser owners who opened the model checker\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":60.0},{\"scope_id\":\"scope_805\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Dresser owners who opened the model checker\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_234\",\"scope_id\":\"scope_804\",\"ad_id\":\"ad_01\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-01-27\",\"reported_on\":\"2026-01-27\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_235\",\"scope_id\":\"scope_804\",\"ad_id\":\"ad_05\",\"max_spend_usd\":60.0,\"effective_on\":\"2026-01-27\",\"reported_on\":\"2026-01-27\",\"reason\":\"Placement approval for this variant and segment.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_01\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_05\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01FVC41iPNrEVnyaCVPKnDuc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FVC41iPNrEVnyaCVPKnDuc",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"kit_eligibility_rejection_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_1551\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_804\",\"delivery_date\":\"2025-03-10\",\"impressions\":38509,\"clicks\":2101,\"spend_usd\":328.35,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":5.46,\"reports\":[{\"report_id\":\"outcome-report_3261\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":740,\"reported_on\":\"2025-03-11\"},{\"report_id\":\"outcome-report_3262\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":75,\"reported_on\":\"2025-03-13\"},{\"report_id\":\"outcome-report_3267\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":105,\"reported_on\":\"2025-03-19\",\"measurement_definition\":\"Planning deck labels this result as ad_01 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1620\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":70,\"denominator\":740,\"window_days\":3,\"reported_on\":\"2025-03-13\",\"rate_pct\":9.46}]},{\"delivery_id\":\"delivery_1552\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_804\",\"delivery_date\":\"2025-03-10\",\"impressions\":38315,\"clicks\":1529,\"spend_usd\":328.35,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":3.99,\"reports\":[{\"report_id\":\"outcome-report_3264\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2025-03-13\"},{\"report_id\":\"outcome-report_3263\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2025-03-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1621\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":45,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2025-03-14\",\"rate_pct\":9.38}]},{\"delivery_id\":\"delivery_1553\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_805\",\"delivery_date\":\"2025-03-10\",\"impressions\":48112,\"clicks\":1405,\"spend_usd\":348.9,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":2.92,\"reports\":[{\"report_id\":\"outcome-report_3265\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":565,\"reported_on\":\"2025-03-12\"},{\"report_id\":\"outcome-report_3266\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2025-03-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1622\",\"metric\":\"kit_eligibility_rejection_rate\",\"numerator\":55,\"denominator\":565,\"window_days\":3,\"reported_on\":\"2025-03-14\",\"rate_pct\":9.73}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_804\",\"delivery_ids\":[\"delivery_1551\"],\"spend_usd\":328.35,\"qualifying_outcomes\":75,\"cost_per_outcome\":4.378,\"primary_value\":4.378,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":70,\"secondary_denominator\":740,\"secondary_rate_pct\":9.4595,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_804\",\"delivery_ids\":[\"delivery_1552\"],\"spend_usd\":328.35,\"qualifying_outcomes\":105,\"cost_per_outcome\":3.1271,\"primary_value\":3.1271,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":45,\"secondary_denominator\":480,\"secondary_rate_pct\":9.375,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_805\",\"delivery_ids\":[\"delivery_1553\"],\"spend_usd\":348.9,\"qualifying_outcomes\":60,\"cost_per_outcome\":5.815,\"primary_value\":5.815,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":55,\"secondary_denominator\":565,\"secondary_rate_pct\":9.7345,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01GcCuehaVQ23mthRXT8MSMn",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GcCuehaVQ23mthRXT8MSMn",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01REMCQmkZG3yMvMczAtmvTF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01REMCQmkZG3yMvMczAtmvTF",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_804\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_805\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":25,\"steps\":[\"ad_05 in scope_804 gets $60, bound by scope room\",\"ad_01 in scope_804 qualifies but gets $0: no scope room\",\"ad_05 in scope_805 gets $35, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_804\",\"spend_usd\":328.35,\"qualifying_outcomes\":75,\"cost_per_outcome\":4.378,\"primary_value\":4.378,\"secondary_rate_pct\":9.4595,\"meets_limit\":true,\"scope_cap_usd\":60.0,\"ad_cap_usd\":60.0},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_804\",\"spend_usd\":328.35,\"qualifying_outcomes\":105,\"cost_per_outcome\":3.1271,\"primary_value\":3.1271,\"secondary_rate_pct\":9.375,\"meets_limit\":true,\"scope_cap_usd\":60.0,\"ad_cap_usd\":60.0},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_805\",\"spend_usd\":348.9,\"qualifying_outcomes\":60,\"cost_per_outcome\":5.815,\"primary_value\":5.815,\"secondary_rate_pct\":9.7345,\"meets_limit\":true,\"scope_cap_usd\":35.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Pp6Kr2TpR8BsivDk2qmxji",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_3267",
+        "detail": "The planning deck labels 105 outcomes as ad_01 across two delivery records. It is a planning attribution, not a qualifying count."
+       },
+       {
+        "source_id": "outcome-report_3264",
+        "detail": "The 105 confirmed eligible kit requests in New York City belong to ad_05."
+       },
+       {
+        "source_id": "outcome-report_3262",
+        "detail": "ad_01 has 75 confirmed eligible kit requests in New York City on the same $328.35 spend."
+       }
+      ],
+      "rationale": "Fund ad_05 with $95: $60 in New York City and $35 in Chicago. The deck's ad_01 credit is wrong: delivery records give ad_05 the 105 confirmed requests, at $3.13 each; ad_01 had 75, at $4.38. Chicago cost $5.82. All passed the 12% rejection limit. The remaining $25 stays unspent because both markets are at their caps. A higher cap or new results could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Pp6Kr2TpR8BsivDk2qmxji",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_05 in scope_804 gets $60, bound by scope room",
+     "ad_01 in scope_804 qualifies but gets $0: no scope room",
+     "ad_05 in scope_805 gets $35, bound by scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_261",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_804"
+    },
+    "allocation_usd": 60
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_805"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 25,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_804"
+    },
+    "spend_usd": 328.35,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_804"
+    },
+    "spend_usd": 328.35,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_805"
+    },
+    "spend_usd": 348.9,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.82,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.73,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_261",
+    "detail": "Lower cost per confirmed eligible kit request. The budget is $120, the kit eligibility rejection rate must be <= 12% and the evidence cutoff is Jan 28."
+   },
+   {
+    "source_id": "scope_804",
+    "detail": "Eligible placement in New York City. Spend cap $60."
+   },
+   {
+    "source_id": "scope_805",
+    "detail": "Eligible placement in Chicago. Spend cap $35."
+   },
+   {
+    "source_id": "outcome-report_3262",
+    "detail": "ad_01 in New York City: 75 qualifying outcomes. ad_01 has 75 confirmed eligible kit requests in New York City on the same $328.35 spend."
+   },
+   {
+    "source_id": "secondary-report_1620",
+    "detail": "ad_01 in New York City: kit eligibility rejection rate was 70 of 740 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_234",
+    "detail": "ad_01 in New York City is capped at $60 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3264",
+    "detail": "ad_05 in New York City: 105 qualifying outcomes. The 105 confirmed eligible kit requests in New York City belong to ad_05."
+   },
+   {
+    "source_id": "secondary-report_1621",
+    "detail": "ad_05 in New York City: kit eligibility rejection rate was 45 of 480 over 3 days."
+   },
+   {
+    "source_id": "delivery_1552",
+    "detail": "ad_05 ran in New York City on Mar 10 and spent $328.35."
+   },
+   {
+    "source_id": "ad-limit_235",
+    "detail": "ad_05 in New York City is capped at $60 at the cutoff."
+   },
+   {
+    "source_id": "outcome-report_3266",
+    "detail": "ad_05 in Chicago: 60 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1622",
+    "detail": "ad_05 in Chicago: kit eligibility rejection rate was 55 of 565 over 3 days."
+   },
+   {
+    "source_id": "delivery_1553",
+    "detail": "ad_05 ran in Chicago on Mar 10 and spent $348.90."
+   },
+   {
+    "source_id": "outcome-report_3267",
+    "detail": "The planning deck labels 105 outcomes as ad_01 across two delivery records. It is a planning attribution, not a qualifying count."
+   }
+  ],
+  "rationale": "Fund ad_05 with $95: $60 in New York City and $35 in Chicago. The deck's ad_01 credit is wrong: delivery records give ad_05 the 105 confirmed requests, at $3.13 each; ad_01 had 75, at $4.38. Chicago cost $5.82. All passed the 12% rejection limit. The remaining $25 stays unspent because both markets are at their caps. A higher cap or new results could change this."
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "case_id": "case_328",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 23.3,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 14195,
+     "cache_read": 53009,
+     "output": 2662,
+     "cost_usd": 0.0887209
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01PxcPCDZAjkALUwQTv1wUY6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PxcPCDZAjkALUwQTv1wUY6",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_328\",\"campaign_id\":\"campaign_25\",\"question\":\"How should we split $150 across the two approved markets for retained Soundgear Clips orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘can the first shot show the ear fit while holding the use case fixed?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-14\",\"decision_deadline\":\"2026-07-17\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_1409\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Open-ear shoppers comparing earbuds for work calls\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_1410\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"Open-ear shoppers comparing earbuds for work calls\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_541\",\"scope_id\":\"scope_1409\",\"ad_id\":\"ad_117\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-07-07\",\"reported_on\":\"2026-07-07\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_542\",\"scope_id\":\"scope_1409\",\"ad_id\":\"ad_117\",\"max_spend_usd\":90.0,\"effective_on\":\"2026-07-13\",\"reported_on\":\"2026-07-13\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_544\",\"scope_id\":\"scope_1409\",\"ad_id\":\"ad_117\",\"max_spend_usd\":150.0,\"effective_on\":\"2026-07-18\",\"reported_on\":\"2026-07-14\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_543\",\"scope_id\":\"scope_1410\",\"ad_id\":\"ad_118\",\"max_spend_usd\":85.0,\"effective_on\":\"2026-07-13\",\"reported_on\":\"2026-07-13\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_117\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-getaway-1148597707925628.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_118\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-training-1022795287549995.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_119\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_121\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-getaway-1148597707925628.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_122\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01BSDgJWYJXK4RPkfZH5AQeS",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BSDgJWYJXK4RPkfZH5AQeS",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_soundgear_clips_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2413\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1409\",\"delivery_date\":\"2026-07-03\",\"impressions\":57157,\"clicks\":1630,\"spend_usd\":751.77,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.85,\"reports\":[{\"report_id\":\"outcome-report_5061\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":279,\"reported_on\":\"2026-07-04\"},{\"report_id\":\"outcome-report_5062\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":198,\"reported_on\":\"2026-07-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2424\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":18,\"denominator\":279,\"window_days\":7,\"reported_on\":\"2026-07-11\",\"rate_pct\":6.45}]},{\"delivery_id\":\"delivery_2415\",\"ad_id\":\"ad_121\",\"scope_id\":\"scope_1409\",\"delivery_date\":\"2026-07-03\",\"impressions\":48183,\"clicks\":2643,\"spend_usd\":751.77,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":5.49,\"reports\":[{\"report_id\":\"outcome-report_5065\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":633,\"reported_on\":\"2026-07-04\"},{\"report_id\":\"outcome-report_5066\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":270,\"reported_on\":\"2026-07-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2426\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":91,\"denominator\":609,\"window_days\":7,\"reported_on\":\"2026-07-11\",\"rate_pct\":14.94}]},{\"delivery_id\":\"delivery_2414\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1410\",\"delivery_date\":\"2026-07-03\",\"impressions\":44472,\"clicks\":2154,\"spend_usd\":751.77,\"region\":\"Florida\",\"eligible_scope\":true,\"click_through_rate_pct\":4.84,\"reports\":[{\"report_id\":\"outcome-report_5063\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":405,\"reported_on\":\"2026-07-05\"},{\"report_id\":\"outcome-report_5064\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":135,\"reported_on\":\"2026-07-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2425\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":27,\"denominator\":405,\"window_days\":7,\"reported_on\":\"2026-07-13\",\"rate_pct\":6.67}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1409\",\"delivery_ids\":[\"delivery_2413\"],\"spend_usd\":751.77,\"qualifying_outcomes\":198,\"cost_per_outcome\":3.7968,\"primary_value\":3.7968,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":18,\"secondary_denominator\":279,\"secondary_rate_pct\":6.4516,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_121\",\"scope_id\":\"scope_1409\",\"delivery_ids\":[\"delivery_2415\"],\"spend_usd\":751.77,\"qualifying_outcomes\":270,\"cost_per_outcome\":2.7843,\"primary_value\":2.7843,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":91,\"secondary_denominator\":609,\"secondary_rate_pct\":14.9425,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1410\",\"delivery_ids\":[\"delivery_2414\"],\"spend_usd\":751.77,\"qualifying_outcomes\":135,\"cost_per_outcome\":5.5687,\"primary_value\":5.5687,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":27,\"secondary_denominator\":405,\"secondary_rate_pct\":6.6667,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01KMaQr3pvDznspkU6tT6Cc9",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KMaQr3pvDznspkU6tT6Cc9",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01KqDTD1pqAmyRD3qd3f2gHH",
+     "input": {
+      "ad_id": "ad_117",
+      "delivery_id": "delivery_2413"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KqDTD1pqAmyRD3qd3f2gHH",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_117\", \"copy\": \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\", \"cta\": \"Shop now\", \"note\": null}",
+      "soundgear-sisters-getaway-1148597707925628.mp4: 43.1s video, frames left to right then down at 00:02.7, 00:08.1, 00:13.5, 00:18.8, 00:24.2, 00:29.6, 00:35.0, 00:40.4",
+      "[image, 136157 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01A9AVNcw3TFJZX6BAbwrNbT",
+     "input": {
+      "ad_id": "ad_118",
+      "delivery_id": "delivery_2414"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012ysCcHooDq5WMngeSBvaPz",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01A9AVNcw3TFJZX6BAbwrNbT",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_118\", \"copy\": \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\", \"cta\": \"Shop now\", \"note\": null}",
+      "soundgear-sisters-training-1022795287549995.mp4: 53.9s video, frames left to right then down at 00:03.4, 00:10.1, 00:16.9, 00:23.6, 00:30.3, 00:37.1, 00:43.8, 00:50.6",
+      "[image, 142742 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012ysCcHooDq5WMngeSBvaPz",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1409\"},\"allocation_usd\":90},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1410\"},\"allocation_usd\":60}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_117 in scope_1409 gets $90, bound by ad cap\",\"ad_118 in scope_1410 gets $60, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1409\",\"spend_usd\":751.77,\"qualifying_outcomes\":198,\"cost_per_outcome\":3.7968,\"primary_value\":3.7968,\"secondary_rate_pct\":6.4516,\"meets_limit\":true,\"ad_cap_usd\":90.0},{\"ad_id\":\"ad_121\",\"scope_id\":\"scope_1409\",\"spend_usd\":751.77,\"qualifying_outcomes\":270,\"cost_per_outcome\":2.7843,\"primary_value\":2.7843,\"secondary_rate_pct\":14.9425,\"meets_limit\":false,\"blocked_because\":[\"eligible_soundgear_clips_return_rate 14.94% breaks <=10%\"]},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1410\",\"spend_usd\":751.77,\"qualifying_outcomes\":135,\"cost_per_outcome\":5.5687,\"primary_value\":5.5687,\"secondary_rate_pct\":6.6667,\"meets_limit\":true,\"scope_cap_usd\":130.0,\"ad_cap_usd\":85.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01EyH7AktqDZV6YoN454zxfn",
+     "input": {
+      "ad_id": "ad_117",
+      "start_s": 0,
+      "end_s": 4
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EyH7AktqDZV6YoN454zxfn",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_117\", \"copy\": \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\", \"cta\": \"Shop now\", \"note\": null}",
+      "soundgear-sisters-getaway-1148597707925628.mp4: 43.1s video, frames left to right then down at 00:00.2, 00:00.8, 00:01.2, 00:01.8, 00:02.2, 00:02.8, 00:03.2, 00:03.8",
+      "[image, 104393 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_018CmncoqDRdKs4btXTaxUzG",
+     "input": {
+      "ad_id": "ad_118",
+      "start_s": 0,
+      "end_s": 4
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018CmncoqDRdKs4btXTaxUzG",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_118\", \"copy\": \"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\", \"cta\": \"Shop now\", \"note\": null}",
+      "soundgear-sisters-training-1022795287549995.mp4: 53.9s video, frames left to right then down at 00:00.2, 00:00.8, 00:01.2, 00:01.8, 00:02.2, 00:02.8, 00:03.2, 00:03.8",
+      "[image, 178700 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011bfRbvNvn76nsxuxWb4Gkc",
+     "input": {
+      "rationale": "Spend $90 on ad_117 in California and $60 on ad_118 in Florida. Their retained-order costs are $3.80 and $5.57, with return rates of 6.45% and 6.67%. ad_121 is cheaper at $2.78 but its 14.94% return rate breaks the 10% limit. California is capped at $90 today. The unapproved ear-fit test should not change this split. A higher ad_117 limit starting July 18 could change the next plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_118",
+        "element": "First shot framing (test version only, pending approval)",
+        "proposed_change": "Reframe the existing opening run shot as a close-up of the runner's head and ear so the Soundgear Clip's fit is clearly visible. Keep the same runner, run setting, on-screen line \"Signed up for a 5K with my runner sister... accidentally joined training camp\", post copy, \"Shop now\" button and the rest of the video. If the crop is too soft, reshoot the same moment as a close-up.",
+        "reason": "The clip is on her ear in the opening but small in a waist-up frame. A tighter crop tests ear fit without changing the use case. Its effect on retained orders is untested.",
+        "reference": "00:00–00:03 of soundgear-sisters-training: waist-up shot of the runner with the clip small on her ear",
+        "source_id": "ad_118"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current opening",
+         "ear close-up opening"
+        ],
+        "varied": [
+         "Framing of the first shot (waist-up vs ear close-up)"
+        ],
+        "held_fixed": [
+         "ad_118 footage and run use case",
+         "On-screen line and post copy",
+         "Shop now CTA and offer",
+         "Florida placement and audience",
+         "Same dates and equal spend per arm",
+         "Random, non-overlapping audience split"
+        ],
+        "decision_rule": "Switch only if the close-up has a lower cost per retained order, with an uncertainty interval that excludes no difference, and a return rate at or below 10%. If the result is unclear or returns are pending, keep the current opening.",
+        "timing": "Run only after approval. Read results after the return window closes. It does not affect today's allocation.",
+        "finding": "Not yet run. This addresses whether the first shot can show ear fit with the use case held fixed. No test price or sample size is given, so cost and feasibility are not estimated."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_121",
+        "detail": "Cheapest at $2.78 per retained order, but its 14.94% return rate (91 of 609) fails the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_542",
+        "detail": "In-force $90 cap on ad_117 in California."
+       },
+       {
+        "source_id": "ad-limit_544",
+        "detail": "The $150 ad_117 limit starts July 18 and does not apply today."
+       },
+       {
+        "source_id": "ad_117",
+        "detail": "The opening 00:00–00:03 shows an airport greeting with no visible ear-fit close-up, although the copy invites a closer look at the fit."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011bfRbvNvn76nsxuxWb4Gkc",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_117 in scope_1409 gets $90, bound by ad cap",
+     "ad_118 in scope_1410 gets $60, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_117",
+     "ad_118",
+     "ad_117",
+     "ad_118"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_328",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_1409"
+    },
+    "allocation_usd": 90
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_1410"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_1409"
+    },
+    "spend_usd": 751.77,
+    "qualifying_outcomes": 198,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_121",
+    "scope": {
+     "scope_id": "scope_1409"
+    },
+    "spend_usd": 751.77,
+    "qualifying_outcomes": 270,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.78,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 14.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_1410"
+    },
+    "spend_usd": 751.77,
+    "qualifying_outcomes": 135,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_118",
+    "element": "First shot framing (test version only, pending approval)",
+    "proposed_change": "Reframe the existing opening run shot as a close-up of the runner's head and ear so the Soundgear Clip's fit is clearly visible. Keep the same runner, run setting, on-screen line \"Signed up for a 5K with my runner sister... accidentally joined training camp\", post copy, \"Shop now\" button and the rest of the video. If the crop is too soft, reshoot the same moment as a close-up.",
+    "reason": "The clip is on her ear in the opening but small in a waist-up frame. A tighter crop tests ear fit without changing the use case. Its effect on retained orders is untested.",
+    "reference": "00:00–00:03 of soundgear-sisters-training: waist-up shot of the runner with the clip small on her ear",
+    "source_id": "ad_118"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current opening",
+     "ear close-up opening"
+    ],
+    "varied": [
+     "Framing of the first shot (waist-up vs ear close-up)"
+    ],
+    "held_fixed": [
+     "ad_118 footage and run use case",
+     "On-screen line and post copy",
+     "Shop now CTA and offer",
+     "Florida placement and audience",
+     "Same dates and equal spend per arm",
+     "Random, non-overlapping audience split"
+    ],
+    "decision_rule": "Switch only if the close-up has a lower cost per retained order, with an uncertainty interval that excludes no difference, and a return rate at or below 10%. If the result is unclear or returns are pending, keep the current opening.",
+    "timing": "Run only after approval. Read results after the return window closes. It does not affect today's allocation.",
+    "finding": "Not yet run. This addresses whether the first shot can show ear fit with the use case held fixed. No test price or sample size is given, so cost and feasibility are not estimated."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_328",
+    "detail": "Lower cost per retained eligible soundgear clips order. The budget is $150, the eligible soundgear clips return rate must be <= 10% and the evidence cutoff is Jul 14."
+   },
+   {
+    "source_id": "scope_1409",
+    "detail": "Eligible placement in California. No scope spend cap."
+   },
+   {
+    "source_id": "scope_1410",
+    "detail": "Eligible placement in Florida. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_5062",
+    "detail": "ad_117 in California: 198 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2424",
+    "detail": "ad_117 in California: eligible soundgear clips return rate was 18 of 279 over 7 days."
+   },
+   {
+    "source_id": "delivery_2413",
+    "detail": "ad_117 ran in California on Jul 3 and spent $751.77."
+   },
+   {
+    "source_id": "ad-limit_542",
+    "detail": "ad_117 in California is capped at $90 at the cutoff. In-force $90 cap on ad_117 in California."
+   },
+   {
+    "source_id": "outcome-report_5066",
+    "detail": "ad_121 in California: 270 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2426",
+    "detail": "ad_121 in California: eligible soundgear clips return rate was 91 of 609 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_5064",
+    "detail": "ad_118 in Florida: 135 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2425",
+    "detail": "ad_118 in Florida: eligible soundgear clips return rate was 27 of 405 over 7 days."
+   },
+   {
+    "source_id": "delivery_2414",
+    "detail": "ad_118 ran in Florida on Jul 3 and spent $751.77."
+   },
+   {
+    "source_id": "ad-limit_543",
+    "detail": "ad_118 in Florida is capped at $85 at the cutoff."
+   },
+   {
+    "source_id": "ad_121",
+    "detail": "Cheapest at $2.78 per retained order, but its 14.94% return rate (91 of 609) fails the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_544",
+    "detail": "The $150 ad_117 limit starts July 18 and does not apply today."
+   },
+   {
+    "source_id": "ad_117",
+    "detail": "The opening 00:00–00:03 shows an airport greeting with no visible ear-fit close-up, although the copy invites a closer look at the fit."
+   }
+  ],
+  "rationale": "Spend $90 on ad_117 in California and $60 on ad_118 in Florida. Their retained-order costs are $3.80 and $5.57, with return rates of 6.45% and 6.67%. ad_121 is cheaper at $2.78 but its 14.94% return rate breaks the 10% limit. California is capped at $90 today. The unapproved ear-fit test should not change this split. A higher ad_117 limit starting July 18 could change the next plan."
+ }
+}

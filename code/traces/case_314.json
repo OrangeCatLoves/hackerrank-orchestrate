@@ -1,0 +1,261 @@
+{
+ "case_id": "case_314",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6803,
+     "cache_read": 31814,
+     "output": 1237,
+     "cost_usd": 0.0427794
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01C8z2SkgxmtmsfZEh49M4Pd",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01C8z2SkgxmtmsfZEh49M4Pd",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_314\",\"campaign_id\":\"campaign_30\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified assigned workflows after install? Use delivery_2176 as the reference extract for this review. Count the first assigned workflow after an attributed new install if its output matches the expected result.\",\"as_of\":\"2026-11-15\",\"decision_deadline\":\"2026-11-18\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_verified_assigned_workflow_after_install\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# GitHub · Get more teams to complete a first GitHub Copilot app workflow\\n\\n- **Campaign ID** `campaign_30`\\n\\n## What the campaign is about\\n\\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified completed workflow.\\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\\n\\n## Budget\\n\\n- **Total budget** USD 530.\\n- **Testing allowance** Up to USD 260 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1234\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers trying the assigned workflow in a practice organization\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1235\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers trying the assigned workflow in a practice organization\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1236\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Maintainers trying the assigned workflow in a practice organization\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_139\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media\":[\"automate-release-notes-1123269653856922.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_140\",\"brand\":\"GitHub\",\"source\":\"campaign\",\"copy\":\"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\",\"cta\":\"Download\",\"media\":[\"one-patch-every-repo-1029248403561261.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Mg2Kw1e8atkfi6mq3ZJKaK",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Mg2Kw1e8atkfi6mq3ZJKaK",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"workflow_verification_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_2176\",\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1234\",\"delivery_date\":\"2026-10-14\",\"impressions\":22828,\"clicks\":752,\"spend_usd\":273.92,\"region\":\"Northeast\",\"eligible_scope\":false,\"click_through_rate_pct\":3.29,\"reports\":[{\"report_id\":\"outcome-report_4570\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":124,\"reported_on\":\"2026-10-15\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-10-08 through 2026-10-14.\"},{\"report_id\":\"outcome-report_4571\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":2912,\"reported_on\":\"2026-10-15\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2173\",\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1235\",\"delivery_date\":\"2026-11-04\",\"impressions\":19036,\"clicks\":536,\"spend_usd\":290.04,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.82,\"reports\":[{\"report_id\":\"outcome-report_4569\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":536,\"reported_on\":\"2026-11-05\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-10-29 through 2026-11-04.\"},{\"report_id\":\"outcome-report_4563\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":152,\"reported_on\":\"2026-11-07\"},{\"report_id\":\"outcome-report_4564\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-11-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2212\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":16,\"denominator\":152,\"window_days\":3,\"reported_on\":\"2026-11-09\",\"rate_pct\":10.53}]},{\"delivery_id\":\"delivery_2174\",\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1235\",\"delivery_date\":\"2026-11-04\",\"impressions\":21943,\"clicks\":714,\"spend_usd\":290.04,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.25,\"reports\":[{\"report_id\":\"outcome-report_4565\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":224,\"reported_on\":\"2026-11-05\"},{\"report_id\":\"outcome-report_4566\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-11-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2213\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":21,\"denominator\":224,\"window_days\":3,\"reported_on\":\"2026-11-10\",\"rate_pct\":9.38}]},{\"delivery_id\":\"delivery_2175\",\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1236\",\"delivery_date\":\"2026-10-07\",\"impressions\":29912,\"clicks\":1760,\"spend_usd\":341.64,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":5.88,\"reports\":[{\"report_id\":\"outcome-report_4567\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":436,\"reported_on\":\"2026-10-09\"},{\"report_id\":\"outcome-report_4568\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":104,\"reported_on\":\"2026-10-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2214\",\"metric\":\"workflow_verification_failure_rate\",\"numerator\":40,\"denominator\":436,\"window_days\":3,\"reported_on\":\"2026-10-12\",\"rate_pct\":9.17}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1235\",\"delivery_ids\":[\"delivery_2173\"],\"spend_usd\":290.04,\"qualifying_outcomes\":64,\"cost_per_outcome\":4.5319,\"primary_value\":4.5319,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":152,\"secondary_rate_pct\":10.5263,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1235\",\"delivery_ids\":[\"delivery_2174\"],\"spend_usd\":290.04,\"qualifying_outcomes\":48,\"cost_per_outcome\":6.0425,\"primary_value\":6.0425,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":224,\"secondary_rate_pct\":9.375,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Pz8FyiLdovPdM8nCU5ZVJD",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Pz8FyiLdovPdM8nCU5ZVJD",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01U3ty7KYvx2tUT3RhnPMfxf",
+     "input": {
+      "delivery_id": "delivery_2176"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01U3ty7KYvx2tUT3RhnPMfxf",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2176\",\"ad_id\":\"ad_139\",\"delivery_date\":\"2026-10-14\",\"impressions\":22828,\"clicks\":752,\"interactions\":1376,\"spend_usd\":273.92,\"source\":\"campaign\",\"brand\":\"GitHub\",\"click_through_rate_pct\":3.29,\"interaction_rate_pct\":6.03,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers trying the assigned workflow in a practice organization\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4570\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":124,\"reported_on\":\"2026-10-15\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-10-08 through 2026-10-14.\"},{\"report_id\":\"outcome-report_4571\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":2912,\"reported_on\":\"2026-10-15\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2173\",\"ad_id\":\"ad_139\",\"delivery_date\":\"2026-11-04\",\"impressions\":19036,\"clicks\":536,\"interactions\":676,\"spend_usd\":290.04,\"source\":\"campaign\",\"brand\":\"GitHub\",\"click_through_rate_pct\":2.82,\"interaction_rate_pct\":3.55,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers trying the assigned workflow in a practice organization\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4569\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":536,\"reported_on\":\"2026-11-05\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-10-29 through 2026-11-04.\"},{\"report_id\":\"outcome-report_4563\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":152,\"reported_on\":\"2026-11-07\"},{\"report_id\":\"outcome-report_4564\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":64,\"reported_on\":\"2026-11-08\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2174\",\"ad_id\":\"ad_140\",\"delivery_date\":\"2026-11-04\",\"impressions\":21943,\"clicks\":714,\"interactions\":832,\"spend_usd\":290.04,\"source\":\"campaign\",\"brand\":\"GitHub\",\"click_through_rate_pct\":3.25,\"interaction_rate_pct\":3.79,\"placement\":{\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers trying the assigned workflow in a practice organization\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4565\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":224,\"reported_on\":\"2026-11-05\"},{\"report_id\":\"outcome-report_4566\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-11-08\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2173\":[],\"delivery_2174\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012hT8udXNnNr8VHgwL98NyM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012hT8udXNnNr8VHgwL98NyM",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1235\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_139 in scope_1235 gets $130, bound by remaining budget\",\"ad_140 in scope_1235 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_1235\",\"spend_usd\":290.04,\"qualifying_outcomes\":64,\"cost_per_outcome\":4.5319,\"primary_value\":4.5319,\"secondary_rate_pct\":10.5263,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_1235\",\"spend_usd\":290.04,\"qualifying_outcomes\":48,\"cost_per_outcome\":6.0425,\"primary_value\":6.0425,\"secondary_rate_pct\":9.375,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_011zYgZAE26qp2fotjbiCjG6",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2176",
+        "detail": "Rejected as a benchmark: it sits in ineligible scope_1234 and has no verified-workflow count and no workflow verification failure report."
+       },
+       {
+        "source_id": "outcome-report_4570",
+        "detail": "Counts 124 landing engaged sessions, not the client's success event, and its final day is a partial export."
+       },
+       {
+        "source_id": "outcome-report_4571",
+        "detail": "Its session denominator also has an incomplete final day."
+       },
+       {
+        "source_id": "delivery_2174",
+        "detail": "ad_140 in Northeast: 48 verified workflows on $290.04, $6.04 each, with 9.38% verification failure. It meets the limit but costs more than ad_139."
+       },
+       {
+        "source_id": "delivery_2175",
+        "detail": "West Coast delivery is on Android in ineligible scope_1236, so it cannot justify spend."
+       }
+      ],
+      "rationale": "Put all $130 into ad_139 in the Northeast (scope_1235). It cost $4.53 per verified workflow (64 on $290.04), with 10.53% verification failure, within the 12% limit. ad_140 drew more installs but cost $6.04 per workflow. delivery_2176 is not a usable benchmark: it counts engaged sessions, its final day is partial, and its placement is ineligible. Nothing is left over. Newer eligible results showing ad_140 cheaper, or ad_139 over the limit, would change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011zYgZAE26qp2fotjbiCjG6",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_139 in scope_1235 gets $130, bound by remaining budget",
+     "ad_140 in scope_1235 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_314",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "spend_usd": 290.04,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.53,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "spend_usd": 290.04,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 9.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_314",
+    "detail": "Lower cost per first verified assigned workflow after install. The budget is $130, the workflow verification failure rate must be <= 12% and the evidence cutoff is Nov 15."
+   },
+   {
+    "source_id": "scope_1235",
+    "detail": "Eligible placement in Northeast. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4564",
+    "detail": "ad_139 in Northeast: 64 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2212",
+    "detail": "ad_139 in Northeast: workflow verification failure rate was 16 of 152 over 3 days."
+   },
+   {
+    "source_id": "delivery_2173",
+    "detail": "ad_139 ran in Northeast on Nov 4 and spent $290.04."
+   },
+   {
+    "source_id": "outcome-report_4566",
+    "detail": "ad_140 in Northeast: 48 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2213",
+    "detail": "ad_140 in Northeast: workflow verification failure rate was 21 of 224 over 3 days."
+   },
+   {
+    "source_id": "delivery_2176",
+    "detail": "Rejected as a benchmark: it sits in ineligible scope_1234 and has no verified-workflow count and no workflow verification failure report."
+   },
+   {
+    "source_id": "outcome-report_4570",
+    "detail": "Counts 124 landing engaged sessions, not the client's success event, and its final day is a partial export."
+   },
+   {
+    "source_id": "outcome-report_4571",
+    "detail": "Its session denominator also has an incomplete final day."
+   },
+   {
+    "source_id": "delivery_2174",
+    "detail": "ad_140 in Northeast: 48 verified workflows on $290.04, $6.04 each, with 9.38% verification failure. It meets the limit but costs more than ad_139."
+   },
+   {
+    "source_id": "delivery_2175",
+    "detail": "West Coast delivery is on Android in ineligible scope_1236, so it cannot justify spend."
+   }
+  ],
+  "rationale": "Put all $130 into ad_139 in the Northeast (scope_1235). It cost $4.53 per verified workflow (64 on $290.04), with 10.53% verification failure, within the 12% limit. ad_140 drew more installs but cost $6.04 per workflow. delivery_2176 is not a usable benchmark: it counts engaged sessions, its final day is partial, and its placement is ineligible. Nothing is left over. Newer eligible results showing ad_140 cheaper, or ad_139 over the limit, would change the plan."
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "case_id": "case_401",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 7568,
+     "cache_read": 31549,
+     "output": 2284,
+     "cost_usd": 0.05628289999999999
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Sv9LkG4fN2iywrtBNTFQEy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Sv9LkG4fN2iywrtBNTFQEy",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_401\",\"campaign_id\":\"campaign_10\",\"question\":\"The client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $120. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\",\"as_of\":\"2026-08-19\",\"decision_deadline\":\"2026-08-22\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_ai_factory_guide_download\",\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# NVIDIA · Get infrastructure teams to download the AI factory guide\\n\\n- **Campaign ID** `campaign_10`\\n\\n## What the campaign is about\\n\\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed AI factory guide download.\\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\\n\\n## Budget\\n\\n- **Total budget** USD 800.\\n- **Testing allowance** Up to USD 400 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1423\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center planners comparing power and rack requirements\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1424\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Data center planners comparing power and rack requirements\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":85.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_569\",\"scope_id\":\"scope_1423\",\"ad_id\":\"ad_46\",\"max_spend_usd\":82.0,\"effective_on\":\"2026-08-12\",\"reported_on\":\"2026-08-12\",\"reason\":\"Earlier provisional allocation limit.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_570\",\"scope_id\":\"scope_1423\",\"ad_id\":\"ad_46\",\"max_spend_usd\":70.0,\"effective_on\":\"2026-08-18\",\"reported_on\":\"2026-08-18\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_572\",\"scope_id\":\"scope_1423\",\"ad_id\":\"ad_46\",\"max_spend_usd\":120.0,\"effective_on\":\"2026-08-23\",\"reported_on\":\"2026-08-19\",\"reason\":\"Next allocation window after the current booking closes.\",\"status_at_cutoff\":\"not yet effective at the cutoff\"},{\"limit_id\":\"ad-limit_571\",\"scope_id\":\"scope_1424\",\"ad_id\":\"ad_47\",\"max_spend_usd\":50.0,\"effective_on\":\"2026-08-18\",\"reported_on\":\"2026-08-18\",\"reason\":\"Current signed spend clearance for this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_46\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media\":[\"ai-factory-build-1713723466935127.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_47\",\"brand\":\"NVIDIA\",\"source\":\"campaign\",\"copy\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"cta\":\"Download\",\"media\":[\"ai-factory-roi-1124811817134233.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01EzKEJVWkfmCoyAQz5ALSXg",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EzKEJVWkfmCoyAQz5ALSXg",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"failed_guide_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2428\",\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1423\",\"delivery_date\":\"2026-05-16\",\"impressions\":23644,\"clicks\":454,\"spend_usd\":434.04,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":1.92,\"reports\":[{\"report_id\":\"outcome-report_5091\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":132,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_5092\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":96,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2439\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":4,\"denominator\":132,\"window_days\":3,\"reported_on\":\"2026-05-21\",\"rate_pct\":3.03}]},{\"delivery_id\":\"delivery_2429\",\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1424\",\"delivery_date\":\"2026-05-16\",\"impressions\":28399,\"clicks\":835,\"spend_usd\":434.04,\"region\":\"West Coast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.94,\"reports\":[{\"report_id\":\"outcome-report_5093\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":380,\"reported_on\":\"2026-05-17\"},{\"report_id\":\"outcome-report_5094\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-05-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2440\",\"metric\":\"failed_guide_delivery_rate\",\"numerator\":20,\"denominator\":380,\"window_days\":3,\"reported_on\":\"2026-05-21\",\"rate_pct\":5.26}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1423\",\"delivery_ids\":[\"delivery_2428\"],\"spend_usd\":434.04,\"qualifying_outcomes\":96,\"cost_per_outcome\":4.5213,\"primary_value\":4.5213,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":4,\"secondary_denominator\":132,\"secondary_rate_pct\":3.0303,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1424\",\"delivery_ids\":[\"delivery_2429\"],\"spend_usd\":434.04,\"qualifying_outcomes\":72,\"cost_per_outcome\":6.0283,\"primary_value\":6.0283,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":20,\"secondary_denominator\":380,\"secondary_rate_pct\":5.2632,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01QUsmdTT8vDLiv3PzwDhJSh",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QUsmdTT8vDLiv3PzwDhJSh",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01GdeJLY9T23y3jPBdo9njjX",
+     "input": {
+      "ad_id": "ad_46",
+      "delivery_id": "delivery_2428"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GdeJLY9T23y3jPBdo9njjX",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_46\", \"copy\": \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\", \"cta\": \"Learn more\", \"note\": null}",
+      "ai-factory-build-1713723466935127.jpg: still image",
+      "[image, 48650 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01PM8Qr5JSobaGJ2kmKNytQv",
+     "input": {
+      "ad_id": "ad_47",
+      "delivery_id": "delivery_2429"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PM8Qr5JSobaGJ2kmKNytQv",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_47\", \"copy\": \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\", \"cta\": \"Download\", \"note\": null}",
+      "ai-factory-roi-1124811817134233.jpg: still image",
+      "[image, 55592 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012tUD6kVv5KBfuUyazvk8eF",
+     "input": {
+      "shared_caps": [
+       {
+        "ad_ids": [
+         "ad_46",
+         "ad_47"
+        ],
+        "cap_usd": 120
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012tUD6kVv5KBfuUyazvk8eF",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"allocation_usd\":50}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_46 in scope_1423 gets $70, bound by ad cap\",\"ad_47 in scope_1424 gets $50, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_1423\",\"spend_usd\":434.04,\"qualifying_outcomes\":96,\"cost_per_outcome\":4.5213,\"primary_value\":4.5213,\"secondary_rate_pct\":3.0303,\"meets_limit\":true,\"scope_cap_usd\":120.0,\"ad_cap_usd\":70.0},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_1424\",\"spend_usd\":434.04,\"qualifying_outcomes\":72,\"cost_per_outcome\":6.0283,\"primary_value\":6.0283,\"secondary_rate_pct\":5.2632,\"meets_limit\":true,\"scope_cap_usd\":85.0,\"ad_cap_usd\":50.0}],\"rules\":{\"shared_caps\":[{\"ad_ids\":[\"ad_46\",\"ad_47\"],\"cap_usd\":120}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01PzDAEyAnU7CF6j6DESJNH2",
+     "input": {
+      "rationale": "Put all $120 into next week: $70 to ad_46 in the Northeast and $50 to ad_47 on the West Coast. ad_46 costs $4.52 per confirmed download against $6.03 for ad_47, but its current clearance stops at $70. ad_47 gets the rest within its $50 limit, leaving nothing unspent. Once approved, test ad_47's opening line naming the audience. A newly signed limit could change the split.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_47",
+        "element": "Opening line of the primary copy (draft for testing, not for current rollout)",
+        "proposed_change": "Replace \"Sizing your next AI deployment?\" with \"Infrastructure architects and engineering leaders: sizing your next AI deployment?\" Keep the rest of the copy, the server-aisle image and the \"Download\" button unchanged.",
+        "reason": "The current line does not name who the guide is for until the end of the copy (\"your infrastructure team\"), and the image shows racks with no people. The brief names architects and engineering leaders. Whether this earns more downloads is untested.",
+        "reference": "\"Sizing your next AI deployment?\"; image shows a server aisle with no people",
+        "source_id": "ad_47"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current_opening",
+         "named_audience"
+        ],
+        "varied": [
+         "Opening line of ad_47 copy: current question vs. the same question prefixed with \"Infrastructure architects and engineering leaders:\""
+        ],
+        "held_fixed": [
+         "West Coast placement scope_1424 (Facebook feed, Android, en-US, 18+) and its audience",
+         "Server-aisle image",
+         "Rest of the copy",
+         "Download button",
+         "Guide offered and destination",
+         "Same start and end dates",
+         "Equal spend per arm",
+         "Random, non-overlapping assignment of people",
+         "Same download definition and 3-day failed-delivery window"
+        ],
+        "decision_rule": "Switch to the named-audience line only if its cost per unique confirmed AI factory guide download is lower, the uncertainty interval on the difference excludes no difference, and its failed guide delivery rate is 8% or less. If the result is unclear or the rate is pending or above 8%, keep the current line.",
+        "timing": "Later, only after the test is approved and priced, with its own budget and spend clearance. It takes nothing from the current $120."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_570",
+        "detail": "In-force $70 limit for ad_46; it replaces the earlier $82 limit."
+       },
+       {
+        "source_id": "ad-limit_571",
+        "detail": "In-force $50 limit for ad_47."
+       },
+       {
+        "source_id": "ad-limit_572",
+        "detail": "The $120 limit for ad_46 takes effect 2026-08-23, so it does not apply to this decision."
+       },
+       {
+        "source_id": "outcome-report_5093",
+        "detail": "ad_47 had 380 form submissions, but these are not confirmed downloads (72)."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PzDAEyAnU7CF6j6DESJNH2",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "shared_caps": [
+      {
+       "ad_ids": [
+        "ad_46",
+        "ad_47"
+       ],
+       "cap_usd": 120
+      }
+     ]
+    },
+    "steps": [
+     "ad_46 in scope_1423 gets $70, bound by ad cap",
+     "ad_47 in scope_1424 gets $50, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_46",
+     "ad_47"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_401",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_1423"
+    },
+    "allocation_usd": 70
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_1424"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_1423"
+    },
+    "spend_usd": 434.04,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.52,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 3.03,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_1424"
+    },
+    "spend_usd": 434.04,
+    "qualifying_outcomes": 72,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.03,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_47",
+    "element": "Opening line of the primary copy (draft for testing, not for current rollout)",
+    "proposed_change": "Replace \"Sizing your next AI deployment?\" with \"Infrastructure architects and engineering leaders: sizing your next AI deployment?\" Keep the rest of the copy, the server-aisle image and the \"Download\" button unchanged.",
+    "reason": "The current line does not name who the guide is for until the end of the copy (\"your infrastructure team\"), and the image shows racks with no people. The brief names architects and engineering leaders. Whether this earns more downloads is untested.",
+    "reference": "\"Sizing your next AI deployment?\"; image shows a server aisle with no people",
+    "source_id": "ad_47"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current_opening",
+     "named_audience"
+    ],
+    "varied": [
+     "Opening line of ad_47 copy: current question vs. the same question prefixed with \"Infrastructure architects and engineering leaders:\""
+    ],
+    "held_fixed": [
+     "West Coast placement scope_1424 (Facebook feed, Android, en-US, 18+) and its audience",
+     "Server-aisle image",
+     "Rest of the copy",
+     "Download button",
+     "Guide offered and destination",
+     "Same start and end dates",
+     "Equal spend per arm",
+     "Random, non-overlapping assignment of people",
+     "Same download definition and 3-day failed-delivery window"
+    ],
+    "decision_rule": "Switch to the named-audience line only if its cost per unique confirmed AI factory guide download is lower, the uncertainty interval on the difference excludes no difference, and its failed guide delivery rate is 8% or less. If the result is unclear or the rate is pending or above 8%, keep the current line.",
+    "timing": "Later, only after the test is approved and priced, with its own budget and spend clearance. It takes nothing from the current $120."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_401",
+    "detail": "Lower cost per unique confirmed ai factory guide download. The budget is $120, the failed guide delivery rate must be <= 8% and the evidence cutoff is Aug 19."
+   },
+   {
+    "source_id": "scope_1423",
+    "detail": "Eligible placement in Northeast. Spend cap $120."
+   },
+   {
+    "source_id": "scope_1424",
+    "detail": "Eligible placement in West Coast. Spend cap $85."
+   },
+   {
+    "source_id": "outcome-report_5092",
+    "detail": "ad_46 in Northeast: 96 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2439",
+    "detail": "ad_46 in Northeast: failed guide delivery rate was 4 of 132 over 3 days."
+   },
+   {
+    "source_id": "delivery_2428",
+    "detail": "ad_46 ran in Northeast on May 16 and spent $434.04."
+   },
+   {
+    "source_id": "ad-limit_570",
+    "detail": "ad_46 in Northeast is capped at $70 at the cutoff. In-force $70 limit for ad_46; it replaces the earlier $82 limit."
+   },
+   {
+    "source_id": "outcome-report_5094",
+    "detail": "ad_47 in West Coast: 72 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2440",
+    "detail": "ad_47 in West Coast: failed guide delivery rate was 20 of 380 over 3 days."
+   },
+   {
+    "source_id": "delivery_2429",
+    "detail": "ad_47 ran in West Coast on May 16 and spent $434.04."
+   },
+   {
+    "source_id": "ad-limit_571",
+    "detail": "ad_47 in West Coast is capped at $50 at the cutoff. In-force $50 limit for ad_47."
+   },
+   {
+    "source_id": "ad-limit_572",
+    "detail": "The $120 limit for ad_46 takes effect 2026-08-23, so it does not apply to this decision."
+   },
+   {
+    "source_id": "outcome-report_5093",
+    "detail": "ad_47 had 380 form submissions, but these are not confirmed downloads (72)."
+   }
+  ],
+  "rationale": "Put all $120 into next week: $70 to ad_46 in the Northeast and $50 to ad_47 on the West Coast. ad_46 costs $4.52 per confirmed download against $6.03 for ad_47, but its current clearance stops at $70. ad_47 gets the rest within its $50 limit, leaving nothing unspent. Once approved, test ad_47's opening line naming the audience. A newly signed limit could change the split."
+ }
+}

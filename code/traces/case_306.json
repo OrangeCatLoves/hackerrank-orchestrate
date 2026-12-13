@@ -1,0 +1,253 @@
+{
+ "case_id": "case_306",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 14.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6774,
+     "cache_read": 31479,
+     "output": 1470,
+     "cost_usd": 0.0449599
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01GK8goYW6ctEDkk7w4CWBPM",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01GK8goYW6ctEDkk7w4CWBPM",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_306\",\"campaign_id\":\"campaign_14\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for eligible attributed first app opens? Use delivery_2172 as the reference extract for this review. Count one eligible first app open following a new install attributed to the ad.\",\"as_of\":\"2026-09-19\",\"decision_deadline\":\"2026-09-21\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"eligible_attributed_first_app_open\",\"secondary_metric\":\"install_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":5.0},\"campaign_brief\":\"# DraftKings · Get football fans through their first app session\\n\\n- **Campaign ID** `campaign_14`\\n\\n## What the campaign is about\\n\\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per eligible first app open.\\n- **Qualifying outcome** One attributed first app open after an eligible new install.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\\n\",\"scopes\":[{\"scope_id\":\"scope_1231\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Adult football fans checking the fantasy contest format\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1232\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Adult football fans checking the fantasy contest format\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_1233\",\"country\":\"US\",\"region\":\"designated area B\",\"audience\":\"Adult football fans checking the fantasy contest format\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_63\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_64\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Q1YGYXDcieV5S4aqMUVcP6",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Q1YGYXDcieV5S4aqMUVcP6",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"install_eligibility_rejection_rate <= 5%\",\"deliveries\":[{\"delivery_id\":\"delivery_2172\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1231\",\"delivery_date\":\"2026-08-18\",\"impressions\":89306,\"clicks\":4900,\"spend_usd\":1220.52,\"region\":\"designated area A\",\"eligible_scope\":false,\"click_through_rate_pct\":5.49,\"reports\":[{\"report_id\":\"outcome-report_4562\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":4900,\"reported_on\":\"2026-08-19\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-08-12 through 2026-08-18.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2169\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1232\",\"delivery_date\":\"2026-09-08\",\"impressions\":76174,\"clicks\":2324,\"spend_usd\":1292.2,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":3.05,\"reports\":[{\"report_id\":\"outcome-report_4561\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2324,\"reported_on\":\"2026-09-09\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-02 through 2026-09-08.\"},{\"report_id\":\"outcome-report_4555\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":546,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_4556\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":266,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2209\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":14,\"denominator\":546,\"window_days\":3,\"reported_on\":\"2026-09-11\",\"rate_pct\":2.56}]},{\"delivery_id\":\"delivery_2170\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1232\",\"delivery_date\":\"2026-09-08\",\"impressions\":83972,\"clicks\":2529,\"spend_usd\":1292.2,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":3.01,\"reports\":[{\"report_id\":\"outcome-report_4557\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":672,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_4558\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":210,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2210\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":14,\"denominator\":672,\"window_days\":3,\"reported_on\":\"2026-09-14\",\"rate_pct\":2.08}]},{\"delivery_id\":\"delivery_2171\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1233\",\"delivery_date\":\"2026-08-11\",\"impressions\":139691,\"clicks\":6807,\"spend_usd\":1521.94,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":4.87,\"reports\":[{\"report_id\":\"outcome-report_4559\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":1946,\"reported_on\":\"2026-08-12\"},{\"report_id\":\"outcome-report_4560\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":406,\"reported_on\":\"2026-08-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2211\",\"metric\":\"install_eligibility_rejection_rate\",\"numerator\":56,\"denominator\":1946,\"window_days\":3,\"reported_on\":\"2026-08-15\",\"rate_pct\":2.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1232\",\"delivery_ids\":[\"delivery_2169\"],\"spend_usd\":1292.2,\"qualifying_outcomes\":266,\"cost_per_outcome\":4.8579,\"primary_value\":4.8579,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":14,\"secondary_denominator\":546,\"secondary_rate_pct\":2.5641,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1232\",\"delivery_ids\":[\"delivery_2170\"],\"spend_usd\":1292.2,\"qualifying_outcomes\":210,\"cost_per_outcome\":6.1533,\"primary_value\":6.1533,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":14,\"secondary_denominator\":672,\"secondary_rate_pct\":2.0833,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Xiv4mdzDwKsjmeL8Ewo6YP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Xiv4mdzDwKsjmeL8Ewo6YP",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01WtagXBcyWA1h78gQfyP6D6",
+     "input": {
+      "delivery_id": "delivery_2172"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WtagXBcyWA1h78gQfyP6D6",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2172\",\"ad_id\":\"ad_63\",\"delivery_date\":\"2026-08-18\",\"impressions\":89306,\"clicks\":4900,\"interactions\":6146,\"spend_usd\":1220.52,\"source\":\"campaign\",\"brand\":\"DraftKings\",\"click_through_rate_pct\":5.49,\"interaction_rate_pct\":6.88,\"placement\":{\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Adult football fans checking the fantasy contest format\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4562\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":4900,\"reported_on\":\"2026-08-19\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-08-12 through 2026-08-18.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2169\",\"ad_id\":\"ad_63\",\"delivery_date\":\"2026-09-08\",\"impressions\":76174,\"clicks\":2324,\"interactions\":2702,\"spend_usd\":1292.2,\"source\":\"campaign\",\"brand\":\"DraftKings\",\"click_through_rate_pct\":3.05,\"interaction_rate_pct\":3.55,\"placement\":{\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Adult football fans checking the fantasy contest format\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4561\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2324,\"reported_on\":\"2026-09-09\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-02 through 2026-09-08.\"},{\"report_id\":\"outcome-report_4555\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":546,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_4556\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":266,\"reported_on\":\"2026-09-11\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2170\",\"ad_id\":\"ad_64\",\"delivery_date\":\"2026-09-08\",\"impressions\":83972,\"clicks\":2529,\"interactions\":3297,\"spend_usd\":1292.2,\"source\":\"campaign\",\"brand\":\"DraftKings\",\"click_through_rate_pct\":3.01,\"interaction_rate_pct\":3.93,\"placement\":{\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"Adult football fans checking the fantasy contest format\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4557\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":672,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_4558\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":210,\"reported_on\":\"2026-09-11\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2169\":[],\"delivery_2170\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_018UFtKc3YtxDS4AwA7SHYcH",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018UFtKc3YtxDS4AwA7SHYcH",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_63 in scope_1232 gets $140, bound by remaining budget\",\"ad_64 in scope_1232 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_1232\",\"spend_usd\":1292.2,\"qualifying_outcomes\":266,\"cost_per_outcome\":4.8579,\"primary_value\":4.8579,\"secondary_rate_pct\":2.5641,\"meets_limit\":true,\"scope_cap_usd\":140.0},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_1232\",\"spend_usd\":1292.2,\"qualifying_outcomes\":210,\"cost_per_outcome\":6.1533,\"primary_value\":6.1533,\"secondary_rate_pct\":2.0833,\"meets_limit\":true,\"scope_cap_usd\":140.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01WrTUvvvyVMCcZZek8WU35x",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2172",
+        "detail": "Rejected as a cost benchmark: ineligible scope_1231, only outbound clicks recorded (4,900; 5.49% click rate), no installs, first app opens or rejection rate. Its paid outbound click definition matches delivery_2169, so it is click context only."
+       },
+       {
+        "source_id": "outcome-report_4562",
+        "detail": "Defines the reference's only measure as paid outbound clicks for 2026-08-12 through 2026-08-18."
+       },
+       {
+        "source_id": "delivery_2170",
+        "detail": "ad_64 in the eligible scope: USD 1,292.20 for 210 first app opens, USD 6.15 each, 2.08% rejection rate."
+       },
+       {
+        "source_id": "delivery_2171",
+        "detail": "Area B results for ad_64 come from ineligible scope_1233 (Android) and cannot justify spend."
+       }
+      ],
+      "rationale": "Put all USD 140 on ad_63 in designated area A (scope_1232). It delivered first app opens at USD 4.86 each with 2.56% install rejections, within the 5% limit; ad_64 cost USD 6.15. delivery_2172 is not a usable cost benchmark: it is outside eligible scope and records only clicks. Its 5.49% click rate, against 3.05% for delivery_2169, is click context only. Eligible first-open and rejection results would be needed to reassess it."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WrTUvvvyVMCcZZek8WU35x",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_63 in scope_1232 gets $140, bound by remaining budget",
+     "ad_64 in scope_1232 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_306",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_1232"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_1232"
+    },
+    "spend_usd": 1292.2,
+    "qualifying_outcomes": 266,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_1232"
+    },
+    "spend_usd": 1292.2,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_306",
+    "detail": "Lower cost per eligible attributed first app open. The budget is $140, the install eligibility rejection rate must be <= 5% and the evidence cutoff is Sep 19."
+   },
+   {
+    "source_id": "scope_1232",
+    "detail": "Eligible placement in designated area A. Spend cap $140."
+   },
+   {
+    "source_id": "outcome-report_4556",
+    "detail": "ad_63 in designated area A: 266 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2209",
+    "detail": "ad_63 in designated area A: install eligibility rejection rate was 14 of 546 over 3 days."
+   },
+   {
+    "source_id": "delivery_2169",
+    "detail": "ad_63 ran in designated area A on Sep 8 and spent $1,292.20."
+   },
+   {
+    "source_id": "outcome-report_4558",
+    "detail": "ad_64 in designated area A: 210 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2210",
+    "detail": "ad_64 in designated area A: install eligibility rejection rate was 14 of 672 over 3 days."
+   },
+   {
+    "source_id": "delivery_2172",
+    "detail": "Rejected as a cost benchmark: ineligible scope_1231, only outbound clicks recorded (4,900; 5.49% click rate), no installs, first app opens or rejection rate. Its paid outbound click definition matches delivery_2169, so it is click context only."
+   },
+   {
+    "source_id": "outcome-report_4562",
+    "detail": "Defines the reference's only measure as paid outbound clicks for 2026-08-12 through 2026-08-18."
+   },
+   {
+    "source_id": "delivery_2170",
+    "detail": "ad_64 in the eligible scope: USD 1,292.20 for 210 first app opens, USD 6.15 each, 2.08% rejection rate."
+   },
+   {
+    "source_id": "delivery_2171",
+    "detail": "Area B results for ad_64 come from ineligible scope_1233 (Android) and cannot justify spend."
+   }
+  ],
+  "rationale": "Put all USD 140 on ad_63 in designated area A (scope_1232). It delivered first app opens at USD 4.86 each with 2.56% install rejections, within the 5% limit; ad_64 cost USD 6.15. delivery_2172 is not a usable cost benchmark: it is outside eligible scope and records only clicks. Its 5.49% click rate, against 3.05% for delivery_2169, is click context only. Eligible first-open and rejection results would be needed to reassess it."
+ }
+}

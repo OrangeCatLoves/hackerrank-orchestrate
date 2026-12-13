@@ -1,0 +1,289 @@
+{
+ "case_id": "case_99",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.9,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 7697,
+     "cache_read": 44222,
+     "output": 2112,
+     "cost_usd": 0.0563502
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01VjSZ4qcy17ss9yvrxjvTRv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VjSZ4qcy17ss9yvrxjvTRv",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_99\",\"campaign_id\":\"campaign_15\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2004 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.\",\"as_of\":\"2026-12-20\",\"decision_deadline\":\"2026-12-23\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_featured_multipack_order\",\"secondary_metric\":\"stock_related_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Red Bull · Get Red Bull into the festive shop\\n\\n- **Campaign ID** `campaign_15`\\n\\n## What the campaign is about\\n\\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified multipack order.\\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\\n\\n## Budget\\n\\n- **Total budget** USD 720.\\n- **Testing allowance** Up to USD 360 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\\n\",\"scopes\":[{\"scope_id\":\"scope_1110\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1111\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1112\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_67\",\"brand\":\"Red Bull\",\"source\":\"campaign\",\"copy\":\"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media\":[\"festive-plans-1-1141689365129194.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_68\",\"brand\":\"Red Bull\",\"source\":\"campaign\",\"copy\":\"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\",\"cta\":\"Learn more\",\"media\":[\"festive-plans-2-4732549503647523.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01377c3p4QorckUnf4A67P8R",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01377c3p4QorckUnf4A67P8R",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"stock_related_cancellation_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2004\",\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1110\",\"delivery_date\":\"2026-11-18\",\"impressions\":112336,\"clicks\":2338,\"spend_usd\":1328.46,\"region\":\"Greater London\",\"eligible_scope\":false,\"click_through_rate_pct\":2.08,\"reports\":[{\"report_id\":\"outcome-report_4210\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-11-19\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-11-12 through 2026-11-18.\"},{\"report_id\":\"outcome-report_4211\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9492,\"reported_on\":\"2026-11-19\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2001\",\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1111\",\"delivery_date\":\"2026-12-09\",\"impressions\":108052,\"clicks\":1988,\"spend_usd\":1406.72,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":1.84,\"reports\":[{\"report_id\":\"outcome-report_4209\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1988,\"reported_on\":\"2026-12-10\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.\"},{\"report_id\":\"outcome-report_4203\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":630,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_4204\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":252,\"reported_on\":\"2026-12-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2065\",\"metric\":\"stock_related_cancellation_rate\",\"numerator\":28,\"denominator\":630,\"window_days\":3,\"reported_on\":\"2026-12-14\",\"rate_pct\":4.44}]},{\"delivery_id\":\"delivery_2002\",\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1111\",\"delivery_date\":\"2026-12-09\",\"impressions\":102842,\"clicks\":2688,\"spend_usd\":1406.72,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.61,\"reports\":[{\"report_id\":\"outcome-report_4205\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":658,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_4206\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-12-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2066\",\"metric\":\"stock_related_cancellation_rate\",\"numerator\":42,\"denominator\":658,\"window_days\":3,\"reported_on\":\"2026-12-13\",\"rate_pct\":6.38}]},{\"delivery_id\":\"delivery_2003\",\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1112\",\"delivery_date\":\"2026-11-11\",\"impressions\":101463,\"clicks\":2739,\"spend_usd\":1656.62,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":2.7,\"reports\":[{\"report_id\":\"outcome-report_4207\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":1116,\"reported_on\":\"2026-11-13\"},{\"report_id\":\"outcome-report_4208\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":392,\"reported_on\":\"2026-11-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2067\",\"metric\":\"stock_related_cancellation_rate\",\"numerator\":60,\"denominator\":1116,\"window_days\":3,\"reported_on\":\"2026-11-15\",\"rate_pct\":5.38}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1111\",\"delivery_ids\":[\"delivery_2001\"],\"spend_usd\":1406.72,\"qualifying_outcomes\":252,\"cost_per_outcome\":5.5822,\"primary_value\":5.5822,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":630,\"secondary_rate_pct\":4.4444,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1111\",\"delivery_ids\":[\"delivery_2002\"],\"spend_usd\":1406.72,\"qualifying_outcomes\":196,\"cost_per_outcome\":7.1771,\"primary_value\":7.1771,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":42,\"secondary_denominator\":658,\"secondary_rate_pct\":6.383,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01W9FUwPmbku7ueWfgDTTT8w",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W9FUwPmbku7ueWfgDTTT8w",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01PDJnoZUQwZwcYW1rSgBCbU",
+     "input": {
+      "delivery_id": "delivery_2004"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PDJnoZUQwZwcYW1rSgBCbU",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2004\",\"ad_id\":\"ad_67\",\"delivery_date\":\"2026-11-18\",\"impressions\":112336,\"clicks\":2338,\"interactions\":4620,\"spend_usd\":1328.46,\"source\":\"campaign\",\"brand\":\"Red Bull\",\"click_through_rate_pct\":2.08,\"interaction_rate_pct\":4.11,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4210\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-11-19\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-11-12 through 2026-11-18.\"},{\"report_id\":\"outcome-report_4211\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9492,\"reported_on\":\"2026-11-19\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2001\",\"ad_id\":\"ad_67\",\"delivery_date\":\"2026-12-09\",\"impressions\":108052,\"clicks\":1988,\"interactions\":2618,\"spend_usd\":1406.72,\"source\":\"campaign\",\"brand\":\"Red Bull\",\"click_through_rate_pct\":1.84,\"interaction_rate_pct\":2.42,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4209\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1988,\"reported_on\":\"2026-12-10\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.\"},{\"report_id\":\"outcome-report_4203\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":630,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_4204\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":252,\"reported_on\":\"2026-12-14\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2002\",\"ad_id\":\"ad_68\",\"delivery_date\":\"2026-12-09\",\"impressions\":102842,\"clicks\":2688,\"interactions\":3738,\"spend_usd\":1406.72,\"source\":\"campaign\",\"brand\":\"Red Bull\",\"click_through_rate_pct\":2.61,\"interaction_rate_pct\":3.63,\"placement\":{\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4205\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":658,\"reported_on\":\"2026-12-11\"},{\"report_id\":\"outcome-report_4206\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-12-14\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2001\":[],\"delivery_2002\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015BUjLPk7G7KzAKWVYCefGA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015BUjLPk7G7KzAKWVYCefGA",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_67 in scope_1111 gets $145, bound by remaining budget\",\"ad_68 in scope_1111 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1111\",\"spend_usd\":1406.72,\"qualifying_outcomes\":252,\"cost_per_outcome\":5.5822,\"primary_value\":5.5822,\"secondary_rate_pct\":4.4444,\"meets_limit\":true,\"scope_cap_usd\":145.0},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1111\",\"spend_usd\":1406.72,\"qualifying_outcomes\":196,\"cost_per_outcome\":7.1771,\"primary_value\":7.1771,\"secondary_rate_pct\":6.383,\"meets_limit\":true,\"scope_cap_usd\":145.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Fc4oK36KgDwrvcspSMAaGF",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2004",
+        "detail": "Rejected as a benchmark: it has no fulfilled featured multipack order and no stock-related cancellation rate, sits in ineligible scope_1110, and its 12–18 November window ends on a partial day."
+       },
+       {
+        "source_id": "outcome-report_4210",
+        "detail": "322 engaged sessions is a funnel count from a partial final-day export, not fulfilled orders."
+       },
+       {
+        "source_id": "delivery_2002",
+        "detail": "ad_68 in scope_1111: 196 fulfilled orders on USD 1406.72, USD 7.18 per order, 6.38% cancellations. It passes the limit but costs more than ad_67."
+       },
+       {
+        "source_id": "delivery_2003",
+        "detail": "West Midlands result (392 orders on USD 1656.62, USD 4.23 per order) is in ineligible scope_1112 and cannot justify spend."
+       }
+      ],
+      "rationale": "Spend all USD 145 on ad_67 in Greater London (scope_1111). It delivered fulfilled orders at USD 5.58 each with 4.44% stock cancellations; ad_68 cost USD 7.18. The past report, delivery_2004, is no usable benchmark: it records no fulfilled orders or cancellations and ends on a partial day. West Midlands looked cheaper at USD 4.23 but is not eligible. Nothing is left over. Newer eligible results reversing the cost ranking, or ad_67 exceeding 8% cancellations, would change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Fc4oK36KgDwrvcspSMAaGF",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['4.23']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01PXSmbf18Ndr11ZGPxsKWjc",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2004",
+        "detail": "Rejected as a benchmark: it has no fulfilled featured multipack order and no stock-related cancellation rate, sits in ineligible scope_1110, and its 12–18 November window ends on a partial day."
+       },
+       {
+        "source_id": "outcome-report_4210",
+        "detail": "322 engaged sessions is a funnel count from a partial final-day export, not fulfilled orders."
+       },
+       {
+        "source_id": "delivery_2002",
+        "detail": "ad_68 in scope_1111: 196 fulfilled orders on USD 1406.72, USD 7.18 per order, 6.38% cancellations. It passes the limit but costs more than ad_67."
+       },
+       {
+        "source_id": "delivery_2003",
+        "detail": "West Midlands result (392 orders on USD 1656.62, USD 4.23 per order) is in ineligible scope_1112 and cannot justify spend."
+       }
+      ],
+      "rationale": "Spend all USD 145 on ad_67 in Greater London (scope_1111). It delivered fulfilled orders at USD 5.58 each with 4.44% stock cancellations; ad_68 cost USD 7.18. The past report, delivery_2004, is no usable benchmark: it records no fulfilled orders or cancellations and ends on a partial day. West Midlands looked cheaper at USD 4.23 but is not eligible. Nothing is left over. Newer eligible results reversing the cost ranking, or ad_67 exceeding 8% cancellations, would change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PXSmbf18Ndr11ZGPxsKWjc",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_67 in scope_1111 gets $145, bound by remaining budget",
+     "ad_68 in scope_1111 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_99",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "spend_usd": 1406.72,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 4.44,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "spend_usd": 1406.72,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_99",
+    "detail": "Lower cost per fulfilled featured multipack order. The budget is $145, the stock related cancellation rate must be <= 8% and the evidence cutoff is Dec 20."
+   },
+   {
+    "source_id": "scope_1111",
+    "detail": "Eligible placement in Greater London. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_4204",
+    "detail": "ad_67 in Greater London: 252 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2065",
+    "detail": "ad_67 in Greater London: stock related cancellation rate was 28 of 630 over 3 days."
+   },
+   {
+    "source_id": "delivery_2001",
+    "detail": "ad_67 ran in Greater London on Dec 9 and spent $1,406.72."
+   },
+   {
+    "source_id": "outcome-report_4206",
+    "detail": "ad_68 in Greater London: 196 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2066",
+    "detail": "ad_68 in Greater London: stock related cancellation rate was 42 of 658 over 3 days."
+   },
+   {
+    "source_id": "delivery_2004",
+    "detail": "Rejected as a benchmark: it has no fulfilled featured multipack order and no stock-related cancellation rate, sits in ineligible scope_1110, and its 12–18 November window ends on a partial day."
+   },
+   {
+    "source_id": "outcome-report_4210",
+    "detail": "322 engaged sessions is a funnel count from a partial final-day export, not fulfilled orders."
+   },
+   {
+    "source_id": "delivery_2002",
+    "detail": "ad_68 in scope_1111: 196 fulfilled orders on USD 1406.72, USD 7.18 per order, 6.38% cancellations. It passes the limit but costs more than ad_67."
+   },
+   {
+    "source_id": "delivery_2003",
+    "detail": "West Midlands result (392 orders on USD 1656.62, USD 4.23 per order) is in ineligible scope_1112 and cannot justify spend."
+   }
+  ],
+  "rationale": "Spend all USD 145 on ad_67 in Greater London (scope_1111). It delivered fulfilled orders at USD 5.58 each with 4.44% stock cancellations; ad_68 cost USD 7.18. The past report, delivery_2004, is no usable benchmark: it records no fulfilled orders or cancellations and ends on a partial day. West Midlands looked cheaper at USD 4.23 but is not eligible. Nothing is left over. Newer eligible results reversing the cost ranking, or ad_67 exceeding 8% cancellations, would change this."
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "case_id": "case_326",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 17.7,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6023,
+     "cache_read": 30263,
+     "output": 2119,
+     "cost_usd": 0.0483243
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01PRpCqXZy7BNj6DE74JvbFs",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01PRpCqXZy7BNj6DE74JvbFs",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_326\",\"campaign_id\":\"campaign_13\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use scheduled-post preview wording with checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-09\",\"decision_deadline\":\"2026-04-12\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1240\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Teams checking the preview before publishing to both channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1241\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Teams checking the preview before publishing to both channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_58\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_59\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_61\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01WXgyWvZExuC8FjuxTX3TKg",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WXgyWvZExuC8FjuxTX3TKg",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"two_channel_publication_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_2181\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1240\",\"delivery_date\":\"2026-02-11\",\"impressions\":20925,\"clicks\":419,\"spend_usd\":216.54,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":2.0,\"reports\":[{\"report_id\":\"outcome-report_4581\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":186,\"reported_on\":\"2026-02-13\"},{\"report_id\":\"outcome-report_4582\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":45,\"reported_on\":\"2026-02-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2218\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":18,\"denominator\":186,\"window_days\":3,\"reported_on\":\"2026-02-15\",\"rate_pct\":9.68}]},{\"delivery_id\":\"delivery_2182\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_1240\",\"delivery_date\":\"2026-02-11\",\"impressions\":23223,\"clicks\":351,\"spend_usd\":216.54,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":1.51,\"reports\":[{\"report_id\":\"outcome-report_4583\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":183,\"reported_on\":\"2026-02-13\"},{\"report_id\":\"outcome-report_4584\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":45,\"reported_on\":\"2026-02-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2219\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":15,\"denominator\":183,\"window_days\":3,\"reported_on\":\"2026-02-15\",\"rate_pct\":8.2}]},{\"delivery_id\":\"delivery_2183\",\"ad_id\":\"ad_59\",\"scope_id\":\"scope_1241\",\"delivery_date\":\"2026-01-28\",\"impressions\":26205,\"clicks\":1074,\"spend_usd\":228.54,\"region\":\"US Pacific\",\"eligible_scope\":false,\"click_through_rate_pct\":4.1,\"reports\":[{\"report_id\":\"outcome-report_4585\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":324,\"reported_on\":\"2026-01-30\"},{\"report_id\":\"outcome-report_4586\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":63,\"reported_on\":\"2026-01-31\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2220\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":33,\"denominator\":324,\"window_days\":3,\"reported_on\":\"2026-02-02\",\"rate_pct\":10.19}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1240\",\"delivery_ids\":[\"delivery_2181\"],\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"cost_per_outcome\":4.812,\"primary_value\":4.812,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":18,\"secondary_denominator\":186,\"secondary_rate_pct\":9.6774,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_1240\",\"delivery_ids\":[\"delivery_2182\"],\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"cost_per_outcome\":4.812,\"primary_value\":4.812,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":15,\"secondary_denominator\":183,\"secondary_rate_pct\":8.1967,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_018hizzngVcGAMcxRi6qQLwu",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018hizzngVcGAMcxRi6qQLwu",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01VyyqGKPsadgCc5cePuPNTS",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_1240",
+        "reason": "Calendar wording, no preview wording and no checklist",
+        "condition_quote": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist."
+       },
+       {
+        "ad_id": "ad_59",
+        "scope_id": "scope_1240",
+        "reason": "Has checklist but says Open on the calendar, not scheduled-post preview",
+        "condition_quote": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VyyqGKPsadgCc5cePuPNTS",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1240\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_61 in scope_1240 gets $135, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1240\",\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"cost_per_outcome\":4.812,\"primary_value\":4.812,\"secondary_rate_pct\":9.6774,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"blocked_because\":[\"excluded by you: Calendar wording, no preview wording and no checklist\"]},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_1240\",\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"cost_per_outcome\":4.812,\"primary_value\":4.812,\"secondary_rate_pct\":8.1967,\"meets_limit\":true,\"scope_cap_usd\":135.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1240\",\"reason\":\"Calendar wording, no preview wording and no checklist\",\"condition_quote\":\"Placement approval requires the shipped creative to use scheduled-post preview wording with checklist.\"},{\"ad_id\":\"ad_59\",\"scope_id\":\"scope_1240\",\"reason\":\"Has checklist but says Open on the calendar, not scheduled-post preview\",\"condition_quote\":\"Placement approval requires the shipped creative to use scheduled-post preview wording with checklist.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01Espbvfm8wBBbuXktsTVRwY",
+     "input": {
+      "rationale": "Fund ad_61 in US Eastern with all USD 135. It had 45 confirmed workspaces at USD 4.81 each and an 8.2% publication failure rate, within 12%. ad_58 matched its cost but lacks preview wording and a checklist. Keep “Open on the scheduled post preview” and “Scheduling checklist” visible. Do not add both publishing statuses yet: that wording is untested. Test it once separately funded, and confirm the preview screen shows both statuses.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_61",
+        "element": "Instruction and checklist (keep)",
+        "proposed_change": "Ship unchanged, with \"Open on the scheduled post preview\" and \"Scheduling checklist\" both visible, and the CTA \"Schedule a test post\".",
+        "reason": "Placement approval requires scheduled-post preview wording with a checklist, and ad_61 is the only ad with both.",
+        "reference": "Copy: \"Open on the scheduled post preview\" / \"Scheduling checklist\"",
+        "source_id": "ad_61"
+       },
+       {
+        "ad_variant_id": "ad_61",
+        "element": "Publishing status line (test only, not for today's placement)",
+        "proposed_change": "In a test version, add the line \"Then check the publishing status on both channels\" below the preview instruction. Keep the preview line, checklist and CTA. First confirm that the product shows a status for each channel.",
+        "reason": "A workspace counts only when the post is confirmed live on both channels. No record shows that naming both statuses raises that count.",
+        "reference": "Request: \"confirmed live on both assigned channels\"; current copy has no status line",
+        "source_id": "ad_61"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_61",
+         "ad_61 plus status line"
+        ],
+        "varied": [
+         "Added line about publishing status on both channels"
+        ],
+        "held_fixed": [
+         "Preview wording",
+         "Scheduling checklist",
+         "CTA \"Schedule a test post\"",
+         "US Eastern desktop macOS workspace prompt audience",
+         "Same dates",
+         "Equal spend per arm"
+        ],
+        "decision_rule": "Switch only if the status-line arm has a lower cost per first confirmed two-channel cross-post and a failure rate of 12% or less, with a difference unlikely to be chance. Otherwise keep the current ad_61.",
+        "timing": "Not funded from today's USD 135, which is fully allocated. Needs separate approval and a confirmed product status display."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad_58",
+        "detail": "45 confirmed cross-posts at USD 4.81, same as ad_61, but its copy says \"Open on the calendar\" and has no checklist, so it fails placement approval."
+       },
+       {
+        "source_id": "delivery_2183",
+        "detail": "ad_59 ran in US Pacific, which is not eligible, and its calendar wording fails placement approval. It does not support spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Espbvfm8wBBbuXktsTVRwY",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_58",
+       "scope_id": "scope_1240",
+       "reason": "Calendar wording, no preview wording and no checklist",
+       "condition_quote": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist."
+      },
+      {
+       "ad_id": "ad_59",
+       "scope_id": "scope_1240",
+       "reason": "Has checklist but says Open on the calendar, not scheduled-post preview",
+       "condition_quote": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist."
+      }
+     ]
+    },
+    "steps": [
+     "ad_61 in scope_1240 gets $135, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_326",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_1240"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_1240"
+    },
+    "spend_usd": 216.54,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.81,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 9.68,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_1240"
+    },
+    "spend_usd": 216.54,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.81,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 8.2,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_61",
+    "element": "Instruction and checklist (keep)",
+    "proposed_change": "Ship unchanged, with \"Open on the scheduled post preview\" and \"Scheduling checklist\" both visible, and the CTA \"Schedule a test post\".",
+    "reason": "Placement approval requires scheduled-post preview wording with a checklist, and ad_61 is the only ad with both.",
+    "reference": "Copy: \"Open on the scheduled post preview\" / \"Scheduling checklist\"",
+    "source_id": "ad_61"
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "element": "Publishing status line (test only, not for today's placement)",
+    "proposed_change": "In a test version, add the line \"Then check the publishing status on both channels\" below the preview instruction. Keep the preview line, checklist and CTA. First confirm that the product shows a status for each channel.",
+    "reason": "A workspace counts only when the post is confirmed live on both channels. No record shows that naming both statuses raises that count.",
+    "reference": "Request: \"confirmed live on both assigned channels\"; current copy has no status line",
+    "source_id": "ad_61"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_61",
+     "ad_61 plus status line"
+    ],
+    "varied": [
+     "Added line about publishing status on both channels"
+    ],
+    "held_fixed": [
+     "Preview wording",
+     "Scheduling checklist",
+     "CTA \"Schedule a test post\"",
+     "US Eastern desktop macOS workspace prompt audience",
+     "Same dates",
+     "Equal spend per arm"
+    ],
+    "decision_rule": "Switch only if the status-line arm has a lower cost per first confirmed two-channel cross-post and a failure rate of 12% or less, with a difference unlikely to be chance. Otherwise keep the current ad_61.",
+    "timing": "Not funded from today's USD 135, which is fully allocated. Needs separate approval and a confirmed product status display."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_326",
+    "detail": "Lower cost per first confirmed two channel cross post. The budget is $135, the two channel publication failure rate must be <= 12% and the evidence cutoff is Apr 9."
+   },
+   {
+    "source_id": "scope_1240",
+    "detail": "Eligible placement in US Eastern. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_4582",
+    "detail": "ad_58 in US Eastern: 45 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2218",
+    "detail": "ad_58 in US Eastern: two channel publication failure rate was 18 of 186 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4584",
+    "detail": "ad_61 in US Eastern: 45 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2219",
+    "detail": "ad_61 in US Eastern: two channel publication failure rate was 15 of 183 over 3 days."
+   },
+   {
+    "source_id": "delivery_2182",
+    "detail": "ad_61 ran in US Eastern on Feb 11 and spent $216.54."
+   },
+   {
+    "source_id": "ad_58",
+    "detail": "45 confirmed cross-posts at USD 4.81, same as ad_61, but its copy says \"Open on the calendar\" and has no checklist, so it fails placement approval."
+   },
+   {
+    "source_id": "delivery_2183",
+    "detail": "ad_59 ran in US Pacific, which is not eligible, and its calendar wording fails placement approval. It does not support spend."
+   }
+  ],
+  "rationale": "Fund ad_61 in US Eastern with all USD 135. It had 45 confirmed workspaces at USD 4.81 each and an 8.2% publication failure rate, within 12%. ad_58 matched its cost but lacks preview wording and a checklist. Keep “Open on the scheduled post preview” and “Scheduling checklist” visible. Do not add both publishing statuses yet: that wording is untested. Test it once separately funded, and confirm the preview screen shows both statuses."
+ }
+}

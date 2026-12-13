@@ -1,0 +1,392 @@
+{
+ "case_id": "case_318",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.6,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 8929,
+     "cache_read": 33875,
+     "output": 2713,
+     "cost_usd": 0.0662495
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Bw7GRT7krngK3u7cMnD4qa",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Bw7GRT7krngK3u7cMnD4qa",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_318\",\"campaign_id\":\"campaign_08\",\"question\":\"The account team credits a single creative edit for the improvement in first completed eligible trade-in estimates. What can we claim and where could we repeat it? Count the first completed trade-in estimate for a supported device and condition.\",\"as_of\":\"2026-11-07\",\"decision_deadline\":\"2026-11-11\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_eligible_trade_in_estimate\",\"secondary_metric\":\"invalid_estimate_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Apple · Get more shoppers to price a phone trade-in\\n\\n- **Campaign ID** `campaign_08`\\n\\n## What the campaign is about\\n\\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed eligible trade-in estimate.\\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\\n\\n## Budget\\n\\n- **Total budget** USD 780.\\n- **Testing allowance** Up to USD 390 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\\n\",\"scopes\":[{\"scope_id\":\"scope_156\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Phone owners checking an upgrade trade-in estimate\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_157\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Phone owners checking an upgrade trade-in estimate\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_154\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Check whether your Android model qualifies before starting an estimate.\\nSave on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media\":[\"android-trade-in-1059952120380116.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_37\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media\":[\"android-trade-in-1059952120380116.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_38\",\"brand\":\"Apple\",\"source\":\"campaign\",\"copy\":\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\",\"cta\":\"Shop Now\",\"media\":[\"iphone-trade-in-1446205074020714.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XhdPkgPiKmP3ZFhnHSHqFs",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XhdPkgPiKmP3ZFhnHSHqFs",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"invalid_estimate_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_567\",\"ad_id\":\"ad_37\",\"scope_id\":\"scope_156\",\"delivery_date\":\"2026-10-23\",\"impressions\":54756,\"clicks\":1232,\"spend_usd\":574.98,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.25,\"reports\":[{\"report_id\":\"outcome-report_1189\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-10-25\"},{\"report_id\":\"outcome-report_1190\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":66,\"reported_on\":\"2026-10-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_658\",\"metric\":\"invalid_estimate_rate\",\"numerator\":32,\"denominator\":456,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":7.02}]},{\"delivery_id\":\"delivery_568\",\"ad_id\":\"ad_154\",\"scope_id\":\"scope_156\",\"delivery_date\":\"2026-10-23\",\"impressions\":54756,\"clicks\":1685,\"spend_usd\":574.98,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":3.08,\"reports\":[{\"report_id\":\"outcome-report_1191\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":718,\"reported_on\":\"2026-10-25\"},{\"report_id\":\"outcome-report_1192\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":150,\"reported_on\":\"2026-10-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_659\",\"metric\":\"invalid_estimate_rate\",\"numerator\":48,\"denominator\":696,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":6.9}]},{\"delivery_id\":\"delivery_569\",\"ad_id\":\"ad_38\",\"scope_id\":\"scope_157\",\"delivery_date\":\"2026-10-23\",\"impressions\":44699,\"clicks\":2340,\"spend_usd\":488.7,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":5.24,\"reports\":[{\"report_id\":\"outcome-report_1193\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":1034,\"reported_on\":\"2026-10-25\"},{\"report_id\":\"outcome-report_1194\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":180,\"reported_on\":\"2026-10-26\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_660\",\"metric\":\"invalid_estimate_rate\",\"numerator\":36,\"denominator\":522,\"window_days\":3,\"reported_on\":\"2026-11-02\",\"rate_pct\":6.9}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_156\",\"delivery_ids\":[\"delivery_567\"],\"spend_usd\":574.98,\"qualifying_outcomes\":66,\"cost_per_outcome\":8.7118,\"primary_value\":8.7118,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":456,\"secondary_rate_pct\":7.0175,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_154\",\"scope_id\":\"scope_156\",\"delivery_ids\":[\"delivery_568\"],\"spend_usd\":574.98,\"qualifying_outcomes\":150,\"cost_per_outcome\":3.8332,\"primary_value\":3.8332,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":696,\"secondary_rate_pct\":6.8966,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01RZps77Kgr7Mh9zrmk8XkMz",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RZps77Kgr7Mh9zrmk8XkMz",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_318\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_156\",\"delivery_ids\":[\"delivery_567\"],\"spend_usd\":574.98,\"qualifying_outcomes\":66,\"cost_per_outcome\":8.7118,\"primary_value\":8.7118,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":456,\"secondary_rate_pct\":7.0175,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1190\"],\"secondary_report_ids\":[\"secondary-report_658\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_567\",\"scope_id\":\"scope_156\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-23.\",\"changed_element\":\"This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple control ran on Google display in California on 2026-10-23.\",\"reported_on\":\"2026-11-01\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_154\",\"scope_id\":\"scope_156\",\"delivery_ids\":[\"delivery_568\"],\"spend_usd\":574.98,\"qualifying_outcomes\":150,\"cost_per_outcome\":3.8332,\"primary_value\":3.8332,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":48,\"secondary_denominator\":696,\"secondary_rate_pct\":6.8966,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1192\"],\"secondary_report_ids\":[\"secondary-report_659\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_568\",\"scope_id\":\"scope_156\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “Phone owners checking an upgrade trade-in estimate”. Apple ran this ad in California on 2026-10-23.\",\"changed_element\":\"This is the Apple treatment in California. The caption opens with “Check whether your Android model qualifies before starting an estimate.” The button reads “Check trade-in value”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Apple treatment ran on Google display in California on 2026-10-23.\",\"reported_on\":\"2026-11-01\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":2.273,\"low\":1.701,\"high\":3.036,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Jbb13GSW3MMHqigQ6Ukr6f",
+     "input": {
+      "ad_id": "ad_154",
+      "delivery_id": "delivery_568"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Jbb13GSW3MMHqigQ6Ukr6f",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_154\", \"copy\": \"Check whether your Android model qualifies before starting an estimate.\\nSave on a new iPhone 18 Pro by trading in your Android phone.\", \"cta\": \"Check trade-in value\", \"note\": null}",
+      "android-trade-in-1059952120380116.jpg: still image",
+      "[image, 14555 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_018DznUUh8v22GVKdivfQtX3",
+     "input": {
+      "ad_id": "ad_38",
+      "delivery_id": "delivery_569"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_018DznUUh8v22GVKdivfQtX3",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_38\", \"copy\": \"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "iphone-trade-in-1446205074020714.jpg: still image",
+      "[image, 14513 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01KRfYhucYrfiCxCGDQKQYcx",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KRfYhucYrfiCxCGDQKQYcx",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_156\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_154 in scope_156 gets $155, bound by remaining budget\",\"ad_37 in scope_156 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_156\",\"spend_usd\":574.98,\"qualifying_outcomes\":66,\"cost_per_outcome\":8.7118,\"primary_value\":8.7118,\"secondary_rate_pct\":7.0175,\"meets_limit\":true,\"scope_cap_usd\":155.0},{\"ad_id\":\"ad_154\",\"scope_id\":\"scope_156\",\"spend_usd\":574.98,\"qualifying_outcomes\":150,\"cost_per_outcome\":3.8332,\"primary_value\":3.8332,\"secondary_rate_pct\":6.8966,\"meets_limit\":true,\"scope_cap_usd\":155.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_015nWrv5cLa3JBfczvt3RFnc",
+     "input": {
+      "rationale": "Put all $155 on ad_154 in California. The credit holds: adding the eligibility line, the only change, raised completed estimates per dollar 2.27 times (interval 1.70–3.04). Cost was $3.83 versus $8.71 for ad_37; invalid rates were 6.90% and 7.02%, within 8%. Repeating it elsewhere, including New York or iPhone copy, is untested: New York is ineligible, so test in California first. A failed or unclear repeat would keep the claim to this Android ad and audience.",
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_318",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening line: \"Check whether your Android model qualifies before starting an estimate.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Google display placement in California",
+         "Delivery date 2026-10-23",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "CTA \"Check trade-in value\"",
+         "Total arm spend of $574.98"
+        ],
+        "finding": "arm_01 (ad_37): $574.98, 66 completed estimates, $8.71 each, invalid rate 7.02% (meets 8%). arm_02 (ad_154): $574.98, 150 completed estimates, $3.83 each, invalid rate 6.90% (meets 8%). Outcomes per dollar ratio 2.27, interval 1.70 to 3.04, which excludes no difference. The gain can be credited to the added line for this audience and market."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "iPhone current copy",
+         "iPhone with eligibility line"
+        ],
+        "varied": [
+         "Opening line \"Check whether your iPhone model qualifies before starting an estimate.\" added above the ad_38 copy"
+        ],
+        "held_fixed": [
+         "California eligible audience (scope_156)",
+         "Google display, mobile",
+         "ad_38 image",
+         "ad_38 body copy",
+         "CTA \"Shop Now\"",
+         "Same dates",
+         "Equal spend per arm",
+         "Random, non-overlapping assignment"
+        ],
+        "decision_rule": "Adopt the line for iPhone copy only if cost per completed eligible estimate is lower, the interval on outcomes per dollar excludes no difference, and the invalid estimate rate is 8% or less. If unclear, keep the current ad_38 copy and do not extend the claim.",
+        "timing": "Needs separate funding because today's $155 is fully allocated. No test price is given, so cost and sample size are not estimated."
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_154",
+        "element": "Opening caption line",
+        "proposed_change": "Keep \"Check whether your Android model qualifies before starting an estimate.\" above the existing offer line, with the same image and the \"Check trade-in value\" button.",
+        "reason": "It was the only change in a randomized comparison that more than doubled completed estimates per dollar.",
+        "reference": "\"Check whether your Android model qualifies before starting an estimate.\"",
+        "source_id": "ab-test_318"
+       },
+       {
+        "ad_variant_id": "ad_38",
+        "element": "Opening caption line (test only)",
+        "proposed_change": "Test adding \"Check whether your iPhone model qualifies before starting an estimate.\" above the current copy. Keep the silver iPhone front-and-back image and the button unchanged.",
+        "reason": "This is a hypothesis: the eligibility line has only been tested on Android copy.",
+        "reference": "\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\"",
+        "source_id": "ab-test_318"
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_318",
+        "detail": "Only the opening line differed; outcomes per dollar ratio 2.27 (1.70 to 3.04)."
+       },
+       {
+        "source_id": "outcome-report_1190",
+        "detail": "Control ad_37 recorded 66 completed eligible estimates."
+       },
+       {
+        "source_id": "outcome-report_1194",
+        "detail": "ad_38's 180 completed estimates come from New York Android placement scope_157, which is ineligible and does not support spend or repeating the edit there."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015nWrv5cLa3JBfczvt3RFnc",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_154 in scope_156 gets $155, bound by remaining budget",
+     "ad_37 in scope_156 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_154",
+     "ad_38"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_318",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_154",
+    "scope": {
+     "scope_id": "scope_156"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_156"
+    },
+    "spend_usd": 574.98,
+    "qualifying_outcomes": 66,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 7.02,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_154",
+    "scope": {
+     "scope_id": "scope_156"
+    },
+    "spend_usd": 574.98,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 6.9,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_154",
+    "element": "Opening caption line",
+    "proposed_change": "Keep \"Check whether your Android model qualifies before starting an estimate.\" above the existing offer line, with the same image and the \"Check trade-in value\" button.",
+    "reason": "It was the only change in a randomized comparison that more than doubled completed estimates per dollar.",
+    "reference": "\"Check whether your Android model qualifies before starting an estimate.\"",
+    "source_id": "ab-test_318"
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "element": "Opening caption line (test only)",
+    "proposed_change": "Test adding \"Check whether your iPhone model qualifies before starting an estimate.\" above the current copy. Keep the silver iPhone front-and-back image and the button unchanged.",
+    "reason": "This is a hypothesis: the eligibility line has only been tested on Android copy.",
+    "reference": "\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\"",
+    "source_id": "ab-test_318"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_318",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening line: \"Check whether your Android model qualifies before starting an estimate.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Google display placement in California",
+     "Delivery date 2026-10-23",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA \"Check trade-in value\"",
+     "Total arm spend of $574.98"
+    ],
+    "finding": "arm_01 (ad_37): $574.98, 66 completed estimates, $8.71 each, invalid rate 7.02% (meets 8%). arm_02 (ad_154): $574.98, 150 completed estimates, $3.83 each, invalid rate 6.90% (meets 8%). Outcomes per dollar ratio 2.27, interval 1.70 to 3.04, which excludes no difference. The gain can be credited to the added line for this audience and market."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "iPhone current copy",
+     "iPhone with eligibility line"
+    ],
+    "varied": [
+     "Opening line \"Check whether your iPhone model qualifies before starting an estimate.\" added above the ad_38 copy"
+    ],
+    "held_fixed": [
+     "California eligible audience (scope_156)",
+     "Google display, mobile",
+     "ad_38 image",
+     "ad_38 body copy",
+     "CTA \"Shop Now\"",
+     "Same dates",
+     "Equal spend per arm",
+     "Random, non-overlapping assignment"
+    ],
+    "decision_rule": "Adopt the line for iPhone copy only if cost per completed eligible estimate is lower, the interval on outcomes per dollar excludes no difference, and the invalid estimate rate is 8% or less. If unclear, keep the current ad_38 copy and do not extend the claim.",
+    "timing": "Needs separate funding because today's $155 is fully allocated. No test price is given, so cost and sample size are not estimated."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_318",
+    "detail": "Lower cost per first completed eligible trade in estimate. The budget is $155, the invalid estimate rate must be <= 8% and the evidence cutoff is Nov 7."
+   },
+   {
+    "source_id": "scope_156",
+    "detail": "Eligible placement in California. Spend cap $155."
+   },
+   {
+    "source_id": "outcome-report_1190",
+    "detail": "ad_37 in California: 66 qualifying outcomes. Control ad_37 recorded 66 completed eligible estimates."
+   },
+   {
+    "source_id": "secondary-report_658",
+    "detail": "ad_37 in California: invalid estimate rate was 32 of 456 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1192",
+    "detail": "ad_154 in California: 150 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_659",
+    "detail": "ad_154 in California: invalid estimate rate was 48 of 696 over 3 days."
+   },
+   {
+    "source_id": "delivery_568",
+    "detail": "ad_154 ran in California on Oct 23 and spent $574.98."
+   },
+   {
+    "source_id": "ab-test_318",
+    "detail": "Only the opening line differed; outcomes per dollar ratio 2.27 (1.70 to 3.04)."
+   },
+   {
+    "source_id": "outcome-report_1194",
+    "detail": "ad_38's 180 completed estimates come from New York Android placement scope_157, which is ineligible and does not support spend or repeating the edit there."
+   }
+  ],
+  "rationale": "Put all $155 on ad_154 in California. The credit holds: adding the eligibility line, the only change, raised completed estimates per dollar 2.27 times (interval 1.70–3.04). Cost was $3.83 versus $8.71 for ad_37; invalid rates were 6.90% and 7.02%, within 8%. Repeating it elsewhere, including New York or iPhone copy, is untested: New York is ineligible, so test in California first. A failed or unclear repeat would keep the claim to this Android ad and audience."
+ }
+}

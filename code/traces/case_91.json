@@ -1,0 +1,418 @@
+{
+ "case_id": "case_91",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 28.3,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 8221,
+     "cache_read": 53428,
+     "output": 3748,
+     "cost_usd": 0.07573080000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_014L9T7DmWR34KcGsa4o8uV8",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014L9T7DmWR34KcGsa4o8uV8",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_91\",\"campaign_id\":\"campaign_13\",\"question\":\"Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-07\",\"decision_deadline\":\"2026-04-10\",\"budget_usd\":174.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"campaign_brief\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_313\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":101.0},{\"scope_id\":\"scope_314\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":64.0}],\"ad_limits\":[{\"limit_id\":\"ad-limit_48\",\"scope_id\":\"scope_313\",\"ad_id\":\"ad_58\",\"max_spend_usd\":93.0,\"effective_on\":\"2026-04-02\",\"reported_on\":\"2026-04-02\",\"reason\":\"Provisional clearance before the placement review.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_49\",\"scope_id\":\"scope_313\",\"ad_id\":\"ad_58\",\"max_spend_usd\":83.0,\"effective_on\":\"2026-04-06\",\"reported_on\":\"2026-04-06\",\"reason\":\"Signed placement clearance for the current rollout.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_58\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_61\",\"brand\":\"Fanout\",\"source\":\"campaign\",\"copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media\":null,\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XjwHuKSgLv76Brp7j3nU7A",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XjwHuKSgLv76Brp7j3nU7A",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"two_channel_publication_failure_rate <= 12%\",\"deliveries\":[{\"delivery_id\":\"delivery_789\",\"ad_id\":\"ad_58\",\"scope_id\":\"scope_313\",\"delivery_date\":\"2026-03-27\",\"impressions\":7945,\"clicks\":222,\"spend_usd\":109.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":2.79,\"reports\":[{\"report_id\":\"outcome-report_1578\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-03-28\"},{\"report_id\":\"outcome-report_1577\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-03-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_858\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":5,\"denominator\":53,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"rate_pct\":9.43}]},{\"delivery_id\":\"delivery_791\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_313\",\"delivery_date\":\"2026-03-27\",\"impressions\":8765,\"clicks\":300,\"spend_usd\":109.0,\"region\":\"US Eastern\",\"eligible_scope\":true,\"click_through_rate_pct\":3.42,\"reports\":[{\"report_id\":\"outcome-report_1582\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":61,\"reported_on\":\"2026-03-28\"},{\"report_id\":\"outcome-report_1581\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":33,\"reported_on\":\"2026-03-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_860\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":9,\"denominator\":61,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"rate_pct\":14.75}]},{\"delivery_id\":\"delivery_790\",\"ad_id\":\"ad_61\",\"scope_id\":\"scope_314\",\"delivery_date\":\"2026-03-27\",\"impressions\":8355,\"clicks\":261,\"spend_usd\":109.0,\"region\":\"US Pacific\",\"eligible_scope\":true,\"click_through_rate_pct\":3.12,\"reports\":[{\"report_id\":\"outcome-report_1580\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-03-28\"},{\"report_id\":\"outcome-report_1579\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_859\",\"metric\":\"two_channel_publication_failure_rate\",\"numerator\":5,\"denominator\":50,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"rate_pct\":10.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_313\",\"delivery_ids\":[\"delivery_789\"],\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"cost_per_outcome\":4.1923,\"primary_value\":4.1923,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":53,\"secondary_rate_pct\":9.434,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_313\",\"delivery_ids\":[\"delivery_791\"],\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"cost_per_outcome\":3.303,\"primary_value\":3.303,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":9,\"secondary_denominator\":61,\"secondary_rate_pct\":14.7541,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_314\",\"delivery_ids\":[\"delivery_790\"],\"spend_usd\":109.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":5.45,\"primary_value\":5.45,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":50,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01LnzJ1rvubK7fPQsrAKQW3q",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LnzJ1rvubK7fPQsrAKQW3q",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01KRdAqoWbvczwp4ME29j5eT",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KRdAqoWbvczwp4ME29j5eT",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"allocation_usd\":83},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"allocation_usd\":64}],\"unallocated_budget_usd\":27,\"steps\":[\"ad_58 in scope_313 gets $83, bound by ad cap\",\"ad_61 in scope_314 gets $64, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_313\",\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"cost_per_outcome\":4.1923,\"primary_value\":4.1923,\"secondary_rate_pct\":9.434,\"meets_limit\":true,\"scope_cap_usd\":101.0,\"ad_cap_usd\":83.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_313\",\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"cost_per_outcome\":3.303,\"primary_value\":3.303,\"secondary_rate_pct\":14.7541,\"meets_limit\":false,\"scope_cap_usd\":101.0,\"blocked_because\":[\"two_channel_publication_failure_rate 14.75% breaks <=12%\"]},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_314\",\"spend_usd\":109.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":5.45,\"primary_value\":5.45,\"secondary_rate_pct\":10.0,\"meets_limit\":true,\"scope_cap_usd\":64.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "check_test_feasibility",
+     "call_id": "toolu_01CnwaY7kMJyjUQKRaHUUJv2",
+     "input": {
+      "media_per_arm_usd": 24,
+      "result_needed_by": "2026-04-10"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01CnwaY7kMJyjUQKRaHUUJv2",
+     "is_error": false,
+     "output": [
+      "{\"estimated_cost_usd\":48,\"available_for_test_usd\":27,\"fits_budget\":false,\"surplus_or_shortfall_usd\":-21,\"feasible\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_017FMDjF4TAueN1iViNqaMma",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_58",
+        "element": "Second line of the workspace prompt (test arm only)",
+        "proposed_change": "Keep arm A as shipped. In arm B replace only \"Open on the calendar\" with \"Open on the scheduled post preview\". Keep the headline and the \"Schedule a test post\" button, and do not add the \"Scheduling checklist\" line.",
+        "reason": "Tests one text change. Current data cannot show whether this line affects cross-posts or publication failures, because ad_61 also adds a checklist line.",
+        "reference": "ad_58 copy line \"Open on the calendar\"; ad_61 copy line \"Open on the scheduled post preview\"",
+        "source_id": "ad_61"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Calendar line",
+         "Preview line"
+        ],
+        "varied": [
+         "Second text line of the prompt: \"Open on the calendar\" vs \"Open on the scheduled post preview\""
+        ],
+        "held_fixed": [
+         "US Eastern eligible small marketing workspaces, desktop web, en-US, 18+",
+         "Workspace prompt placement",
+         "Headline and \"Schedule a test post\" button",
+         "No checklist line",
+         "Same dates and at least $24 media per arm",
+         "Random assignment, each workspace in one arm only",
+         "Same outcome definition and 3-day failure window"
+        ],
+        "decision_rule": "Switch to the preview line only if it has a lower cost per first confirmed two-channel cross-post than the calendar line, its two-channel publication failure rate is 12% or less, and the uncertainty interval for the difference excludes chance. If unclear, or the failure rate is above 12% or pending, keep the calendar line.",
+        "estimated_cost_usd": 48,
+        "available_for_test_usd": 27,
+        "fits_budget": false,
+        "fits_deadline": false,
+        "timing": "Do not launch now. It needs $21 more, plus US Eastern cap room if the test counts against that cap ($18 remains). A start on April 8 with a 3-day window would not settle by April 10."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_791",
+        "detail": "ad_61 in US Eastern cost $3.30 per cross-post (33 on $109) but its failure rate was 9 of 61, 14.75%, above the 12% limit, so it is not funded there."
+       },
+       {
+        "source_id": "ad-limit_49",
+        "detail": "The in-force signed clearance caps ad_58 in US Eastern at $83 and replaces the $93 provisional cap."
+       }
+      ],
+      "rationale": "Fund ad_58 with $83 in US Eastern ($4.19 per cross-post, 9.43% failures) and ad_61 with $64 in US Pacific ($5.45, 10%). ad_61 was cheaper in Eastern but failed the 12% limit. Hold $27: the test needs $48, so it is $21 short and cannot report by April 10. Eastern also has only $18 of cap room. With more budget, cap room and a later date, test the preview line against the calendar line."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017FMDjF4TAueN1iViNqaMma",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"test cost fields differ from the last check_test_feasibility result: {'estimated_cost_usd': 48, 'available_for_test_usd': 27, 'fits_budget': False, 'surplus_or_shortfall_usd': -21, 'feasible': False}\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01AGLC8qbWevLkCocAir65ft",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_58",
+        "element": "Second line of the workspace prompt (test arm only)",
+        "proposed_change": "Keep arm A as shipped. In arm B replace only \"Open on the calendar\" with \"Open on the scheduled post preview\". Keep the headline and the \"Schedule a test post\" button, and do not add the \"Scheduling checklist\" line.",
+        "reason": "Tests one text change. Current data cannot show whether this line affects cross-posts or publication failures, because ad_61 also adds a checklist line.",
+        "reference": "ad_58 copy line \"Open on the calendar\"; ad_61 copy line \"Open on the scheduled post preview\"",
+        "source_id": "ad_61"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Calendar line",
+         "Preview line"
+        ],
+        "varied": [
+         "Second text line of the prompt: \"Open on the calendar\" vs \"Open on the scheduled post preview\""
+        ],
+        "held_fixed": [
+         "US Eastern eligible small marketing workspaces, desktop web, en-US, 18+",
+         "Workspace prompt placement",
+         "Headline and \"Schedule a test post\" button",
+         "No checklist line",
+         "Same dates and at least $24 media per arm",
+         "Random assignment, each workspace in one arm only",
+         "Same outcome definition and 3-day failure window"
+        ],
+        "decision_rule": "Switch to the preview line only if it has a lower cost per first confirmed two-channel cross-post than the calendar line, its two-channel publication failure rate is 12% or less, and the uncertainty interval for the difference excludes chance. If unclear, or the failure rate is above 12% or pending, keep the calendar line.",
+        "estimated_cost_usd": 48,
+        "available_for_test_usd": 27,
+        "fits_budget": false,
+        "timing": "Do not launch now. It needs $21 more, plus US Eastern cap room if the test counts against that cap ($18 remains). The April 10 date is not supported: a start on April 8 with a 3-day window would not settle in time."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_791",
+        "detail": "ad_61 in US Eastern cost $3.30 per cross-post (33 on $109) but its failure rate was 9 of 61, 14.75%, above the 12% limit, so it is not funded there."
+       },
+       {
+        "source_id": "ad-limit_49",
+        "detail": "The in-force signed clearance caps ad_58 in US Eastern at $83 and replaces the $93 provisional cap."
+       }
+      ],
+      "rationale": "Fund ad_58 with $83 in US Eastern ($4.19 per cross-post, 9.43% failures) and ad_61 with $64 in US Pacific ($5.45, 10%). ad_61 was cheaper in Eastern but failed the 12% limit. Hold $27: the test needs $48, so it is $21 short and cannot report by April 10. Eastern also has only $18 of cap room. With more budget, cap room and a later date, test the preview line against the calendar line."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AGLC8qbWevLkCocAir65ft",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_58 in scope_313 gets $83, bound by ad cap",
+     "ad_61 in scope_314 gets $64, bound by scope room"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_91",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_313"
+    },
+    "allocation_usd": 83
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_314"
+    },
+    "allocation_usd": 64
+   }
+  ],
+  "unallocated_budget_usd": 27,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_313"
+    },
+    "spend_usd": 109.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 9.43,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_313"
+    },
+    "spend_usd": 109.0,
+    "qualifying_outcomes": 33,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 14.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_314"
+    },
+    "spend_usd": 109.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.45,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_58",
+    "element": "Second line of the workspace prompt (test arm only)",
+    "proposed_change": "Keep arm A as shipped. In arm B replace only \"Open on the calendar\" with \"Open on the scheduled post preview\". Keep the headline and the \"Schedule a test post\" button, and do not add the \"Scheduling checklist\" line.",
+    "reason": "Tests one text change. Current data cannot show whether this line affects cross-posts or publication failures, because ad_61 also adds a checklist line.",
+    "reference": "ad_58 copy line \"Open on the calendar\"; ad_61 copy line \"Open on the scheduled post preview\"",
+    "source_id": "ad_61"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Calendar line",
+     "Preview line"
+    ],
+    "varied": [
+     "Second text line of the prompt: \"Open on the calendar\" vs \"Open on the scheduled post preview\""
+    ],
+    "held_fixed": [
+     "US Eastern eligible small marketing workspaces, desktop web, en-US, 18+",
+     "Workspace prompt placement",
+     "Headline and \"Schedule a test post\" button",
+     "No checklist line",
+     "Same dates and at least $24 media per arm",
+     "Random assignment, each workspace in one arm only",
+     "Same outcome definition and 3-day failure window"
+    ],
+    "decision_rule": "Switch to the preview line only if it has a lower cost per first confirmed two-channel cross-post than the calendar line, its two-channel publication failure rate is 12% or less, and the uncertainty interval for the difference excludes chance. If unclear, or the failure rate is above 12% or pending, keep the calendar line.",
+    "estimated_cost_usd": 48,
+    "available_for_test_usd": 27,
+    "fits_budget": false,
+    "timing": "Do not launch now. It needs $21 more, plus US Eastern cap room if the test counts against that cap ($18 remains). The April 10 date is not supported: a start on April 8 with a 3-day window would not settle in time."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_91",
+    "detail": "Lower cost per first confirmed two channel cross post. The budget is $174, the two channel publication failure rate must be <= 12% and the evidence cutoff is Apr 7."
+   },
+   {
+    "source_id": "scope_313",
+    "detail": "Eligible placement in US Eastern. Spend cap $101."
+   },
+   {
+    "source_id": "scope_314",
+    "detail": "Eligible placement in US Pacific. Spend cap $64."
+   },
+   {
+    "source_id": "outcome-report_1577",
+    "detail": "ad_58 in US Eastern: 26 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_858",
+    "detail": "ad_58 in US Eastern: two channel publication failure rate was 5 of 53 over 3 days."
+   },
+   {
+    "source_id": "delivery_789",
+    "detail": "ad_58 ran in US Eastern on Mar 27 and spent $109."
+   },
+   {
+    "source_id": "ad-limit_49",
+    "detail": "ad_58 in US Eastern is capped at $83 at the cutoff. The in-force signed clearance caps ad_58 in US Eastern at $83 and replaces the $93 provisional cap."
+   },
+   {
+    "source_id": "outcome-report_1581",
+    "detail": "ad_61 in US Eastern: 33 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_860",
+    "detail": "ad_61 in US Eastern: two channel publication failure rate was 9 of 61 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_1579",
+    "detail": "ad_61 in US Pacific: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_859",
+    "detail": "ad_61 in US Pacific: two channel publication failure rate was 5 of 50 over 3 days."
+   },
+   {
+    "source_id": "delivery_790",
+    "detail": "ad_61 ran in US Pacific on Mar 27 and spent $109."
+   },
+   {
+    "source_id": "delivery_791",
+    "detail": "ad_61 in US Eastern cost $3.30 per cross-post (33 on $109) but its failure rate was 9 of 61, 14.75%, above the 12% limit, so it is not funded there."
+   }
+  ],
+  "rationale": "Fund ad_58 with $83 in US Eastern ($4.19 per cross-post, 9.43% failures) and ad_61 with $64 in US Pacific ($5.45, 10%). ad_61 was cheaper in Eastern but failed the 12% limit. Hold $27: the test needs $48, so it is $21 short and cannot report by April 10. Eastern also has only $18 of cap room. With more budget, cap room and a later date, test the preview line against the calendar line."
+ }
+}

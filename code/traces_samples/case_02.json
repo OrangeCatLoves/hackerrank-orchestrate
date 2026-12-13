@@ -1,0 +1,490 @@
+{
+ "case_id": "case_02",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 13.0,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 13362,
+     "cache_read": 45279,
+     "output": 1234,
+     "cost_usd": 0.0703319
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01WqtRw3v7KQnMCM2gWxrSWW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WqtRw3v7KQnMCM2gWxrSWW",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_02\",\"campaign_id\":\"campaign_01\",\"question\":\"An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\",\"as_of\":\"2026-01-17\",\"decision_deadline\":\"2026-01-20\",\"budget_usd\":171.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_kit_request\",\"secondary_metric\":\"kit_request_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# IKEA · Get the free wall-anchoring kit\\n\\n- **Campaign ID** `campaign_01`\\n\\n## What the campaign is about\\n\\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_35\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18–24\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_40\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":77.0},{\"scope_id\":\"scope_54\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":77.0},{\"scope_id\":\"scope_64\",\"country\":\"SE\",\"region\":\"Stockholm\",\"audience\":\"apartment residents researching furniture installation\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"sv-SE\",\"age_band\":\"25–44\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_01\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_02\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Get your free kit Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"free-kit-family-context-1336231831609815.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_03\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_04\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-dresser-1642332730796213.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_05\",\"brand\":\"IKEA\",\"source\":\"campaign\",\"copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media\":[\"wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01NWRk1gvoGnLRKNxcTb6r84",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NWRk1gvoGnLRKNxcTb6r84",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"kit_request_rejection_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_20\",\"ad_id\":\"ad_03\",\"scope_id\":\"scope_35\",\"delivery_date\":\"2026-01-05\",\"impressions\":3964,\"clicks\":106,\"spend_usd\":63.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.67,\"reports\":[{\"report_id\":\"outcome-report_40\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-01-08\"},{\"report_id\":\"outcome-report_39\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-01-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_23\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":7,\"denominator\":37,\"window_days\":3,\"reported_on\":\"2026-01-13\",\"rate_pct\":18.92}]},{\"delivery_id\":\"delivery_21\",\"ad_id\":\"ad_02\",\"scope_id\":\"scope_35\",\"delivery_date\":\"2026-01-06\",\"impressions\":5361,\"clicks\":133,\"spend_usd\":75.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.48,\"reports\":[{\"report_id\":\"outcome-report_42\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_41\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_24\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":3.57}]},{\"delivery_id\":\"delivery_22\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_35\",\"delivery_date\":\"2026-01-05\",\"impressions\":6247,\"clicks\":133,\"spend_usd\":68.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.13,\"reports\":[{\"report_id\":\"outcome-report_44\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-01-08\"},{\"report_id\":\"outcome-report_43\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-01-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_25\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-01-13\",\"rate_pct\":4.0}]},{\"delivery_id\":\"delivery_23\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_35\",\"delivery_date\":\"2026-01-05\",\"impressions\":3827,\"clicks\":107,\"spend_usd\":68.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.8,\"reports\":[{\"report_id\":\"outcome-report_46\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-01-08\"},{\"report_id\":\"outcome-report_45\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-01-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_26\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":22,\"window_days\":3,\"reported_on\":\"2026-01-13\",\"rate_pct\":4.55}]},{\"delivery_id\":\"delivery_24\",\"ad_id\":\"ad_04\",\"scope_id\":\"scope_35\",\"delivery_date\":\"2026-01-05\",\"impressions\":3041,\"clicks\":157,\"spend_usd\":59.0,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":5.16,\"reports\":[{\"report_id\":\"outcome-report_48\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-01-08\"},{\"report_id\":\"outcome-report_47\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-01-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_27\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-01-13\",\"rate_pct\":5.0}]},{\"delivery_id\":\"delivery_15\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_40\",\"delivery_date\":\"2026-01-06\",\"impressions\":8619,\"clicks\":143,\"spend_usd\":72.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":1.66,\"reports\":[{\"report_id\":\"outcome-report_30\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_29\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":41,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_17\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":5,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":20.0}]},{\"delivery_id\":\"delivery_16\",\"ad_id\":\"ad_04\",\"scope_id\":\"scope_40\",\"delivery_date\":\"2026-01-06\",\"impressions\":8601,\"clicks\":98,\"spend_usd\":75.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":1.14,\"reports\":[{\"report_id\":\"outcome-report_32\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_31\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_18\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":5.0}]},{\"delivery_id\":\"delivery_17\",\"ad_id\":\"ad_02\",\"scope_id\":\"scope_40\",\"delivery_date\":\"2026-01-05\",\"impressions\":4254,\"clicks\":133,\"spend_usd\":82.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":3.13,\"reports\":[{\"report_id\":\"outcome-report_34\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-01-08\"},{\"report_id\":\"outcome-report_33\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-01-08\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_19\",\"metric\":\"kit_request_rejection_rate\",\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-01-17\",\"settles_on\":\"2026-01-18\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_18\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_40\",\"delivery_date\":\"2026-01-04\",\"impressions\":7340,\"clicks\":100,\"spend_usd\":62.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":1.36,\"reports\":[{\"report_id\":\"outcome-report_36\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-01-07\"},{\"report_id\":\"outcome-report_35\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":30,\"reported_on\":\"2026-01-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_21\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_19\",\"ad_id\":\"ad_03\",\"scope_id\":\"scope_40\",\"delivery_date\":\"2026-01-04\",\"impressions\":9217,\"clicks\":137,\"spend_usd\":58.0,\"region\":\"Chicago\",\"eligible_scope\":true,\"click_through_rate_pct\":1.49,\"reports\":[{\"report_id\":\"outcome-report_38\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-01-07\"},{\"report_id\":\"outcome-report_37\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-01-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_22\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":11,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"rate_pct\":9.09}]},{\"delivery_id\":\"delivery_05\",\"ad_id\":\"ad_02\",\"scope_id\":\"scope_54\",\"delivery_date\":\"2026-01-06\",\"impressions\":6611,\"clicks\":108,\"spend_usd\":68.0,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":1.63,\"reports\":[{\"report_id\":\"outcome-report_10\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_09\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":39,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_06\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":5,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":19.23}]},{\"delivery_id\":\"delivery_06\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_54\",\"delivery_date\":\"2026-01-06\",\"impressions\":5020,\"clicks\":129,\"spend_usd\":52.0,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":2.57,\"reports\":[{\"report_id\":\"outcome-report_12\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_11\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":49,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_07\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":5.0}]},{\"delivery_id\":\"delivery_07\",\"ad_id\":\"ad_04\",\"scope_id\":\"scope_54\",\"delivery_date\":\"2026-01-06\",\"impressions\":5987,\"clicks\":95,\"spend_usd\":82.0,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":1.59,\"reports\":[{\"report_id\":\"outcome-report_14\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_13\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_08\",\"metric\":\"kit_request_rejection_rate\",\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-01-17\",\"settles_on\":\"2026-01-18\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_08\",\"ad_id\":\"ad_03\",\"scope_id\":\"scope_54\",\"delivery_date\":\"2026-01-04\",\"impressions\":8339,\"clicks\":131,\"spend_usd\":65.0,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":1.57,\"reports\":[{\"report_id\":\"outcome-report_16\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-01-07\"},{\"report_id\":\"outcome-report_15\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":47,\"reported_on\":\"2026-01-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_10\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":14,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_09\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_54\",\"delivery_date\":\"2026-01-06\",\"impressions\":8754,\"clicks\":118,\"spend_usd\":79.0,\"region\":\"New York City\",\"eligible_scope\":true,\"click_through_rate_pct\":1.35,\"reports\":[{\"report_id\":\"outcome-report_18\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":8,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_17\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":40,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_11\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":9,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":11.11}]},{\"delivery_id\":\"delivery_10\",\"ad_id\":\"ad_01\",\"scope_id\":\"scope_64\",\"delivery_date\":\"2026-01-06\",\"impressions\":3945,\"clicks\":179,\"spend_usd\":70.0,\"region\":\"Stockholm\",\"eligible_scope\":false,\"click_through_rate_pct\":4.54,\"reports\":[{\"report_id\":\"outcome-report_20\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_19\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":36,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_12\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":7,\"denominator\":37,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":18.92}]},{\"delivery_id\":\"delivery_11\",\"ad_id\":\"ad_05\",\"scope_id\":\"scope_64\",\"delivery_date\":\"2026-01-06\",\"impressions\":7064,\"clicks\":171,\"spend_usd\":57.0,\"region\":\"Stockholm\",\"eligible_scope\":false,\"click_through_rate_pct\":2.42,\"reports\":[{\"report_id\":\"outcome-report_22\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_21\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":37,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_13\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":28,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":3.57}]},{\"delivery_id\":\"delivery_12\",\"ad_id\":\"ad_02\",\"scope_id\":\"scope_64\",\"delivery_date\":\"2026-01-04\",\"impressions\":7701,\"clicks\":149,\"spend_usd\":53.0,\"region\":\"Stockholm\",\"eligible_scope\":false,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_24\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-01-07\"},{\"report_id\":\"outcome-report_23\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":33,\"reported_on\":\"2026-01-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_14\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"rate_pct\":3.7}]},{\"delivery_id\":\"delivery_13\",\"ad_id\":\"ad_04\",\"scope_id\":\"scope_64\",\"delivery_date\":\"2026-01-04\",\"impressions\":5073,\"clicks\":146,\"spend_usd\":60.0,\"region\":\"Stockholm\",\"eligible_scope\":false,\"click_through_rate_pct\":2.88,\"reports\":[{\"report_id\":\"outcome-report_26\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-01-07\"},{\"report_id\":\"outcome-report_25\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-01-07\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_15\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_14\",\"ad_id\":\"ad_03\",\"scope_id\":\"scope_64\",\"delivery_date\":\"2026-01-06\",\"impressions\":9095,\"clicks\":141,\"spend_usd\":50.0,\"region\":\"Stockholm\",\"eligible_scope\":false,\"click_through_rate_pct\":1.55,\"reports\":[{\"report_id\":\"outcome-report_28\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-01-09\"},{\"report_id\":\"outcome-report_27\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":46,\"reported_on\":\"2026-01-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_16\",\"metric\":\"kit_request_rejection_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-01-14\",\"rate_pct\":5.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_40\",\"delivery_ids\":[\"delivery_15\"],\"spend_usd\":72.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.6,\"primary_value\":3.6,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":25,\"secondary_rate_pct\":20.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_04\",\"scope_id\":\"scope_40\",\"delivery_ids\":[\"delivery_16\"],\"spend_usd\":75.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.9474,\"primary_value\":3.9474,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":20,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_02\",\"scope_id\":\"scope_40\",\"delivery_ids\":[\"delivery_17\"],\"spend_usd\":82.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":5.125,\"primary_value\":5.125,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":17,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-01-18\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_40\",\"delivery_ids\":[\"delivery_18\"],\"spend_usd\":62.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.7692,\"primary_value\":4.7692,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_03\",\"scope_id\":\"scope_40\",\"delivery_ids\":[\"delivery_19\"],\"spend_usd\":58.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":5.8,\"primary_value\":5.8,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":11,\"secondary_rate_pct\":9.0909,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_02\",\"scope_id\":\"scope_54\",\"delivery_ids\":[\"delivery_05\"],\"spend_usd\":68.0,\"qualifying_outcomes\":21,\"cost_per_outcome\":3.2381,\"primary_value\":3.2381,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":26,\"secondary_rate_pct\":19.2308,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_54\",\"delivery_ids\":[\"delivery_06\"],\"spend_usd\":52.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":2.7368,\"primary_value\":2.7368,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":20,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_04\",\"scope_id\":\"scope_54\",\"delivery_ids\":[\"delivery_07\"],\"spend_usd\":82.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":5.125,\"primary_value\":5.125,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":17,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-01-18\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_03\",\"scope_id\":\"scope_54\",\"delivery_ids\":[\"delivery_08\"],\"spend_usd\":65.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":14,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_54\",\"delivery_ids\":[\"delivery_09\"],\"spend_usd\":79.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":9.875,\"primary_value\":9.875,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":9,\"secondary_rate_pct\":11.1111,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01UPi7bewj56K3sc9jDj4SJR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UPi7bewj56K3sc9jDj4SJR",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015zoB3mDvdD8Yh5gwN2A5UG",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015zoB3mDvdD8Yh5gwN2A5UG",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_54\"},\"allocation_usd\":77},{\"ad_variant_id\":\"ad_04\",\"scope\":{\"scope_id\":\"scope_40\"},\"allocation_usd\":77}],\"unallocated_budget_usd\":17,\"steps\":[\"ad_05 in scope_54 gets $77, bound by scope room\",\"ad_04 in scope_40 gets $77, bound by scope room\",\"ad_01 in scope_40 qualifies but gets $0: no scope room\",\"ad_03 in scope_54 qualifies but gets $0: no scope room\"],\"candidates\":[{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_40\",\"spend_usd\":72.0,\"qualifying_outcomes\":20,\"cost_per_outcome\":3.6,\"primary_value\":3.6,\"secondary_rate_pct\":20.0,\"meets_limit\":false,\"scope_cap_usd\":77.0,\"blocked_because\":[\"kit_request_rejection_rate 20.00% breaks <=8%\"]},{\"ad_id\":\"ad_04\",\"scope_id\":\"scope_40\",\"spend_usd\":75.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.9474,\"primary_value\":3.9474,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":77.0},{\"ad_id\":\"ad_02\",\"scope_id\":\"scope_40\",\"spend_usd\":82.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":5.125,\"primary_value\":5.125,\"scope_cap_usd\":77.0,\"blocked_because\":[\"kit_request_rejection_rate pending, settles 2026-01-18\"]},{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_40\",\"spend_usd\":62.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":4.7692,\"primary_value\":4.7692,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":77.0},{\"ad_id\":\"ad_03\",\"scope_id\":\"scope_40\",\"spend_usd\":58.0,\"qualifying_outcomes\":10,\"cost_per_outcome\":5.8,\"primary_value\":5.8,\"secondary_rate_pct\":9.0909,\"meets_limit\":false,\"scope_cap_usd\":77.0,\"blocked_because\":[\"kit_request_rejection_rate 9.09% breaks <=8%\"]},{\"ad_id\":\"ad_02\",\"scope_id\":\"scope_54\",\"spend_usd\":68.0,\"qualifying_outcomes\":21,\"cost_per_outcome\":3.2381,\"primary_value\":3.2381,\"secondary_rate_pct\":19.2308,\"meets_limit\":false,\"scope_cap_usd\":77.0,\"blocked_because\":[\"kit_request_rejection_rate 19.23% breaks <=8%\"]},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_54\",\"spend_usd\":52.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":2.7368,\"primary_value\":2.7368,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":77.0},{\"ad_id\":\"ad_04\",\"scope_id\":\"scope_54\",\"spend_usd\":82.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":5.125,\"primary_value\":5.125,\"scope_cap_usd\":77.0,\"blocked_because\":[\"kit_request_rejection_rate pending, settles 2026-01-18\"]},{\"ad_id\":\"ad_03\",\"scope_id\":\"scope_54\",\"spend_usd\":65.0,\"qualifying_outcomes\":13,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":77.0},{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_54\",\"spend_usd\":79.0,\"qualifying_outcomes\":8,\"cost_per_outcome\":9.875,\"primary_value\":9.875,\"secondary_rate_pct\":11.1111,\"meets_limit\":false,\"scope_cap_usd\":77.0,\"blocked_because\":[\"kit_request_rejection_rate 11.11% breaks <=8%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01TjUguXqXCu1AhGmnG1Nk1S",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_40",
+        "detail": "The 30 confirmed Chicago requests come from delivery_20 (ad_03, scope_35, ages 18–24), an audience that is not eligible for booking."
+       },
+       {
+        "source_id": "secondary-report_23",
+        "detail": "delivery_20 also had 7 of 37 requests rejected (18.92%), above the 8% limit."
+       },
+       {
+        "source_id": "secondary-report_17",
+        "detail": "ad_05 in bookable Chicago scope_40 cost $3.60 per request but had 20% rejection, so it fails the limit."
+       }
+      ],
+      "rationale": "Book $77 on ad_05 in New York City and $77 on ad_04 in Chicago, at $2.74 and $3.95 per confirmed request, both with 5% rejection. The 30 requests came from delivery_20: Chicago ages 18–24, which cannot be booked, with 18.92% rejection. Chicago's bookable audience is the 18+ scope_40, where ad_05 fails at 20% rejection. $17 stays unspent because both audiences are capped at $77. A higher cap or another eligible audience could change this."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TjUguXqXCu1AhGmnG1Nk1S",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_05 in scope_54 gets $77, bound by scope room",
+     "ad_04 in scope_40 gets $77, bound by scope room",
+     "ad_01 in scope_40 qualifies but gets $0: no scope room",
+     "ad_03 in scope_54 qualifies but gets $0: no scope room"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_02",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "allocation_usd": 77
+   },
+   {
+    "ad_variant_id": "ad_04",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 17,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_04",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_02",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.77,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_03",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_02",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.24,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 19.23,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_04",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_03",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_02",
+    "detail": "Lower cost per confirmed eligible kit request. The budget is $171, the kit request rejection rate must be <= 8% and the evidence cutoff is Jan 17."
+   },
+   {
+    "source_id": "scope_40",
+    "detail": "Eligible placement in Chicago. Spend cap $77."
+   },
+   {
+    "source_id": "scope_54",
+    "detail": "Eligible placement in New York City. Spend cap $77."
+   },
+   {
+    "source_id": "outcome-report_30",
+    "detail": "ad_05 in Chicago: 20 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_17",
+    "detail": "ad_05 in Chicago: kit request rejection rate was 5 of 25 over 3 days. ad_05 in bookable Chicago scope_40 cost $3.60 per request but had 20% rejection, so it fails the limit."
+   },
+   {
+    "source_id": "outcome-report_32",
+    "detail": "ad_04 in Chicago: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_18",
+    "detail": "ad_04 in Chicago: kit request rejection rate was 1 of 20 over 3 days."
+   },
+   {
+    "source_id": "delivery_16",
+    "detail": "ad_04 ran in Chicago on Jan 6 and spent $75."
+   },
+   {
+    "source_id": "outcome-report_34",
+    "detail": "ad_02 in Chicago: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_19",
+    "detail": "ad_02 in Chicago: kit request rejection rate is pending, expected Jan 18."
+   },
+   {
+    "source_id": "outcome-report_36",
+    "detail": "ad_01 in Chicago: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_21",
+    "detail": "ad_01 in Chicago: kit request rejection rate was 1 of 14 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_38",
+    "detail": "ad_03 in Chicago: 10 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_22",
+    "detail": "ad_03 in Chicago: kit request rejection rate was 1 of 11 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_10",
+    "detail": "ad_02 in New York City: 21 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_06",
+    "detail": "ad_02 in New York City: kit request rejection rate was 5 of 26 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_12",
+    "detail": "ad_05 in New York City: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_07",
+    "detail": "ad_05 in New York City: kit request rejection rate was 1 of 20 over 3 days."
+   },
+   {
+    "source_id": "delivery_06",
+    "detail": "ad_05 ran in New York City on Jan 6 and spent $52."
+   },
+   {
+    "source_id": "outcome-report_14",
+    "detail": "ad_04 in New York City: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_08",
+    "detail": "ad_04 in New York City: kit request rejection rate is pending, expected Jan 18."
+   },
+   {
+    "source_id": "outcome-report_16",
+    "detail": "ad_03 in New York City: 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_10",
+    "detail": "ad_03 in New York City: kit request rejection rate was 1 of 14 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_18",
+    "detail": "ad_01 in New York City: 8 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_11",
+    "detail": "ad_01 in New York City: kit request rejection rate was 1 of 9 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_40",
+    "detail": "The 30 confirmed Chicago requests come from delivery_20 (ad_03, scope_35, ages 18–24), an audience that is not eligible for booking."
+   },
+   {
+    "source_id": "secondary-report_23",
+    "detail": "delivery_20 also had 7 of 37 requests rejected (18.92%), above the 8% limit."
+   }
+  ],
+  "rationale": "Book $77 on ad_05 in New York City and $77 on ad_04 in Chicago, at $2.74 and $3.95 per confirmed request, both with 5% rejection. The 30 requests came from delivery_20: Chicago ages 18–24, which cannot be booked, with 18.92% rejection. Chicago's bookable audience is the 18+ scope_40, where ad_05 fails at 20% rejection. $17 stays unspent because both audiences are capped at $77. A higher cap or another eligible audience could change this."
+ }
+}

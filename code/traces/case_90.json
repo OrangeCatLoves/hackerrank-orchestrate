@@ -1,0 +1,233 @@
+{
+ "case_id": "case_90",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6148,
+     "cache_read": 32224,
+     "output": 1184,
+     "cost_usd": 0.0396704
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01BmH5mtUKQtkzMrRg4siKyN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BmH5mtUKQtkzMrRg4siKyN",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_90\",\"campaign_id\":\"campaign_02\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\",\"as_of\":\"2026-12-19\",\"decision_deadline\":\"2026-12-22\",\"budget_usd\":125.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"net_fulfilled_featured_apple_unit\",\"secondary_metric\":\"late_gift_fulfillment_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":6.0},\"campaign_brief\":\"# Target · Sell more Apple gifts\\n\\n- **Campaign ID** `campaign_02`\\n\\n## What the campaign is about\\n\\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\\n\\n## Success criteria\\n\\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\\n\\n## Budget\\n\\n- **Total budget** USD 650.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\\n\",\"scopes\":[{\"scope_id\":\"scope_683\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Target Circle members who saved an Apple item for later\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_684\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Target Circle members who saved an Apple item for later\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_685\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Target Circle members who saved an Apple item for later\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_09\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"apple-watch-series-12-1413050974101019.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_10\",\"brand\":\"Best Buy\",\"source\":\"peer\",\"copy\":\"When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\",\"cta\":\"Shop Now\",\"media\":[\"garmin-holiday-smartwatch-gift-2496253980905304.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_11\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"airpods-max-sound-waves-3648227128660176.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01ScFk8jEyD8zh7uVmuJrfXd",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01ScFk8jEyD8zh7uVmuJrfXd",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_fulfillment_rate <= 6%\",\"deliveries\":[{\"delivery_id\":\"delivery_1358\",\"ad_id\":\"ad_09\",\"scope_id\":\"scope_683\",\"delivery_date\":\"2026-12-04\",\"impressions\":19183,\"clicks\":622,\"spend_usd\":188.62,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":3.24,\"reports\":[{\"report_id\":\"outcome-report_2860\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":244,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_2861\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":38,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1427\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":8,\"denominator\":244,\"window_days\":3,\"reported_on\":\"2026-12-10\",\"rate_pct\":3.28}]},{\"delivery_id\":\"delivery_1359\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_683\",\"delivery_date\":\"2026-12-04\",\"impressions\":16380,\"clicks\":539,\"spend_usd\":188.62,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":3.29,\"reports\":[{\"report_id\":\"outcome-report_2862\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":238,\"reported_on\":\"2026-12-05\"},{\"report_id\":\"outcome-report_2863\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1428\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":8,\"denominator\":238,\"window_days\":3,\"reported_on\":\"2026-12-09\",\"rate_pct\":3.36}]},{\"delivery_id\":\"delivery_1360\",\"ad_id\":\"ad_09\",\"scope_id\":\"scope_684\",\"delivery_date\":\"2026-12-04\",\"impressions\":16587,\"clicks\":681,\"spend_usd\":188.62,\"region\":\"Twin Cities\",\"eligible_scope\":false,\"click_through_rate_pct\":4.11,\"reports\":[{\"report_id\":\"outcome-report_2864\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":288,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_2865\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1429\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":10,\"denominator\":288,\"window_days\":3,\"reported_on\":\"2026-12-08\",\"rate_pct\":3.47}]},{\"delivery_id\":\"delivery_1361\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_684\",\"delivery_date\":\"2026-12-04\",\"impressions\":16226,\"clicks\":581,\"spend_usd\":188.62,\"region\":\"Twin Cities\",\"eligible_scope\":false,\"click_through_rate_pct\":3.58,\"reports\":[{\"report_id\":\"outcome-report_2866\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_2867\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":46,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1430\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":8,\"denominator\":240,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"rate_pct\":3.33}]},{\"delivery_id\":\"delivery_1362\",\"ad_id\":\"ad_09\",\"scope_id\":\"scope_685\",\"delivery_date\":\"2026-12-04\",\"impressions\":36855,\"clicks\":965,\"spend_usd\":502.98,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.62,\"reports\":[{\"report_id\":\"outcome-report_2868\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":184,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_2869\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1431\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":6,\"denominator\":184,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"rate_pct\":3.26}]},{\"delivery_id\":\"delivery_1363\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_685\",\"delivery_date\":\"2026-12-04\",\"impressions\":19582,\"clicks\":489,\"spend_usd\":356.26,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":2.5,\"reports\":[{\"report_id\":\"outcome-report_2870\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":116,\"reported_on\":\"2026-12-06\"},{\"report_id\":\"outcome-report_2871\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":62,\"reported_on\":\"2026-12-09\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1432\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":4,\"denominator\":116,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"rate_pct\":3.45}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_683\",\"delivery_ids\":[\"delivery_1358\"],\"spend_usd\":188.62,\"qualifying_outcomes\":38,\"cost_per_outcome\":4.9637,\"primary_value\":38,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":244,\"secondary_rate_pct\":3.2787,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_683\",\"delivery_ids\":[\"delivery_1359\"],\"spend_usd\":188.62,\"qualifying_outcomes\":22,\"cost_per_outcome\":8.5736,\"primary_value\":22,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":8,\"secondary_denominator\":238,\"secondary_rate_pct\":3.3613,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0149CRV3Z6LcqDsvZB14sPbr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0149CRV3Z6LcqDsvZB14sPbr",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Dhb3djKUrJCLLhQsgo6NmA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Dhb3djKUrJCLLhQsgo6NmA",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_683\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_09 in scope_683 gets $125, bound by remaining budget\",\"ad_11 in scope_683 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_683\",\"spend_usd\":188.62,\"qualifying_outcomes\":38,\"cost_per_outcome\":4.9637,\"primary_value\":38,\"secondary_rate_pct\":3.2787,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_683\",\"spend_usd\":188.62,\"qualifying_outcomes\":22,\"cost_per_outcome\":8.5736,\"primary_value\":22,\"secondary_rate_pct\":3.3613,\"meets_limit\":true,\"scope_cap_usd\":125.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01L4tLJohzk1NArQn4gZ9qtE",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2867",
+        "detail": "ad_11 on Twin Cities desktop had 46 net fulfilled units on $188.62, about $4.10 each. That placement is ineligible, so it does not support spend."
+       },
+       {
+        "source_id": "outcome-report_2871",
+        "detail": "ad_11 in Chicago on Android had 62 net fulfilled units on $356.26, about $5.75 each. That placement is also ineligible."
+       },
+       {
+        "source_id": "outcome-report_2863",
+        "detail": "ad_11 on eligible Twin Cities iOS mobile had 22 net units, $8.57 each, against $4.96 for ad_09."
+       },
+       {
+        "source_id": "outcome-report_2860",
+        "detail": "Ordered units (244 for ad_09) are a funnel count and are not the net fulfilled outcome (38)."
+       }
+      ],
+      "rationale": "Put the full $125 into ad_09 on Twin Cities Facebook iOS mobile (scope_683). It delivered 38 net fulfilled units at $4.96 each, with 3.28% late fulfillment against a 6% limit. ad_11 cost $8.57 there. The breakdown that matters is placement by device and region: ad_11 looks stronger on desktop and in Chicago, but neither is eligible. No money is left over. A change in eligible placements or newer results there could change the plan."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L4tLJohzk1NArQn4gZ9qtE",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_09 in scope_683 gets $125, bound by remaining budget",
+     "ad_11 in scope_683 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_90",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_683"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_683"
+    },
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 38,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 38,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.28,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_683"
+    },
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 22,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.36,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_90",
+    "detail": "Maximize confirmed net fulfilled featured apple unit. The budget is $125, the late gift fulfillment rate must be <= 6% and the evidence cutoff is Dec 19."
+   },
+   {
+    "source_id": "scope_683",
+    "detail": "Eligible placement in Twin Cities. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_2861",
+    "detail": "ad_09 in Twin Cities: 38 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1427",
+    "detail": "ad_09 in Twin Cities: late gift fulfillment rate was 8 of 244 over 3 days."
+   },
+   {
+    "source_id": "delivery_1358",
+    "detail": "ad_09 ran in Twin Cities on Dec 4 and spent $188.62."
+   },
+   {
+    "source_id": "outcome-report_2863",
+    "detail": "ad_11 in Twin Cities: 22 qualifying outcomes. ad_11 on eligible Twin Cities iOS mobile had 22 net units, $8.57 each, against $4.96 for ad_09."
+   },
+   {
+    "source_id": "secondary-report_1428",
+    "detail": "ad_11 in Twin Cities: late gift fulfillment rate was 8 of 238 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2867",
+    "detail": "ad_11 on Twin Cities desktop had 46 net fulfilled units on $188.62, about $4.10 each. That placement is ineligible, so it does not support spend."
+   },
+   {
+    "source_id": "outcome-report_2871",
+    "detail": "ad_11 in Chicago on Android had 62 net fulfilled units on $356.26, about $5.75 each. That placement is also ineligible."
+   },
+   {
+    "source_id": "outcome-report_2860",
+    "detail": "Ordered units (244 for ad_09) are a funnel count and are not the net fulfilled outcome (38)."
+   }
+  ],
+  "rationale": "Put the full $125 into ad_09 on Twin Cities Facebook iOS mobile (scope_683). It delivered 38 net fulfilled units at $4.96 each, with 3.28% late fulfillment against a 6% limit. ad_11 cost $8.57 there. The breakdown that matters is placement by device and region: ad_11 looks stronger on desktop and in Chicago, but neither is eligible. No money is left over. A change in eligible placements or newer results there could change the plan."
+ }
+}

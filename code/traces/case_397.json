@@ -1,0 +1,501 @@
+{
+ "case_id": "case_397",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 34.2,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 15879,
+     "cache_read": 73790,
+     "output": 4050,
+     "cost_usd": 0.111419
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01Lt8Yqf9rr8TWynDfBUG9Fk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Lt8Yqf9rr8TWynDfBUG9Fk",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_397\",\"campaign_id\":\"campaign_27\",\"question\":\"A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-05-07\",\"decision_deadline\":\"2026-05-11\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_1277\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Adults checking which featured Creme Bars are in stock nearby\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1278\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Adults checking which featured Creme Bars are in stock nearby\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_869\",\"scope_id\":\"scope_1277\",\"ad_id\":\"ad_208\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-04\",\"reported_on\":\"2026-05-04\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_871\",\"scope_id\":\"scope_1277\",\"ad_id\":\"ad_209\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-04\",\"reported_on\":\"2026-05-04\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_873\",\"scope_id\":\"scope_1277\",\"ad_id\":\"ad_208\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-06\",\"reported_on\":\"2026-05-06\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_874\",\"scope_id\":\"scope_1277\",\"ad_id\":\"ad_209\",\"max_spend_usd\":160.0,\"effective_on\":\"2026-05-06\",\"reported_on\":\"2026-05-06\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_130\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_208\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-15s-1419606686685883.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_209\",\"brand\":\"Hershey’s\",\"source\":\"campaign\",\"copy\":\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\",\"cta\":\"Shop Now\",\"media\":[\"creme-bars-6s-1071196952278470.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XaLoJDxGdKtDQDnCyUQnzy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XaLoJDxGdKtDQDnCyUQnzy",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"featured_bar_substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2232\",\"ad_id\":\"ad_208\",\"scope_id\":\"scope_1277\",\"delivery_date\":\"2026-04-24\",\"impressions\":65523,\"clicks\":1581,\"spend_usd\":791.44,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.41,\"reports\":[{\"report_id\":\"outcome-report_4690\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-04-29\"},{\"report_id\":\"outcome-report_4691\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_5252\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":101,\"reported_on\":\"2026-05-07\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2260\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":24,\"denominator\":368,\"window_days\":3,\"reported_on\":\"2026-05-03\",\"rate_pct\":6.52}],\"played_window_s\":[0.0,3.1],\"video_segments\":[{\"id\":\"video-segment_609\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":15070,\"reached_end\":11905,\"cta_clicks\":47,\"cta_clicks_per_100_starts\":0.31,\"retention_pct\":79.0},{\"id\":\"video-segment_610\",\"from_s\":1.0,\"to_s\":2.219,\"starts\":11905,\"reached_end\":9343,\"cta_clicks\":79,\"cta_clicks_per_100_starts\":0.66,\"retention_pct\":78.48},{\"id\":\"video-segment_611\",\"from_s\":2.219,\"to_s\":3.1,\"starts\":9343,\"reached_end\":8288,\"cta_clicks\":63,\"cta_clicks_per_100_starts\":0.67,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_2233\",\"ad_id\":\"ad_209\",\"scope_id\":\"scope_1277\",\"delivery_date\":\"2026-04-24\",\"impressions\":68196,\"clicks\":2059,\"spend_usd\":791.44,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.02,\"reports\":[{\"report_id\":\"outcome-report_4692\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":378,\"reported_on\":\"2026-04-27\"},{\"report_id\":\"outcome-report_4693\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_5253\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":75,\"reported_on\":\"2026-05-07\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2261\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":32,\"denominator\":432,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"rate_pct\":7.41}],\"played_window_s\":[0.0,3.1],\"video_segments\":[{\"id\":\"video-segment_612\",\"from_s\":0.0,\"to_s\":1.0,\"starts\":15685,\"reached_end\":12391,\"cta_clicks\":61,\"cta_clicks_per_100_starts\":0.39,\"retention_pct\":79.0},{\"id\":\"video-segment_613\",\"from_s\":1.0,\"to_s\":2.22,\"starts\":12391,\"reached_end\":9724,\"cta_clicks\":102,\"cta_clicks_per_100_starts\":0.82,\"retention_pct\":78.48},{\"id\":\"video-segment_614\",\"from_s\":2.22,\"to_s\":3.1,\"starts\":9724,\"reached_end\":8626,\"cta_clicks\":82,\"cta_clicks_per_100_starts\":0.84,\"retention_pct\":88.71}]},{\"delivery_id\":\"delivery_2234\",\"ad_id\":\"ad_130\",\"scope_id\":\"scope_1278\",\"delivery_date\":\"2026-04-12\",\"impressions\":50487,\"clicks\":2186,\"spend_usd\":677.04,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":4.33,\"reports\":[{\"report_id\":\"outcome-report_4694\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":973,\"reported_on\":\"2026-04-14\"},{\"report_id\":\"outcome-report_4695\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":147,\"reported_on\":\"2026-04-17\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2262\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":70,\"denominator\":973,\"window_days\":3,\"reported_on\":\"2026-04-17\",\"rate_pct\":7.19}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_208\",\"scope_id\":\"scope_1277\",\"delivery_ids\":[\"delivery_2232\"],\"spend_usd\":791.44,\"qualifying_outcomes\":101,\"cost_per_outcome\":7.836,\"primary_value\":7.836,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":368,\"secondary_rate_pct\":6.5217,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_209\",\"scope_id\":\"scope_1277\",\"delivery_ids\":[\"delivery_2233\"],\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"cost_per_outcome\":10.5525,\"primary_value\":10.5525,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":432,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01SMTaovpMeswXjPCGvCzkpW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01SMTaovpMeswXjPCGvCzkpW",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_397\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_208\",\"scope_id\":\"scope_1277\",\"delivery_ids\":[\"delivery_2232\"],\"spend_usd\":791.44,\"qualifying_outcomes\":101,\"cost_per_outcome\":7.836,\"primary_value\":7.836,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":368,\"secondary_rate_pct\":6.5217,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5252\"],\"secondary_report_ids\":[\"secondary-report_2260\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2232\",\"scope_id\":\"scope_1277\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2232 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-05-06\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_209\",\"scope_id\":\"scope_1277\",\"delivery_ids\":[\"delivery_2233\"],\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"cost_per_outcome\":10.5525,\"primary_value\":10.5525,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":432,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5253\"],\"secondary_report_ids\":[\"secondary-report_2261\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_2233\",\"scope_id\":\"scope_1277\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2233 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-05-06\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":0.743,\"low\":0.551,\"high\":1.001,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01KjnrRmEFBxCkjMp1KBvHYy",
+     "input": {
+      "ad_id": "ad_208",
+      "delivery_id": "delivery_2232"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KjnrRmEFBxCkjMp1KBvHYy",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_208\", \"copy\": \"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": \"Only 00:00.0 to 00:03.1 is recorded as played in delivery_2232.\"}",
+      "creme-bars-15s-1419606686685883.mp4: 15.0s video, frames left to right then down at 00:00.2, 00:00.6, 00:01.0, 00:01.4, 00:01.7, 00:02.1, 00:02.5, 00:02.9",
+      "[image, 97472 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_015rbd2ofZGoEF14VUBrkG7b",
+     "input": {
+      "ad_id": "ad_209",
+      "delivery_id": "delivery_2233"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015rbd2ofZGoEF14VUBrkG7b",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_209\", \"copy\": \"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": \"Only 00:00.0 to 00:03.1 is recorded as played in delivery_2233.\"}",
+      "creme-bars-6s-1071196952278470.mp4: 6.1s video, frames left to right then down at 00:00.2, 00:00.6, 00:01.0, 00:01.4, 00:01.7, 00:02.1, 00:02.5, 00:02.9",
+      "[image, 92708 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_014riEDrZ3fMAyXEeY54z4j3",
+     "input": {
+      "ad_id": "ad_208",
+      "delivery_id": "delivery_2232",
+      "start_s": 0,
+      "end_s": 1
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_011snN4kPNR2owR9kA3fqfn9",
+     "input": {
+      "ad_id": "ad_209",
+      "delivery_id": "delivery_2233",
+      "start_s": 0,
+      "end_s": 1
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014riEDrZ3fMAyXEeY54z4j3",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_208\", \"copy\": \"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "creme-bars-15s-1419606686685883.mp4: 15.0s video, frames left to right then down at 00:00.1, 00:00.2, 00:00.3, 00:00.4, 00:00.6, 00:00.7, 00:00.8, 00:00.9",
+      "[image, 110315 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011snN4kPNR2owR9kA3fqfn9",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_209\", \"copy\": \"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "creme-bars-6s-1071196952278470.mp4: 6.1s video, frames left to right then down at 00:00.1, 00:00.2, 00:00.3, 00:00.4, 00:00.6, 00:00.7, 00:00.8, 00:00.9",
+      "[image, 94052 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_0136LSEegdxBTi4sfzcubTDf",
+     "input": {
+      "governing_reports": {
+       "delivery_2232": "outcome-report_5252",
+       "delivery_2233": "outcome-report_5253"
+      },
+      "exclusions": [
+       {
+        "ad_id": "ad_208",
+        "scope_id": "scope_1277",
+        "reason": "In the played opening second the bar starts partly in the bag and, once raised, only HERSHEY’S is clearly readable; the Salted Caramel Creme flavor label is not legible.",
+        "condition_quote": "requires a legible Salted Caramel Creme wrapper in the opening second"
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0136LSEegdxBTi4sfzcubTDf",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1277\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_209 in scope_1277 gets $160, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_208\",\"scope_id\":\"scope_1277\",\"spend_usd\":791.44,\"qualifying_outcomes\":101,\"cost_per_outcome\":7.836,\"primary_value\":7.836,\"secondary_rate_pct\":6.5217,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0,\"blocked_because\":[\"excluded by you: In the played opening second the bar starts partly in the bag and, once raised, only HERSHEY’S is clearly readable; the Salted Caramel Creme flavor label is not legible.\"]},{\"ad_id\":\"ad_209\",\"scope_id\":\"scope_1277\",\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"cost_per_outcome\":10.5525,\"primary_value\":10.5525,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":160.0,\"ad_cap_usd\":160.0}],\"rules\":{\"governing_reports\":{\"delivery_2232\":\"outcome-report_5252\",\"delivery_2233\":\"outcome-report_5253\"},\"exclusions\":[{\"ad_id\":\"ad_208\",\"scope_id\":\"scope_1277\",\"reason\":\"In the played opening second the bar starts partly in the bag and, once raised, only HERSHEY’S is clearly readable; the Salted Caramel Creme flavor label is not legible.\",\"condition_quote\":\"requires a legible Salted Caramel Creme wrapper in the opening second\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01QNBkTKPQvUewhfRESUc3Ey",
+     "input": {
+      "rationale": "Run ad_209 in the Northeast with all $160. It shows a legible Salted Caramel Creme wrapper from the first frame. ad_208 was cheaper, $7.84 versus $10.55 per retained basket, but its flavor label is not clearly readable in the opening second. Both met the 10% substitution limit. The cost gap covers the whole video and could be chance. Next, test holding Salted Caramel through 00:03.1. A ad_208 edit with a readable opening label and signed clearance could change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_209",
+        "element": "Opening shot (keep)",
+        "proposed_change": "Ship the delivered 6s asset with the hand-held Salted Caramel Creme wrapper filling the first second, with the same caption and \"Shop Now\" CTA.",
+        "reason": "It meets the signed handoff's flavor-first requirement.",
+        "reference": "00:00.1–00:01.0: hand holds the wrapper against a moving train; \"Salted Caramel Creme\" is readable.",
+        "source_id": "ad-limit_874"
+       },
+       {
+        "ad_variant_id": "ad_208",
+        "element": "Opening second (not cleared)",
+        "proposed_change": "Do not run as delivered. For a future edit, open on a close, steady shot of the Salted Caramel Creme wrapper with the flavor name readable before 00:01.0, then get clearance.",
+        "reason": "The bar starts partly in the bag and is then held small, so only HERSHEY'S reads clearly.",
+        "reference": "00:00.1–00:00.3: bar coming out of the bag; 00:00.6–00:00.9: raised wrapper with a small, uncertain flavor label.",
+        "source_id": "ad-limit_873"
+       },
+       {
+        "ad_variant_id": "ad_209",
+        "element": "Second shot (test only)",
+        "proposed_change": "Make a variant that replaces the Affogato hand shot with a continuation of the Salted Caramel hand shot up to 00:03.1. Keep the first second, caption, CTA and destination unchanged.",
+        "reason": "This tests whether one flavor or two earns more retained baskets. It is a hypothesis; the finished A/B did not isolate it.",
+        "reference": "00:01.4–00:02.9: the wrapper switches to Affogato.",
+        "source_id": "delivery_2233"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_397",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Whole video presentation: ad_208 (15s asset, rider takes out, shows and bites the bar in the played 3.1s) versus ad_209 (6s asset, hand-held Salted Caramel then Affogato wrappers)"
+        ],
+        "held_fixed": [
+         "Eligible randomized Northeast audience",
+         "Placement",
+         "Delivery date",
+         "Qualifying cohort",
+         "Offer",
+         "Destination",
+         "Caption and Shop Now CTA",
+         "Spend of $791.44 per arm"
+        ],
+        "finding": "arm_01 (ad_208): $791.44, 101 retained baskets, $7.84 each, substitution 6.52% (24/368), meets the 10% limit. arm_02 (ad_209): $791.44, 75 retained baskets, $10.55 each, substitution 7.41% (32/432), meets the limit. ad_209 earned 0.74 times the baskets per dollar (interval 0.55 to 1.00), so chance cannot be ruled out. The result applies to the whole ad, not to any single element, and to this Northeast audience. ad_209 had more clicks (3.02% versus 2.41%), which does not replace baskets."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "two_flavor_control",
+         "single_flavor"
+        ],
+        "varied": [
+         "Shot from about 00:01.4 to 00:03.1: Affogato wrapper (control, ad_209 as delivered) versus continued Salted Caramel Creme wrapper"
+        ],
+        "held_fixed": [
+         "Legible Salted Caramel Creme wrapper in the opening second",
+         "Northeast eligible audience",
+         "YouTube in-feed, mobile iOS placement",
+         "Offer",
+         "Destination",
+         "Caption",
+         "Shop Now CTA",
+         "Dates",
+         "Equal spend per arm",
+         "Retained-basket definition and measurement window"
+        ],
+        "decision_rule": "Switch to single_flavor only if it lowers cost per retained basket with an interval that excludes no difference and its substitution rate is 10% or less. If the result is unclear, keep ad_209 as delivered. If substitution is above 10% or still pending, do not switch.",
+        "timing": "Draft for a later flight after approval of the edit; it does not change today's $160. No test price or sample requirement has been given, so cost and feasibility are not estimated."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_874",
+        "detail": "In-force handoff requiring a legible Salted Caramel Creme wrapper in the opening second, applied to the played footage."
+       },
+       {
+        "source_id": "ad-limit_873",
+        "detail": "The same requirement attached to ad_208; its dollar cap does not by itself clear the creative."
+       },
+       {
+        "source_id": "ad-limit_871",
+        "detail": "Superseded preliminary spec that asked for a rider visibly holding the bar; it no longer binds."
+       },
+       {
+        "source_id": "outcome-report_5252",
+        "detail": "Final deduplicated count of 101 for ad_208 replaces the earlier 105."
+       },
+       {
+        "source_id": "outcome-report_5253",
+        "detail": "Final deduplicated count of 75 for ad_209 replaces the earlier 105."
+       },
+       {
+        "source_id": "ab-test_397",
+        "detail": "Randomized comparison: outcomes per dollar ratio 0.743, interval 0.551 to 1.001."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QNBkTKPQvUewhfRESUc3Ey",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "The plan for case_397 has been submitted and accepted, so I'm wrapping up.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_2232": "outcome-report_5252",
+      "delivery_2233": "outcome-report_5253"
+     },
+     "exclusions": [
+      {
+       "ad_id": "ad_208",
+       "scope_id": "scope_1277",
+       "reason": "In the played opening second the bar starts partly in the bag and, once raised, only HERSHEY’S is clearly readable; the Salted Caramel Creme flavor label is not legible.",
+       "condition_quote": "requires a legible Salted Caramel Creme wrapper in the opening second"
+      }
+     ]
+    },
+    "steps": [
+     "ad_209 in scope_1277 gets $160, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_208",
+     "ad_209",
+     "ad_208",
+     "ad_209"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_397",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_209",
+    "scope": {
+     "scope_id": "scope_1277"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_208",
+    "scope": {
+     "scope_id": "scope_1277"
+    },
+    "spend_usd": 791.44,
+    "qualifying_outcomes": 101,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.84,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_209",
+    "scope": {
+     "scope_id": "scope_1277"
+    },
+    "spend_usd": 791.44,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_209",
+    "element": "Opening shot (keep)",
+    "proposed_change": "Ship the delivered 6s asset with the hand-held Salted Caramel Creme wrapper filling the first second, with the same caption and \"Shop Now\" CTA.",
+    "reason": "It meets the signed handoff's flavor-first requirement.",
+    "reference": "00:00.1–00:01.0: hand holds the wrapper against a moving train; \"Salted Caramel Creme\" is readable.",
+    "source_id": "ad-limit_874"
+   },
+   {
+    "ad_variant_id": "ad_208",
+    "element": "Opening second (not cleared)",
+    "proposed_change": "Do not run as delivered. For a future edit, open on a close, steady shot of the Salted Caramel Creme wrapper with the flavor name readable before 00:01.0, then get clearance.",
+    "reason": "The bar starts partly in the bag and is then held small, so only HERSHEY'S reads clearly.",
+    "reference": "00:00.1–00:00.3: bar coming out of the bag; 00:00.6–00:00.9: raised wrapper with a small, uncertain flavor label.",
+    "source_id": "ad-limit_873"
+   },
+   {
+    "ad_variant_id": "ad_209",
+    "element": "Second shot (test only)",
+    "proposed_change": "Make a variant that replaces the Affogato hand shot with a continuation of the Salted Caramel hand shot up to 00:03.1. Keep the first second, caption, CTA and destination unchanged.",
+    "reason": "This tests whether one flavor or two earns more retained baskets. It is a hypothesis; the finished A/B did not isolate it.",
+    "reference": "00:01.4–00:02.9: the wrapper switches to Affogato.",
+    "source_id": "delivery_2233"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_397",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Whole video presentation: ad_208 (15s asset, rider takes out, shows and bites the bar in the played 3.1s) versus ad_209 (6s asset, hand-held Salted Caramel then Affogato wrappers)"
+    ],
+    "held_fixed": [
+     "Eligible randomized Northeast audience",
+     "Placement",
+     "Delivery date",
+     "Qualifying cohort",
+     "Offer",
+     "Destination",
+     "Caption and Shop Now CTA",
+     "Spend of $791.44 per arm"
+    ],
+    "finding": "arm_01 (ad_208): $791.44, 101 retained baskets, $7.84 each, substitution 6.52% (24/368), meets the 10% limit. arm_02 (ad_209): $791.44, 75 retained baskets, $10.55 each, substitution 7.41% (32/432), meets the limit. ad_209 earned 0.74 times the baskets per dollar (interval 0.55 to 1.00), so chance cannot be ruled out. The result applies to the whole ad, not to any single element, and to this Northeast audience. ad_209 had more clicks (3.02% versus 2.41%), which does not replace baskets."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "two_flavor_control",
+     "single_flavor"
+    ],
+    "varied": [
+     "Shot from about 00:01.4 to 00:03.1: Affogato wrapper (control, ad_209 as delivered) versus continued Salted Caramel Creme wrapper"
+    ],
+    "held_fixed": [
+     "Legible Salted Caramel Creme wrapper in the opening second",
+     "Northeast eligible audience",
+     "YouTube in-feed, mobile iOS placement",
+     "Offer",
+     "Destination",
+     "Caption",
+     "Shop Now CTA",
+     "Dates",
+     "Equal spend per arm",
+     "Retained-basket definition and measurement window"
+    ],
+    "decision_rule": "Switch to single_flavor only if it lowers cost per retained basket with an interval that excludes no difference and its substitution rate is 10% or less. If the result is unclear, keep ad_209 as delivered. If substitution is above 10% or still pending, do not switch.",
+    "timing": "Draft for a later flight after approval of the edit; it does not change today's $160. No test price or sample requirement has been given, so cost and feasibility are not estimated."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_397",
+    "detail": "Lower cost per retained order with featured creme bar. The budget is $160, the featured bar substitution rate must be <= 10% and the evidence cutoff is May 7."
+   },
+   {
+    "source_id": "scope_1277",
+    "detail": "Eligible placement in Northeast. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_5252",
+    "detail": "ad_208 in Northeast: 101 qualifying outcomes. Final deduplicated count of 101 for ad_208 replaces the earlier 105."
+   },
+   {
+    "source_id": "secondary-report_2260",
+    "detail": "ad_208 in Northeast: featured bar substitution rate was 24 of 368 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_873",
+    "detail": "ad_208 in Northeast is capped at $160 at the cutoff. The same requirement attached to ad_208; its dollar cap does not by itself clear the creative."
+   },
+   {
+    "source_id": "outcome-report_5253",
+    "detail": "ad_209 in Northeast: 75 qualifying outcomes. Final deduplicated count of 75 for ad_209 replaces the earlier 105."
+   },
+   {
+    "source_id": "secondary-report_2261",
+    "detail": "ad_209 in Northeast: featured bar substitution rate was 32 of 432 over 3 days."
+   },
+   {
+    "source_id": "delivery_2233",
+    "detail": "ad_209 ran in Northeast on Apr 24 and spent $791.44."
+   },
+   {
+    "source_id": "ad-limit_874",
+    "detail": "ad_209 in Northeast is capped at $160 at the cutoff. In-force handoff requiring a legible Salted Caramel Creme wrapper in the opening second, applied to the played footage."
+   },
+   {
+    "source_id": "ad-limit_871",
+    "detail": "Superseded preliminary spec that asked for a rider visibly holding the bar; it no longer binds."
+   },
+   {
+    "source_id": "ab-test_397",
+    "detail": "Randomized comparison: outcomes per dollar ratio 0.743, interval 0.551 to 1.001."
+   }
+  ],
+  "rationale": "Run ad_209 in the Northeast with all $160. It shows a legible Salted Caramel Creme wrapper from the first frame. ad_208 was cheaper, $7.84 versus $10.55 per retained basket, but its flavor label is not clearly readable in the opening second. Both met the 10% substitution limit. The cost gap covers the whole video and could be chance. Next, test holding Salted Caramel through 00:03.1. A ad_208 edit with a readable opening label and signed clearance could change the plan."
+ }
+}

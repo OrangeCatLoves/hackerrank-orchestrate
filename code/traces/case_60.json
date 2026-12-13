@@ -1,0 +1,224 @@
+{
+ "case_id": "case_60",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 9.2,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4438,
+     "cache_read": 29526,
+     "output": 732,
+     "cost_usd": 0.0280406
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01NvfF2Q9jpqRijXxqSnGrAb",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NvfF2Q9jpqRijXxqSnGrAb",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_60\",\"campaign_id\":\"campaign_16\",\"question\":\"Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\",\"as_of\":\"2026-05-23\",\"decision_deadline\":\"2026-05-25\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_eligible_in_store_purchase\",\"secondary_metric\":\"invalid_campaign_code_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amul · Bring people to a new Amul parlour\\n\\n- **Campaign ID** `campaign_16`\\n\\n## What the campaign is about\\n\\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified in-store purchase.\\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\\n\\n## Budget\\n\\n- **Total budget** USD 450.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\\n\",\"scopes\":[{\"scope_id\":\"scope_342\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"People searching for directions to a participating parlour\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":null},{\"scope_id\":\"scope_343\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"People searching for directions to a participating parlour\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_344\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"People searching for directions to a participating parlour\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_71\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"cta\":\"Learn more\",\"media\":[\"nashik-scooping-parlour-1931441694681199.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_72\",\"brand\":\"Amul\",\"source\":\"campaign\",\"copy\":\"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\",\"cta\":\"Learn more\",\"media\":[\"parbhani-parlour-1705825387657865.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01FV9H7TPxjvJkGiNBe11JKi",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FV9H7TPxjvJkGiNBe11JKi",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"invalid_campaign_code_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_834\",\"ad_id\":\"ad_72\",\"scope_id\":\"scope_342\",\"delivery_date\":\"2026-03-30\",\"impressions\":82166,\"clicks\":2089,\"spend_usd\":373.48,\"region\":\"Parbhani\",\"eligible_scope\":true,\"click_through_rate_pct\":2.54,\"reports\":[{\"report_id\":\"outcome-report_1672\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":576,\"reported_on\":\"2026-04-02\"},{\"report_id\":\"outcome-report_1673\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-04-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_903\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":44,\"denominator\":400,\"window_days\":3,\"reported_on\":\"2026-04-04\",\"rate_pct\":11.0}]},{\"delivery_id\":\"delivery_835\",\"ad_id\":\"ad_71\",\"scope_id\":\"scope_343\",\"delivery_date\":\"2026-03-30\",\"impressions\":91348,\"clicks\":1737,\"spend_usd\":373.48,\"region\":\"Nashik\",\"eligible_scope\":true,\"click_through_rate_pct\":1.9,\"reports\":[{\"report_id\":\"outcome-report_1674\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":440,\"reported_on\":\"2026-04-01\"},{\"report_id\":\"outcome-report_1675\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":40,\"reported_on\":\"2026-04-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_904\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":32,\"denominator\":400,\"window_days\":3,\"reported_on\":\"2026-04-03\",\"rate_pct\":8.0}]},{\"delivery_id\":\"delivery_836\",\"ad_id\":\"ad_72\",\"scope_id\":\"scope_344\",\"delivery_date\":\"2026-03-18\",\"impressions\":85340,\"clicks\":3094,\"spend_usd\":466.84,\"region\":\"Nashik\",\"eligible_scope\":false,\"click_through_rate_pct\":3.63,\"reports\":[{\"report_id\":\"outcome-report_1676\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":384,\"reported_on\":\"2026-03-19\"},{\"report_id\":\"outcome-report_1677\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-03-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_905\",\"metric\":\"invalid_campaign_code_rate\",\"numerator\":27,\"denominator\":300,\"window_days\":3,\"reported_on\":\"2026-03-22\",\"rate_pct\":9.0}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_72\",\"scope_id\":\"scope_342\",\"delivery_ids\":[\"delivery_834\"],\"spend_usd\":373.48,\"qualifying_outcomes\":60,\"cost_per_outcome\":6.2247,\"primary_value\":6.2247,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":44,\"secondary_denominator\":400,\"secondary_rate_pct\":11.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_343\",\"delivery_ids\":[\"delivery_835\"],\"spend_usd\":373.48,\"qualifying_outcomes\":40,\"cost_per_outcome\":9.337,\"primary_value\":9.337,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":400,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01T2aNc9yp9Mch4S5XJc9iWw",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01T2aNc9yp9Mch4S5XJc9iWw",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_012aut8NCa4uNkjqkK1oG1VU",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012aut8NCa4uNkjqkK1oG1VU",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_343\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_71 in scope_343 gets $150, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_72\",\"scope_id\":\"scope_342\",\"spend_usd\":373.48,\"qualifying_outcomes\":60,\"cost_per_outcome\":6.2247,\"primary_value\":6.2247,\"secondary_rate_pct\":11.0,\"meets_limit\":false,\"blocked_because\":[\"invalid_campaign_code_rate 11.00% breaks <=10%\"]},{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_343\",\"spend_usd\":373.48,\"qualifying_outcomes\":40,\"cost_per_outcome\":9.337,\"primary_value\":9.337,\"secondary_rate_pct\":8.0,\"meets_limit\":true,\"scope_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01TBidvob8j3bJ7EffPDigVo",
+     "input": {
+      "rationale": "Put the full $150 into ad_71 in Nashik. It produced 40 receipt-verified purchases from $373.48, $9.34 each, with an 8% invalid-code rate. ad_72 in Parbhani was cheaper at $6.22, but its 11% rate breaks the 10% cap. ad_72's Nashik results come from an ineligible placement. Nothing is left over. An updated eligible ad_72 result at 10% or lower could change this.",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "secondary-report_903",
+        "detail": "ad_72 in Parbhani had 44 invalid codes of 400 (11%), above the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1673",
+        "detail": "ad_72 in Parbhani had 60 verified purchases on $373.48, cheaper per purchase but blocked by the invalid-code rate."
+       },
+       {
+        "source_id": "outcome-report_1677",
+        "detail": "ad_72's Nashik delivery (delivery_836) is in the ineligible scope_344 and cannot justify spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01TBidvob8j3bJ7EffPDigVo",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_71 in scope_343 gets $150, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_60",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_343"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_342"
+    },
+    "spend_usd": 373.48,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.22,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 11.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_343"
+    },
+    "spend_usd": 373.48,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.34,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_60",
+    "detail": "Lower cost per verified eligible in store purchase. The budget is $150, the invalid campaign code rate must be <= 10% and the evidence cutoff is May 23."
+   },
+   {
+    "source_id": "scope_342",
+    "detail": "Eligible placement in Parbhani. No scope spend cap."
+   },
+   {
+    "source_id": "scope_343",
+    "detail": "Eligible placement in Nashik. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_1673",
+    "detail": "ad_72 in Parbhani: 60 qualifying outcomes. ad_72 in Parbhani had 60 verified purchases on $373.48, cheaper per purchase but blocked by the invalid-code rate."
+   },
+   {
+    "source_id": "secondary-report_903",
+    "detail": "ad_72 in Parbhani: invalid campaign code rate was 44 of 400 over 3 days. ad_72 in Parbhani had 44 invalid codes of 400 (11%), above the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_1675",
+    "detail": "ad_71 in Nashik: 40 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_904",
+    "detail": "ad_71 in Nashik: invalid campaign code rate was 32 of 400 over 3 days."
+   },
+   {
+    "source_id": "delivery_835",
+    "detail": "ad_71 ran in Nashik on Mar 30 and spent $373.48."
+   },
+   {
+    "source_id": "outcome-report_1677",
+    "detail": "ad_72's Nashik delivery (delivery_836) is in the ineligible scope_344 and cannot justify spend."
+   }
+  ],
+  "rationale": "Put the full $150 into ad_71 in Nashik. It produced 40 receipt-verified purchases from $373.48, $9.34 each, with an 8% invalid-code rate. ad_72 in Parbhani was cheaper at $6.22, but its 11% rate breaks the 10% cap. ad_72's Nashik results come from an ineligible placement. Nothing is left over. An updated eligible ad_72 result at 10% or lower could change this."
+ }
+}

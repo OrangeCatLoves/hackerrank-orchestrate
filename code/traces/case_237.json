@@ -1,0 +1,335 @@
+{
+ "case_id": "case_237",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 23.1,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 11974,
+     "cache_read": 67638,
+     "output": 1703,
+     "cost_usd": 0.0717138
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01LMp7QY76bkFonWW7NvhkpH",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LMp7QY76bkFonWW7NvhkpH",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_237\",\"campaign_id\":\"campaign_04\",\"question\":\"We need a London Cadbury Secret Santa placement that works without sound. Check the signed production note against what is actually visible in the first seconds. Which version is bookable, and which on-screen wording must be retained? A claim counts after an eligible participant receives confirmation that their bar will be sent.\",\"as_of\":\"2026-12-11\",\"decision_deadline\":\"2026-12-13\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"secondary_metric\":\"rejected_eligible_area_claim_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\",\"scopes\":[{\"scope_id\":\"scope_1181\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"People looking for a participating Secret Santa poster\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1182\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"People looking for a participating Secret Santa poster\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_673\",\"scope_id\":\"scope_1181\",\"ad_id\":\"ad_23\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-07\",\"reported_on\":\"2026-12-07\",\"reason\":\"The initial request was for the live postal booth cut.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_676\",\"scope_id\":\"scope_1181\",\"ad_id\":\"ad_21\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-07\",\"reported_on\":\"2026-12-07\",\"reason\":\"The initial request was for the live postal booth cut.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_674\",\"scope_id\":\"scope_1181\",\"ad_id\":\"ad_23\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-10\",\"reported_on\":\"2026-12-10\",\"reason\":\"Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_677\",\"scope_id\":\"scope_1181\",\"ad_id\":\"ad_21\",\"max_spend_usd\":135.0,\"effective_on\":\"2026-12-10\",\"reported_on\":\"2026-12-10\",\"reason\":\"Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_18\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_20\",\"brand\":\"Lindt\",\"source\":\"peer\",\"copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\",\"cta\":\"Shop Now\",\"media\":[\"christmas-gifts-delivered-1155160400293009.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_21\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-jeff-6s-1654608049659933.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_23\",\"brand\":\"Cadbury\",\"source\":\"campaign\",\"copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media\":[\"secret-santa-shushing-santa-10s-4489686971290814.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01MyavBuw9ErktSMmiTkazTP",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MyavBuw9ErktSMmiTkazTP",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"rejected_eligible_area_claim_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2100\",\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1181\",\"delivery_date\":\"2026-11-29\",\"impressions\":49139,\"clicks\":1085,\"spend_usd\":554.64,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.21,\"reports\":[{\"report_id\":\"outcome-report_4411\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":360,\"reported_on\":\"2026-11-30\"},{\"report_id\":\"outcome-report_4412\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-12-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2149\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":18,\"denominator\":360,\"window_days\":3,\"reported_on\":\"2026-12-03\",\"rate_pct\":5.0}],\"played_window_s\":[0.0,6.059],\"video_segments\":[{\"id\":\"video-segment_452\",\"from_s\":0.0,\"to_s\":1.5,\"starts\":13986,\"reached_end\":11730,\"cta_clicks\":68,\"cta_clicks_per_100_starts\":0.49,\"retention_pct\":83.87},{\"id\":\"video-segment_453\",\"from_s\":1.5,\"to_s\":3.3,\"starts\":11730,\"reached_end\":10744,\"cta_clicks\":91,\"cta_clicks_per_100_starts\":0.78,\"retention_pct\":91.59},{\"id\":\"video-segment_454\",\"from_s\":3.3,\"to_s\":4.8,\"starts\":10744,\"reached_end\":9897,\"cta_clicks\":153,\"cta_clicks_per_100_starts\":1.42,\"retention_pct\":92.12},{\"id\":\"video-segment_476\",\"from_s\":4.8,\"to_s\":6.059,\"starts\":9897,\"reached_end\":9180,\"cta_clicks\":54,\"cta_clicks_per_100_starts\":0.55,\"retention_pct\":92.76}]},{\"delivery_id\":\"delivery_2101\",\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1181\",\"delivery_date\":\"2026-11-29\",\"impressions\":65256,\"clicks\":1820,\"spend_usd\":554.64,\"region\":\"Greater London\",\"eligible_scope\":true,\"click_through_rate_pct\":2.79,\"reports\":[{\"report_id\":\"outcome-report_4413\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":264,\"reported_on\":\"2026-11-30\"},{\"report_id\":\"outcome-report_4414\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-12-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2150\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":12,\"denominator\":264,\"window_days\":3,\"reported_on\":\"2026-12-02\",\"rate_pct\":4.55}],\"played_window_s\":[0.0,10.005],\"video_segments\":[{\"id\":\"video-segment_455\",\"from_s\":0.0,\"to_s\":1.2,\"starts\":9186,\"reached_end\":7936,\"cta_clicks\":118,\"cta_clicks_per_100_starts\":1.28,\"retention_pct\":86.39},{\"id\":\"video-segment_456\",\"from_s\":1.2,\"to_s\":4.0,\"starts\":7936,\"reached_end\":7103,\"cta_clicks\":78,\"cta_clicks_per_100_starts\":0.98,\"retention_pct\":89.5},{\"id\":\"video-segment_477\",\"from_s\":4.0,\"to_s\":10.005,\"starts\":7103,\"reached_end\":4271,\"cta_clicks\":304,\"cta_clicks_per_100_starts\":4.28,\"retention_pct\":60.13}]},{\"delivery_id\":\"delivery_2102\",\"ad_id\":\"ad_18\",\"scope_id\":\"scope_1182\",\"delivery_date\":\"2026-11-15\",\"impressions\":51886,\"clicks\":2514,\"spend_usd\":612.72,\"region\":\"West Midlands\",\"eligible_scope\":false,\"click_through_rate_pct\":4.85,\"reports\":[{\"report_id\":\"outcome-report_4416\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":144,\"reported_on\":\"2026-11-18\"},{\"report_id\":\"outcome-report_4415\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":816,\"reported_on\":\"2026-11-18\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2151\",\"metric\":\"rejected_eligible_area_claim_rate\",\"numerator\":48,\"denominator\":816,\"window_days\":3,\"reported_on\":\"2026-11-19\",\"rate_pct\":5.88}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1181\",\"delivery_ids\":[\"delivery_2100\"],\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"cost_per_outcome\":5.1356,\"primary_value\":5.1356,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":18,\"secondary_denominator\":360,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1181\",\"delivery_ids\":[\"delivery_2101\"],\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"cost_per_outcome\":5.1356,\"primary_value\":5.1356,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":12,\"secondary_denominator\":264,\"secondary_rate_pct\":4.5455,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01RS6V5TGSHqFTT5Hvs1qQuQ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RS6V5TGSHqFTT5Hvs1qQuQ",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01HZDvHFVMMzWZjVBQ5KZ3EB",
+     "input": {
+      "ad_id": "ad_21",
+      "delivery_id": "delivery_2100"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01VDcSN4VLEsfiJkVaTVUe24",
+     "input": {
+      "ad_id": "ad_23",
+      "delivery_id": "delivery_2101"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HZDvHFVMMzWZjVBQ5KZ3EB",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_21\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": \"Only 00:00.0 to 00:06.1 is recorded as played in delivery_2100.\"}",
+      "secret-santa-jeff-6s-1654608049659933.mp4: 6.1s video, frames left to right then down at 00:00.4, 00:01.1, 00:01.9, 00:02.7, 00:03.4, 00:04.2, 00:04.9, 00:05.7",
+      "[image, 165794 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VDcSN4VLEsfiJkVaTVUe24",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_23\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": \"Only 00:00.0 to 00:10.0 is recorded as played in delivery_2101.\"}",
+      "secret-santa-shushing-santa-10s-4489686971290814.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 192347 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01VrNETQ7TrJntmFjuSjs6rV",
+     "input": {
+      "ad_id": "ad_23",
+      "delivery_id": "delivery_2101",
+      "start_s": 0,
+      "end_s": 1
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VrNETQ7TrJntmFjuSjs6rV",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_23\", \"copy\": \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\", \"cta\": \"Learn More\", \"note\": null}",
+      "secret-santa-shushing-santa-10s-4489686971290814.mp4: 10.0s video, frames left to right then down at 00:00.1, 00:00.2, 00:00.3, 00:00.4, 00:00.6, 00:00.7, 00:00.8, 00:00.9",
+      "[image, 146282 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Nky9cum2BpWvmAtCSxj8L3",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_1181",
+        "reason": "Opens on a live performer behind a postal booth and never shows the Search Cadbury Secret Santa line.",
+        "condition_quote": "A live performer opening is outside this booking."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Nky9cum2BpWvmAtCSxj8L3",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1181\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_23 in scope_1181 gets $135, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1181\",\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"cost_per_outcome\":5.1356,\"primary_value\":5.1356,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":135.0,\"blocked_because\":[\"excluded by you: Opens on a live performer behind a postal booth and never shows the Search Cadbury Secret Santa line.\"]},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_1181\",\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"cost_per_outcome\":5.1356,\"primary_value\":5.1356,\"secondary_rate_pct\":4.5455,\"meets_limit\":true,\"scope_cap_usd\":135.0,\"ad_cap_usd\":135.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_1181\",\"reason\":\"Opens on a live performer behind a postal booth and never shows the Search Cadbury Secret Santa line.\",\"condition_quote\":\"A live performer opening is outside this booking.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_012dpdn8Z62mKqxXysFLSEte",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_23",
+        "element": "Opening second and on-screen wording",
+        "proposed_change": "Book the silent graphic cut as shipped. Keep \"Send a free gift secretly to someone special.\" and \"Search Cadbury Secret Santa\" on screen from the first second. Do not add a live performer opening. Keep the existing terms footer.",
+        "reason": "The in-force note requires the gift promise and search line during the first second. Both are visible without sound.",
+        "reference": "00:00–00:01: headline fades in at top; \"Search Cadbury Secret Santa\" sits below the logo",
+        "source_id": "ad-limit_674"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_677",
+        "detail": "In-force note: silent graphic cut with gift promise and search line in the first second; a live performer opening is outside the booking."
+       },
+       {
+        "source_id": "ad_21",
+        "detail": "Played window opens on a postal booth with a live performer holding a \"Send a free gift secretly\" card, and shows no search line. It fails the note despite equal cost per claim (USD 5.14)."
+       },
+       {
+        "source_id": "delivery_2100",
+        "detail": "ad_21: USD 554.64, 108 confirmed claims, 5% rejected-area claim rate."
+       },
+       {
+        "source_id": "ad-limit_674",
+        "detail": "Replaces the superseded 7 December request for the live postal booth cut."
+       }
+      ],
+      "rationale": "Book ad_23, the silent graphic cut, in Greater London for USD 135.00. Keep \"Send a free gift secretly to someone special.\" and \"Search Cadbury Secret Santa\"; both appear within the first second. ad_23 cost USD 5.14 per confirmed claim, with 4.55% rejected-area claims against the 8% limit. ad_21 matched that cost but opens on a live performer and lacks the search line, so it is outside the booking. No budget is left over. A revised signed production note could change this choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012dpdn8Z62mKqxXysFLSEte",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "The plan for case_237 has been submitted and accepted: ad_23 in Greater London for $135.00. I'm now closing out with the required final reply.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_21",
+       "scope_id": "scope_1181",
+       "reason": "Opens on a live performer behind a postal booth and never shows the Search Cadbury Secret Santa line.",
+       "condition_quote": "A live performer opening is outside this booking."
+      }
+     ]
+    },
+    "steps": [
+     "ad_23 in scope_1181 gets $135, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_21",
+     "ad_23",
+     "ad_23"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_237",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_1181"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1181"
+    },
+    "spend_usd": 554.64,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_1181"
+    },
+    "spend_usd": 554.64,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 4.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_23",
+    "element": "Opening second and on-screen wording",
+    "proposed_change": "Book the silent graphic cut as shipped. Keep \"Send a free gift secretly to someone special.\" and \"Search Cadbury Secret Santa\" on screen from the first second. Do not add a live performer opening. Keep the existing terms footer.",
+    "reason": "The in-force note requires the gift promise and search line during the first second. Both are visible without sound.",
+    "reference": "00:00–00:01: headline fades in at top; \"Search Cadbury Secret Santa\" sits below the logo",
+    "source_id": "ad-limit_674"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_237",
+    "detail": "Lower cost per confirmed eligible gift claim. The budget is $135, the rejected eligible area claim rate must be <= 8% and the evidence cutoff is Dec 11."
+   },
+   {
+    "source_id": "scope_1181",
+    "detail": "Eligible placement in Greater London. Spend cap $135."
+   },
+   {
+    "source_id": "outcome-report_4412",
+    "detail": "ad_21 in Greater London: 108 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2149",
+    "detail": "ad_21 in Greater London: rejected eligible area claim rate was 18 of 360 over 3 days."
+   },
+   {
+    "source_id": "ad-limit_677",
+    "detail": "ad_21 in Greater London is capped at $135 at the cutoff. In-force note: silent graphic cut with gift promise and search line in the first second; a live performer opening is outside the booking."
+   },
+   {
+    "source_id": "outcome-report_4414",
+    "detail": "ad_23 in Greater London: 108 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2150",
+    "detail": "ad_23 in Greater London: rejected eligible area claim rate was 12 of 264 over 3 days."
+   },
+   {
+    "source_id": "delivery_2101",
+    "detail": "ad_23 ran in Greater London on Nov 29 and spent $554.64."
+   },
+   {
+    "source_id": "ad-limit_674",
+    "detail": "ad_23 in Greater London is capped at $135 at the cutoff. Replaces the superseded 7 December request for the live postal booth cut."
+   },
+   {
+    "source_id": "ad_21",
+    "detail": "Played window opens on a postal booth with a live performer holding a \"Send a free gift secretly\" card, and shows no search line. It fails the note despite equal cost per claim (USD 5.14)."
+   },
+   {
+    "source_id": "delivery_2100",
+    "detail": "ad_21: USD 554.64, 108 confirmed claims, 5% rejected-area claim rate."
+   }
+  ],
+  "rationale": "Book ad_23, the silent graphic cut, in Greater London for USD 135.00. Keep \"Send a free gift secretly to someone special.\" and \"Search Cadbury Secret Santa\"; both appear within the first second. ad_23 cost USD 5.14 per confirmed claim, with 4.55% rejected-area claims against the 8% limit. ad_21 matched that cost but opens on a live performer and lacks the search line, so it is outside the booking. No budget is left over. A revised signed production note could change this choice."
+ }
+}

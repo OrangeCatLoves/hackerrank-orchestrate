@@ -1,0 +1,237 @@
+{
+ "case_id": "case_198",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 12.3,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 6558,
+     "cache_read": 42713,
+     "output": 1084,
+     "cost_usd": 0.041363300000000006
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01LMcRLtv3shhUJkzU3Mh2cE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01LMcRLtv3shhUJkzU3Mh2cE",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_198\",\"campaign_id\":\"campaign_18\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2082 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-05\",\"decision_deadline\":\"2026-07-09\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_1166\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1167\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1168\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_81\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-feeding-a-household-1075967455322605.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_82\",\"brand\":\"Amazon\",\"source\":\"campaign\",\"copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media\":[\"grocery-fiber-staples-1651592216504856.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01FnhKtNW6x97WLsqHnVDtKf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FnhKtNW6x97WLsqHnVDtKf",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"substitution_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2082\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1166\",\"delivery_date\":\"2026-06-03\",\"impressions\":105795,\"clicks\":2880,\"spend_usd\":1185.9,\"region\":\"Atlanta\",\"eligible_scope\":false,\"click_through_rate_pct\":2.72,\"reports\":[{\"report_id\":\"outcome-report_4374\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2026-06-04\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-05-28 through 2026-06-03.\"},{\"report_id\":\"outcome-report_4375\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9750,\"reported_on\":\"2026-06-04\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2079\",\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1167\",\"delivery_date\":\"2026-06-24\",\"impressions\":98595,\"clicks\":2415,\"spend_usd\":1255.65,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.45,\"reports\":[{\"report_id\":\"outcome-report_4373\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2415,\"reported_on\":\"2026-06-25\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-06-18 through 2026-06-24.\"},{\"report_id\":\"outcome-report_4367\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-06-27\"},{\"report_id\":\"outcome-report_4368\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":315,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2131\",\"metric\":\"substitution_rate\",\"numerator\":30,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-06-28\",\"rate_pct\":6.25}]},{\"delivery_id\":\"delivery_2080\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1167\",\"delivery_date\":\"2026-06-24\",\"impressions\":97664,\"clicks\":2499,\"spend_usd\":1255.65,\"region\":\"Atlanta\",\"eligible_scope\":true,\"click_through_rate_pct\":2.56,\"reports\":[{\"report_id\":\"outcome-report_4369\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":945,\"reported_on\":\"2026-06-25\"},{\"report_id\":\"outcome-report_4370\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":255,\"reported_on\":\"2026-06-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2132\",\"metric\":\"substitution_rate\",\"numerator\":75,\"denominator\":945,\"window_days\":3,\"reported_on\":\"2026-06-30\",\"rate_pct\":7.94}]},{\"delivery_id\":\"delivery_2081\",\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1168\",\"delivery_date\":\"2026-05-27\",\"impressions\":98667,\"clicks\":5194,\"spend_usd\":1478.85,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":5.26,\"reports\":[{\"report_id\":\"outcome-report_4371\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":1785,\"reported_on\":\"2026-05-29\"},{\"report_id\":\"outcome-report_4372\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":465,\"reported_on\":\"2026-05-31\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2133\",\"metric\":\"substitution_rate\",\"numerator\":135,\"denominator\":1785,\"window_days\":3,\"reported_on\":\"2026-05-31\",\"rate_pct\":7.56}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1167\",\"delivery_ids\":[\"delivery_2079\"],\"spend_usd\":1255.65,\"qualifying_outcomes\":315,\"cost_per_outcome\":3.9862,\"primary_value\":3.9862,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":480,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1167\",\"delivery_ids\":[\"delivery_2080\"],\"spend_usd\":1255.65,\"qualifying_outcomes\":255,\"cost_per_outcome\":4.9241,\"primary_value\":4.9241,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":75,\"secondary_denominator\":945,\"secondary_rate_pct\":7.9365,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Jscv5MHwbkgWGEzbAhyFE5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Jscv5MHwbkgWGEzbAhyFE5",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01AhfVBtHTioQH5MWxLjWU8w",
+     "input": {
+      "delivery_id": "delivery_2082"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01AhfVBtHTioQH5MWxLjWU8w",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2082\",\"ad_id\":\"ad_81\",\"delivery_date\":\"2026-06-03\",\"impressions\":105795,\"clicks\":2880,\"interactions\":5325,\"spend_usd\":1185.9,\"source\":\"campaign\",\"brand\":\"Amazon\",\"click_through_rate_pct\":2.72,\"interaction_rate_pct\":5.03,\"placement\":{\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4374\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2026-06-04\",\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-05-28 through 2026-06-03.\"},{\"report_id\":\"outcome-report_4375\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9750,\"reported_on\":\"2026-06-04\",\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2079\",\"ad_id\":\"ad_81\",\"delivery_date\":\"2026-06-24\",\"impressions\":98595,\"clicks\":2415,\"interactions\":3180,\"spend_usd\":1255.65,\"source\":\"campaign\",\"brand\":\"Amazon\",\"click_through_rate_pct\":2.45,\"interaction_rate_pct\":3.23,\"placement\":{\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4373\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2415,\"reported_on\":\"2026-06-25\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-06-18 through 2026-06-24.\"},{\"report_id\":\"outcome-report_4367\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-06-27\"},{\"report_id\":\"outcome-report_4368\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":315,\"reported_on\":\"2026-06-28\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2080\",\"ad_id\":\"ad_82\",\"delivery_date\":\"2026-06-24\",\"impressions\":97664,\"clicks\":2499,\"interactions\":2951,\"spend_usd\":1255.65,\"source\":\"campaign\",\"brand\":\"Amazon\",\"click_through_rate_pct\":2.56,\"interaction_rate_pct\":3.02,\"placement\":{\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4369\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":945,\"reported_on\":\"2026-06-25\"},{\"report_id\":\"outcome-report_4370\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":255,\"reported_on\":\"2026-06-28\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2079\":[],\"delivery_2080\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_015xCfRvY9S5UxE427rA7RZE",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_015xCfRvY9S5UxE427rA7RZE",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_81 in scope_1167 gets $160, bound by remaining budget\",\"ad_82 in scope_1167 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1167\",\"spend_usd\":1255.65,\"qualifying_outcomes\":315,\"cost_per_outcome\":3.9862,\"primary_value\":3.9862,\"secondary_rate_pct\":6.25,\"meets_limit\":true,\"scope_cap_usd\":160.0},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1167\",\"spend_usd\":1255.65,\"qualifying_outcomes\":255,\"cost_per_outcome\":4.9241,\"primary_value\":4.9241,\"secondary_rate_pct\":7.9365,\"meets_limit\":true,\"scope_cap_usd\":160.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_019pHYvF25ydMY2VrxtFAE5y",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2082",
+        "detail": "Rejected as a benchmark: no fulfilled first-order count and no substitution rate. It reports only engaged and total landing sessions, with a partial final day, over 2026-05-28 to 2026-06-03, in an ineligible scope."
+       },
+       {
+        "source_id": "delivery_2080",
+        "detail": "ad_82 in Atlanta passes the substitution limit at 7.94% but costs $4.92 per fulfilled first order against $3.99 for ad_81."
+       }
+      ],
+      "rationale": "Spend the full $160.00 on ad_81 in Atlanta (scope_1167): $3.99 per fulfilled first order, with 6.25% substitutions against a 10% limit. ad_82 also passes but costs $4.92. The past report, delivery_2082, is not a usable benchmark: it counts landing sessions, not fulfilled orders, has a partial final day and no substitution rate, and sits outside the eligible scope. Nothing is left over. Newer settled orders or substitution results could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019pHYvF25ydMY2VrxtFAE5y",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_81 in scope_1167 gets $160, bound by remaining budget",
+     "ad_82 in scope_1167 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_198",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "spend_usd": 1255.65,
+    "qualifying_outcomes": 315,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "spend_usd": 1255.65,
+    "qualifying_outcomes": 255,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_198",
+    "detail": "Lower cost per fulfilled eligible first grocery order. The budget is $160, the substitution rate must be <= 10% and the evidence cutoff is Jul 5."
+   },
+   {
+    "source_id": "scope_1167",
+    "detail": "Eligible placement in Atlanta. Spend cap $160."
+   },
+   {
+    "source_id": "outcome-report_4368",
+    "detail": "ad_81 in Atlanta: 315 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2131",
+    "detail": "ad_81 in Atlanta: substitution rate was 30 of 480 over 3 days."
+   },
+   {
+    "source_id": "delivery_2079",
+    "detail": "ad_81 ran in Atlanta on Jun 24 and spent $1,255.65."
+   },
+   {
+    "source_id": "outcome-report_4370",
+    "detail": "ad_82 in Atlanta: 255 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2132",
+    "detail": "ad_82 in Atlanta: substitution rate was 75 of 945 over 3 days."
+   },
+   {
+    "source_id": "delivery_2082",
+    "detail": "Rejected as a benchmark: no fulfilled first-order count and no substitution rate. It reports only engaged and total landing sessions, with a partial final day, over 2026-05-28 to 2026-06-03, in an ineligible scope."
+   },
+   {
+    "source_id": "delivery_2080",
+    "detail": "ad_82 in Atlanta passes the substitution limit at 7.94% but costs $4.92 per fulfilled first order against $3.99 for ad_81."
+   }
+  ],
+  "rationale": "Spend the full $160.00 on ad_81 in Atlanta (scope_1167): $3.99 per fulfilled first order, with 6.25% substitutions against a 10% limit. ad_82 also passes but costs $4.92. The past report, delivery_2082, is not a usable benchmark: it counts landing sessions, not fulfilled orders, has a partial final day and no substitution rate, and sits outside the eligible scope. Nothing is left over. Newer settled orders or substitution results could change the choice."
+ }
+}

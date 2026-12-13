@@ -1,0 +1,328 @@
+{
+ "case_id": "case_471",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 16.5,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 10157,
+     "cache_read": 35872,
+     "output": 1874,
+     "cost_usd": 0.0629712
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01S5duJUCAG3kE8wLEZGsiNi",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01S5duJUCAG3kE8wLEZGsiNi",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_471\",\"campaign_id\":\"campaign_07\",\"question\":\"Review the A/B report for retained eligible case orders. Can the team apply the proposed creative edit in Mumbai before the next flight? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-16\",\"decision_deadline\":\"2026-05-18\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_152\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"iPhone owners browsing Stack Leatherette colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_153\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"iPhone owners browsing Stack Leatherette colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_153\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Check your iPhone model before choosing a Stack Leatherette color.\\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01Va9sMquXMi8KkSyoE8RjqN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Va9sMquXMi8KkSyoE8RjqN",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_case_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_561\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_152\",\"delivery_date\":\"2025-12-14\",\"impressions\":127649,\"clicks\":4902,\"spend_usd\":981.6,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":3.84,\"reports\":[{\"report_id\":\"outcome-report_1177\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":1616,\"reported_on\":\"2025-12-15\"},{\"report_id\":\"outcome-report_1178\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2025-12-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_651\",\"metric\":\"eligible_case_return_rate\",\"numerator\":72,\"denominator\":824,\"window_days\":7,\"reported_on\":\"2025-12-24\",\"rate_pct\":8.74}]},{\"delivery_id\":\"delivery_562\",\"ad_id\":\"ad_153\",\"scope_id\":\"scope_152\",\"delivery_date\":\"2025-12-14\",\"impressions\":127649,\"clicks\":5611,\"spend_usd\":981.6,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":4.4,\"reports\":[{\"report_id\":\"outcome-report_1179\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":1568,\"reported_on\":\"2025-12-16\"},{\"report_id\":\"outcome-report_1180\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":184,\"reported_on\":\"2025-12-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_652\",\"metric\":\"eligible_case_return_rate\",\"numerator\":64,\"denominator\":696,\"window_days\":7,\"reported_on\":\"2025-12-24\",\"rate_pct\":9.2}]},{\"delivery_id\":\"delivery_563\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_153\",\"delivery_date\":\"2025-12-14\",\"impressions\":154080,\"clicks\":7029,\"spend_usd\":834.4,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":4.56,\"reports\":[{\"report_id\":\"outcome-report_1181\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":2248,\"reported_on\":\"2025-12-15\"},{\"report_id\":\"outcome-report_1182\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":224,\"reported_on\":\"2025-12-21\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_653\",\"metric\":\"eligible_case_return_rate\",\"numerator\":88,\"denominator\":944,\"window_days\":7,\"reported_on\":\"2025-12-24\",\"rate_pct\":9.32}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_152\",\"delivery_ids\":[\"delivery_561\"],\"spend_usd\":981.6,\"qualifying_outcomes\":112,\"cost_per_outcome\":8.7643,\"primary_value\":8.7643,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":72,\"secondary_denominator\":824,\"secondary_rate_pct\":8.7379,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_153\",\"scope_id\":\"scope_152\",\"delivery_ids\":[\"delivery_562\"],\"spend_usd\":981.6,\"qualifying_outcomes\":184,\"cost_per_outcome\":5.3348,\"primary_value\":5.3348,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":696,\"secondary_rate_pct\":9.1954,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01MThA3F3XS4KnTm1aFbPzDc",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01MThA3F3XS4KnTm1aFbPzDc",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_471\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_152\",\"delivery_ids\":[\"delivery_561\"],\"spend_usd\":981.6,\"qualifying_outcomes\":112,\"cost_per_outcome\":8.7643,\"primary_value\":8.7643,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":72,\"secondary_denominator\":824,\"secondary_rate_pct\":8.7379,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1178\"],\"secondary_report_ids\":[\"secondary-report_651\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_561\",\"scope_id\":\"scope_152\",\"eligible_scope\":1,\"assignment_method\":\"Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2025-12-14.\",\"changed_element\":\"This is the DailyObjects control in Mumbai. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2025-12-14.\",\"reported_on\":\"2025-12-23\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_153\",\"scope_id\":\"scope_152\",\"delivery_ids\":[\"delivery_562\"],\"spend_usd\":981.6,\"qualifying_outcomes\":184,\"cost_per_outcome\":5.3348,\"primary_value\":5.3348,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":64,\"secondary_denominator\":696,\"secondary_rate_pct\":9.1954,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_1180\"],\"secondary_report_ids\":[\"secondary-report_652\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_562\",\"scope_id\":\"scope_152\",\"eligible_scope\":1,\"assignment_method\":\"Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2025-12-14.\",\"changed_element\":\"This is the DailyObjects treatment in Mumbai. Added an opening line to the existing ad copy. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2025-12-14.\",\"reported_on\":\"2025-12-23\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.643,\"low\":1.299,\"high\":2.078,\"excludes_no_difference\":true}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Vo39DTAJiPjRppUJWmGWeS",
+     "input": {
+      "ad_id": "ad_153",
+      "delivery_id": "delivery_562"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Vo39DTAJiPjRppUJWmGWeS",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_153\", \"copy\": \"Check your iPhone model before choosing a Stack Leatherette color.\\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\", \"cta\": null, \"note\": null}",
+      "stack-leatherette-fit-and-finish-2566306807184176-01.jpg: card 1 of 8",
+      "[image, 21476 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-02.jpg: card 2 of 8",
+      "[image, 19769 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-03.jpg: card 3 of 8",
+      "[image, 18812 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-04.jpg: card 4 of 8",
+      "[image, 20021 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-05.jpg: card 5 of 8",
+      "[image, 21998 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-06.jpg: card 6 of 8",
+      "[image, 15590 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-07.jpg: card 7 of 8",
+      "[image, 17450 bytes]",
+      "stack-leatherette-fit-and-finish-2566306807184176-08.jpg: card 8 of 8",
+      "[image, 15890 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_014LbLAYGHLMGwh7o313M1eg",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014LbLAYGHLMGwh7o313M1eg",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_153 in scope_152 gets $150, bound by remaining budget\",\"ad_33 in scope_152 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_152\",\"spend_usd\":981.6,\"qualifying_outcomes\":112,\"cost_per_outcome\":8.7643,\"primary_value\":8.7643,\"secondary_rate_pct\":8.7379,\"meets_limit\":true,\"scope_cap_usd\":150.0},{\"ad_id\":\"ad_153\",\"scope_id\":\"scope_152\",\"spend_usd\":981.6,\"qualifying_outcomes\":184,\"cost_per_outcome\":5.3348,\"primary_value\":5.3348,\"secondary_rate_pct\":9.1954,\"meets_limit\":true,\"scope_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_0112m7KgPYJUqcRKtjVzuMCd",
+     "input": {
+      "rationale": "Yes, use the new opening line in Mumbai. Put the full USD 150 on ad_153. It cost USD 5.33 per retained order (184 on USD 981.60), against USD 8.76 for ad_33 (112). It delivered 1.64 times the orders per dollar (interval 1.30–2.08), so chance is unlikely to explain the gap. Its 9.20% return rate passes the 10% limit, though ad_33's was lower at 8.74%. This result doesn't cover Delhi NCR. Returns above 10% would change the plan.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_153",
+        "element": "Caption opening line",
+        "proposed_change": "Keep \"Check your iPhone model before choosing a Stack Leatherette color.\" as the first line in Mumbai, followed by the unchanged body copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" Keep the same eight-card gallery in the same order, with no CTA label.",
+        "reason": "The opening line was the only element changed in the randomized comparison, and ad_153 cost less per retained eligible order while staying within the return limit.",
+        "reference": "Opening line: \"Check your iPhone model before choosing a Stack Leatherette color.\"",
+        "source_id": "ab-test_471"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Added opening caption line: \"Check your iPhone model before choosing a Stack Leatherette color.\""
+        ],
+        "held_fixed": [
+         "Audience eligibility",
+         "Instagram feed placement in Mumbai",
+         "Delivery date 2025-12-14",
+         "Media asset",
+         "Offer",
+         "Original body copy",
+         "CTA label (none)",
+         "Total arm spend USD 981.60"
+        ],
+        "finding": "arm_01 (ad_33): USD 981.60, 112 retained eligible orders, USD 8.76 each, return rate 8.74% (72/824), passes 10%. arm_02 (ad_153): USD 981.60, 184 orders, USD 5.33 each, return rate 9.20% (64/696), passes 10%. arm_02 delivered 1.64 times the orders per dollar (interval 1.30 to 2.08), which excludes no difference. The result applies to the tested Mumbai audience."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ab-test_471",
+        "detail": "Randomized arms in Mumbai with only the opening caption line changed; supports crediting the edit for the lower cost per retained order."
+       },
+       {
+        "source_id": "delivery_561",
+        "detail": "Control ad_33: 112 retained eligible orders on USD 981.60, return rate 8.74%."
+       },
+       {
+        "source_id": "delivery_563",
+        "detail": "ad_34 ran in Delhi NCR, which is not an eligible scope, so it does not support spend or extend the Mumbai result."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0112m7KgPYJUqcRKtjVzuMCd",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_153 in scope_152 gets $150, bound by remaining budget",
+     "ad_33 in scope_152 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_153"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_471",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_153",
+    "scope": {
+     "scope_id": "scope_152"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_152"
+    },
+    "spend_usd": 981.6,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.76,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 8.74,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_153",
+    "scope": {
+     "scope_id": "scope_152"
+    },
+    "spend_usd": 981.6,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 9.2,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_153",
+    "element": "Caption opening line",
+    "proposed_change": "Keep \"Check your iPhone model before choosing a Stack Leatherette color.\" as the first line in Mumbai, followed by the unchanged body copy \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" Keep the same eight-card gallery in the same order, with no CTA label.",
+    "reason": "The opening line was the only element changed in the randomized comparison, and ad_153 cost less per retained eligible order while staying within the return limit.",
+    "reference": "Opening line: \"Check your iPhone model before choosing a Stack Leatherette color.\"",
+    "source_id": "ab-test_471"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_471",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Added opening caption line: \"Check your iPhone model before choosing a Stack Leatherette color.\""
+    ],
+    "held_fixed": [
+     "Audience eligibility",
+     "Instagram feed placement in Mumbai",
+     "Delivery date 2025-12-14",
+     "Media asset",
+     "Offer",
+     "Original body copy",
+     "CTA label (none)",
+     "Total arm spend USD 981.60"
+    ],
+    "finding": "arm_01 (ad_33): USD 981.60, 112 retained eligible orders, USD 8.76 each, return rate 8.74% (72/824), passes 10%. arm_02 (ad_153): USD 981.60, 184 orders, USD 5.33 each, return rate 9.20% (64/696), passes 10%. arm_02 delivered 1.64 times the orders per dollar (interval 1.30 to 2.08), which excludes no difference. The result applies to the tested Mumbai audience."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_471",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $150, the eligible case return rate must be <= 10% and the evidence cutoff is May 16."
+   },
+   {
+    "source_id": "scope_152",
+    "detail": "Eligible placement in Mumbai. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_1178",
+    "detail": "ad_33 in Mumbai: 112 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_651",
+    "detail": "ad_33 in Mumbai: eligible case return rate was 72 of 824 over 7 days."
+   },
+   {
+    "source_id": "outcome-report_1180",
+    "detail": "ad_153 in Mumbai: 184 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_652",
+    "detail": "ad_153 in Mumbai: eligible case return rate was 64 of 696 over 7 days."
+   },
+   {
+    "source_id": "delivery_562",
+    "detail": "ad_153 ran in Mumbai on Dec 14 and spent $981.60."
+   },
+   {
+    "source_id": "ab-test_471",
+    "detail": "Randomized arms in Mumbai with only the opening caption line changed; supports crediting the edit for the lower cost per retained order."
+   },
+   {
+    "source_id": "delivery_561",
+    "detail": "Control ad_33: 112 retained eligible orders on USD 981.60, return rate 8.74%."
+   },
+   {
+    "source_id": "delivery_563",
+    "detail": "ad_34 ran in Delhi NCR, which is not an eligible scope, so it does not support spend or extend the Mumbai result."
+   }
+  ],
+  "rationale": "Yes, use the new opening line in Mumbai. Put the full USD 150 on ad_153. It cost USD 5.33 per retained order (184 on USD 981.60), against USD 8.76 for ad_33 (112). It delivered 1.64 times the orders per dollar (interval 1.30–2.08), so chance is unlikely to explain the gap. Its 9.20% return rate passes the 10% limit, though ad_33's was lower at 8.74%. This result doesn't cover Delhi NCR. Returns above 10% would change the plan."
+ }
+}

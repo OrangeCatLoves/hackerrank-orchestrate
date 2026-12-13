@@ -1,0 +1,443 @@
+{
+ "case_id": "case_78",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 21.9,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10283,
+     "cache_read": 49183,
+     "output": 2668,
+     "cost_usd": 0.0727503
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01FKrznX9p8tN7h3dhtXY1HR",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FKrznX9p8tN7h3dhtXY1HR",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_78\",\"campaign_id\":\"campaign_20\",\"question\":\"California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still before choosing a budget plan. Explain the result of the completed test and propose a next edit that preserves the approved SKU presentation. Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-09-25\",\"decision_deadline\":\"2026-09-28\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_air_monarch_iv_order\",\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Nike · Sell the Air Monarch IV on and off the field\\n\\n- **Campaign ID** `campaign_20`\\n\\n## What the campaign is about\\n\\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Air Monarch IV order.\\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 540.\\n- **Testing allowance** Up to USD 270 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\\n\",\"scopes\":[{\"scope_id\":\"scope_1104\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Shoppers comparing everyday trainers for walking and errands\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1105\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Shoppers comparing everyday trainers for walking and errands\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_923\",\"scope_id\":\"scope_1104\",\"ad_id\":\"ad_219\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-09-22\",\"reported_on\":\"2026-09-22\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_925\",\"scope_id\":\"scope_1104\",\"ad_id\":\"ad_218\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-09-22\",\"reported_on\":\"2026-09-22\",\"reason\":\"Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.\",\"status_at_cutoff\":\"superseded\"},{\"limit_id\":\"ad-limit_927\",\"scope_id\":\"scope_1104\",\"ad_id\":\"ad_219\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-09-24\",\"reported_on\":\"2026-09-24\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\",\"status_at_cutoff\":\"in force\"},{\"limit_id\":\"ad-limit_928\",\"scope_id\":\"scope_1104\",\"ad_id\":\"ad_218\",\"max_spend_usd\":125.0,\"effective_on\":\"2026-09-24\",\"reported_on\":\"2026-09-24\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_173\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"Check available Air Monarch IV sizes before ordering.\\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"cta\":\"Shop Now\",\"media\":[\"air-monarch-on-and-off-field-1362780035846833.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_218\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"cta\":\"Shop Now\",\"media\":[\"air-monarch-work-3422506447952881.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_219\",\"brand\":\"Nike\",\"source\":\"campaign\",\"copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"cta\":\"Shop Now\",\"media\":[\"air-monarch-on-and-off-field-1362780035846833.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_95\",\"brand\":\"New Balance\",\"source\":\"peer\",\"copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media\":[\"holiday-footwear-in-store-29554070647538336.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_0121i1Kah4QJKag1cfefyhNf",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0121i1Kah4QJKag1cfefyhNf",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_air_monarch_iv_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1992\",\"ad_id\":\"ad_219\",\"scope_id\":\"scope_1104\",\"delivery_date\":\"2026-07-26\",\"impressions\":66481,\"clicks\":1211,\"spend_usd\":518.14,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":1.82,\"reports\":[{\"report_id\":\"outcome-report_4185\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":399,\"reported_on\":\"2026-07-27\"},{\"report_id\":\"outcome-report_4186\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-08-03\"},{\"report_id\":\"outcome-report_5270\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":93,\"reported_on\":\"2026-09-25\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2056\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":28,\"denominator\":399,\"window_days\":7,\"reported_on\":\"2026-08-04\",\"rate_pct\":7.02}]},{\"delivery_id\":\"delivery_1993\",\"ad_id\":\"ad_218\",\"scope_id\":\"scope_1104\",\"delivery_date\":\"2026-07-26\",\"impressions\":35907,\"clicks\":705,\"spend_usd\":518.14,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":1.96,\"reports\":[{\"report_id\":\"outcome-report_4187\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-07-28\"},{\"report_id\":\"outcome-report_4188\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-08-03\"},{\"report_id\":\"outcome-report_5271\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":69,\"reported_on\":\"2026-09-25\",\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"note\":\"Several outcome snapshots. Decide which one governs and pass it in governing_reports.\",\"secondary_reports\":[{\"report_id\":\"secondary-report_2057\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":23,\"denominator\":322,\"window_days\":7,\"reported_on\":\"2026-08-03\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_1994\",\"ad_id\":\"ad_173\",\"scope_id\":\"scope_1105\",\"delivery_date\":\"2026-07-12\",\"impressions\":51207,\"clicks\":1769,\"spend_usd\":546.98,\"region\":\"New York\",\"eligible_scope\":false,\"click_through_rate_pct\":3.45,\"reports\":[{\"report_id\":\"outcome-report_4189\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":864,\"reported_on\":\"2026-07-16\"},{\"report_id\":\"outcome-report_4190\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-07-20\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2058\",\"metric\":\"eligible_air_monarch_iv_return_rate\",\"numerator\":66,\"denominator\":864,\"window_days\":7,\"reported_on\":\"2026-07-21\",\"rate_pct\":7.64}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_219\",\"scope_id\":\"scope_1104\",\"delivery_ids\":[\"delivery_1992\"],\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"cost_per_outcome\":5.5714,\"primary_value\":5.5714,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":399,\"secondary_rate_pct\":7.0175,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_218\",\"scope_id\":\"scope_1104\",\"delivery_ids\":[\"delivery_1993\"],\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"cost_per_outcome\":7.5093,\"primary_value\":7.5093,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":23,\"secondary_denominator\":322,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_0177uDpi7bxDisCMAtMuaLjF",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0177uDpi7bxDisCMAtMuaLjF",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[{\"comparison_id\":\"ab-test_78\",\"arms\":{\"arm_01\":{\"per_delivery\":[{\"ad_id\":\"ad_218\",\"scope_id\":\"scope_1104\",\"delivery_ids\":[\"delivery_1993\"],\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"cost_per_outcome\":7.5093,\"primary_value\":7.5093,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":23,\"secondary_denominator\":322,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5271\"],\"secondary_report_ids\":[\"secondary-report_2057\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_1993\",\"scope_id\":\"scope_1104\",\"eligible_scope\":1,\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1993 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-09-24\"}],\"pooled_if_the_notes_allow_it\":null},\"arm_02\":{\"per_delivery\":[{\"ad_id\":\"ad_219\",\"scope_id\":\"scope_1104\",\"delivery_ids\":[\"delivery_1992\"],\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"cost_per_outcome\":5.5714,\"primary_value\":5.5714,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":28,\"secondary_denominator\":399,\"secondary_rate_pct\":7.0175,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"outcome_report_ids\":[\"outcome-report_5270\"],\"secondary_report_ids\":[\"secondary-report_2056\"],\"secondary_settles_on\":null,\"outcome_settles_on\":null}],\"design_notes\":[{\"delivery_id\":\"delivery_1992\",\"scope_id\":\"scope_1104\",\"eligible_scope\":1,\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1992 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-09-24\"}],\"pooled_if_the_notes_allow_it\":null}},\"arm_02_vs_arm_01_outcomes_per_dollar\":{\"ratio\":1.348,\"low\":0.987,\"high\":1.84,\"excludes_no_difference\":false}}],\"note\":null}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_019gfvHudyYefyEooLpuYdNJ",
+     "input": {
+      "ad_id": "ad_219",
+      "delivery_id": "delivery_1992"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019gfvHudyYefyEooLpuYdNJ",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_219\", \"copy\": \"See available sizes for the Nike Air Monarch IV before ordering.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "air-monarch-on-and-off-field-1362780035846833.jpg: still image",
+      "[image, 20336 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01J4r5HSkHC2G4xqMaD5sNQ1",
+     "input": {
+      "ad_id": "ad_218",
+      "delivery_id": "delivery_1993"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01J4r5HSkHC2G4xqMaD5sNQ1",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_218\", \"copy\": \"See available sizes for the Nike Air Monarch IV before ordering.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "air-monarch-work-3422506447952881.jpg: still image",
+      "[image, 17183 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_017NyL3Qjc28DFwikoM3XEqW",
+     "input": {
+      "governing_reports": {
+       "delivery_1992": "outcome-report_5270",
+       "delivery_1993": "outcome-report_5271"
+      },
+      "exclusions": [
+       {
+        "ad_id": "ad_218",
+        "scope_id": "scope_1104",
+        "reason": "Served still is the all-black shoe with a tonal black Swoosh.",
+        "condition_quote": "The still must visibly show a light upper and contrasting Swoosh."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017NyL3Qjc28DFwikoM3XEqW",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_219 in scope_1104 gets $125, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_219\",\"scope_id\":\"scope_1104\",\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"cost_per_outcome\":5.5714,\"primary_value\":5.5714,\"secondary_rate_pct\":7.0175,\"meets_limit\":true,\"scope_cap_usd\":125.0,\"ad_cap_usd\":125.0},{\"ad_id\":\"ad_218\",\"scope_id\":\"scope_1104\",\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"cost_per_outcome\":7.5093,\"primary_value\":7.5093,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":125.0,\"ad_cap_usd\":125.0,\"blocked_because\":[\"excluded by you: Served still is the all-black shoe with a tonal black Swoosh.\"]}],\"rules\":{\"governing_reports\":{\"delivery_1992\":\"outcome-report_5270\",\"delivery_1993\":\"outcome-report_5271\"},\"exclusions\":[{\"ad_id\":\"ad_218\",\"scope_id\":\"scope_1104\",\"reason\":\"Served still is the all-black shoe with a tonal black Swoosh.\",\"condition_quote\":\"The still must visibly show a light upper and contrasting Swoosh.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_012Dc5h4qXE2eF1zT2tBY92c",
+     "input": {
+      "rationale": "Put all $125 into ad_219, the white shoe, in California. It delivered 93 retained orders at $5.57 each with a 7.02% return rate, within the 10% limit. The all-black ad_218 cost $7.51 (69 orders, 7.14% returns) and fails the signed handoff's light-upper requirement. The test's 1.35 times orders-per-dollar edge could be chance (interval 0.99 to 1.84). Nothing is left over. A newly signed handoff or new settled results could change this.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_219",
+        "source_id": "ad-limit_927",
+        "element": "Product still",
+        "proposed_change": "Ship as served: keep the white upper, silver Swoosh with navy outline, navy sole accents, side view on a white background, and the \"Shop Now\" button. Do not swap in the all-black SKU.",
+        "reason": "The signed handoff approves only the white SKU presentation and requires a light upper with a contrasting Swoosh.",
+        "reference": "Still: white upper, navy-outlined silver Swoosh, \"AIR\" heel unit, plain white background."
+       },
+       {
+        "ad_variant_id": "ad_219",
+        "source_id": "ad_173",
+        "element": "Caption line (next edit, to be tested)",
+        "proposed_change": "Replace \"See available sizes for the Nike Air Monarch IV before ordering.\" with \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" Keep the same still, \"Shop Now\", offer and destination. Get sign-off on the new line before it runs.",
+        "reason": "It reuses the client's own Nike copy and adds an everyday-use reason while the approved SKU presentation stays unchanged. Its effect on retained orders is untested.",
+        "reference": "ad_173 copy: \"A trainer for days on and off the field.\""
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+         "arm_01",
+         "arm_02"
+        ],
+        "varied": [
+         "Product still and SKU: all-black shoe (arm_01, ad_218) versus white shoe with contrasting Swoosh (arm_02, ad_219)"
+        ],
+        "held_fixed": [
+         "Randomized eligible California audience",
+         "Placement",
+         "Delivery date",
+         "Qualifying cohort",
+         "Offer",
+         "Destination",
+         "Caption",
+         "Shop Now CTA",
+         "Spend of $518.14 per arm"
+        ],
+        "finding": "arm_01 (ad_218): $518.14, 69 retained orders, $7.51 each, 7.14% returns (23/322), meets the 10% limit. arm_02 (ad_219): $518.14, 93 retained orders, $5.57 each, 7.02% returns (28/399), meets the limit. arm_02 had 1.35 times the orders per dollar, interval 0.99 to 1.84, so the difference could be chance. The earlier counts of 112 per arm are replaced by the final deduplicated counts."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current caption",
+         "On-and-off-field caption"
+        ],
+        "varied": [
+         "Caption line only"
+        ],
+        "held_fixed": [
+         "White SKU still (ad_219)",
+         "Shop Now CTA",
+         "Offer",
+         "Destination",
+         "California placement scope_1104",
+         "Eligible audience, randomized into mutually exclusive arms",
+         "Same dates",
+         "Equal spend per arm"
+        ],
+        "decision_rule": "Switch only if the new caption has a lower cost per retained eligible order, the uncertainty interval for orders per dollar excludes no difference, and its return rate is 10% or lower. If the result is unclear, keep the current caption.",
+        "timing": "Not part of today's $125. Run after the new line is approved and a test budget is set; read it once returns are settled."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "ad-limit_927",
+        "detail": "In-force signed handoff: the white SKU display is the only approved presentation, with a light upper and contrasting Swoosh. ad_219's served still meets it."
+       },
+       {
+        "source_id": "ad-limit_928",
+        "detail": "The same requirement is attached to ad_218, whose served still is all black, so it cannot run."
+       },
+       {
+        "source_id": "ad-limit_925",
+        "detail": "The preliminary black-SKU reservation is superseded and does not apply."
+       },
+       {
+        "source_id": "ab-test_78",
+        "detail": "White versus black presentation: orders-per-dollar ratio 1.35, interval 0.99 to 1.84."
+       },
+       {
+        "source_id": "outcome-report_5271",
+        "detail": "Final deduplicated count of 69 retained orders for ad_218."
+       },
+       {
+        "source_id": "outcome-report_4186",
+        "detail": "Earlier count of 112 for ad_219, replaced by the final count of 93 in outcome-report_5270."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012Dc5h4qXE2eF1zT2tBY92c",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "governing_reports": {
+      "delivery_1992": "outcome-report_5270",
+      "delivery_1993": "outcome-report_5271"
+     },
+     "exclusions": [
+      {
+       "ad_id": "ad_218",
+       "scope_id": "scope_1104",
+       "reason": "Served still is the all-black shoe with a tonal black Swoosh.",
+       "condition_quote": "The still must visibly show a light upper and contrasting Swoosh."
+      }
+     ]
+    },
+    "steps": [
+     "ad_219 in scope_1104 gets $125, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_219",
+     "ad_218"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_78",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_219",
+    "scope": {
+     "scope_id": "scope_1104"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_219",
+    "scope": {
+     "scope_id": "scope_1104"
+    },
+    "spend_usd": 518.14,
+    "qualifying_outcomes": 93,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.02,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_218",
+    "scope": {
+     "scope_id": "scope_1104"
+    },
+    "spend_usd": 518.14,
+    "qualifying_outcomes": 69,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.51,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_219",
+    "source_id": "ad-limit_927",
+    "element": "Product still",
+    "proposed_change": "Ship as served: keep the white upper, silver Swoosh with navy outline, navy sole accents, side view on a white background, and the \"Shop Now\" button. Do not swap in the all-black SKU.",
+    "reason": "The signed handoff approves only the white SKU presentation and requires a light upper with a contrasting Swoosh.",
+    "reference": "Still: white upper, navy-outlined silver Swoosh, \"AIR\" heel unit, plain white background."
+   },
+   {
+    "ad_variant_id": "ad_219",
+    "source_id": "ad_173",
+    "element": "Caption line (next edit, to be tested)",
+    "proposed_change": "Replace \"See available sizes for the Nike Air Monarch IV before ordering.\" with \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" Keep the same still, \"Shop Now\", offer and destination. Get sign-off on the new line before it runs.",
+    "reason": "It reuses the client's own Nike copy and adds an everyday-use reason while the approved SKU presentation stays unchanged. Its effect on retained orders is untested.",
+    "reference": "ad_173 copy: \"A trainer for days on and off the field.\""
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_78",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "Product still and SKU: all-black shoe (arm_01, ad_218) versus white shoe with contrasting Swoosh (arm_02, ad_219)"
+    ],
+    "held_fixed": [
+     "Randomized eligible California audience",
+     "Placement",
+     "Delivery date",
+     "Qualifying cohort",
+     "Offer",
+     "Destination",
+     "Caption",
+     "Shop Now CTA",
+     "Spend of $518.14 per arm"
+    ],
+    "finding": "arm_01 (ad_218): $518.14, 69 retained orders, $7.51 each, 7.14% returns (23/322), meets the 10% limit. arm_02 (ad_219): $518.14, 93 retained orders, $5.57 each, 7.02% returns (28/399), meets the limit. arm_02 had 1.35 times the orders per dollar, interval 0.99 to 1.84, so the difference could be chance. The earlier counts of 112 per arm are replaced by the final deduplicated counts."
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current caption",
+     "On-and-off-field caption"
+    ],
+    "varied": [
+     "Caption line only"
+    ],
+    "held_fixed": [
+     "White SKU still (ad_219)",
+     "Shop Now CTA",
+     "Offer",
+     "Destination",
+     "California placement scope_1104",
+     "Eligible audience, randomized into mutually exclusive arms",
+     "Same dates",
+     "Equal spend per arm"
+    ],
+    "decision_rule": "Switch only if the new caption has a lower cost per retained eligible order, the uncertainty interval for orders per dollar excludes no difference, and its return rate is 10% or lower. If the result is unclear, keep the current caption.",
+    "timing": "Not part of today's $125. Run after the new line is approved and a test budget is set; read it once returns are settled."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_78",
+    "detail": "Lower cost per retained eligible air monarch iv order. The budget is $125, the eligible air monarch iv return rate must be <= 10% and the evidence cutoff is Sep 25."
+   },
+   {
+    "source_id": "scope_1104",
+    "detail": "Eligible placement in California. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_5270",
+    "detail": "ad_219 in California: 93 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2056",
+    "detail": "ad_219 in California: eligible air monarch iv return rate was 28 of 399 over 7 days."
+   },
+   {
+    "source_id": "delivery_1992",
+    "detail": "ad_219 ran in California on Jul 26 and spent $518.14."
+   },
+   {
+    "source_id": "ad-limit_927",
+    "detail": "ad_219 in California is capped at $125 at the cutoff. In-force signed handoff: the white SKU display is the only approved presentation, with a light upper and contrasting Swoosh. ad_219's served still meets it."
+   },
+   {
+    "source_id": "outcome-report_5271",
+    "detail": "ad_218 in California: 69 qualifying outcomes. Final deduplicated count of 69 retained orders for ad_218."
+   },
+   {
+    "source_id": "secondary-report_2057",
+    "detail": "ad_218 in California: eligible air monarch iv return rate was 23 of 322 over 7 days."
+   },
+   {
+    "source_id": "ad-limit_928",
+    "detail": "ad_218 in California is capped at $125 at the cutoff. The same requirement is attached to ad_218, whose served still is all black, so it cannot run."
+   },
+   {
+    "source_id": "ad-limit_925",
+    "detail": "The preliminary black-SKU reservation is superseded and does not apply."
+   },
+   {
+    "source_id": "ab-test_78",
+    "detail": "White versus black presentation: orders-per-dollar ratio 1.35, interval 0.99 to 1.84."
+   },
+   {
+    "source_id": "outcome-report_4186",
+    "detail": "Earlier count of 112 for ad_219, replaced by the final count of 93 in outcome-report_5270."
+   }
+  ],
+  "rationale": "Put all $125 into ad_219, the white shoe, in California. It delivered 93 retained orders at $5.57 each with a 7.02% return rate, within the 10% limit. The all-black ad_218 cost $7.51 (69 orders, 7.14% returns) and fails the signed handoff's light-upper requirement. The test's 1.35 times orders-per-dollar edge could be chance (interval 0.99 to 1.84). Nothing is left over. A newly signed handoff or new settled results could change this."
+ }
+}

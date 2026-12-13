@@ -1,0 +1,241 @@
+{
+ "case_id": "case_152",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 6754,
+     "cache_read": 31990,
+     "output": 1173,
+     "cost_usd": 0.041961
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01NqvcbzVxboHEXa37NcXzrB",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01NqvcbzVxboHEXa37NcXzrB",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_152\",\"campaign_id\":\"campaign_07\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-17\",\"decision_deadline\":\"2026-05-19\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_1138\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1139\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_1140\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_33\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-02.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-04.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-05.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-06.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-07.jpg\",\"stack-leatherette-fit-and-finish-2566306807184176-08.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_34\",\"brand\":\"DailyObjects\",\"source\":\"campaign\",\"copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media\":[\"stack-leatherette-fit-and-finish-2566306807184176-03.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01XgiwwRjva6YRrvJREK3BEW",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XgiwwRjva6YRrvJREK3BEW",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_case_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2043\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_1138\",\"delivery_date\":\"2026-04-15\",\"impressions\":74380,\"clicks\":2165,\"spend_usd\":310.3,\"region\":\"Mumbai\",\"eligible_scope\":false,\"click_through_rate_pct\":2.91,\"reports\":[{\"report_id\":\"outcome-report_4293\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2165,\"reported_on\":\"2026-04-16\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.\"}],\"secondary_reports\":[]},{\"delivery_id\":\"delivery_2040\",\"ad_id\":\"ad_33\",\"scope_id\":\"scope_1139\",\"delivery_date\":\"2026-05-06\",\"impressions\":67845,\"clicks\":1160,\"spend_usd\":328.55,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":1.71,\"reports\":[{\"report_id\":\"outcome-report_4292\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1160,\"reported_on\":\"2026-05-07\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-30 through 2026-05-06.\"},{\"report_id\":\"outcome-report_4286\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":165,\"reported_on\":\"2026-05-08\"},{\"report_id\":\"outcome-report_4287\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-05-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2098\",\"metric\":\"eligible_case_return_rate\",\"numerator\":10,\"denominator\":165,\"window_days\":7,\"reported_on\":\"2026-05-14\",\"rate_pct\":6.06}]},{\"delivery_id\":\"delivery_2041\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_1139\",\"delivery_date\":\"2026-05-06\",\"impressions\":66086,\"clicks\":1670,\"spend_usd\":328.55,\"region\":\"Mumbai\",\"eligible_scope\":true,\"click_through_rate_pct\":2.53,\"reports\":[{\"report_id\":\"outcome-report_4288\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-05-07\"},{\"report_id\":\"outcome-report_4289\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-05-13\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2099\",\"metric\":\"eligible_case_return_rate\",\"numerator\":15,\"denominator\":220,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"rate_pct\":6.82}]},{\"delivery_id\":\"delivery_2042\",\"ad_id\":\"ad_34\",\"scope_id\":\"scope_1140\",\"delivery_date\":\"2026-04-08\",\"impressions\":93690,\"clicks\":2165,\"spend_usd\":386.95,\"region\":\"Delhi NCR\",\"eligible_scope\":false,\"click_through_rate_pct\":2.31,\"reports\":[{\"report_id\":\"outcome-report_4290\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":535,\"reported_on\":\"2026-04-10\"},{\"report_id\":\"outcome-report_4291\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":150,\"reported_on\":\"2026-04-15\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2100\",\"metric\":\"eligible_case_return_rate\",\"numerator\":40,\"denominator\":535,\"window_days\":7,\"reported_on\":\"2026-04-16\",\"rate_pct\":7.48}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_1139\",\"delivery_ids\":[\"delivery_2040\"],\"spend_usd\":328.55,\"qualifying_outcomes\":100,\"cost_per_outcome\":3.2855,\"primary_value\":3.2855,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":10,\"secondary_denominator\":165,\"secondary_rate_pct\":6.0606,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_1139\",\"delivery_ids\":[\"delivery_2041\"],\"spend_usd\":328.55,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.1069,\"primary_value\":4.1069,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":15,\"secondary_denominator\":220,\"secondary_rate_pct\":6.8182,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01J395gc3Wuy38uzgN9uiwGL",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01J395gc3Wuy38uzgN9uiwGL",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01W9kF1APdLdM2Rdza3BRagJ",
+     "input": {
+      "delivery_id": "delivery_2043"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W9kF1APdLdM2Rdza3BRagJ",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2043\",\"ad_id\":\"ad_33\",\"delivery_date\":\"2026-04-15\",\"impressions\":74380,\"clicks\":2165,\"interactions\":2885,\"spend_usd\":310.3,\"source\":\"campaign\",\"brand\":\"DailyObjects\",\"click_through_rate_pct\":2.91,\"interaction_rate_pct\":3.88,\"placement\":{\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":0,\"reports\":[{\"report_id\":\"outcome-report_4293\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2165,\"reported_on\":\"2026-04-16\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2040\",\"ad_id\":\"ad_33\",\"delivery_date\":\"2026-05-06\",\"impressions\":67845,\"clicks\":1160,\"interactions\":1580,\"spend_usd\":328.55,\"source\":\"campaign\",\"brand\":\"DailyObjects\",\"click_through_rate_pct\":1.71,\"interaction_rate_pct\":2.33,\"placement\":{\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4292\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1160,\"reported_on\":\"2026-05-07\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-30 through 2026-05-06.\"},{\"report_id\":\"outcome-report_4286\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":165,\"reported_on\":\"2026-05-08\"},{\"report_id\":\"outcome-report_4287\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-05-13\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2041\",\"ad_id\":\"ad_34\",\"delivery_date\":\"2026-05-06\",\"impressions\":66086,\"clicks\":1670,\"interactions\":2270,\"spend_usd\":328.55,\"source\":\"campaign\",\"brand\":\"DailyObjects\",\"click_through_rate_pct\":2.53,\"interaction_rate_pct\":3.43,\"placement\":{\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4288\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-05-07\"},{\"report_id\":\"outcome-report_4289\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-05-13\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2040\":[],\"delivery_2041\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_019QAtZeCv1qa9y67qbTgonK",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019QAtZeCv1qa9y67qbTgonK",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_33 in scope_1139 gets $150, bound by remaining budget\",\"ad_34 in scope_1139 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_1139\",\"spend_usd\":328.55,\"qualifying_outcomes\":100,\"cost_per_outcome\":3.2855,\"primary_value\":3.2855,\"secondary_rate_pct\":6.0606,\"meets_limit\":true,\"scope_cap_usd\":150.0},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_1139\",\"spend_usd\":328.55,\"qualifying_outcomes\":80,\"cost_per_outcome\":4.1069,\"primary_value\":4.1069,\"secondary_rate_pct\":6.8182,\"meets_limit\":true,\"scope_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016WfZyG8vCEJgHX2S4c4PoB",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2043",
+        "detail": "Rejected as a benchmark for retained orders: it has no retained-order or return-rate result and sits in ineligible scope_1138. Its 2.91% outbound click rate (04-09 to 04-15) can serve only as an engagement reference."
+       },
+       {
+        "source_id": "outcome-report_4293",
+        "detail": "Records paid outbound clicks only, the same click definition as delivery_2040's report, over an earlier seven-day window."
+       },
+       {
+        "source_id": "outcome-report_4289",
+        "detail": "ad_34 had 80 retained orders for $328.55 ($4.11 each), with a 6.82% return rate, despite more placed orders than ad_33."
+       }
+      ],
+      "rationale": "Put all $150 on ad_33 in Mumbai (scope_1139). It cost $3.29 per retained order (100 orders on $328.55) with 6.06% returns, within the 10% limit. ad_34 drew more clicks and placed orders but cost $4.11 per retained order. delivery_2043 is no benchmark for retained orders: it records only clicks, in an ineligible scope. Its 2.91% click rate is an engagement reference only. Nothing is left over. New settled retained-order and return results could change the choice."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016WfZyG8vCEJgHX2S4c4PoB",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_33 in scope_1139 gets $150, bound by remaining budget",
+     "ad_34 in scope_1139 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_152",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_1139"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_1139"
+    },
+    "spend_usd": 328.55,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 6.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_1139"
+    },
+    "spend_usd": 328.55,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 6.82,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_152",
+    "detail": "Lower cost per retained eligible stack case order. The budget is $150, the eligible case return rate must be <= 10% and the evidence cutoff is May 17."
+   },
+   {
+    "source_id": "scope_1139",
+    "detail": "Eligible placement in Mumbai. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_4287",
+    "detail": "ad_33 in Mumbai: 100 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2098",
+    "detail": "ad_33 in Mumbai: eligible case return rate was 10 of 165 over 7 days."
+   },
+   {
+    "source_id": "delivery_2040",
+    "detail": "ad_33 ran in Mumbai on May 6 and spent $328.55."
+   },
+   {
+    "source_id": "outcome-report_4289",
+    "detail": "ad_34 in Mumbai: 80 qualifying outcomes. ad_34 had 80 retained orders for $328.55 ($4.11 each), with a 6.82% return rate, despite more placed orders than ad_33."
+   },
+   {
+    "source_id": "secondary-report_2099",
+    "detail": "ad_34 in Mumbai: eligible case return rate was 15 of 220 over 7 days."
+   },
+   {
+    "source_id": "delivery_2043",
+    "detail": "Rejected as a benchmark for retained orders: it has no retained-order or return-rate result and sits in ineligible scope_1138. Its 2.91% outbound click rate (04-09 to 04-15) can serve only as an engagement reference."
+   },
+   {
+    "source_id": "outcome-report_4293",
+    "detail": "Records paid outbound clicks only, the same click definition as delivery_2040's report, over an earlier seven-day window."
+   }
+  ],
+  "rationale": "Put all $150 on ad_33 in Mumbai (scope_1139). It cost $3.29 per retained order (100 orders on $328.55) with 6.06% returns, within the 10% limit. ad_34 drew more clicks and placed orders but cost $4.11 per retained order. delivery_2043 is no benchmark for retained orders: it records only clicks, in an ineligible scope. Its 2.91% click rate is an engagement reference only. Nothing is left over. New settled retained-order and return results could change the choice."
+ }
+}

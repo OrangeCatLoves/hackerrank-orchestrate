@@ -1,0 +1,480 @@
+{
+ "case_id": "case_15",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.3,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 12384,
+     "cache_read": 75212,
+     "output": 2093,
+     "cost_usd": 0.0780112
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_019XkNt1NJxS55aG5PwPpkB5",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019XkNt1NJxS55aG5PwPpkB5",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_15\",\"campaign_id\":\"campaign_14\",\"question\":\"Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B. A historic area B delivery looks stronger, and area A still shows eligible audiences. Check which area B audience is actually bookable. Explain the separate exclusion for the archive and for the area A inventory. Count one eligible first app open following a new install attributed to the ad.\",\"as_of\":\"2026-09-20\",\"decision_deadline\":\"2026-09-21\",\"budget_usd\":171.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"eligible_attributed_first_app_open\",\"secondary_metric\":\"first_session_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":5.0},\"campaign_brief\":\"# DraftKings · Get football fans through their first app session\\n\\n- **Campaign ID** `campaign_14`\\n\\n## What the campaign is about\\n\\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per eligible first app open.\\n- **Qualifying outcome** One attributed first app open after an eligible new install.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\\n\",\"scopes\":[{\"scope_id\":\"scope_39\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"eligible adult first-time app users\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"es-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_58\",\"country\":\"US\",\"region\":\"designated area B\",\"audience\":\"eligible adult first-time app users\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"es-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_73\",\"country\":\"US\",\"region\":\"designated area A\",\"audience\":\"eligible adult first-time app users\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_99\",\"country\":\"US\",\"region\":\"designated area B\",\"audience\":\"eligible adult first-time app users\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":70.0}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_63\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_64\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_65\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!\",\"cta\":\"Install Now\",\"media\":[\"football-season-app-1321092556798997.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_66\",\"brand\":\"DraftKings\",\"source\":\"campaign\",\"copy\":\"Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!\",\"cta\":\"Install Now\",\"media\":[\"battle-royale-app-1697032385453118.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":2}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01VNfH6MLqsKe4WKbcAzDUKZ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VNfH6MLqsKe4WKbcAzDUKZ",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"first_session_eligibility_rejection_rate <= 5%\",\"deliveries\":[{\"delivery_id\":\"delivery_241\",\"ad_id\":\"ad_66\",\"scope_id\":\"scope_39\",\"delivery_date\":\"2026-09-08\",\"impressions\":5033,\"clicks\":175,\"spend_usd\":77.0,\"region\":\"designated area A\",\"eligible_scope\":false,\"click_through_rate_pct\":3.48,\"reports\":[{\"report_id\":\"outcome-report_481\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_482\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_269\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":8,\"denominator\":40,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":20.0}]},{\"delivery_id\":\"delivery_242\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_39\",\"delivery_date\":\"2026-09-08\",\"impressions\":5456,\"clicks\":172,\"spend_usd\":51.0,\"region\":\"designated area A\",\"eligible_scope\":false,\"click_through_rate_pct\":3.15,\"reports\":[{\"report_id\":\"outcome-report_483\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_484\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":29,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_270\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":30,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":3.33}]},{\"delivery_id\":\"delivery_243\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_39\",\"delivery_date\":\"2026-09-09\",\"impressions\":5599,\"clicks\":196,\"spend_usd\":78.0,\"region\":\"designated area A\",\"eligible_scope\":false,\"click_through_rate_pct\":3.5,\"reports\":[{\"report_id\":\"outcome-report_485\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":38,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_486\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-09-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_271\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-09-17\",\"rate_pct\":4.0}]},{\"delivery_id\":\"delivery_244\",\"ad_id\":\"ad_65\",\"scope_id\":\"scope_39\",\"delivery_date\":\"2026-09-07\",\"impressions\":7712,\"clicks\":169,\"spend_usd\":82.0,\"region\":\"designated area A\",\"eligible_scope\":false,\"click_through_rate_pct\":2.19,\"reports\":[{\"report_id\":\"outcome-report_487\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-09-10\"},{\"report_id\":\"outcome-report_488\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":23,\"reported_on\":\"2026-09-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_272\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":24,\"window_days\":3,\"reported_on\":\"2026-09-15\",\"rate_pct\":4.17}]},{\"delivery_id\":\"delivery_249\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_58\",\"delivery_date\":\"2026-09-08\",\"impressions\":9225,\"clicks\":177,\"spend_usd\":61.0,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":1.92,\"reports\":[{\"report_id\":\"outcome-report_497\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_498\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":30,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_278\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":7,\"denominator\":37,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":18.92}]},{\"delivery_id\":\"delivery_250\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_58\",\"delivery_date\":\"2026-09-08\",\"impressions\":5015,\"clicks\":155,\"spend_usd\":57.0,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":3.09,\"reports\":[{\"report_id\":\"outcome-report_499\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":34,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_500\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_279\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":29,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":3.45}]},{\"delivery_id\":\"delivery_251\",\"ad_id\":\"ad_66\",\"scope_id\":\"scope_58\",\"delivery_date\":\"2026-09-08\",\"impressions\":7248,\"clicks\":145,\"spend_usd\":52.0,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":2.0,\"reports\":[{\"report_id\":\"outcome-report_501\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":43,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_502\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_280\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":3.85}]},{\"delivery_id\":\"delivery_252\",\"ad_id\":\"ad_65\",\"scope_id\":\"scope_58\",\"delivery_date\":\"2026-09-08\",\"impressions\":5153,\"clicks\":151,\"spend_usd\":67.0,\"region\":\"designated area B\",\"eligible_scope\":false,\"click_through_rate_pct\":2.93,\"reports\":[{\"report_id\":\"outcome-report_503\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":44,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_504\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_281\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":23,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":4.35}]},{\"delivery_id\":\"delivery_237\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_73\",\"delivery_date\":\"2026-09-09\",\"impressions\":6022,\"clicks\":139,\"spend_usd\":54.0,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":2.31,\"reports\":[{\"report_id\":\"outcome-report_473\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":35,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_474\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-09-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_264\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":5,\"denominator\":26,\"window_days\":3,\"reported_on\":\"2026-09-17\",\"rate_pct\":19.23}]},{\"delivery_id\":\"delivery_238\",\"ad_id\":\"ad_65\",\"scope_id\":\"scope_73\",\"delivery_date\":\"2026-09-08\",\"impressions\":3456,\"clicks\":113,\"spend_usd\":68.0,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":3.27,\"reports\":[{\"report_id\":\"outcome-report_475\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_476\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_265\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":20,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":5.0}]},{\"delivery_id\":\"delivery_239\",\"ad_id\":\"ad_66\",\"scope_id\":\"scope_73\",\"delivery_date\":\"2026-09-09\",\"impressions\":8831,\"clicks\":143,\"spend_usd\":80.0,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":1.62,\"reports\":[{\"report_id\":\"outcome-report_477\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_478\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-09-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_266\",\"metric\":\"first_session_eligibility_rejection_rate\",\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-09-20\",\"settles_on\":\"2026-09-21\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_240\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_73\",\"delivery_date\":\"2026-09-09\",\"impressions\":6912,\"clicks\":132,\"spend_usd\":74.0,\"region\":\"designated area A\",\"eligible_scope\":true,\"click_through_rate_pct\":1.91,\"reports\":[{\"report_id\":\"outcome-report_479\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":31,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_480\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-09-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_268\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":13,\"window_days\":3,\"reported_on\":\"2026-09-17\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_245\",\"ad_id\":\"ad_66\",\"scope_id\":\"scope_99\",\"delivery_date\":\"2026-09-07\",\"impressions\":3811,\"clicks\":132,\"spend_usd\":79.0,\"region\":\"designated area B\",\"eligible_scope\":true,\"click_through_rate_pct\":3.46,\"reports\":[{\"report_id\":\"outcome-report_489\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-09-10\"},{\"report_id\":\"outcome-report_490\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-09-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_273\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":5,\"denominator\":27,\"window_days\":3,\"reported_on\":\"2026-09-15\",\"rate_pct\":18.52}]},{\"delivery_id\":\"delivery_246\",\"ad_id\":\"ad_63\",\"scope_id\":\"scope_99\",\"delivery_date\":\"2026-09-09\",\"impressions\":2946,\"clicks\":109,\"spend_usd\":62.0,\"region\":\"designated area B\",\"eligible_scope\":true,\"click_through_rate_pct\":3.7,\"reports\":[{\"report_id\":\"outcome-report_491\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-09-12\"},{\"report_id\":\"outcome-report_492\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":18,\"reported_on\":\"2026-09-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_274\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":25,\"window_days\":3,\"reported_on\":\"2026-09-17\",\"rate_pct\":4.0}]},{\"delivery_id\":\"delivery_247\",\"ad_id\":\"ad_65\",\"scope_id\":\"scope_99\",\"delivery_date\":\"2026-09-07\",\"impressions\":3551,\"clicks\":96,\"spend_usd\":64.0,\"region\":\"designated area B\",\"eligible_scope\":true,\"click_through_rate_pct\":2.7,\"reports\":[{\"report_id\":\"outcome-report_493\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-09-10\"},{\"report_id\":\"outcome-report_494\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":16,\"reported_on\":\"2026-09-10\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_275\",\"metric\":\"first_session_eligibility_rejection_rate\",\"denominator\":17,\"window_days\":3,\"reported_on\":\"2026-09-20\",\"settles_on\":\"2026-09-21\",\"rate_pct\":null}]},{\"delivery_id\":\"delivery_248\",\"ad_id\":\"ad_64\",\"scope_id\":\"scope_99\",\"delivery_date\":\"2026-09-08\",\"impressions\":4781,\"clicks\":66,\"spend_usd\":82.0,\"region\":\"designated area B\",\"eligible_scope\":true,\"click_through_rate_pct\":1.38,\"reports\":[{\"report_id\":\"outcome-report_495\",\"event\":\"eligible_app_install\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-09-11\"},{\"report_id\":\"outcome-report_496\",\"event\":\"eligible_attributed_first_app_open\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-09-11\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_277\",\"metric\":\"first_session_eligibility_rejection_rate\",\"numerator\":1,\"denominator\":13,\"window_days\":3,\"reported_on\":\"2026-09-16\",\"rate_pct\":7.69}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_73\",\"delivery_ids\":[\"delivery_237\"],\"spend_usd\":54.0,\"qualifying_outcomes\":21,\"cost_per_outcome\":2.5714,\"primary_value\":2.5714,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":26,\"secondary_rate_pct\":19.2308,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_65\",\"scope_id\":\"scope_73\",\"delivery_ids\":[\"delivery_238\"],\"spend_usd\":68.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.5789,\"primary_value\":3.5789,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":20,\"secondary_rate_pct\":5.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_66\",\"scope_id\":\"scope_73\",\"delivery_ids\":[\"delivery_239\"],\"spend_usd\":80.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":17,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-09-21\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_73\",\"delivery_ids\":[\"delivery_240\"],\"spend_usd\":74.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.1667,\"primary_value\":6.1667,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":13,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_66\",\"scope_id\":\"scope_99\",\"delivery_ids\":[\"delivery_245\"],\"spend_usd\":79.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":3.5909,\"primary_value\":3.5909,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":5,\"secondary_denominator\":27,\"secondary_rate_pct\":18.5185,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_99\",\"delivery_ids\":[\"delivery_246\"],\"spend_usd\":62.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":3.4444,\"primary_value\":3.4444,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":25,\"secondary_rate_pct\":4.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_65\",\"scope_id\":\"scope_99\",\"delivery_ids\":[\"delivery_247\"],\"spend_usd\":64.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":null,\"secondary_denominator\":17,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null,\"secondary_settles_on\":\"2026-09-21\",\"outcome_settles_on\":null},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_99\",\"delivery_ids\":[\"delivery_248\"],\"spend_usd\":82.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.8333,\"primary_value\":6.8333,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":1,\"secondary_denominator\":13,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":false,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01H8gT7jo2cr1uF7PkHD81n1",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H8gT7jo2cr1uF7PkHD81n1",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_013WjVKbP2C7ZcGj64H4QEkr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_013WjVKbP2C7ZcGj64H4QEkr",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_99\"},\"allocation_usd\":70}],\"unallocated_budget_usd\":101,\"steps\":[\"ad_63 in scope_99 gets $70, bound by scope room\"],\"candidates\":[{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_73\",\"spend_usd\":54.0,\"qualifying_outcomes\":21,\"cost_per_outcome\":2.5714,\"primary_value\":2.5714,\"secondary_rate_pct\":19.2308,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"first_session_eligibility_rejection_rate 19.23% breaks <=5%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_65\",\"scope_id\":\"scope_73\",\"spend_usd\":68.0,\"qualifying_outcomes\":19,\"cost_per_outcome\":3.5789,\"primary_value\":3.5789,\"secondary_rate_pct\":5.0,\"meets_limit\":true,\"scope_cap_usd\":0.0,\"blocked_because\":[\"scope spend cap is $0\"]},{\"ad_id\":\"ad_66\",\"scope_id\":\"scope_73\",\"spend_usd\":80.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":5.0,\"primary_value\":5.0,\"scope_cap_usd\":0.0,\"blocked_because\":[\"first_session_eligibility_rejection_rate pending, settles 2026-09-21\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_73\",\"spend_usd\":74.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.1667,\"primary_value\":6.1667,\"secondary_rate_pct\":7.6923,\"meets_limit\":false,\"scope_cap_usd\":0.0,\"blocked_because\":[\"first_session_eligibility_rejection_rate 7.69% breaks <=5%\",\"scope spend cap is $0\"]},{\"ad_id\":\"ad_66\",\"scope_id\":\"scope_99\",\"spend_usd\":79.0,\"qualifying_outcomes\":22,\"cost_per_outcome\":3.5909,\"primary_value\":3.5909,\"secondary_rate_pct\":18.5185,\"meets_limit\":false,\"scope_cap_usd\":70.0,\"blocked_because\":[\"first_session_eligibility_rejection_rate 18.52% breaks <=5%\"]},{\"ad_id\":\"ad_63\",\"scope_id\":\"scope_99\",\"spend_usd\":62.0,\"qualifying_outcomes\":18,\"cost_per_outcome\":3.4444,\"primary_value\":3.4444,\"secondary_rate_pct\":4.0,\"meets_limit\":true,\"scope_cap_usd\":70.0},{\"ad_id\":\"ad_65\",\"scope_id\":\"scope_99\",\"spend_usd\":64.0,\"qualifying_outcomes\":16,\"cost_per_outcome\":4.0,\"primary_value\":4.0,\"scope_cap_usd\":70.0,\"blocked_because\":[\"first_session_eligibility_rejection_rate pending, settles 2026-09-21\"]},{\"ad_id\":\"ad_64\",\"scope_id\":\"scope_99\",\"spend_usd\":82.0,\"qualifying_outcomes\":12,\"cost_per_outcome\":6.8333,\"primary_value\":6.8333,\"secondary_rate_pct\":7.6923,\"meets_limit\":false,\"scope_cap_usd\":70.0,\"blocked_because\":[\"first_session_eligibility_rejection_rate 7.69% breaks <=5%\"]}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01VDDs3ToFxP3593DNY5RZig",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VDDs3ToFxP3593DNY5RZig",
+     "is_error": false,
+     "output": [
+      "{\"recent_peer_deliveries\":[]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01EFQwgRzAZwn6o8tX2LW4Kb",
+     "input": {
+      "rationale": "Put $70.00 on ad_63 in designated area B (en-US, Android): $3.44 per first open, 4% rejection. $101.00 stays unspent because that audience is capped at $70. The stronger-looking area B result (ad_63, $2.04) was es-US, which is not eligible. In area A, es-US is ineligible and eligible en-US iOS has a $0 cap. A higher area B cap or newly bookable inventory would change the plan.",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_250",
+        "detail": "Historic area B ad_63 result: $57 for 28 first opens ($2.04), 3.45% rejection, in scope_58 (es-US), which is not eligible. It cannot justify spend."
+       },
+       {
+        "source_id": "scope_58",
+        "detail": "Area B es-US Android audience is marked ineligible."
+       },
+       {
+        "source_id": "scope_39",
+        "detail": "Area A es-US iOS audience is marked ineligible."
+       },
+       {
+        "source_id": "scope_73",
+        "detail": "Area A en-US iOS audience is eligible but has a $0 spend cap, so it cannot be booked."
+       },
+       {
+        "source_id": "scope_99",
+        "detail": "Area B en-US Android is eligible, with a $70 spend cap."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01EFQwgRzAZwn6o8tX2LW4Kb",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":false,\"fix\":[\"these figures match no tool result: ['2.04']. Correct them, or resubmit unchanged if each is a right calculation from the records\"]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01WiaAx2N8hDxki7Vv1rxoM6",
+     "input": {
+      "rationale": "Put $70.00 on ad_63 in designated area B (en-US, Android): $3.44 per first open, 4% rejection. $101.00 stays unspent because that audience is capped at $70. The stronger-looking area B result (ad_63, $2.04) was es-US, which is not eligible. In area A, es-US is ineligible and eligible en-US iOS has a $0 cap. A higher area B cap or newly bookable inventory would change the plan.",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_250",
+        "detail": "Historic area B ad_63 result: $57 for 28 first opens ($2.04), 3.45% rejection, in scope_58 (es-US), which is not eligible. It cannot justify spend."
+       },
+       {
+        "source_id": "scope_58",
+        "detail": "Area B es-US Android audience is marked ineligible."
+       },
+       {
+        "source_id": "scope_39",
+        "detail": "Area A es-US iOS audience is marked ineligible."
+       },
+       {
+        "source_id": "scope_73",
+        "detail": "Area A en-US iOS audience is eligible but has a $0 spend cap, so it cannot be booked."
+       },
+       {
+        "source_id": "scope_99",
+        "detail": "Area B en-US Android is eligible, with a $70 spend cap."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WiaAx2N8hDxki7Vv1rxoM6",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "The plan has just been accepted, and I'm closing out as instructed.\n\ndone"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_63 in scope_99 gets $70, bound by scope room"
+    ],
+    "submissions": 2,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_15",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 101,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 19.23,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_65",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_66",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_66",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_65",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_15",
+    "detail": "Lower cost per eligible attributed first app open. The budget is $171, the first session eligibility rejection rate must be <= 5% and the evidence cutoff is Sep 20."
+   },
+   {
+    "source_id": "scope_73",
+    "detail": "Eligible placement in designated area A. Spend cap $0. Area A en-US iOS audience is eligible but has a $0 spend cap, so it cannot be booked."
+   },
+   {
+    "source_id": "scope_99",
+    "detail": "Eligible placement in designated area B. Spend cap $70. Area B en-US Android is eligible, with a $70 spend cap."
+   },
+   {
+    "source_id": "outcome-report_474",
+    "detail": "ad_64 in designated area A: 21 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_264",
+    "detail": "ad_64 in designated area A: first session eligibility rejection rate was 5 of 26 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_476",
+    "detail": "ad_65 in designated area A: 19 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_265",
+    "detail": "ad_65 in designated area A: first session eligibility rejection rate was 1 of 20 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_478",
+    "detail": "ad_66 in designated area A: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_266",
+    "detail": "ad_66 in designated area A: first session eligibility rejection rate is pending, expected Sep 21."
+   },
+   {
+    "source_id": "outcome-report_480",
+    "detail": "ad_63 in designated area A: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_268",
+    "detail": "ad_63 in designated area A: first session eligibility rejection rate was 1 of 13 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_490",
+    "detail": "ad_66 in designated area B: 22 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_273",
+    "detail": "ad_66 in designated area B: first session eligibility rejection rate was 5 of 27 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_492",
+    "detail": "ad_63 in designated area B: 18 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_274",
+    "detail": "ad_63 in designated area B: first session eligibility rejection rate was 1 of 25 over 3 days."
+   },
+   {
+    "source_id": "delivery_246",
+    "detail": "ad_63 ran in designated area B on Sep 9 and spent $62."
+   },
+   {
+    "source_id": "outcome-report_494",
+    "detail": "ad_65 in designated area B: 16 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_275",
+    "detail": "ad_65 in designated area B: first session eligibility rejection rate is pending, expected Sep 21."
+   },
+   {
+    "source_id": "outcome-report_496",
+    "detail": "ad_64 in designated area B: 12 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_277",
+    "detail": "ad_64 in designated area B: first session eligibility rejection rate was 1 of 13 over 3 days."
+   },
+   {
+    "source_id": "delivery_250",
+    "detail": "Historic area B ad_63 result: $57 for 28 first opens ($2.04), 3.45% rejection, in scope_58 (es-US), which is not eligible. It cannot justify spend."
+   },
+   {
+    "source_id": "scope_58",
+    "detail": "Area B es-US Android audience is marked ineligible."
+   },
+   {
+    "source_id": "scope_39",
+    "detail": "Area A es-US iOS audience is marked ineligible."
+   }
+  ],
+  "rationale": "Put $70.00 on ad_63 in designated area B (en-US, Android): $3.44 per first open, 4% rejection. $101.00 stays unspent because that audience is capped at $70. The stronger-looking area B result (ad_63, $2.04) was es-US, which is not eligible. In area A, es-US is ineligible and eligible en-US iOS has a $0 cap. A higher area B cap or newly bookable inventory would change the plan."
+ }
+}

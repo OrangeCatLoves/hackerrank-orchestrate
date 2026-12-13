@@ -1,0 +1,397 @@
+{
+ "case_id": "case_407",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 25.8,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10762,
+     "cache_read": 46116,
+     "output": 2772,
+     "cost_usd": 0.07539960000000001
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01KmQUptRoSbF98mD6dwz6Pj",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KmQUptRoSbF98mD6dwz6Pj",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_407\",\"campaign_id\":\"campaign_11\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Country Home play-focused creative. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\",\"as_of\":\"2026-12-18\",\"decision_deadline\":\"2026-12-21\",\"budget_usd\":125.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_playset_order\",\"outcome_value_usd\":26.0,\"secondary_metric\":\"late_gift_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"campaign_brief\":\"# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\\n\\n- **Campaign ID** `campaign_11`\\n\\n## What the campaign is about\\n\\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 440.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\\n\",\"scopes\":[{\"scope_id\":\"scope_1279\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Adults comparing Cozy Cottage and Country Home as gifts\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1280\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Adults comparing Cozy Cottage and Country Home as gifts\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_50\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media\":[\"calico-critters-cozy-cottage-1540755104503237.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_51\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_53\",\"brand\":\"Barnes & Noble\",\"source\":\"campaign\",\"copy\":\"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\",\"cta\":\"Shop Now\",\"media\":[\"calico-critters-country-home-1589523562945412.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01B8uFJ7fzxHjRPkgnrfGi8T",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01B8uFJ7fzxHjRPkgnrfGi8T",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_delivery_rate <= 8%\",\"deliveries\":[{\"delivery_id\":\"delivery_2235\",\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1279\",\"delivery_date\":\"2026-12-05\",\"impressions\":37753,\"clicks\":1069,\"spend_usd\":686.49,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.83,\"reports\":[{\"report_id\":\"outcome-report_4696\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":364,\"reported_on\":\"2026-12-08\"},{\"report_id\":\"outcome-report_4697\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":77,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2263\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":21,\"denominator\":364,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":5.77}]},{\"delivery_id\":\"delivery_2236\",\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1279\",\"delivery_date\":\"2026-12-05\",\"impressions\":43875,\"clicks\":1160,\"spend_usd\":686.49,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.64,\"reports\":[{\"report_id\":\"outcome-report_4698\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":427,\"reported_on\":\"2026-12-08\"},{\"report_id\":\"outcome-report_4699\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":77,\"reported_on\":\"2026-12-12\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2264\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":21,\"denominator\":427,\"window_days\":3,\"reported_on\":\"2026-12-12\",\"rate_pct\":4.92}]},{\"delivery_id\":\"delivery_2237\",\"ad_id\":\"ad_53\",\"scope_id\":\"scope_1280\",\"delivery_date\":\"2026-11-21\",\"impressions\":58877,\"clicks\":2523,\"spend_usd\":758.31,\"region\":\"Midwest\",\"eligible_scope\":false,\"click_through_rate_pct\":4.29,\"reports\":[{\"report_id\":\"outcome-report_4700\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":805,\"reported_on\":\"2026-11-22\"},{\"report_id\":\"outcome-report_4701\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-11-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2265\",\"metric\":\"late_gift_delivery_rate\",\"numerator\":49,\"denominator\":805,\"window_days\":3,\"reported_on\":\"2026-11-24\",\"rate_pct\":6.09}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1279\",\"delivery_ids\":[\"delivery_2235\"],\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"cost_per_outcome\":8.9155,\"primary_value\":1315.51,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":364,\"secondary_rate_pct\":5.7692,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1279\",\"delivery_ids\":[\"delivery_2236\"],\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"cost_per_outcome\":8.9155,\"primary_value\":1315.51,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":21,\"secondary_denominator\":427,\"secondary_rate_pct\":4.918,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01JqGicUM5SW1kWvn2p5w28W",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01JqGicUM5SW1kWvn2p5w28W",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0192q9kDHbGQxhs9Y4VMvtRc",
+     "input": {
+      "ad_id": "ad_51",
+      "delivery_id": "delivery_2236"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01QWLLq5GQuPRZSoDXNridUz",
+     "input": {
+      "ad_id": "ad_50",
+      "delivery_id": "delivery_2235"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0192q9kDHbGQxhs9Y4VMvtRc",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_51\", \"copy\": \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "calico-critters-country-home-1589523562945412.mp4: 30.0s video, frames left to right then down at 00:01.9, 00:05.6, 00:09.4, 00:13.1, 00:16.9, 00:20.6, 00:24.4, 00:28.1",
+      "[image, 194153 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QWLLq5GQuPRZSoDXNridUz",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_50\", \"copy\": \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\", \"cta\": \"Shop now\", \"note\": null}",
+      "calico-critters-cozy-cottage-1540755104503237.mp4: 15.0s video, frames left to right then down at 00:00.9, 00:02.8, 00:04.7, 00:06.6, 00:08.4, 00:10.3, 00:12.2, 00:14.1",
+      "[image, 76448 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Cdtnr5wLQqJ74jn29KvRsx",
+     "input": {
+      "ad_id": "ad_51",
+      "delivery_id": "delivery_2236",
+      "start_s": 3,
+      "end_s": 9
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01BfxpdBBEbtFyWBJ2MfYics",
+     "input": {
+      "exclusions": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1279",
+        "reason": "Shows the Cozy Cottage, not Country Home.",
+        "condition_quote": "Placement approval requires the shipped creative to use Country Home play-focused creative."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Cdtnr5wLQqJ74jn29KvRsx",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_51\", \"copy\": \"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "calico-critters-country-home-1589523562945412.mp4: 30.0s video, frames left to right then down at 00:03.4, 00:04.1, 00:04.9, 00:05.6, 00:06.4, 00:07.1, 00:07.9, 00:08.6",
+      "[image, 185318 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01BfxpdBBEbtFyWBJ2MfYics",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1279\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_51 in scope_1279 gets $125, bound by remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1279\",\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"cost_per_outcome\":8.9155,\"primary_value\":1315.51,\"secondary_rate_pct\":5.7692,\"meets_limit\":true,\"scope_cap_usd\":125.0,\"blocked_because\":[\"excluded by you: Shows the Cozy Cottage, not Country Home.\"]},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_1279\",\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"cost_per_outcome\":8.9155,\"primary_value\":1315.51,\"secondary_rate_pct\":4.918,\"meets_limit\":true,\"scope_cap_usd\":125.0}],\"rules\":{\"exclusions\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_1279\",\"reason\":\"Shows the Cozy Cottage, not Country Home.\",\"condition_quote\":\"Placement approval requires the shipped creative to use Country Home play-focused creative.\"}]}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01HjPSneNh1zG45NG6gbJj3T",
+     "input": {
+      "rationale": "Fund ad_51 with the full $125 in the Northeast. It retained 77 orders from $686.49 ($8.92 each), with 4.92% late gift delivery against the 8% limit. ad_50 matched that cost but shows Cozy Cottage, so it fails placement review. Keep the Country Home play scenes visible. No evidence shows a delivery callout would help late shoppers; don't promise delivery, test a \"check your date\" line first. No money is left. A change in placement approval would reopen ad_50.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_51",
+        "source_id": "delivery_2236",
+        "element": "Country Home play footage (keep)",
+        "proposed_change": "Ship the Country Home video with the child playing at the open house and the hand moving the figures kept visible and uncropped. Keep the \"Each set sold separately.\" and \"Batteries not included.\" disclaimers legible.",
+        "reason": "Placement approval requires Country Home play-focused creative.",
+        "reference": "00:05.6 child playing at the open house; 00:07.9–00:08.6 hand moving figures; 00:09.4 \"Batteries not included.\""
+       },
+       {
+        "ad_variant_id": "ad_51",
+        "source_id": "delivery_2236",
+        "element": "End card (verify before shipping)",
+        "proposed_change": "Confirm that the boxed set on the end card is an eligible playset sold by Barnes & Noble. The box reads \"Sylvanian Families\" while the header reads \"Calico Critters\"; if it is not the set on sale, replace the end card with the correct pack shot.",
+        "reason": "Shoppers should see the set they can order.",
+        "reference": "00:28.1 end card, \"Red Roof Country Home Gift Set\""
+       },
+       {
+        "ad_variant_id": "ad_51",
+        "source_id": "delivery_2236",
+        "element": "Delivery line (test only, not in today's ad)",
+        "proposed_change": "In a later test, add the caption line \"Check delivery before you order.\" after the existing copy. Do not state or imply a guaranteed arrival date.",
+        "reason": "No record shows a callout helps, and nothing supports a delivery promise. The wording comes from the client's ad_50 copy.",
+        "reference": "ad_50 copy: \"check delivery before you order\""
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current copy",
+         "delivery-check line"
+        ],
+        "varied": [
+         "Caption adds \"Check delivery before you order.\""
+        ],
+        "held_fixed": [
+         "ad_51 video",
+         "Shop Now CTA",
+         "Northeast placement scope_1279",
+         "audience",
+         "offer",
+         "same dates",
+         "equal spend per arm"
+        ],
+        "decision_rule": "Adopt the line only if it lowers cost per retained eligible playset order by a margin unlikely to be chance, with late gift delivery at or below 8%. If unclear, keep the current copy.",
+        "timing": "Not part of today's plan: the $125 is fully allocated. It needs separate approved budget, random assignment, and time before the last eligible gift-delivery date plus the return window."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2235",
+        "detail": "ad_50 retained 77 orders on $686.49 with 5.77% late delivery, but its video shows Cozy Cottage. Its delivery-check copy was not tested in isolation."
+       },
+       {
+        "source_id": "delivery_2237",
+        "detail": "ad_53 uses the same Country Home video but ran only in the Midwest, an ineligible scope, so it does not justify spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01HjPSneNh1zG45NG6gbJj3T",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {
+     "exclusions": [
+      {
+       "ad_id": "ad_50",
+       "scope_id": "scope_1279",
+       "reason": "Shows the Cozy Cottage, not Country Home.",
+       "condition_quote": "Placement approval requires the shipped creative to use Country Home play-focused creative."
+      }
+     ]
+    },
+    "steps": [
+     "ad_51 in scope_1279 gets $125, bound by remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_51",
+     "ad_50",
+     "ad_51"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_407",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "name": "net_value",
+     "value": 1315.51,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "name": "net_value",
+     "value": 1315.51,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_51",
+    "source_id": "delivery_2236",
+    "element": "Country Home play footage (keep)",
+    "proposed_change": "Ship the Country Home video with the child playing at the open house and the hand moving the figures kept visible and uncropped. Keep the \"Each set sold separately.\" and \"Batteries not included.\" disclaimers legible.",
+    "reason": "Placement approval requires Country Home play-focused creative.",
+    "reference": "00:05.6 child playing at the open house; 00:07.9–00:08.6 hand moving figures; 00:09.4 \"Batteries not included.\""
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "source_id": "delivery_2236",
+    "element": "End card (verify before shipping)",
+    "proposed_change": "Confirm that the boxed set on the end card is an eligible playset sold by Barnes & Noble. The box reads \"Sylvanian Families\" while the header reads \"Calico Critters\"; if it is not the set on sale, replace the end card with the correct pack shot.",
+    "reason": "Shoppers should see the set they can order.",
+    "reference": "00:28.1 end card, \"Red Roof Country Home Gift Set\""
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "source_id": "delivery_2236",
+    "element": "Delivery line (test only, not in today's ad)",
+    "proposed_change": "In a later test, add the caption line \"Check delivery before you order.\" after the existing copy. Do not state or imply a guaranteed arrival date.",
+    "reason": "No record shows a callout helps, and nothing supports a delivery promise. The wording comes from the client's ad_50 copy.",
+    "reference": "ad_50 copy: \"check delivery before you order\""
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current copy",
+     "delivery-check line"
+    ],
+    "varied": [
+     "Caption adds \"Check delivery before you order.\""
+    ],
+    "held_fixed": [
+     "ad_51 video",
+     "Shop Now CTA",
+     "Northeast placement scope_1279",
+     "audience",
+     "offer",
+     "same dates",
+     "equal spend per arm"
+    ],
+    "decision_rule": "Adopt the line only if it lowers cost per retained eligible playset order by a margin unlikely to be chance, with late gift delivery at or below 8%. If unclear, keep the current copy.",
+    "timing": "Not part of today's plan: the $125 is fully allocated. It needs separate approved budget, random assignment, and time before the last eligible gift-delivery date plus the return window."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_407",
+    "detail": "Maximize net value from retained eligible playset order. The budget is $125, the late gift delivery rate must be <= 8% and the evidence cutoff is Dec 18."
+   },
+   {
+    "source_id": "scope_1279",
+    "detail": "Eligible placement in Northeast. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_4697",
+    "detail": "ad_50 in Northeast: 77 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2263",
+    "detail": "ad_50 in Northeast: late gift delivery rate was 21 of 364 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_4699",
+    "detail": "ad_51 in Northeast: 77 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2264",
+    "detail": "ad_51 in Northeast: late gift delivery rate was 21 of 427 over 3 days."
+   },
+   {
+    "source_id": "delivery_2236",
+    "detail": "ad_51 ran in Northeast on Dec 5 and spent $686.49."
+   },
+   {
+    "source_id": "delivery_2235",
+    "detail": "ad_50 retained 77 orders on $686.49 with 5.77% late delivery, but its video shows Cozy Cottage. Its delivery-check copy was not tested in isolation."
+   },
+   {
+    "source_id": "delivery_2237",
+    "detail": "ad_53 uses the same Country Home video but ran only in the Midwest, an ineligible scope, so it does not justify spend."
+   }
+  ],
+  "rationale": "Fund ad_51 with the full $125 in the Northeast. It retained 77 orders from $686.49 ($8.92 each), with 4.92% late gift delivery against the 8% limit. ad_50 matched that cost but shows Cozy Cottage, so it fails placement review. Keep the Country Home play scenes visible. No evidence shows a delivery callout would help late shoppers; don't promise delivery, test a \"check your date\" line first. No money is left. A change in placement approval would reopen ad_50."
+ }
+}

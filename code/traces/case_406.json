@@ -1,0 +1,224 @@
+{
+ "case_id": "case_406",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 11.9,
+   "model_calls": 4,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 8,
+     "cache_write": 4874,
+     "cache_read": 29803,
+     "output": 1098,
+     "cost_usd": 0.0334723
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_017Szq6RZ3mfzdJzCtD36va2",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_017Szq6RZ3mfzdJzCtD36va2",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_406\",\"campaign_id\":\"campaign_24\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-04\",\"decision_deadline\":\"2026-02-07\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\",\"scopes\":[{\"scope_id\":\"scope_534\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New builders who opened the starter project\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_535\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New builders who opened the starter project\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[{\"limit_id\":\"ad-limit_108\",\"scope_id\":\"scope_534\",\"ad_id\":\"ad_114\",\"max_spend_usd\":72.0,\"effective_on\":\"2026-02-03\",\"reported_on\":\"2026-02-03\",\"reason\":\"Current approved ceiling for this delivery line.\",\"status_at_cutoff\":\"in force\"}],\"ads\":[{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"source\":\"campaign\",\"copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media\":[\"tools-that-fit-15s-2671352843267916.mp4\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":1}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_0176NvGKW5Ws9wPyP5iwkF1X",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0176NvGKW5Ws9wPyP5iwkF1X",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"post_publish_verification_failure_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_1127\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_534\",\"delivery_date\":\"2026-01-20\",\"impressions\":20809,\"clicks\":719,\"spend_usd\":352.45,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":3.46,\"reports\":[{\"report_id\":\"outcome-report_2347\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":459,\"reported_on\":\"2026-01-25\"},{\"report_id\":\"outcome-report_2350\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"reported_on\":\"2026-02-01\",\"settles_on\":\"2026-02-08\",\"measurement_definition\":\"Qualification review still open for this cohort.\"},{\"report_id\":\"outcome-report_2354\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-02-04\",\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1196\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":34,\"denominator\":459,\"window_days\":3,\"reported_on\":\"2026-01-27\",\"rate_pct\":7.41}]},{\"delivery_id\":\"delivery_1128\",\"ad_id\":\"ad_114\",\"scope_id\":\"scope_534\",\"delivery_date\":\"2026-01-20\",\"impressions\":24891,\"clicks\":571,\"spend_usd\":418.5,\"region\":\"Northeast\",\"eligible_scope\":true,\"click_through_rate_pct\":2.29,\"reports\":[{\"report_id\":\"outcome-report_2348\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":321,\"reported_on\":\"2026-01-25\"},{\"report_id\":\"outcome-report_2349\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":50,\"reported_on\":\"2026-01-28\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1197\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":24,\"denominator\":321,\"window_days\":3,\"reported_on\":\"2026-01-27\",\"rate_pct\":7.48}]},{\"delivery_id\":\"delivery_1129\",\"ad_id\":\"ad_113\",\"scope_id\":\"scope_535\",\"delivery_date\":\"2026-01-11\",\"impressions\":11520,\"clicks\":354,\"spend_usd\":176.25,\"region\":\"West Coast\",\"eligible_scope\":false,\"click_through_rate_pct\":3.07,\"reports\":[{\"report_id\":\"outcome-report_2352\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-01-16\"},{\"report_id\":\"outcome-report_2353\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-01-19\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_1198\",\"metric\":\"post_publish_verification_failure_rate\",\"numerator\":16,\"denominator\":220,\"window_days\":3,\"reported_on\":\"2026-01-18\",\"rate_pct\":7.27}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_534\",\"delivery_ids\":[\"delivery_1127\"],\"spend_usd\":352.45,\"qualifying_outcomes\":null,\"cost_per_outcome\":null,\"primary_value\":null,\"primary_unit\":\"USD\",\"primary_status\":\"pending\",\"secondary_numerator\":34,\"secondary_denominator\":459,\"secondary_rate_pct\":7.4074,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":\"2026-02-08\"},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_534\",\"delivery_ids\":[\"delivery_1128\"],\"spend_usd\":418.5,\"qualifying_outcomes\":50,\"cost_per_outcome\":8.37,\"primary_value\":8.37,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":24,\"secondary_denominator\":321,\"secondary_rate_pct\":7.4766,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01Cgg818HXTCvnZvY5xAwQUC",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Cgg818HXTCvnZvY5xAwQUC",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01XekifrjHZc1hKWvULbdjnt",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01XekifrjHZc1hKWvULbdjnt",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_534\"},\"allocation_usd\":72}],\"unallocated_budget_usd\":73,\"steps\":[\"ad_114 in scope_534 gets $72, bound by ad cap\"],\"candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_534\",\"spend_usd\":352.45,\"secondary_rate_pct\":7.4074,\"meets_limit\":true,\"scope_cap_usd\":145.0,\"blocked_because\":[\"qualifying outcomes pending until 2026-02-08\"]},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_534\",\"spend_usd\":418.5,\"qualifying_outcomes\":50,\"cost_per_outcome\":8.37,\"primary_value\":8.37,\"secondary_rate_pct\":7.4766,\"meets_limit\":true,\"scope_cap_usd\":145.0,\"ad_cap_usd\":72.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_012bjn79d436nAUorAPuYfLh",
+     "input": {
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "outcome-report_2350",
+        "detail": "ad_113's verified publish count in the Northeast is still under qualification review and settles 2026-02-08, after the 2026-02-07 decision deadline. It is pending, not zero."
+       },
+       {
+        "source_id": "outcome-report_2354",
+        "detail": "The dashboard zero is a placeholder. The signed qualifying outcome report controls, so it does not meet the settled-zero condition for a follow-up test."
+       },
+       {
+        "source_id": "ad-limit_108",
+        "detail": "The in-force ceiling for ad_114 in the Northeast is USD 72."
+       }
+      ],
+      "rationale": "Commit USD 72 to ad_114 in the Northeast, its approved ceiling. It delivered 50 verified publishes at USD 8.37 each, with a 7.48% failure rate against a 10% limit. Hold USD 73. Do not revise ad_113 or start its test: its count is pending, not zero, despite the dashboard placeholder. Check again once it settles on February 8, one day after your decision deadline. A settled zero would justify a follow-up test."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012bjn79d436nAUorAPuYfLh",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_114 in scope_534 gets $72, bound by ad cap"
+    ],
+    "submissions": 1,
+    "inspected": []
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_406",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_534"
+    },
+    "allocation_usd": 72
+   }
+  ],
+  "unallocated_budget_usd": 73,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_534"
+    },
+    "spend_usd": 352.45,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_534"
+    },
+    "spend_usd": 418.5,
+    "qualifying_outcomes": 50,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.37,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "post_publish_verification_failure_rate",
+     "value": 7.48,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_406",
+    "detail": "Lower cost per verified first published working project. The budget is $145, the post publish verification failure rate must be <= 10% and the evidence cutoff is Feb 4."
+   },
+   {
+    "source_id": "scope_534",
+    "detail": "Eligible placement in Northeast. Spend cap $145."
+   },
+   {
+    "source_id": "outcome-report_2350",
+    "detail": "ad_113 in Northeast: qualifying outcomes pending, expected Feb 8. ad_113's verified publish count in the Northeast is still under qualification review and settles 2026-02-08, after the 2026-02-07 decision deadline. It is pending, not zero."
+   },
+   {
+    "source_id": "secondary-report_1196",
+    "detail": "ad_113 in Northeast: post publish verification failure rate was 34 of 459 over 3 days."
+   },
+   {
+    "source_id": "outcome-report_2349",
+    "detail": "ad_114 in Northeast: 50 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1197",
+    "detail": "ad_114 in Northeast: post publish verification failure rate was 24 of 321 over 3 days."
+   },
+   {
+    "source_id": "delivery_1128",
+    "detail": "ad_114 ran in Northeast on Jan 20 and spent $418.50."
+   },
+   {
+    "source_id": "ad-limit_108",
+    "detail": "ad_114 in Northeast is capped at $72 at the cutoff. The in-force ceiling for ad_114 in the Northeast is USD 72."
+   },
+   {
+    "source_id": "outcome-report_2354",
+    "detail": "The dashboard zero is a placeholder. The signed qualifying outcome report controls, so it does not meet the settled-zero condition for a follow-up test."
+   }
+  ],
+  "rationale": "Commit USD 72 to ad_114 in the Northeast, its approved ceiling. It delivered 50 verified publishes at USD 8.37 each, with a 7.48% failure rate against a 10% limit. Hold USD 73. Do not revise ad_113 or start its test: its count is pending, not zero, despite the dashboard placeholder. Check again once it settles on February 8, one day after your decision deadline. A settled zero would justify a follow-up test."
+ }
+}

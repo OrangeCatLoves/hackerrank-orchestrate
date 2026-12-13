@@ -1,0 +1,369 @@
+{
+ "case_id": "case_377",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 22.5,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 10817,
+     "cache_read": 48431,
+     "output": 2505,
+     "cost_usd": 0.0731811
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_0136jRM2n6z2wTvvYa5GJbxy",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0136jRM2n6z2wTvvYa5GJbxy",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_377\",\"campaign_id\":\"campaign_03\",\"question\":\"Can we use Dunkin’ to set an engagement target for the next creative test? Which client spend still makes sense for first fulfilled orders? Use delivery_2218 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\",\"as_of\":\"2026-06-06\",\"decision_deadline\":\"2026-06-08\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\",\"scopes\":[{\"scope_id\":\"scope_1266\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1267\",\"country\":\"US\",\"region\":\"Boston\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_12\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":null,\"delivered_in_this_case\":true},{\"ad_id\":\"ad_13\",\"brand\":\"Starbucks\",\"source\":\"campaign\",\"copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media\":[\"scheduled-pickup-1094349916323568.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_17\",\"brand\":\"Dunkin’\",\"source\":\"peer\",\"copy\":\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"cta\":null,\"media\":[\"app-linked-breakfast-bundle-preview-3066598337020872.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_01WFkdmTW7HiV3to4AziJJXk",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01WFkdmTW7HiV3to4AziJJXk",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"seven_day_uninstall_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2215\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1266\",\"delivery_date\":\"2026-05-26\",\"impressions\":127728,\"clicks\":1888,\"spend_usd\":1414.72,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":1.48,\"reports\":[{\"report_id\":\"outcome-report_4660\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1888,\"reported_on\":\"2026-05-27\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-05-20 through 2026-05-26.\"},{\"report_id\":\"outcome-report_4654\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":598,\"reported_on\":\"2026-05-28\"},{\"report_id\":\"outcome-report_4655\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":320,\"reported_on\":\"2026-05-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2245\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":39,\"denominator\":598,\"window_days\":7,\"reported_on\":\"2026-06-02\",\"rate_pct\":6.52}]},{\"delivery_id\":\"delivery_2216\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1266\",\"delivery_date\":\"2026-05-26\",\"impressions\":100717,\"clicks\":2694,\"spend_usd\":1414.72,\"region\":\"Seattle\",\"eligible_scope\":true,\"click_through_rate_pct\":2.67,\"reports\":[{\"report_id\":\"outcome-report_4656\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":780,\"reported_on\":\"2026-05-28\"},{\"report_id\":\"outcome-report_4657\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":256,\"reported_on\":\"2026-05-30\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2246\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":60,\"denominator\":780,\"window_days\":7,\"reported_on\":\"2026-06-02\",\"rate_pct\":7.69}]},{\"delivery_id\":\"delivery_2217\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1267\",\"delivery_date\":\"2026-04-28\",\"impressions\":117132,\"clicks\":4847,\"spend_usd\":1666.08,\"region\":\"Boston\",\"eligible_scope\":false,\"click_through_rate_pct\":4.14,\"reports\":[{\"report_id\":\"outcome-report_4658\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":1651,\"reported_on\":\"2026-05-01\"},{\"report_id\":\"outcome-report_4659\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":480,\"reported_on\":\"2026-05-02\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2247\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":130,\"denominator\":1651,\"window_days\":7,\"reported_on\":\"2026-05-06\",\"rate_pct\":7.87}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1266\",\"delivery_ids\":[\"delivery_2215\"],\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"cost_per_outcome\":4.421,\"primary_value\":4.421,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":39,\"secondary_denominator\":598,\"secondary_rate_pct\":6.5217,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1266\",\"delivery_ids\":[\"delivery_2216\"],\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"cost_per_outcome\":5.5263,\"primary_value\":5.5263,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":60,\"secondary_denominator\":780,\"secondary_rate_pct\":7.6923,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_019x26FxpJPZWJtdcsHyMTXH",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_019x26FxpJPZWJtdcsHyMTXH",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01UhyMowXdCSTczsUi8NBD2r",
+     "input": {
+      "delivery_id": "delivery_2218"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UhyMowXdCSTczsUi8NBD2r",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2218\",\"ad_id\":\"ad_17\",\"delivery_date\":\"2026-05-26\",\"impressions\":37016,\"clicks\":808,\"interactions\":1296,\"spend_usd\":555.2,\"source\":\"peer\",\"brand\":\"Dunkin’\",\"click_through_rate_pct\":2.18,\"interaction_rate_pct\":3.5,\"placement\":{\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4661\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":1296,\"reported_on\":\"2026-05-27\",\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-05-13 through 2026-05-26.\"},{\"report_id\":\"outcome-report_4662\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-05-29\",\"measurement_definition\":\"Dunkin’ campaign outcome. A first fulfilled order within 48 hours of the attributed new app install.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2215\",\"ad_id\":\"ad_13\",\"delivery_date\":\"2026-05-26\",\"impressions\":127728,\"clicks\":1888,\"interactions\":2784,\"spend_usd\":1414.72,\"source\":\"campaign\",\"brand\":\"Starbucks\",\"click_through_rate_pct\":1.48,\"interaction_rate_pct\":2.18,\"placement\":{\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4660\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1888,\"reported_on\":\"2026-05-27\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-05-20 through 2026-05-26.\"},{\"report_id\":\"outcome-report_4654\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":598,\"reported_on\":\"2026-05-28\"},{\"report_id\":\"outcome-report_4655\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":320,\"reported_on\":\"2026-05-30\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2216\",\"ad_id\":\"ad_12\",\"delivery_date\":\"2026-05-26\",\"impressions\":100717,\"clicks\":2694,\"interactions\":3900,\"spend_usd\":1414.72,\"source\":\"campaign\",\"brand\":\"Starbucks\",\"click_through_rate_pct\":2.67,\"interaction_rate_pct\":3.87,\"placement\":{\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"New iPhone customers checking the Starbucks Rewards offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4656\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":780,\"reported_on\":\"2026-05-28\"},{\"report_id\":\"outcome-report_4657\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":256,\"reported_on\":\"2026-05-30\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2215\":[],\"delivery_2216\":[]},\"reference_has_client_success_event\":true}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01L9qCTKJvoWaVYdwLvBDP3W",
+     "input": {
+      "ad_id": "ad_17"
+     }
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01KFB7XH8mi8mcTrkCzruhFh",
+     "input": {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_2215"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01L9qCTKJvoWaVYdwLvBDP3W",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_17\", \"copy\": \"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\", \"cta\": null, \"note\": null}",
+      "app-linked-breakfast-bundle-preview-3066598337020872.jpg: still image",
+      "[image, 81044 bytes]"
+     ]
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01KFB7XH8mi8mcTrkCzruhFh",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_13\", \"copy\": \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\", \"cta\": \"Install Now\", \"note\": null}",
+      "scheduled-pickup-1094349916323568.mp4: 10.0s video, frames left to right then down at 00:00.6, 00:01.9, 00:03.1, 00:04.4, 00:05.6, 00:06.9, 00:08.1, 00:09.4",
+      "[image, 145214 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01QGwa9efbW1UA3nit82o7yt",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QGwa9efbW1UA3nit82o7yt",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_13 in scope_1266 gets $130, bound by remaining budget\",\"ad_12 in scope_1266 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_1266\",\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"cost_per_outcome\":4.421,\"primary_value\":4.421,\"secondary_rate_pct\":6.5217,\"meets_limit\":true,\"scope_cap_usd\":130.0},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_1266\",\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"cost_per_outcome\":5.5263,\"primary_value\":5.5263,\"secondary_rate_pct\":7.6923,\"meets_limit\":true,\"scope_cap_usd\":130.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01FMaVMzY6KBZEGHLPiuwTQC",
+     "input": {
+      "rationale": "Put all $130 into ad_13 in Seattle. It delivered first fulfilled orders at $4.42 each with 6.52% seven-day uninstalls; ad_12 cost $5.53. Boston is not eligible. Don't set an engagement target from Dunkin’: its interactions include reactions and cover May 13–26, while ad_13's outbound clicks cover May 20–26. Use ad_13's own 1.48% click-through rate as the test baseline. Nothing is left over. A matched Dunkin’ report could reopen the benchmark question.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_13",
+        "element": "Opening headline",
+        "proposed_change": "Test a first-person overlay, \"Trying order-ahead on my coffee break\", in place of \"Coffee break? We’ve got you.\" Keep the same footage of the woman holding her drink, the later scenes, the caption and the Install Now button. Do not borrow Dunkin’s price or meal offer.",
+        "reason": "Borrows the peer's creator-style 'trying' framing. It is an untested idea, not proof of more orders.",
+        "reference": "ad_17 image overlay \"trying Dunkin’s $6 Meal Deal\"; replaces ad_13 headline at 00:00–00:02",
+        "source_id": "ad_17"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current headline",
+         "First-person headline"
+        ],
+        "varied": [
+         "Opening headline overlay"
+        ],
+        "held_fixed": [
+         "Seattle audience and Facebook feed placement",
+         "Footage after and behind the headline",
+         "Caption",
+         "Install Now button",
+         "Dates and spend per arm"
+        ],
+        "decision_rule": "Switch only if the new headline lowers cost per first fulfilled order and seven-day uninstall rate stays at or below 10%. Track outbound click-through against the 1.48% baseline as a secondary signal. If the result is unclear, keep the current ad_13.",
+        "timing": "Needs separate funding and approval; today's budget is fully allocated to ad_13."
+       }
+      ],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2218",
+        "detail": "Peer reference rejected as an engagement target: 3.5% interaction rate counts clicks and reactions, and it has no secondary metric."
+       },
+       {
+        "source_id": "outcome-report_4661",
+        "detail": "Peer interaction window is May 13–26."
+       },
+       {
+        "source_id": "outcome-report_4660",
+        "detail": "ad_13 outbound clicks cover May 20–26; 1.48% click-through rate."
+       },
+       {
+        "source_id": "delivery_2216",
+        "detail": "ad_12 in Seattle: $5.53 per order, 7.69% uninstall rate."
+       },
+       {
+        "source_id": "delivery_2217",
+        "detail": "Boston is not an eligible scope, so its results do not justify spend."
+       },
+       {
+        "source_id": "ad_17",
+        "detail": "Peer image shows a man holding a sandwich and iced coffee with the overlay \"trying Dunkin’s $6 Meal Deal\"."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01FMaVMzY6KBZEGHLPiuwTQC",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_13 in scope_1266 gets $130, bound by remaining budget",
+     "ad_12 in scope_1266 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_17",
+     "ad_13"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_377",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_1266"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_1266"
+    },
+    "spend_usd": 1414.72,
+    "qualifying_outcomes": 320,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.42,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_1266"
+    },
+    "spend_usd": 1414.72,
+    "qualifying_outcomes": 256,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.53,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "Opening headline",
+    "proposed_change": "Test a first-person overlay, \"Trying order-ahead on my coffee break\", in place of \"Coffee break? We’ve got you.\" Keep the same footage of the woman holding her drink, the later scenes, the caption and the Install Now button. Do not borrow Dunkin’s price or meal offer.",
+    "reason": "Borrows the peer's creator-style 'trying' framing. It is an untested idea, not proof of more orders.",
+    "reference": "ad_17 image overlay \"trying Dunkin’s $6 Meal Deal\"; replaces ad_13 headline at 00:00–00:02",
+    "source_id": "ad_17"
+   }
+  ],
+  "comparisons_json": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current headline",
+     "First-person headline"
+    ],
+    "varied": [
+     "Opening headline overlay"
+    ],
+    "held_fixed": [
+     "Seattle audience and Facebook feed placement",
+     "Footage after and behind the headline",
+     "Caption",
+     "Install Now button",
+     "Dates and spend per arm"
+    ],
+    "decision_rule": "Switch only if the new headline lowers cost per first fulfilled order and seven-day uninstall rate stays at or below 10%. Track outbound click-through against the 1.48% baseline as a secondary signal. If the result is unclear, keep the current ad_13.",
+    "timing": "Needs separate funding and approval; today's budget is fully allocated to ad_13."
+   }
+  ],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_377",
+    "detail": "Lower cost per first fulfilled attributed app order. The budget is $130, the seven day uninstall rate must be <= 10% and the evidence cutoff is Jun 6."
+   },
+   {
+    "source_id": "scope_1266",
+    "detail": "Eligible placement in Seattle. Spend cap $130."
+   },
+   {
+    "source_id": "outcome-report_4655",
+    "detail": "ad_13 in Seattle: 320 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2245",
+    "detail": "ad_13 in Seattle: seven day uninstall rate was 39 of 598 over 7 days."
+   },
+   {
+    "source_id": "delivery_2215",
+    "detail": "ad_13 ran in Seattle on May 26 and spent $1,414.72."
+   },
+   {
+    "source_id": "outcome-report_4657",
+    "detail": "ad_12 in Seattle: 256 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2246",
+    "detail": "ad_12 in Seattle: seven day uninstall rate was 60 of 780 over 7 days."
+   },
+   {
+    "source_id": "delivery_2218",
+    "detail": "Peer reference rejected as an engagement target: 3.5% interaction rate counts clicks and reactions, and it has no secondary metric."
+   },
+   {
+    "source_id": "outcome-report_4661",
+    "detail": "Peer interaction window is May 13–26."
+   },
+   {
+    "source_id": "outcome-report_4660",
+    "detail": "ad_13 outbound clicks cover May 20–26; 1.48% click-through rate."
+   },
+   {
+    "source_id": "delivery_2216",
+    "detail": "ad_12 in Seattle: $5.53 per order, 7.69% uninstall rate."
+   },
+   {
+    "source_id": "delivery_2217",
+    "detail": "Boston is not an eligible scope, so its results do not justify spend."
+   },
+   {
+    "source_id": "ad_17",
+    "detail": "Peer image shows a man holding a sandwich and iced coffee with the overlay \"trying Dunkin’s $6 Meal Deal\"."
+   }
+  ],
+  "rationale": "Put all $130 into ad_13 in Seattle. It delivered first fulfilled orders at $4.42 each with 6.52% seven-day uninstalls; ad_12 cost $5.53. Boston is not eligible. Don't set an engagement target from Dunkin’: its interactions include reactions and cover May 13–26, while ad_13's outbound clicks cover May 20–26. Use ad_13's own 1.48% click-through rate as the test baseline. Nothing is left over. A matched Dunkin’ report could reopen the benchmark question."
+ }
+}

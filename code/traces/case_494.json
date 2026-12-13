@@ -1,0 +1,337 @@
+{
+ "case_id": "case_494",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 19.7,
+   "model_calls": 5,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 10,
+     "cache_write": 9169,
+     "cache_read": 46162,
+     "output": 2187,
+     "cost_usd": 0.0631822
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01UPQdKYaUG4D1WdKLZSD3Kr",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01UPQdKYaUG4D1WdKLZSD3Kr",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_494\",\"campaign_id\":\"campaign_02\",\"question\":\"Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2290 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\",\"as_of\":\"2026-12-20\",\"decision_deadline\":\"2026-12-23\",\"budget_usd\":125.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"net_fulfilled_featured_apple_unit\",\"secondary_metric\":\"late_gift_fulfillment_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":6.0},\"campaign_brief\":\"# Target · Sell more Apple gifts\\n\\n- **Campaign ID** `campaign_02`\\n\\n## What the campaign is about\\n\\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\\n\\n## Success criteria\\n\\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\\n\\n## Budget\\n\\n- **Total budget** USD 650.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\\n\",\"scopes\":[{\"scope_id\":\"scope_1318\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1319\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_09\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"apple-watch-series-12-1413050974101019.jpg\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_10\",\"brand\":\"Best Buy\",\"source\":\"peer\",\"copy\":\"When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\",\"cta\":\"Shop Now\",\"media\":[\"garmin-holiday-smartwatch-gift-2496253980905304.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_11\",\"brand\":\"Target\",\"source\":\"campaign\",\"copy\":\"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media\":[\"airpods-max-sound-waves-3648227128660176.jpg\"],\"delivered_in_this_case\":true}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_014bt2Z14KC1E8A5uQAeSm7m",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_014bt2Z14KC1E8A5uQAeSm7m",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"late_gift_fulfillment_rate <= 6%\",\"deliveries\":[{\"delivery_id\":\"delivery_2287\",\"ad_id\":\"ad_09\",\"scope_id\":\"scope_1318\",\"delivery_date\":\"2026-12-09\",\"impressions\":106192,\"clicks\":2992,\"spend_usd\":1195.36,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":2.82,\"reports\":[{\"report_id\":\"outcome-report_4802\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":592,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_4808\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2992,\"reported_on\":\"2026-12-10\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.\"},{\"report_id\":\"outcome-report_4803\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":320,\"reported_on\":\"2026-12-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2308\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":16,\"denominator\":592,\"window_days\":3,\"reported_on\":\"2026-12-14\",\"rate_pct\":2.7}]},{\"delivery_id\":\"delivery_2288\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1318\",\"delivery_date\":\"2026-12-09\",\"impressions\":100119,\"clicks\":3117,\"spend_usd\":1195.36,\"region\":\"Twin Cities\",\"eligible_scope\":true,\"click_through_rate_pct\":3.11,\"reports\":[{\"report_id\":\"outcome-report_4804\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":800,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_4805\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":256,\"reported_on\":\"2026-12-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2309\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":32,\"denominator\":800,\"window_days\":3,\"reported_on\":\"2026-12-15\",\"rate_pct\":4.0}]},{\"delivery_id\":\"delivery_2289\",\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1319\",\"delivery_date\":\"2026-11-11\",\"impressions\":110644,\"clicks\":5564,\"spend_usd\":1407.84,\"region\":\"Chicago\",\"eligible_scope\":false,\"click_through_rate_pct\":5.03,\"reports\":[{\"report_id\":\"outcome-report_4806\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":1440,\"reported_on\":\"2026-11-12\"},{\"report_id\":\"outcome-report_4807\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":480,\"reported_on\":\"2026-11-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2310\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":48,\"denominator\":1440,\"window_days\":3,\"reported_on\":\"2026-11-16\",\"rate_pct\":3.33}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_1318\",\"delivery_ids\":[\"delivery_2287\"],\"spend_usd\":1195.36,\"qualifying_outcomes\":320,\"cost_per_outcome\":3.7355,\"primary_value\":320,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":16,\"secondary_denominator\":592,\"secondary_rate_pct\":2.7027,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1318\",\"delivery_ids\":[\"delivery_2288\"],\"spend_usd\":1195.36,\"qualifying_outcomes\":256,\"cost_per_outcome\":4.6694,\"primary_value\":256,\"primary_unit\":\"count\",\"primary_status\":\"confirmed\",\"secondary_numerator\":32,\"secondary_denominator\":800,\"secondary_rate_pct\":4.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_01D5ehMDAsZjgVJa4zCJ5134",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01D5ehMDAsZjgVJa4zCJ5134",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_01H1epKqzts7AzkQAxqtZ3RR",
+     "input": {
+      "delivery_id": "delivery_2290"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H1epKqzts7AzkQAxqtZ3RR",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2290\",\"ad_id\":\"ad_10\",\"delivery_date\":\"2026-12-09\",\"impressions\":90480,\"clicks\":1740,\"interactions\":3072,\"spend_usd\":908.16,\"source\":\"peer\",\"brand\":\"Best Buy\",\"click_through_rate_pct\":1.92,\"interaction_rate_pct\":3.4,\"placement\":{\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4809\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":3072,\"reported_on\":\"2026-12-10\",\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-11-26 through 2026-12-09.\"},{\"report_id\":\"outcome-report_4810\",\"event\":\"fulfilled_garmin_unit\",\"stage\":\"outcome\",\"count\":108,\"reported_on\":\"2026-12-12\",\"measurement_definition\":\"Best Buy campaign outcome. One paid Garmin unit fulfilled before the promised date.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2287\",\"ad_id\":\"ad_09\",\"delivery_date\":\"2026-12-09\",\"impressions\":106192,\"clicks\":2992,\"interactions\":3552,\"spend_usd\":1195.36,\"source\":\"campaign\",\"brand\":\"Target\",\"click_through_rate_pct\":2.82,\"interaction_rate_pct\":3.34,\"placement\":{\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4802\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":592,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_4808\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2992,\"reported_on\":\"2026-12-10\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.\"},{\"report_id\":\"outcome-report_4803\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":320,\"reported_on\":\"2026-12-14\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2288\",\"ad_id\":\"ad_11\",\"delivery_date\":\"2026-12-09\",\"impressions\":100119,\"clicks\":3117,\"interactions\":4314,\"spend_usd\":1195.36,\"source\":\"campaign\",\"brand\":\"Target\",\"click_through_rate_pct\":3.11,\"interaction_rate_pct\":4.31,\"placement\":{\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Gift buyers checking local pickup dates for Apple products\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4804\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":800,\"reported_on\":\"2026-12-10\"},{\"report_id\":\"outcome-report_4805\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":256,\"reported_on\":\"2026-12-14\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2287\":[],\"delivery_2288\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01VuGgpHWr64pAYsRP4NZTvi",
+     "input": {
+      "ad_id": "ad_10"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01VuGgpHWr64pAYsRP4NZTvi",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_10\", \"copy\": \"When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\", \"cta\": \"Shop Now\", \"note\": null}",
+      "garmin-holiday-smartwatch-gift-2496253980905304.jpg: still image",
+      "[image, 41930 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_0162ETx4BAHSo3zHMLyUCTJa",
+     "input": {
+      "ad_id": "ad_09"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0162ETx4BAHSo3zHMLyUCTJa",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_09\", \"copy\": \"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\", \"cta\": \"Shop Now\", \"note\": null}",
+      "apple-watch-series-12-1413050974101019.jpg: still image",
+      "[image, 21998 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01W2LvCYQ1KvZeVALiwrs2m6",
+     "input": {
+      "ad_id": "ad_11"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01W2LvCYQ1KvZeVALiwrs2m6",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_11\", \"copy\": \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\", \"cta\": \"Shop Now\", \"note\": null}",
+      "airpods-max-sound-waves-3648227128660176.jpg: still image",
+      "[image, 11234 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01Akrvw15UQN4fu3qFPHLpmv",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Akrvw15UQN4fu3qFPHLpmv",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_09 in scope_1318 gets $125, bound by remaining budget\",\"ad_11 in scope_1318 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_1318\",\"spend_usd\":1195.36,\"qualifying_outcomes\":320,\"cost_per_outcome\":3.7355,\"primary_value\":320,\"secondary_rate_pct\":2.7027,\"meets_limit\":true,\"scope_cap_usd\":125.0},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_1318\",\"spend_usd\":1195.36,\"qualifying_outcomes\":256,\"cost_per_outcome\":4.6694,\"primary_value\":256,\"secondary_rate_pct\":4.0,\"meets_limit\":true,\"scope_cap_usd\":125.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_016biprKNiTTwLT667maQSQe",
+     "input": {
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_09",
+        "element": "Offer badge on the image",
+        "proposed_change": "Test a version of the Apple Watch image with a large upper-left badge reading \"Save 5% with Target Circle Card\", keeping the watches, the Shop Now button and the restrictions line in the copy. Do not borrow the peer's dollar discount.",
+        "reason": "The peer puts its saving on the image, while ad_09 states its offer only in the copy. This is an idea to test, not proof that it will sell more units.",
+        "reference": "Large white \"Save $250\" headline in the upper-left of the ad_10 still image",
+        "source_id": "delivery_2290"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2290",
+        "detail": "Rejected as an engagement target. Its 3.40% interaction rate counts clicks and reactions over 2026-11-26 to 2026-12-09. The client's interaction counts carry no matching definition or window. Its outcome is fulfilled Garmin units, and it has no late-fulfillment measure."
+       },
+       {
+        "source_id": "outcome-report_4809",
+        "detail": "Defines the peer's engagement as all counted interactions over a 14-day window."
+       },
+       {
+        "source_id": "outcome-report_4808",
+        "detail": "The client's outbound clicks cover 2026-12-03 to 2026-12-09: 2,992 clicks on 106,192 impressions, or 2.82%, for ad_09."
+       },
+       {
+        "source_id": "delivery_2288",
+        "detail": "ad_11 also passes the limit (4.00% late) but costs $4.67 per net fulfilled unit against $3.74 for ad_09."
+       },
+       {
+        "source_id": "delivery_2289",
+        "detail": "Chicago results are on Android in an ineligible placement, so they cannot justify spend."
+       }
+      ],
+      "rationale": "Put all $125 on ad_09 in the Twin Cities. It delivered 320 net fulfilled Apple units at $3.74 each with 2.70% late. ad_11 passes too but costs $4.67. Don't take an engagement target from Best Buy: its window, definition and product outcome don't match yours. For an interim click benchmark, use ad_09's own 2.82% outbound click rate. Creative idea: test your 5% Target Circle Card offer on the image. A better eligible result on net fulfilled units would change the split."
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_016biprKNiTTwLT667maQSQe",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_09 in scope_1318 gets $125, bound by remaining budget",
+     "ad_11 in scope_1318 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_10",
+     "ad_09",
+     "ad_11"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_494",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1318"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1318"
+    },
+    "spend_usd": 1195.36,
+    "qualifying_outcomes": 320,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 320,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.7,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1318"
+    },
+    "spend_usd": 1195.36,
+    "qualifying_outcomes": 256,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 256,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_09",
+    "element": "Offer badge on the image",
+    "proposed_change": "Test a version of the Apple Watch image with a large upper-left badge reading \"Save 5% with Target Circle Card\", keeping the watches, the Shop Now button and the restrictions line in the copy. Do not borrow the peer's dollar discount.",
+    "reason": "The peer puts its saving on the image, while ad_09 states its offer only in the copy. This is an idea to test, not proof that it will sell more units.",
+    "reference": "Large white \"Save $250\" headline in the upper-left of the ad_10 still image",
+    "source_id": "delivery_2290"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_494",
+    "detail": "Maximize confirmed net fulfilled featured apple unit. The budget is $125, the late gift fulfillment rate must be <= 6% and the evidence cutoff is Dec 20."
+   },
+   {
+    "source_id": "scope_1318",
+    "detail": "Eligible placement in Twin Cities. Spend cap $125."
+   },
+   {
+    "source_id": "outcome-report_4803",
+    "detail": "ad_09 in Twin Cities: 320 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2308",
+    "detail": "ad_09 in Twin Cities: late gift fulfillment rate was 16 of 592 over 3 days."
+   },
+   {
+    "source_id": "delivery_2287",
+    "detail": "ad_09 ran in Twin Cities on Dec 9 and spent $1,195.36."
+   },
+   {
+    "source_id": "outcome-report_4805",
+    "detail": "ad_11 in Twin Cities: 256 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2309",
+    "detail": "ad_11 in Twin Cities: late gift fulfillment rate was 32 of 800 over 3 days."
+   },
+   {
+    "source_id": "delivery_2290",
+    "detail": "Rejected as an engagement target. Its 3.40% interaction rate counts clicks and reactions over 2026-11-26 to 2026-12-09. The client's interaction counts carry no matching definition or window. Its outcome is fulfilled Garmin units, and it has no late-fulfillment measure."
+   },
+   {
+    "source_id": "outcome-report_4809",
+    "detail": "Defines the peer's engagement as all counted interactions over a 14-day window."
+   },
+   {
+    "source_id": "outcome-report_4808",
+    "detail": "The client's outbound clicks cover 2026-12-03 to 2026-12-09: 2,992 clicks on 106,192 impressions, or 2.82%, for ad_09."
+   },
+   {
+    "source_id": "delivery_2288",
+    "detail": "ad_11 also passes the limit (4.00% late) but costs $4.67 per net fulfilled unit against $3.74 for ad_09."
+   },
+   {
+    "source_id": "delivery_2289",
+    "detail": "Chicago results are on Android in an ineligible placement, so they cannot justify spend."
+   }
+  ],
+  "rationale": "Put all $125 on ad_09 in the Twin Cities. It delivered 320 net fulfilled Apple units at $3.74 each with 2.70% late. ad_11 passes too but costs $4.67. Don't take an engagement target from Best Buy: its window, definition and product outcome don't match yours. For an interim click benchmark, use ad_09's own 2.82% outbound click rate. Creative idea: test your 5% Target Circle Card offer on the image. A better eligible result on net fulfilled units would change the split."
+ }
+}

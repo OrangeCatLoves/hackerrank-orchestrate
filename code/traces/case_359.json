@@ -1,0 +1,352 @@
+{
+ "case_id": "case_359",
+ "model": "sonnet",
+ "attempts": [
+  {
+   "attempt": 1,
+   "seconds": 23.1,
+   "model_calls": 6,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "input": 12,
+     "cache_write": 14580,
+     "cache_read": 72514,
+     "output": 2542,
+     "cost_usd": 0.0910154
+    }
+   },
+   "steps": [
+    {
+     "role": "assistant",
+     "tool": "read_request",
+     "call_id": "toolu_01QFDRY8Yxwb2KNN5GXuGHLQ",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01QFDRY8Yxwb2KNN5GXuGHLQ",
+     "is_error": false,
+     "output": [
+      "{\"request\":{\"case_id\":\"case_359\",\"campaign_id\":\"campaign_25\",\"question\":\"Can we use Anker soundcore to set an engagement target for the next creative test? Which client spend still makes sense for retained Soundgear Clips orders? Use delivery_2203 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-18\",\"decision_deadline\":\"2026-07-21\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"campaign_brief\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\",\"scopes\":[{\"scope_id\":\"scope_1255\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_1256\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad_limits\":[],\"ads\":[{\"ad_id\":\"ad_117\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-getaway-1148597707925628.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_118\",\"brand\":\"JBL\",\"source\":\"campaign\",\"copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media\":[\"soundgear-sisters-training-1022795287549995.mp4\"],\"delivered_in_this_case\":true},{\"ad_id\":\"ad_119\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\"],\"delivered_in_this_case\":false},{\"ad_id\":\"ad_122\",\"brand\":\"Anker soundcore\",\"source\":\"peer\",\"copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media\":[\"aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\"],\"delivered_in_this_case\":false}],\"records_withheld_because_published_after_cutoff\":0}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_performance",
+     "call_id": "toolu_011cVbFHUZLvWDoWo8po11oN",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_011cVbFHUZLvWDoWo8po11oN",
+     "is_error": false,
+     "output": [
+      "{\"secondary_rule\":\"eligible_soundgear_clips_return_rate <= 10%\",\"deliveries\":[{\"delivery_id\":\"delivery_2200\",\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1255\",\"delivery_date\":\"2026-07-07\",\"impressions\":62172,\"clicks\":1584,\"spend_usd\":779.13,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":2.55,\"reports\":[{\"report_id\":\"outcome-report_4627\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1584,\"reported_on\":\"2026-07-08\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-01 through 2026-07-07.\"},{\"report_id\":\"outcome-report_4621\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":396,\"reported_on\":\"2026-07-08\"},{\"report_id\":\"outcome-report_4622\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":165,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2233\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":33,\"denominator\":396,\"window_days\":7,\"reported_on\":\"2026-07-15\",\"rate_pct\":8.33}]},{\"delivery_id\":\"delivery_2201\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1255\",\"delivery_date\":\"2026-07-07\",\"impressions\":58425,\"clicks\":1130,\"spend_usd\":779.13,\"region\":\"California\",\"eligible_scope\":true,\"click_through_rate_pct\":1.93,\"reports\":[{\"report_id\":\"outcome-report_4623\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":420,\"reported_on\":\"2026-07-11\"},{\"report_id\":\"outcome-report_4624\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":121,\"reported_on\":\"2026-07-14\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2234\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":30,\"denominator\":420,\"window_days\":7,\"reported_on\":\"2026-07-15\",\"rate_pct\":7.14}]},{\"delivery_id\":\"delivery_2202\",\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1256\",\"delivery_date\":\"2026-06-09\",\"impressions\":71940,\"clicks\":3008,\"spend_usd\":917.62,\"region\":\"Florida\",\"eligible_scope\":false,\"click_through_rate_pct\":4.18,\"reports\":[{\"report_id\":\"outcome-report_4625\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":1012,\"reported_on\":\"2026-06-11\"},{\"report_id\":\"outcome-report_4626\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":275,\"reported_on\":\"2026-06-16\"}],\"secondary_reports\":[{\"report_id\":\"secondary-report_2235\",\"metric\":\"eligible_soundgear_clips_return_rate\",\"numerator\":77,\"denominator\":1012,\"window_days\":7,\"reported_on\":\"2026-06-16\",\"rate_pct\":7.61}]}],\"eligible_ad_by_scope_using_latest_dated_snapshot\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1255\",\"delivery_ids\":[\"delivery_2200\"],\"spend_usd\":779.13,\"qualifying_outcomes\":165,\"cost_per_outcome\":4.722,\"primary_value\":4.722,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":33,\"secondary_denominator\":396,\"secondary_rate_pct\":8.3333,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1255\",\"delivery_ids\":[\"delivery_2201\"],\"spend_usd\":779.13,\"qualifying_outcomes\":121,\"cost_per_outcome\":6.4391,\"primary_value\":6.4391,\"primary_unit\":\"USD\",\"primary_status\":\"confirmed\",\"secondary_numerator\":30,\"secondary_denominator\":420,\"secondary_rate_pct\":7.1429,\"secondary_status\":\"confirmed\",\"meets_limit\":true,\"secondary_settles_on\":null,\"outcome_settles_on\":null}]}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_experiments",
+     "call_id": "toolu_012abjY3aAchCKNXRomHDzng",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012abjY3aAchCKNXRomHDzng",
+     "is_error": false,
+     "output": [
+      "{\"comparisons\":[],\"note\":\"No completed comparison is recorded for this case.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "query_reference",
+     "call_id": "toolu_0197vVyjbUdQCxb94R1CWBVN",
+     "input": {
+      "delivery_id": "delivery_2203"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_0197vVyjbUdQCxb94R1CWBVN",
+     "is_error": false,
+     "output": [
+      "{\"reference\":{\"delivery_id\":\"delivery_2203\",\"ad_id\":\"ad_122\",\"delivery_date\":\"2026-07-07\",\"impressions\":77407,\"clicks\":1518,\"interactions\":3036,\"spend_usd\":893.09,\"source\":\"peer\",\"brand\":\"Anker soundcore\",\"click_through_rate_pct\":1.96,\"interaction_rate_pct\":3.92,\"placement\":{\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":null,\"reports\":[{\"report_id\":\"outcome-report_4628\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":3036,\"reported_on\":\"2026-07-08\",\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-06-24 through 2026-07-07.\"},{\"report_id\":\"outcome-report_4629\",\"event\":\"retained_aeroclip_order\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-07-10\",\"measurement_definition\":\"Anker soundcore campaign outcome. A paid eligible AeroClip order remained after the return window.\"}],\"has_secondary_metric\":false},\"client_deliveries\":[{\"delivery_id\":\"delivery_2200\",\"ad_id\":\"ad_117\",\"delivery_date\":\"2026-07-07\",\"impressions\":62172,\"clicks\":1584,\"interactions\":2156,\"spend_usd\":779.13,\"source\":\"campaign\",\"brand\":\"JBL\",\"click_through_rate_pct\":2.55,\"interaction_rate_pct\":3.47,\"placement\":{\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4627\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1584,\"reported_on\":\"2026-07-08\",\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-01 through 2026-07-07.\"},{\"report_id\":\"outcome-report_4621\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":396,\"reported_on\":\"2026-07-08\"},{\"report_id\":\"outcome-report_4622\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":165,\"reported_on\":\"2026-07-14\"}],\"has_secondary_metric\":true},{\"delivery_id\":\"delivery_2201\",\"ad_id\":\"ad_118\",\"delivery_date\":\"2026-07-07\",\"impressions\":58425,\"clicks\":1130,\"interactions\":1631,\"spend_usd\":779.13,\"source\":\"campaign\",\"brand\":\"JBL\",\"click_through_rate_pct\":1.93,\"interaction_rate_pct\":2.79,\"placement\":{\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\"},\"eligible_scope\":1,\"reports\":[{\"report_id\":\"outcome-report_4623\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":420,\"reported_on\":\"2026-07-11\"},{\"report_id\":\"outcome-report_4624\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":121,\"reported_on\":\"2026-07-14\"}],\"has_secondary_metric\":true}],\"placement_differences\":{\"delivery_2200\":[],\"delivery_2201\":[]},\"reference_has_client_success_event\":false}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01H2rBAGpGBorJqdSy634T6Z",
+     "input": {
+      "ad_id": "ad_119"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01H2rBAGpGBorJqdSy634T6Z",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_119\", \"copy\": \"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\", \"cta\": \"Shop now\", \"note\": null}",
+      "aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg: still image",
+      "[image, 36173 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01Hk2NLYTPDrnLX3pcsNvBnD",
+     "input": {
+      "ad_id": "ad_122"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01Hk2NLYTPDrnLX3pcsNvBnD",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_122\", \"copy\": \"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\", \"cta\": \"Shop now\", \"note\": null}",
+      "aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg: still image",
+      "[image, 37661 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_012W7xJGRWXaAoNibw8XzdHN",
+     "input": {
+      "ad_id": "ad_117",
+      "delivery_id": "delivery_2200"
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_012W7xJGRWXaAoNibw8XzdHN",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_117\", \"copy\": \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\", \"cta\": \"Shop now\", \"note\": null}",
+      "soundgear-sisters-getaway-1148597707925628.mp4: 43.1s video, frames left to right then down at 00:02.7, 00:08.1, 00:13.5, 00:18.8, 00:24.2, 00:29.6, 00:35.0, 00:40.4",
+      "[image, 136157 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "allocate_budget",
+     "call_id": "toolu_01RVW4m2JBQgZkq3a2AqczwA",
+     "input": {}
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01RVW4m2JBQgZkq3a2AqczwA",
+     "is_error": false,
+     "output": [
+      "{\"allocations\":[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1255\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0,\"steps\":[\"ad_117 in scope_1255 gets $150, bound by remaining budget\",\"ad_118 in scope_1255 qualifies but gets $0: no remaining budget\"],\"candidates\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1255\",\"spend_usd\":779.13,\"qualifying_outcomes\":165,\"cost_per_outcome\":4.722,\"primary_value\":4.722,\"secondary_rate_pct\":8.3333,\"meets_limit\":true,\"scope_cap_usd\":150.0},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1255\",\"spend_usd\":779.13,\"qualifying_outcomes\":121,\"cost_per_outcome\":6.4391,\"primary_value\":6.4391,\"secondary_rate_pct\":7.1429,\"meets_limit\":true,\"scope_cap_usd\":150.0}],\"rules\":{}}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "inspect_creative",
+     "call_id": "toolu_01DvJCn8aTYChPCEdnz4Mj2z",
+     "input": {
+      "ad_id": "ad_117",
+      "delivery_id": "delivery_2200",
+      "start_s": 0,
+      "end_s": 4
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01DvJCn8aTYChPCEdnz4Mj2z",
+     "is_error": false,
+     "output": [
+      "{\"ad_id\": \"ad_117\", \"copy\": \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\", \"cta\": \"Shop now\", \"note\": null}",
+      "soundgear-sisters-getaway-1148597707925628.mp4: 43.1s video, frames left to right then down at 00:00.2, 00:00.8, 00:01.2, 00:01.8, 00:02.2, 00:02.8, 00:03.2, 00:03.8",
+      "[image, 104393 bytes]"
+     ]
+    },
+    {
+     "role": "assistant",
+     "tool": "submit_plan",
+     "call_id": "toolu_01P14g3XKG61P7i5wxW5mvLf",
+     "input": {
+      "rationale": "Put the full $150.00 into ad_117 in California. It delivered 165 retained orders at $4.72 each with 8.33% returns, within the 10% limit. ad_118 passed at 7.14% returns but cost $6.44. Do not set an engagement target from Anker soundcore: its interaction window is 14 days, yours is not defined to match, and its orders are AeroClip orders. Florida is ineligible. A change in ad_117's eligible cost or return results would reopen this.",
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_117",
+        "element": "Opening shot (00:00–00:03)",
+        "proposed_change": "As a test version, open on a hand holding a JBL Soundgear Clip close to the camera so its clip shape is clear, then cut to it being worn on the ear. Caption it \"Take a closer look at the fit of JBL Soundgear Clips.\" Keep \"Shop now\". Do not borrow Anker's call-clarity or reviewer-tested claims.",
+        "reason": "The audience is looking at how the clips fit, and ad_117 currently opens on an airport reunion. This is an untested idea, not evidence of more retained orders.",
+        "reference": "ad_122 image: a hand holds the open clip-shaped earbud toward the camera, in sharp focus against a blurred presenter. ad_117 00:00–00:03 shows an airport run and hug captioned \"Being a long distance sister is not for the weak\".",
+        "source_id": "ad_122"
+       }
+      ],
+      "comparisons": [],
+      "evidence_notes": [
+       {
+        "source_id": "delivery_2203",
+        "detail": "Rejected as an engagement target. Peer interactions (3,036, including clicks and reactions) cover 2026-06-24 to 2026-07-07. The client's interaction counts carry no matching definition, and its click report covers 2026-07-01 to 2026-07-07. The peer outcome is retained AeroClip orders, with no return-rate measure."
+       },
+       {
+        "source_id": "ad_122",
+        "detail": "Peer image of a hand holding the earbud close to the camera inspired the opening-shot idea."
+       },
+       {
+        "source_id": "delivery_2201",
+        "detail": "ad_118 in California: 121 retained orders at $6.44, returns 7.14%. It passes the limit but costs more than ad_117."
+       },
+       {
+        "source_id": "delivery_2202",
+        "detail": "Florida delivery is outside the eligible scope and does not support spend."
+       }
+      ]
+     }
+    },
+    {
+     "role": "tool",
+     "call_id": "toolu_01P14g3XKG61P7i5wxW5mvLf",
+     "is_error": false,
+     "output": [
+      "{\"accepted\":true,\"next\":\"Reply with the single word done.\"}"
+     ]
+    },
+    {
+     "role": "assistant",
+     "text": "done"
+    }
+   ],
+   "accepted": {
+    "rules": {},
+    "steps": [
+     "ad_117 in scope_1255 gets $150, bound by remaining budget",
+     "ad_118 in scope_1255 qualifies but gets $0: no remaining budget"
+    ],
+    "submissions": 1,
+    "inspected": [
+     "ad_119",
+     "ad_122",
+     "ad_117",
+     "ad_117"
+    ]
+   }
+  }
+ ],
+ "row": {
+  "case_id": "case_359",
+  "allocations_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_1255"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_1255"
+    },
+    "spend_usd": 779.13,
+    "qualifying_outcomes": 165,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_1255"
+    },
+    "spend_usd": 779.13,
+    "qualifying_outcomes": 121,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations_json": [
+   {
+    "ad_variant_id": "ad_117",
+    "element": "Opening shot (00:00–00:03)",
+    "proposed_change": "As a test version, open on a hand holding a JBL Soundgear Clip close to the camera so its clip shape is clear, then cut to it being worn on the ear. Caption it \"Take a closer look at the fit of JBL Soundgear Clips.\" Keep \"Shop now\". Do not borrow Anker's call-clarity or reviewer-tested claims.",
+    "reason": "The audience is looking at how the clips fit, and ad_117 currently opens on an airport reunion. This is an untested idea, not evidence of more retained orders.",
+    "reference": "ad_122 image: a hand holds the open clip-shaped earbud toward the camera, in sharp focus against a blurred presenter. ad_117 00:00–00:03 shows an airport run and hug captioned \"Being a long distance sister is not for the weak\".",
+    "source_id": "ad_122"
+   }
+  ],
+  "comparisons_json": [],
+  "evidence_refs_json": [
+   {
+    "source_id": "case_359",
+    "detail": "Lower cost per retained eligible soundgear clips order. The budget is $150, the eligible soundgear clips return rate must be <= 10% and the evidence cutoff is Jul 18."
+   },
+   {
+    "source_id": "scope_1255",
+    "detail": "Eligible placement in California. Spend cap $150."
+   },
+   {
+    "source_id": "outcome-report_4622",
+    "detail": "ad_117 in California: 165 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2233",
+    "detail": "ad_117 in California: eligible soundgear clips return rate was 33 of 396 over 7 days."
+   },
+   {
+    "source_id": "delivery_2200",
+    "detail": "ad_117 ran in California on Jul 7 and spent $779.13."
+   },
+   {
+    "source_id": "outcome-report_4624",
+    "detail": "ad_118 in California: 121 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2234",
+    "detail": "ad_118 in California: eligible soundgear clips return rate was 30 of 420 over 7 days."
+   },
+   {
+    "source_id": "delivery_2203",
+    "detail": "Rejected as an engagement target. Peer interactions (3,036, including clicks and reactions) cover 2026-06-24 to 2026-07-07. The client's interaction counts carry no matching definition, and its click report covers 2026-07-01 to 2026-07-07. The peer outcome is retained AeroClip orders, with no return-rate measure."
+   },
+   {
+    "source_id": "ad_122",
+    "detail": "Peer image of a hand holding the earbud close to the camera inspired the opening-shot idea."
+   },
+   {
+    "source_id": "delivery_2201",
+    "detail": "ad_118 in California: 121 retained orders at $6.44, returns 7.14%. It passes the limit but costs more than ad_117."
+   },
+   {
+    "source_id": "delivery_2202",
+    "detail": "Florida delivery is outside the eligible scope and does not support spend."
+   }
+  ],
+  "rationale": "Put the full $150.00 into ad_117 in California. It delivered 165 retained orders at $4.72 each with 8.33% returns, within the 10% limit. ad_118 passed at 7.14% returns but cost $6.44. Do not set an engagement target from Anker soundcore: its interaction window is 14 days, yours is not defined to match, and its orders are AeroClip orders. Florida is ineligible. A change in ad_117's eligible cost or return results would reopen this."
+ }
+}
